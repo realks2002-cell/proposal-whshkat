@@ -1,0 +1,244 @@
+/* ==========================================================================
+   ISOPLAN 3D — Colors & Type
+   Source: realks2002-cell/isom (Next.js 16 + Tailwind v4)
+   Palette: neutral scale + magenta-pink accent (#d43e76)
+   Type:    Pretendard (Google Fonts) — approved 2026-04
+   ========================================================================== */
+
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css');
+
+:root {
+  /* ---------- Brand ---------- */
+  --brand-accent:       #d43e76;   /* primary accent — "ISOPLAN magenta" */
+  --brand-accent-hover: #b93366;   /* darker hover for magenta buttons */
+  --brand-ink:          #171717;   /* near-black — headings, primary buttons */
+  --brand-paper:        #ffffff;
+
+  /* ---------- Neutrals (Tailwind neutral scale) ---------- */
+  --neutral-50:  #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+
+  /* ---------- Semantic ---------- */
+  --fg1: var(--neutral-900);   /* primary text */
+  --fg2: var(--neutral-700);   /* body text */
+  --fg3: var(--neutral-500);   /* secondary text, captions */
+  --fg4: var(--neutral-400);   /* tertiary, eyebrow labels */
+
+  --bg1: var(--brand-paper);   /* card, panel */
+  --bg2: var(--neutral-50);    /* page bg */
+  --bg3: var(--neutral-100);   /* input chips, dividers of sorts */
+  --bg-ink: var(--neutral-900);/* dark footer / dark CTAs */
+
+  --border-hair:    var(--neutral-200);
+  --border-default: var(--neutral-300);
+  --border-strong:  var(--neutral-900);
+
+  /* ---------- Status ---------- */
+  --success-50:  #ecfdf5;
+  --success-200: #a7f3d0;
+  --success-500: #10b981;   /* emerald-500, used for "잔여" + checks */
+  --success-700: #047857;
+
+  --danger-50:   #fef2f2;
+  --danger-200:  #fecaca;
+  --danger-500:  #ef4444;
+  --danger-700:  #b91c1c;
+
+  --info-500:    #2563eb;   /* blue-600 — selected room label */
+  --info-50:     #eff6ff;
+
+  /* ---------- Editor / Canvas ---------- */
+  /* The isometric canvas uses face-brightness multipliers, not tokens */
+  --iso-face-top:   1.00;
+  --iso-face-right: 0.92;
+  --iso-face-left:  0.82;
+
+  /* ---------- Type scale ---------- */
+  --font-sans: 'Pretendard Variable', Pretendard, ui-sans-serif, system-ui,
+               -apple-system, 'Segoe UI', 'Helvetica Neue', Arial,
+               'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas,
+               'Liberation Mono', monospace;
+
+  /* Sizes mirror the codebase's Tailwind usage: text-[11px] eyebrows,
+     text-xs/text-sm body, text-3xl/text-4xl/text-6xl display. */
+  --fs-eyebrow: 11px;     /* uppercase tracked eyebrows */
+  --fs-micro:   10px;     /* tag chips, tiny metadata */
+  --fs-xs:      12px;
+  --fs-sm:      13px;     /* default body on landing */
+  --fs-base:    14px;
+  --fs-md:      16px;
+  --fs-lg:      18px;
+  --fs-xl:      24px;     /* h3 */
+  --fs-2xl:     30px;     /* h2 */
+  --fs-3xl:     36px;     /* h1 mobile */
+  --fs-display: 60px;     /* hero display "text-6xl" */
+
+  /* Weights used throughout the app */
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    900;     /* ISOPLAN wordmark + display headings */
+
+  /* Tracking — the brand leans hard on uppercase + letter-spacing */
+  --tracking-tightest: -0.03em;   /* hero display */
+  --tracking-tight:    -0.01em;   /* section headings */
+  --tracking-wider:    0.05em;    /* uppercase buttons / nav */
+  --tracking-widest:   0.2em;     /* eyebrows */
+  --tracking-max:      0.3em;     /* hero eyebrow */
+
+  /* Leading */
+  --lh-display: 1.05;
+  --lh-heading: 1.15;
+  --lh-body:    1.55;
+
+  /* ---------- Radii ---------- */
+  /* The product is intentionally mixed: landing/marketing surfaces are
+     SHARP (radius 0), in-app controls are SOFT (rounded-lg/xl/2xl). */
+  --radius-0:  0;
+  --radius-sm: 6px;   /* small chips */
+  --radius-md: 8px;   /* rounded-lg — inputs, cards */
+  --radius-lg: 12px;  /* rounded-xl — stats cards */
+  --radius-xl: 16px;  /* rounded-2xl — auth card, bottom sheet */
+  --radius-pill: 9999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+               0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+               0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+  /* ---------- Spacing (multiples of 4) ---------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* ---------- Layout ---------- */
+  --max-content: 1280px;
+  --max-pricing: 1152px;   /* max-w-6xl */
+  --nav-height: 64px;      /* h-16 */
+  --panel-width-md: 300px; /* material panel desktop */
+}
+
+/* ==========================================================================
+   Semantic text styles — thin wrappers. The *tokens* are the API.
+   ========================================================================== */
+
+html, body {
+  font-family: var(--font-sans);
+  color: var(--fg1);
+  background: var(--bg2);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hero display — "Everything Starts with a Single Drawing." */
+.t-display {
+  font-size: clamp(36px, 6vw, var(--fs-display));
+  font-weight: var(--fw-black);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-tightest);
+  color: var(--fg1);
+}
+
+/* H1 — section headings inside pages */
+.t-h1 {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-black);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+
+.t-h2 {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-black);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+
+.t-h3 {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-heading);
+  color: var(--fg1);
+}
+
+/* Eyebrow — "IN PROGRESS — NOW LIVE", "LATEST", "WORKSPACE" */
+.t-eyebrow {
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  color: var(--brand-accent);
+}
+
+.t-eyebrow--muted {
+  color: var(--fg4);
+}
+
+/* Body */
+.t-body {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+  color: var(--fg2);
+}
+
+.t-body-lg {
+  font-size: var(--fs-md);
+  line-height: var(--lh-body);
+  color: var(--fg2);
+}
+
+.t-caption {
+  font-size: var(--fs-xs);
+  color: var(--fg3);
+}
+
+.t-micro {
+  font-size: var(--fs-micro);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--fg4);
+}
+
+/* Button label style — uppercase, tracked, bold */
+.t-cta {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+}
+
+/* Wordmark */
+.t-wordmark {
+  font-size: 22px;
+  font-weight: var(--fw-black);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+.t-wordmark__suffix {
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-widest);
+  color: var(--brand-accent);
+  margin-left: 8px;
+}

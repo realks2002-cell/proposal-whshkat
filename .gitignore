@@ -1,0 +1,23 @@
+# 의존성 / 빌드 산출물 (다른 PC에서 npm install로 복구)
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+
+# 환경변수 (비밀키 — 올리지 않음)
+.env
+.env.local
+.env*.local
+
+# OS / 에디터
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# 캐시
+.pnpm-store/
+*.tsbuildinfo

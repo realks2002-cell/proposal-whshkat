@@ -1,0 +1,1167 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - banner [ref=e7]:
+        - generic [ref=e8]:
+          - button "AppSheet logo" [ref=e9] [cursor=pointer]:
+            - img [ref=e10]
+          - generic "Rename" [ref=e12]:
+            - generic [ref=e14]:
+              - textbox "App Name" [ref=e15]: 방문건강관리
+              - group
+          - button "Switch to the legacy editor" [ref=e16] [cursor=pointer]:
+            - img [ref=e18]:
+              - img [ref=e19]
+          - button "Help" [ref=e21] [cursor=pointer]:
+            - img [ref=e23]
+          - button "My Apps" [ref=e25] [cursor=pointer]:
+            - img [ref=e27]:
+              - img [ref=e28]
+          - button "share" [ref=e30] [cursor=pointer]:
+            - img [ref=e32]
+          - generic [ref=e34]:
+            - generic "Undo ⌘Z" [ref=e35]:
+              - button "Undo" [disabled]:
+                - generic:
+                  - img
+            - generic "Redo ⌘Y" [ref=e36]:
+              - button "Redo" [disabled]:
+                - generic:
+                  - img
+          - generic "No issues found" [ref=e37]:
+            - button [disabled]:
+              - generic:
+                - img
+          - group [ref=e40]:
+            - button "Save" [disabled]:
+              - generic:
+                - generic: SAVE
+            - button "Open save menu" [disabled]:
+              - generic:
+                - img
+          - button "Account" [ref=e41] [cursor=pointer]:
+            - generic [ref=e44]: r
+          - button "More" [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic:
+          - generic:  
+        - generic [ref=e53]:
+          - generic [ref=e56]:
+            - button "Manage deployment" [ref=e58] [cursor=pointer]:
+              - img [ref=e60]:
+                - img [ref=e61]
+            - separator [ref=e65]
+            - button "Data" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]:
+                - img [ref=e69]
+            - button "App" [ref=e72] [cursor=pointer]:
+              - img [ref=e73]:
+                - img [ref=e74]
+            - button "Actions" [ref=e78] [cursor=pointer]:
+              - img [ref=e79]:
+                - img [ref=e80]
+            - button "Automation" [ref=e83] [cursor=pointer]:
+              - generic [ref=e85]: smart_toy
+            - separator [ref=e86]
+            - button "Intelligence" [ref=e88] [cursor=pointer]:
+              - generic [ref=e90]: lightbulb_outline
+            - button "Security" [ref=e92] [cursor=pointer]:
+              - generic [ref=e94]: security
+            - button "Settings" [ref=e96] [cursor=pointer]:
+              - generic [ref=e98]: settings
+            - button "Manage" [ref=e100] [cursor=pointer]:
+              - img [ref=e101]:
+                - img [ref=e102]
+            - button "Learn" [ref=e107] [cursor=pointer]:
+              - generic [ref=e109]: school
+          - generic [ref=e663]:
+            - navigation [ref=e664]:
+              - generic [ref=e666]:
+                - heading "Data info-closed" [level=3] [ref=e667]:
+                  - text: Data
+                  - button "info-closed" [ref=e668] [cursor=pointer]:
+                    - img [ref=e669]
+                - button "toggle search" [ref=e671] [cursor=pointer]:
+                  - img [ref=e673]
+                - button "Add new Data" [ref=e675] [cursor=pointer]:
+                  - img [ref=e677]
+                - button "More" [ref=e679] [cursor=pointer]:
+                  - img [ref=e681]
+              - generic [ref=e683]:
+                - generic [ref=e686]:
+                  - tree [ref=e687]:
+                    - treeitem "Client" [ref=e688] [cursor=pointer]:
+                      - generic [ref=e689]:
+                        - img [ref=e691]:
+                          - img [ref=e692]
+                        - generic [ref=e697]: Client
+                  - tree [ref=e698]:
+                    - treeitem "Nurse" [active] [selected] [ref=e699] [cursor=pointer]:
+                      - generic [ref=e700]:
+                        - img [ref=e702]:
+                          - img [ref=e703]
+                        - generic [ref=e708]: Nurse
+                  - tree [ref=e709]:
+                    - treeitem "Visit" [ref=e710] [cursor=pointer]:
+                      - generic [ref=e711]:
+                        - generic [ref=e712]:
+                          - button "open" [ref=e713]
+                          - img [ref=e715]:
+                            - img [ref=e716]
+                        - generic [ref=e721]: Visit (2)
+                - generic [ref=e723]:
+                  - button "toggle expanded section" [ref=e724] [cursor=pointer]:
+                    - paragraph [ref=e725]: Options
+                    - button "collapse" [ref=e726]:
+                      - img [ref=e728]
+                  - tree [ref=e732]:
+                    - treeitem "User settings" [ref=e733] [cursor=pointer]:
+                      - generic [ref=e734]:
+                        - img [ref=e736]:
+                          - img [ref=e737]
+                        - generic [ref=e742]: User settings
+            - generic [ref=e743]:
+              - generic [ref=e744]:
+                - paragraph [ref=e745]: "Table: Nurse"
+                - generic "actions" [ref=e746]:
+                  - button "View data source" [ref=e748] [cursor=pointer]:
+                    - generic [ref=e749]: View data source
+                  - button "Table settings" [ref=e750] [cursor=pointer]:
+                    - img [ref=e752]:
+                      - img [ref=e753]
+                  - button "Regenerate schema" [ref=e756] [cursor=pointer]:
+                    - img [ref=e758]:
+                      - img [ref=e759]
+                  - button "Add virtual column" [ref=e761] [cursor=pointer]:
+                    - img [ref=e763]
+                  - button "More" [ref=e765] [cursor=pointer]:
+                    - img [ref=e767]
+              - generic [ref=e769]:
+                - 'generic "Source: Driver" [ref=e770]'
+                - 'generic "Qualifier: Nurse" [ref=e2385]'
+                - 'generic "Data Source: google" [ref=e772]'
+                - 'generic "Source Type: Sheets" [ref=e773]'
+                - 'generic "Columns: 7" [ref=e2386]'
+              - generic [ref=e778]:
+                - generic:
+                  - grid:
+                    - row "Name Type Key? Label? Formula Show? Editable? Require? Initial Value Display Name Description Search? Scan? NFC? PII?" [ref=e779] [cursor=pointer]:
+                      - columnheader "Name" [ref=e780]:
+                        - cell "Name" [ref=e781]
+                      - columnheader "Type" [ref=e782]:
+                        - cell "Type" [ref=e783]
+                      - columnheader "Key?" [ref=e784]:
+                        - cell "Key?" [ref=e785]
+                      - columnheader "Label?" [ref=e786]:
+                        - cell "Label?" [ref=e787]
+                      - columnheader "Formula" [ref=e788]:
+                        - cell "Formula" [ref=e789]
+                      - columnheader "Show?" [ref=e790]:
+                        - cell "Show?" [ref=e791]
+                      - columnheader "Editable?" [ref=e792]:
+                        - cell "Editable?" [ref=e793]
+                      - columnheader "Require?" [ref=e794]:
+                        - cell "Require?" [ref=e795]
+                      - columnheader "Initial Value" [ref=e796]:
+                        - cell "Initial Value" [ref=e797]
+                      - columnheader "Display Name" [ref=e798]:
+                        - cell "Display Name" [ref=e799]
+                      - columnheader "Description" [ref=e800]:
+                        - cell "Description" [ref=e801]
+                      - columnheader "Search?" [ref=e802]:
+                        - cell "Search?" [ref=e803]
+                      - columnheader "Scan?" [ref=e804]:
+                        - cell "Scan?" [ref=e805]
+                      - columnheader "NFC?" [ref=e806]:
+                        - cell "NFC?" [ref=e807]
+                      - columnheader "PII?" [ref=e808]:
+                        - cell "PII?" [ref=e809]
+                    - rowgroup "grid" [ref=e810]:
+                      - rowgroup [ref=e811]:
+                        - row "row" [ref=e812] [cursor=pointer]:
+                          - gridcell "edit 1 _RowNumber" [ref=e813]:
+                            - cell "edit 1 _RowNumber" [ref=e814]:
+                              - button "edit" [ref=e815]:
+                                - generic [ref=e816]: edit
+                              - generic [ref=e817]: "1"
+                              - generic [ref=e819]:
+                                - textbox [ref=e820]: _RowNumber
+                                - group
+                          - gridcell "Number" [ref=e821]:
+                            - cell "Number" [ref=e822]:
+                              - combobox "Select an option" [ref=e825]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number" [selected]
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text"
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e826]:
+                            - cell [ref=e827]:
+                              - generic [ref=e830]:
+                                - checkbox [ref=e831]
+                                - img [ref=e832]
+                          - gridcell [ref=e834]:
+                            - cell [ref=e835]:
+                              - generic [ref=e838]:
+                                - checkbox [ref=e839]
+                                - img [ref=e840]
+                          - gridcell "=" [ref=e842]:
+                            - cell "=" [ref=e843]:
+                              - generic [ref=e845]:
+                                - generic: =
+                                - textbox [ref=e846]
+                                - group
+                          - gridcell [ref=e847]:
+                            - cell [ref=e848]:
+                              - generic [ref=e853]:
+                                - checkbox [ref=e854]
+                                - img [ref=e855]
+                          - gridcell [ref=e857]:
+                            - cell [ref=e858]:
+                              - generic [ref=e863]:
+                                - checkbox [ref=e864]
+                                - img [ref=e865]
+                          - gridcell [ref=e867]:
+                            - cell [ref=e868]:
+                              - generic [ref=e873]:
+                                - checkbox [ref=e874]
+                                - img [ref=e875]
+                          - gridcell "=" [ref=e877]:
+                            - cell "=" [ref=e878]:
+                              - generic [ref=e880]:
+                                - generic: =
+                                - textbox [ref=e881]
+                                - group
+                          - gridcell "=" [ref=e882]:
+                            - cell "=" [ref=e883]:
+                              - generic [ref=e885]:
+                                - generic: =
+                                - textbox [ref=e886]
+                                - group
+                          - gridcell "= Number of this row" [ref=e887]:
+                            - cell "= Number of this row" [ref=e888]:
+                              - generic [ref=e890]:
+                                - generic: =
+                                - textbox [ref=e891]: Number of this row
+                                - group
+                          - gridcell [ref=e892]:
+                            - cell [ref=e893]:
+                              - generic [ref=e896]:
+                                - checkbox [ref=e897]
+                                - img [ref=e898]
+                          - gridcell [ref=e900]:
+                            - cell [ref=e901]:
+                              - generic [ref=e904]:
+                                - checkbox [ref=e905]
+                                - img [ref=e906]
+                          - gridcell [ref=e908]:
+                            - cell [ref=e909]:
+                              - generic [ref=e912]:
+                                - checkbox [ref=e913]
+                                - img [ref=e914]
+                          - gridcell [ref=e916]:
+                            - cell [ref=e917]:
+                              - generic [ref=e920]:
+                                - checkbox [ref=e921]
+                                - img [ref=e922]
+                        - row "row" [ref=e924] [cursor=pointer]:
+                          - gridcell "edit 2 Key" [ref=e925]:
+                            - cell "edit 2 Key" [ref=e926]:
+                              - button "edit" [ref=e927]:
+                                - generic [ref=e928]: edit
+                              - generic [ref=e929]: "2"
+                              - generic [ref=e931]:
+                                - textbox [ref=e932]: Key
+                                - group
+                          - gridcell "Text" [ref=e933]:
+                            - cell "Text" [ref=e934]:
+                              - combobox "Select an option" [ref=e937]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text" [selected]
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e938]:
+                            - cell [ref=e939]:
+                              - generic [ref=e942]:
+                                - checkbox [checked] [ref=e943]
+                                - img [ref=e944]
+                          - gridcell [ref=e946]:
+                            - cell [ref=e947]:
+                              - generic [ref=e950]:
+                                - checkbox [checked] [ref=e951]
+                                - img [ref=e2387]
+                          - gridcell "=" [ref=e954]:
+                            - cell "=" [ref=e955]:
+                              - generic [ref=e957]:
+                                - generic: =
+                                - textbox [ref=e958]
+                                - group
+                          - gridcell [ref=e959]:
+                            - cell [ref=e960]:
+                              - generic [ref=e965]:
+                                - checkbox [checked] [ref=e966]
+                                - img [ref=e2389]
+                          - gridcell [ref=e969]:
+                            - cell [ref=e970]:
+                              - generic [ref=e975]:
+                                - checkbox [checked] [ref=e976]
+                                - img [ref=e977]
+                          - gridcell [ref=e979]:
+                            - cell [ref=e980]:
+                              - generic [ref=e985]:
+                                - checkbox [checked] [ref=e986]
+                                - img [ref=e987]
+                          - gridcell "=" [ref=e2391]:
+                            - cell "=" [ref=e2392]:
+                              - generic [ref=e992]:
+                                - generic: =
+                                - textbox [ref=e993]
+                                - group
+                          - gridcell "=" [ref=e994]:
+                            - cell "=" [ref=e995]:
+                              - generic [ref=e997]:
+                                - generic: =
+                                - textbox [ref=e998]
+                                - group
+                          - gridcell "=" [ref=e999]:
+                            - cell "=" [ref=e1000]:
+                              - generic [ref=e1002]:
+                                - generic: =
+                                - textbox [ref=e1003]
+                                - group
+                          - gridcell [ref=e1004]:
+                            - cell [ref=e1005]:
+                              - generic [ref=e1008]:
+                                - checkbox [checked] [ref=e1009]
+                                - img [ref=e2393]
+                          - gridcell [ref=e1012]:
+                            - cell [ref=e1013]:
+                              - generic [ref=e1016]:
+                                - checkbox [ref=e1017]
+                                - img [ref=e1018]
+                          - gridcell [ref=e1020]:
+                            - cell [ref=e1021]:
+                              - generic [ref=e1024]:
+                                - checkbox [ref=e1025]
+                                - img [ref=e1026]
+                          - gridcell [ref=e1028]:
+                            - cell [ref=e1029]:
+                              - generic [ref=e1032]:
+                                - checkbox [ref=e1033]
+                                - img [ref=e1034]
+                        - row "row" [ref=e1036] [cursor=pointer]:
+                          - gridcell "edit 3 이름" [ref=e1037]:
+                            - cell "edit 3 이름" [ref=e1038]:
+                              - button "edit" [ref=e1039]:
+                                - generic [ref=e1040]: edit
+                              - generic [ref=e1041]: "3"
+                              - generic [ref=e1043]:
+                                - textbox [ref=e1044]: 이름
+                                - group
+                          - gridcell "Text" [ref=e1045]:
+                            - cell "Text" [ref=e1046]:
+                              - combobox "Select an option" [ref=e1049]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text" [selected]
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e1050]:
+                            - cell [ref=e1051]:
+                              - generic [ref=e1054]:
+                                - checkbox [ref=e1055]
+                                - img [ref=e1056]
+                          - gridcell [ref=e1058]:
+                            - cell [ref=e1059]:
+                              - generic [ref=e1062]:
+                                - checkbox [ref=e1063]
+                                - img [ref=e2395]
+                          - gridcell "=" [ref=e1066]:
+                            - cell "=" [ref=e1067]:
+                              - generic [ref=e1069]:
+                                - generic: =
+                                - textbox [ref=e1070]
+                                - group
+                          - gridcell [ref=e1071]:
+                            - cell [ref=e1072]:
+                              - generic [ref=e1077]:
+                                - checkbox [checked] [ref=e1078]
+                                - img [ref=e1079]
+                          - gridcell [ref=e1081]:
+                            - cell [ref=e1082]:
+                              - generic [ref=e1087]:
+                                - checkbox [checked] [ref=e1088]
+                                - img [ref=e1089]
+                          - gridcell [ref=e1091]:
+                            - cell [ref=e1092]:
+                              - generic [ref=e1097]:
+                                - checkbox [ref=e1098]
+                                - img [ref=e1099]
+                          - gridcell "=" [ref=e1101]:
+                            - cell "=" [ref=e1102]:
+                              - generic [ref=e1104]:
+                                - generic: =
+                                - textbox [ref=e1105]
+                                - group
+                          - gridcell "=" [ref=e1106]:
+                            - cell "=" [ref=e1107]:
+                              - generic [ref=e1109]:
+                                - generic: =
+                                - textbox [ref=e1110]
+                                - group
+                          - gridcell "=" [ref=e1111]:
+                            - cell "=" [ref=e1112]:
+                              - generic [ref=e1114]:
+                                - generic: =
+                                - textbox [ref=e1115]
+                                - group
+                          - gridcell [ref=e1116]:
+                            - cell [ref=e1117]:
+                              - generic [ref=e1120]:
+                                - checkbox [checked] [ref=e1121]
+                                - img [ref=e1122]
+                          - gridcell [ref=e1124]:
+                            - cell [ref=e1125]:
+                              - generic [ref=e1128]:
+                                - checkbox [ref=e1129]
+                                - img [ref=e1130]
+                          - gridcell [ref=e1132]:
+                            - cell [ref=e1133]:
+                              - generic [ref=e1136]:
+                                - checkbox [ref=e1137]
+                                - img [ref=e1138]
+                          - gridcell [ref=e1140]:
+                            - cell [ref=e1141]:
+                              - generic [ref=e1144]:
+                                - checkbox [ref=e1145]
+                                - img [ref=e1146]
+                        - row "row" [ref=e1148] [cursor=pointer]:
+                          - gridcell "edit 4 직위" [ref=e2397]:
+                            - cell "edit 4 직위" [ref=e2398]:
+                              - button "edit" [ref=e1151]:
+                                - generic [ref=e1152]: edit
+                              - generic [ref=e1153]: "4"
+                              - generic [ref=e1155]:
+                                - textbox [ref=e1156]: 직위
+                                - group
+                          - gridcell "Text" [ref=e2399]:
+                            - cell "Text" [ref=e2400]:
+                              - combobox "Select an option" [ref=e1161]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text" [selected]
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e1162]:
+                            - cell [ref=e1163]:
+                              - generic [ref=e1166]:
+                                - checkbox [ref=e1167]
+                                - img [ref=e1168]
+                          - gridcell [ref=e1170]:
+                            - cell [ref=e1171]:
+                              - generic [ref=e1174]:
+                                - checkbox [ref=e1175]
+                                - img [ref=e1176]
+                          - gridcell "=" [ref=e1178]:
+                            - cell "=" [ref=e1179]:
+                              - generic [ref=e1181]:
+                                - generic: =
+                                - textbox [ref=e1182]
+                                - group
+                          - gridcell [ref=e1183]:
+                            - cell [ref=e1184]:
+                              - generic [ref=e1189]:
+                                - checkbox [checked] [ref=e1190]
+                                - img [ref=e1191]
+                          - gridcell [ref=e1193]:
+                            - cell [ref=e1194]:
+                              - generic [ref=e1199]:
+                                - checkbox [checked] [ref=e1200]
+                                - img [ref=e1201]
+                          - gridcell [ref=e1203]:
+                            - cell [ref=e1204]:
+                              - generic [ref=e1209]:
+                                - checkbox [ref=e1210]
+                                - img [ref=e1211]
+                          - gridcell "=" [ref=e1213]:
+                            - cell "=" [ref=e1214]:
+                              - generic [ref=e1216]:
+                                - generic: =
+                                - textbox [ref=e1217]
+                                - group
+                          - gridcell "=" [ref=e1218]:
+                            - cell "=" [ref=e1219]:
+                              - generic [ref=e1221]:
+                                - generic: =
+                                - textbox [ref=e1222]
+                                - group
+                          - gridcell "=" [ref=e1223]:
+                            - cell "=" [ref=e1224]:
+                              - generic [ref=e1226]:
+                                - generic: =
+                                - textbox [ref=e1227]
+                                - group
+                          - gridcell [ref=e1228]:
+                            - cell [ref=e1229]:
+                              - generic [ref=e1232]:
+                                - checkbox [checked] [ref=e1233]
+                                - img [ref=e1234]
+                          - gridcell [ref=e1236]:
+                            - cell [ref=e1237]:
+                              - generic [ref=e1240]:
+                                - checkbox [ref=e1241]
+                                - img [ref=e1242]
+                          - gridcell [ref=e1244]:
+                            - cell [ref=e1245]:
+                              - generic [ref=e1248]:
+                                - checkbox [ref=e1249]
+                                - img [ref=e1250]
+                          - gridcell [ref=e1252]:
+                            - cell [ref=e1253]:
+                              - generic [ref=e1256]:
+                                - checkbox [ref=e1257]
+                                - img [ref=e1258]
+                        - row "row" [ref=e1260] [cursor=pointer]:
+                          - gridcell "edit 5 전화번호" [ref=e2401]:
+                            - cell "edit 5 전화번호" [ref=e2402]:
+                              - button "edit" [ref=e1263]:
+                                - generic [ref=e1264]: edit
+                              - generic [ref=e1265]: "5"
+                              - generic [ref=e1267]:
+                                - textbox [ref=e1268]: 전화번호
+                                - group
+                          - gridcell "Phone" [ref=e2403]:
+                            - cell "Phone" [ref=e2404]:
+                              - combobox "Select an option" [ref=e1273]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone" [selected]
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text"
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e1274]:
+                            - cell [ref=e1275]:
+                              - generic [ref=e1278]:
+                                - checkbox [ref=e1279]
+                                - img [ref=e1280]
+                          - gridcell [ref=e1282]:
+                            - cell [ref=e1283]:
+                              - generic [ref=e1286]:
+                                - checkbox [ref=e1287]
+                                - img [ref=e1288]
+                          - gridcell "=" [ref=e1290]:
+                            - cell "=" [ref=e1291]:
+                              - generic [ref=e1293]:
+                                - generic: =
+                                - textbox [ref=e1294]
+                                - group
+                          - gridcell [ref=e1295]:
+                            - cell [ref=e1296]:
+                              - generic [ref=e1301]:
+                                - checkbox [checked] [ref=e1302]
+                                - img [ref=e1303]
+                          - gridcell [ref=e1305]:
+                            - cell [ref=e1306]:
+                              - generic [ref=e1311]:
+                                - checkbox [checked] [ref=e1312]
+                                - img [ref=e1313]
+                          - gridcell [ref=e1315]:
+                            - cell [ref=e1316]:
+                              - generic [ref=e1321]:
+                                - checkbox [checked] [ref=e1322]
+                                - img [ref=e1323]
+                          - gridcell "=" [ref=e2405]:
+                            - cell "=" [ref=e2406]:
+                              - generic [ref=e1328]:
+                                - generic: =
+                                - textbox [ref=e1329]
+                                - group
+                          - gridcell "=" [ref=e1330]:
+                            - cell "=" [ref=e1331]:
+                              - generic [ref=e1333]:
+                                - generic: =
+                                - textbox [ref=e1334]
+                                - group
+                          - gridcell "=" [ref=e1335]:
+                            - cell "=" [ref=e1336]:
+                              - generic [ref=e1338]:
+                                - generic: =
+                                - textbox [ref=e1339]
+                                - group
+                          - gridcell [ref=e1340]:
+                            - cell [ref=e1341]:
+                              - generic [ref=e1344]:
+                                - checkbox [ref=e1345]
+                                - img [ref=e2407]
+                          - gridcell [ref=e1348]:
+                            - cell [ref=e1349]:
+                              - generic [ref=e1352]:
+                                - checkbox [ref=e1353]
+                                - img [ref=e1354]
+                          - gridcell [ref=e1356]:
+                            - cell [ref=e1357]:
+                              - generic [ref=e1360]:
+                                - checkbox [ref=e1361]
+                                - img [ref=e1362]
+                          - gridcell [ref=e1364]:
+                            - cell [ref=e1365]:
+                              - generic [ref=e1368]:
+                                - checkbox [checked] [ref=e1369]
+                                - img [ref=e2409]
+                        - row "row" [ref=e1372] [cursor=pointer]:
+                          - gridcell "edit 6 담당구역" [ref=e2411]:
+                            - cell "edit 6 담당구역" [ref=e2412]:
+                              - button "edit" [ref=e1375]:
+                                - generic [ref=e1376]: edit
+                              - generic [ref=e1377]: "6"
+                              - generic [ref=e1379]:
+                                - textbox [ref=e1380]: 담당구역
+                                - group
+                          - gridcell "Text" [ref=e2413]:
+                            - cell "Text" [ref=e2414]:
+                              - combobox "Select an option" [ref=e1385]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text" [selected]
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e1386]:
+                            - cell [ref=e1387]:
+                              - generic [ref=e1390]:
+                                - checkbox [ref=e1391]
+                                - img [ref=e1392]
+                          - gridcell [ref=e1394]:
+                            - cell [ref=e1395]:
+                              - generic [ref=e1398]:
+                                - checkbox [ref=e1399]
+                                - img [ref=e1400]
+                          - gridcell "=" [ref=e1402]:
+                            - cell "=" [ref=e1403]:
+                              - generic [ref=e1405]:
+                                - generic: =
+                                - textbox [ref=e1406]
+                                - group
+                          - gridcell [ref=e1407]:
+                            - cell [ref=e1408]:
+                              - generic [ref=e1413]:
+                                - checkbox [checked] [ref=e1414]
+                                - img [ref=e1415]
+                          - gridcell [ref=e1417]:
+                            - cell [ref=e1418]:
+                              - generic [ref=e1423]:
+                                - checkbox [checked] [ref=e1424]
+                                - img [ref=e1425]
+                          - gridcell [ref=e1427]:
+                            - cell [ref=e1428]:
+                              - generic [ref=e1433]:
+                                - checkbox [ref=e1434]
+                                - img [ref=e2415]
+                          - gridcell "=" [ref=e1437]:
+                            - cell "=" [ref=e1438]:
+                              - generic [ref=e1440]:
+                                - generic: =
+                                - textbox [ref=e1441]
+                                - group
+                          - gridcell "=" [ref=e1442]:
+                            - cell "=" [ref=e1443]:
+                              - generic [ref=e1445]:
+                                - generic: =
+                                - textbox [ref=e1446]
+                                - group
+                          - gridcell "=" [ref=e1447]:
+                            - cell "=" [ref=e1448]:
+                              - generic [ref=e1450]:
+                                - generic: =
+                                - textbox [ref=e1451]
+                                - group
+                          - gridcell [ref=e1452]:
+                            - cell [ref=e1453]:
+                              - generic [ref=e1456]:
+                                - checkbox [checked] [ref=e1457]
+                                - img [ref=e2417]
+                          - gridcell [ref=e1460]:
+                            - cell [ref=e1461]:
+                              - generic [ref=e1464]:
+                                - checkbox [ref=e1465]
+                                - img [ref=e1466]
+                          - gridcell [ref=e1468]:
+                            - cell [ref=e1469]:
+                              - generic [ref=e1472]:
+                                - checkbox [ref=e1473]
+                                - img [ref=e1474]
+                          - gridcell [ref=e1476]:
+                            - cell [ref=e1477]:
+                              - generic [ref=e1480]:
+                                - checkbox [ref=e1481]
+                                - img [ref=e2419]
+                        - row "row" [ref=e1484] [cursor=pointer]:
+                          - gridcell "edit 7 Related Clients" [ref=e2421]:
+                            - cell "edit 7 Related Clients" [ref=e2422]:
+                              - button "edit" [ref=e1487]:
+                                - generic [ref=e1488]: edit
+                              - generic [ref=e1489]: "7"
+                              - generic [ref=e1491]:
+                                - textbox [ref=e1492]: Related Clients
+                                - group
+                          - gridcell "List" [ref=e2423]:
+                            - cell "List" [ref=e2424]:
+                              - combobox "Select an option" [ref=e1497]:
+                                - option "Address"
+                                - option "App"
+                                - option "ChangeCounter"
+                                - option "ChangeLocation"
+                                - option "ChangeTimestamp"
+                                - option "Color"
+                                - option "Date"
+                                - option "DateTime"
+                                - option "Decimal"
+                                - option "Drawing"
+                                - option "Duration"
+                                - option "Email"
+                                - option "Enum"
+                                - option "EnumList"
+                                - option "File"
+                                - option "Image"
+                                - option "LatLong"
+                                - option "List" [selected]
+                                - option "LongText"
+                                - option "Name"
+                                - option "Number"
+                                - option "Percent"
+                                - option "Phone"
+                                - option "Price"
+                                - option "Progress"
+                                - option "Ref"
+                                - option "Show"
+                                - option "Signature"
+                                - option "Text"
+                                - option "Thumbnail"
+                                - option "Time"
+                                - option "Url"
+                                - option "Video"
+                                - option "XY"
+                                - option "Yes/No"
+                          - gridcell [ref=e1498]:
+                            - cell [ref=e1499]:
+                              - generic [ref=e1502]:
+                                - checkbox [ref=e1503]
+                                - img [ref=e1504]
+                          - gridcell [ref=e1506]:
+                            - cell [ref=e1507]:
+                              - generic [ref=e1510]:
+                                - checkbox [ref=e1511]
+                                - img [ref=e1512]
+                          - gridcell "= REF_ROWS(\"Client\", \"담당간호사\")" [ref=e2425]:
+                            - cell "= REF_ROWS(\"Client\", \"담당간호사\")" [ref=e2426]:
+                              - generic [ref=e1517]:
+                                - generic: =
+                                - textbox [ref=e1518]: REF_ROWS("Client", "담당간호사")
+                                - group
+                          - gridcell [ref=e1519]:
+                            - cell [ref=e1520]:
+                              - generic [ref=e1525]:
+                                - checkbox [checked] [ref=e1526]
+                                - img [ref=e1527]
+                          - gridcell [ref=e1529]:
+                            - cell [ref=e1530]:
+                              - generic "Columns where the value is computed from a formula are not editable" [ref=e2427]:
+                                - generic:
+                                  - generic:
+                                    - checkbox [disabled]
+                                    - img
+                          - gridcell [ref=e1539]:
+                            - cell [ref=e1540]:
+                              - generic [ref=e1545]:
+                                - checkbox [ref=e1546]
+                                - img [ref=e1547]
+                          - gridcell "=" [ref=e1549]:
+                            - cell "=" [ref=e1550]:
+                              - generic "This cannot be changed for a virtual column" [ref=e2428]:
+                                - generic [ref=e1552]:
+                                  - generic: =
+                                  - textbox [disabled] [ref=e1553]
+                                  - group
+                          - gridcell "=" [ref=e1554]:
+                            - cell "=" [ref=e1555]:
+                              - generic [ref=e1557]:
+                                - generic: =
+                                - textbox [ref=e1558]
+                                - group
+                          - gridcell "= Client entries that reference this entry in the 담당간호사 column" [ref=e2429]:
+                            - cell "= Client entries that reference this entry in the 담당간호사 column" [ref=e2430]:
+                              - generic [ref=e1562]:
+                                - generic: =
+                                - textbox [ref=e1563]: Client entries that reference this entry in the 담당간호사 column
+                                - group
+                          - gridcell [ref=e1564]:
+                            - cell [ref=e1565]:
+                              - generic [ref=e1568]:
+                                - checkbox [checked] [ref=e1569]
+                                - img [ref=e1570]
+                          - gridcell [ref=e1572]:
+                            - cell [ref=e1573]:
+                              - generic [ref=e1576]:
+                                - checkbox [ref=e1577]
+                                - img [ref=e1578]
+                          - gridcell [ref=e1580]:
+                            - cell [ref=e1581]:
+                              - generic [ref=e1582]:
+                                - generic:
+                                  - generic:
+                                    - checkbox [disabled]
+                                    - img
+                          - gridcell [ref=e1588]:
+                            - cell [ref=e1589]:
+                              - generic [ref=e1592]:
+                                - checkbox [ref=e1593]
+                                - img [ref=e1594]
+          - generic [ref=e578]:
+            - button "Close right panel" [ref=e579] [cursor=pointer]:
+              - generic [ref=e580]: 
+            - generic [ref=e581]:
+              - generic [ref=e582]:
+                - generic [ref=e583]:
+                  - button "Mobile" [ref=e584] [cursor=pointer]:
+                    - generic [ref=e586]: stay_primary_portrait
+                  - button "Tablet" [ref=e587] [cursor=pointer]:
+                    - generic [ref=e589]: tablet
+                  - button "Desktop" [ref=e590] [cursor=pointer]:
+                    - generic [ref=e592]: Computer
+                - generic [ref=e593]:
+                  - generic [ref=e596] [cursor=pointer]:
+                    - checkbox "Edit" [ref=e600]
+                    - generic [ref=e603]: Edit
+                  - button "info-closed" [ref=e604] [cursor=pointer]:
+                    - img [ref=e605]
+                - link "open_in_new" [ref=e607] [cursor=pointer]:
+                  - /url: /start/e025ca1a-f7cb-4111-ad37-e4071c83a1a5?platform=desktop
+                  - generic [ref=e608]: open_in_new
+              - generic [ref=e609]:
+                - generic [ref=e613]:
+                  - iframe [ref=e615]:
+                    - generic [active] [ref=f1e1]:
+                      - banner [ref=f1e25]:
+                        - generic [ref=f1e26]:
+                          - button "Toggle Menu" [ref=f1e31] [cursor=pointer]:
+                            - generic [ref=f1e32]:
+                              - img [ref=f1e34]
+                              - generic [ref=f1e39]: Toggle Menu
+                          - paragraph
+                          - generic [ref=f1e40]:
+                            - button "Search" [ref=f1e43] [cursor=pointer]:
+                              - generic [ref=f1e44]:
+                                - img [ref=f1e45]
+                                - generic [ref=f1e49]: Search
+                            - button "" [ref=f1e50] [cursor=pointer]:
+                              - generic [ref=f1e52]: 
+                            - button "sync" [ref=f1e55] [cursor=pointer]:
+                              - generic [ref=f1e57]: 
+                      - generic: 
+                      - generic:
+                        - generic: 
+                      - text: 
+                      - generic [ref=f1e58]:
+                        - text:     
+                        - generic [ref=f1e61]:
+                          - button " Overdue Visits" [ref=f1e64] [cursor=pointer]:
+                            - generic [ref=f1e65]:
+                              - generic [ref=f1e66]: 
+                              - generic [ref=f1e67]: Overdue Visits
+                          - button " 간호사" [ref=f1e71] [cursor=pointer]:
+                            - generic [ref=f1e72]:
+                              - generic [ref=f1e73]: 
+                              - generic [ref=f1e74]: 간호사
+                          - button " 대상자" [ref=f1e78] [cursor=pointer]:
+                            - generic [ref=f1e79]:
+                              - generic [ref=f1e80]: 
+                              - generic [ref=f1e81]: 대상자
+                          - button " 방문일정" [ref=f1e85] [cursor=pointer]:
+                            - generic [ref=f1e86]:
+                              - generic [ref=f1e87]: 
+                              - generic [ref=f1e88]: 방문일정
+                          - button " Active Visits" [ref=f1e92] [cursor=pointer]:
+                            - generic [ref=f1e93]:
+                              - generic [ref=f1e94]: 
+                              - generic [ref=f1e95]: Active Visits
+                      - generic [ref=f1e102]:
+                        - generic [ref=f1e111]:
+                          - generic [ref=f1e112]:
+                            - generic [ref=f1e113]:
+                              - button "Key" [ref=f1e114] [cursor=pointer]
+                              - button "Resize column" [ref=f1e115]
+                            - generic [ref=f1e116]:
+                              - button "이름" [ref=f1e117] [cursor=pointer]
+                              - button "Resize column" [ref=f1e118]
+                            - generic [ref=f1e119]:
+                              - button "직위" [ref=f1e120] [cursor=pointer]
+                              - button "Resize column" [ref=f1e121]
+                            - generic [ref=f1e126]:
+                              - button "담당구역" [ref=f1e127] [cursor=pointer]
+                              - button "Resize column" [ref=f1e128]
+                            - button "Related Clients" [ref=f1e130] [cursor=pointer]
+                          - generic [ref=f1e135]:
+                            - button "N001 김영희 수석간호사 Phone call Text message 강남구 Related Clients (2) " [ref=f1e136] [cursor=pointer]:
+                              - generic [ref=f1e138]: N001
+                              - generic [ref=f1e140]: 김영희
+                              - generic [ref=f1e142]: 수석간호사
+                              - button "Phone call" [ref=f1e146]:
+                                - generic [ref=f1e147]:
+                                  - generic [ref=f1e148]: 
+                                  - generic [ref=f1e149]: Phone call
+                              - button "Text message" [ref=f1e153]:
+                                - generic [ref=f1e154]:
+                                  - generic [ref=f1e155]: 
+                                  - generic [ref=f1e156]: Text message
+                              - generic [ref=f1e158]: 강남구
+                              - generic [ref=f1e160]: Related Clients (2)
+                              - generic [ref=f1e163]: 
+                            - button "N002 이지수 전문간호사 Phone call Text message 강북구 Related Clients (0) " [ref=f1e164] [cursor=pointer]:
+                              - generic [ref=f1e166]: N002
+                              - generic [ref=f1e168]: 이지수
+                              - generic [ref=f1e170]: 전문간호사
+                              - button "Phone call" [ref=f1e174]:
+                                - generic [ref=f1e175]:
+                                  - generic [ref=f1e176]: 
+                                  - generic [ref=f1e177]: Phone call
+                              - button "Text message" [ref=f1e181]:
+                                - generic [ref=f1e182]:
+                                  - generic [ref=f1e183]: 
+                                  - generic [ref=f1e184]: Text message
+                              - generic [ref=f1e186]: 강북구
+                              - generic [ref=f1e188]: Related Clients (0)
+                              - generic [ref=f1e191]: 
+                            - button "N003 박소연 간호사 Phone call Text message 송파구 Related Clients (0) " [ref=f1e192] [cursor=pointer]:
+                              - generic [ref=f1e194]: N003
+                              - generic [ref=f1e196]: 박소연
+                              - generic [ref=f1e198]: 간호사
+                              - button "Phone call" [ref=f1e202]:
+                                - generic [ref=f1e203]:
+                                  - generic [ref=f1e204]: 
+                                  - generic [ref=f1e205]: Phone call
+                              - button "Text message" [ref=f1e209]:
+                                - generic [ref=f1e210]:
+                                  - generic [ref=f1e211]: 
+                                  - generic [ref=f1e212]: Text message
+                              - generic [ref=f1e214]: 송파구
+                              - generic [ref=f1e216]: Related Clients (0)
+                              - generic [ref=f1e219]: 
+                        - button "Add" [ref=f1e223] [cursor=pointer]:
+                          - generic [ref=f1e225]: 
+                  - generic [ref=e616]:
+                    - generic [ref=e617]:
+                      - generic [ref=e618]: Preview app as
+                      - button "info-closed" [ref=e620] [cursor=pointer]:
+                        - img [ref=e621]
+                    - generic [ref=e623]:
+                      - text: account_circle_filled
+                      - textbox "User Email" [ref=e624]: realks2002@gmail.com
+                      - button "Apply" [disabled] [ref=e625]
+                  - generic [ref=e627]:
+                    - generic [ref=e628]: "View:"
+                    - generic [ref=e629]: 간호사
+                    - text: "|"
+                    - generic [ref=e630]: "Table:"
+                    - generic [ref=e631]: Nurse
+                - generic:
+                  - generic:
+                    - generic:
+                      - img [ref=e632]
+                      - paragraph [ref=e644]: Automation settings
+                - generic:
+                  - generic:
+                    - heading "Test step" [level=6] [ref=e645]
+                    - alert [ref=e646]:
+                      - img [ref=e648]
+                      - generic:
+                        - paragraph: Step testing is unavailable for this task.
+                        - link "Learn more" [ref=e650] [cursor=pointer]:
+                          - /url: https://support.google.com/appsheet/answer/15960410
+                          - text: Learn more
+                          - img [ref=e651]
+                - generic:
+                  - generic:
+                    - paragraph [ref=e653]: Chat app overview
+                    - paragraph [ref=e654]: First message
+                    - paragraph [ref=e655]: Your chat app sends a primary menu card when it is first added to a Google Chat space. The card includes buttons corresponding to your app's primary menu views.
+                    - img "Bot lists views" [ref=e656]
+                    - paragraph [ref=e657]: Slash commands
+                    - paragraph [ref=e658]: When the app is added, you can open the slash command menu by typing "/" in the Google Chat reply box. You can customize which views are available with slash commands.
+                    - img "Bot lists slash commands" [ref=e659]
+  - tooltip "Save ⌘S":
+    - generic: Save ⌘S

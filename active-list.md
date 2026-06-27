@@ -1,0 +1,659 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e8]:
+    - banner [ref=e9]:
+      - banner [ref=e12]:
+        - generic [ref=e13]:
+          - button "AppSheet logo" [ref=e14] [cursor=pointer]:
+            - img [ref=e15]
+          - generic "Rename" [ref=e17]:
+            - generic [ref=e19]:
+              - textbox "App Name" [ref=e20]: 방문건강관리
+              - group
+          - button "Switch to the legacy editor" [ref=e21] [cursor=pointer]:
+            - img [ref=e23]:
+              - img [ref=e24]
+          - button "Help" [ref=e26] [cursor=pointer]:
+            - img [ref=e28]
+          - button "My Apps" [ref=e30] [cursor=pointer]:
+            - img [ref=e32]:
+              - img [ref=e33]
+          - button "share" [ref=e35] [cursor=pointer]:
+            - img [ref=e37]
+          - generic [ref=e39]:
+            - generic "Undo ⌘Z" [ref=e40]:
+              - button "Undo" [ref=e605] [cursor=pointer]:
+                - img [ref=e607]
+            - generic "Redo ⌘Y" [ref=e41]:
+              - button "Redo" [disabled]:
+                - generic:
+                  - img
+          - generic "No issues found" [ref=e42]:
+            - button [disabled]:
+              - generic:
+                - img
+          - group [ref=e45]:
+            - button "Save" [ref=e610] [cursor=pointer]:
+              - generic [ref=e612]: SAVE
+            - button "Open save menu" [ref=e613] [cursor=pointer]:
+              - img [ref=e615]
+          - button "Account" [ref=e46] [cursor=pointer]:
+            - generic [ref=e49]: r
+          - button "More" [ref=e51] [cursor=pointer]:
+            - img [ref=e53]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - generic:
+          - generic:  
+        - generic [ref=e58]:
+          - generic [ref=e61]:
+            - button "Manage deployment" [ref=e63] [cursor=pointer]:
+              - img [ref=e65]:
+                - img [ref=e66]
+            - separator [ref=e70]
+            - button "Data" [ref=e72] [cursor=pointer]:
+              - img [ref=e73]:
+                - img [ref=e74]
+            - button "App" [ref=e77] [cursor=pointer]:
+              - img [ref=e78]:
+                - img [ref=e79]
+            - button "Actions" [ref=e83] [cursor=pointer]:
+              - img [ref=e84]:
+                - img [ref=e85]
+            - button "Automation" [ref=e88] [cursor=pointer]:
+              - generic [ref=e90]: smart_toy
+            - separator [ref=e91]
+            - button "Intelligence" [ref=e93] [cursor=pointer]:
+              - generic [ref=e95]: lightbulb_outline
+            - button "Security" [ref=e97] [cursor=pointer]:
+              - generic [ref=e99]: security
+            - button "Settings" [ref=e101] [cursor=pointer]:
+              - generic [ref=e103]: settings
+            - button "Manage" [ref=e105] [cursor=pointer]:
+              - img [ref=e106]:
+                - img [ref=e107]
+            - button "Learn" [ref=e112] [cursor=pointer]:
+              - generic [ref=e114]: school
+          - generic [ref=e119]:
+            - navigation [ref=e120]:
+              - generic [ref=e122]:
+                - heading "Views info-closed" [level=3] [ref=e123]:
+                  - text: Views
+                  - button "info-closed" [ref=e124] [cursor=pointer]:
+                    - img [ref=e125]
+                - button "toggle search" [ref=e127] [cursor=pointer]:
+                  - img [ref=e129]
+                - button "Settings" [ref=e131] [cursor=pointer]:
+                  - img [ref=e133]
+                - button "More" [ref=e137] [cursor=pointer]:
+                  - img [ref=e139]
+              - generic [ref=e141]:
+                - generic [ref=e144]:
+                  - generic [ref=e145]:
+                    - generic [ref=e146]:
+                      - generic [ref=e147]: Primary Navigation
+                      - button "Add View" [ref=e149] [cursor=pointer]:
+                        - img [ref=e150]
+                    - generic [ref=e152]:
+                      - tree [ref=e153]:
+                        - treeitem "Overdue Visits" [ref=e154] [cursor=pointer]:
+                          - generic [ref=e155]:
+                            - generic [ref=e157]: 
+                            - generic [ref=e161]: Overdue Visits
+                      - tree [ref=e162]:
+                        - treeitem "간호사" [ref=e163] [cursor=pointer]:
+                          - generic [ref=e164]:
+                            - generic [ref=e166]: 
+                            - generic [ref=e170]: 간호사
+                      - tree [ref=e171]:
+                        - treeitem "대상자" [ref=e172] [cursor=pointer]:
+                          - generic [ref=e173]:
+                            - generic [ref=e175]: 
+                            - generic [ref=e179]: 대상자
+                      - tree [ref=e180]:
+                        - treeitem "방문일정" [ref=e181] [cursor=pointer]:
+                          - generic [ref=e182]:
+                            - generic [ref=e184]: 
+                            - generic [ref=e188]: 방문일정
+                      - tree [ref=e189]:
+                        - treeitem "Active Visits" [ref=e190] [cursor=pointer]:
+                          - generic [ref=e191]:
+                            - generic [ref=e193]: 
+                            - generic [ref=e197]: Active Visits
+                  - generic [ref=e198]:
+                    - generic [ref=e199]:
+                      - generic [ref=e200]: Menu Navigation
+                      - button "Add View" [ref=e202] [cursor=pointer]:
+                        - img [ref=e203]
+                    - tree [ref=e206]:
+                      - treeitem "Visit Stats" [ref=e207] [cursor=pointer]:
+                        - generic [ref=e208]:
+                          - generic [ref=e210]: 
+                          - generic [ref=e214]: Visit Stats
+                  - generic [ref=e216]:
+                    - generic [ref=e217]: Reference Views
+                    - button "Add View" [ref=e219] [cursor=pointer]:
+                      - img [ref=e220]
+                - generic [ref=e224]:
+                  - button "toggle expanded section" [ref=e225] [cursor=pointer]:
+                    - paragraph [ref=e226]: System Generated
+                    - button "collapse" [ref=e227]:
+                      - img [ref=e229]
+                  - generic [ref=e232]:
+                    - tree [ref=e233]:
+                      - treeitem "Active Visits" [expanded] [ref=e234] [cursor=pointer]:
+                        - generic [ref=e235]:
+                          - button "close" [ref=e237]
+                          - generic [ref=e241]: Active Visits (2)
+                        - group [ref=e242]:
+                          - generic [ref=e244]:
+                            - tree [ref=e245]:
+                              - treeitem "Active Visits_Detail" [ref=e246]:
+                                - generic [ref=e247]:
+                                  - generic [ref=e249]: 
+                                  - generic [ref=e253]: Active Visits_Detail
+                            - tree [ref=e254]:
+                              - treeitem "Active Visits_Form" [ref=e255]:
+                                - generic [ref=e256]:
+                                  - generic [ref=e258]: 
+                                  - generic [ref=e262]: Active Visits_Form
+                    - tree [ref=e263]:
+                      - treeitem "Client" [ref=e264] [cursor=pointer]:
+                        - generic [ref=e265]:
+                          - button "open" [ref=e267]
+                          - generic [ref=e271]: Client (3)
+                    - tree [ref=e272]:
+                      - treeitem "Nurse" [ref=e273] [cursor=pointer]:
+                        - generic [ref=e274]:
+                          - button "open" [ref=e276]
+                          - generic [ref=e280]: Nurse (2)
+                    - tree [ref=e281]:
+                      - treeitem "Overdue Visits" [ref=e282] [cursor=pointer]:
+                        - generic [ref=e283]:
+                          - button "open" [ref=e285]
+                          - generic [ref=e289]: Overdue Visits (2)
+                    - tree [ref=e290]:
+                      - treeitem "Visit" [ref=e291] [cursor=pointer]:
+                        - generic [ref=e292]:
+                          - button "open" [ref=e294]
+                          - generic [ref=e298]: Visit (3)
+            - generic [ref=e299]:
+              - generic [ref=e300]:
+                - paragraph [ref=e301]: Active Visits
+                - generic "actions" [ref=e302]:
+                  - button "Show in preview" [ref=e304] [cursor=pointer]:
+                    - generic [ref=e305]: Show in preview
+                  - button "More" [ref=e306] [cursor=pointer]:
+                    - img [ref=e308]
+              - generic [ref=e2822]:
+                - generic [ref=e2823]:
+                  - generic [ref=e2824]:
+                    - heading "View name" [level=6] [ref=e2825]
+                    - text: The unique name for this view.
+                  - generic [ref=e2826]:
+                    - generic [ref=e2828]:
+                      - textbox [ref=e2829]: Active Visits
+                      - group
+                    - generic [ref=e2830]:
+                      - generic [ref=e2831] [cursor=pointer]: Go to display options
+                      - button "info-closed" [ref=e2832] [cursor=pointer]:
+                        - img [ref=e2833]
+                - generic [ref=e2835]:
+                  - generic [ref=e2836]:
+                    - heading "For this data" [level=6] [ref=e2837]
+                    - text: Which table or slice to display.
+                  - generic [ref=e2840]:
+                    - generic [ref=e2841]:
+                      - button "Active Visits" [ref=e2842] [cursor=pointer]
+                      - textbox: Active Visits
+                      - img
+                      - group
+                    - button "Edit this slice" [ref=e2844] [cursor=pointer]:
+                      - generic [ref=e2846]: edit
+                - generic [ref=e2847]:
+                  - generic [ref=e2848]:
+                    - heading "View type" [level=6] [ref=e2849]
+                    - text: What kind of view this is.
+                  - generic [ref=e2850]:
+                    - button "date_range calendar" [ref=e2851] [cursor=pointer]:
+                      - text: date_range
+                      - generic [ref=e2852]: calendar
+                    - button "ballot deck" [ref=e2853] [cursor=pointer]:
+                      - text: ballot
+                      - generic [ref=e2854]: deck
+                    - button "view_list table" [ref=e2855] [cursor=pointer]:
+                      - text: view_list
+                      - generic [ref=e2856]: table
+                    - button "border_all gallery" [ref=e2857] [cursor=pointer]:
+                      - text: border_all
+                      - generic [ref=e2858]: gallery
+                    - button "category detail" [ref=e2859] [cursor=pointer]:
+                      - text: category
+                      - generic [ref=e2860]: detail
+                    - button "location_on map" [ref=e2861] [cursor=pointer]:
+                      - text: location_on
+                      - generic [ref=e2862]: map
+                    - button "insert_chart_outlined chart" [ref=e2863] [cursor=pointer]:
+                      - text: insert_chart_outlined
+                      - generic [ref=e2864]: chart
+                    - button "view_quilt dashboard" [ref=e2865] [cursor=pointer]:
+                      - text: view_quilt
+                      - generic [ref=e2866]: dashboard
+                    - button "view_stream form" [ref=e2867] [cursor=pointer]:
+                      - text: view_stream
+                      - generic [ref=e2868]: form
+                    - button "view_carousel onboarding" [ref=e2869] [cursor=pointer]:
+                      - text: view_carousel
+                      - generic [ref=e2870]: onboarding
+                    - button "insert_photo card" [ref=e2871] [cursor=pointer]:
+                      - text: insert_photo
+                      - generic [ref=e2872]: card
+                - generic [ref=e2873]:
+                  - generic [ref=e2874]:
+                    - heading "Position" [level=6] [ref=e2875]
+                    - text: Where the button to access this view is located.
+                  - radiogroup [ref=e2876]:
+                    - radio "first" [ref=e2877] [cursor=pointer]:
+                      - generic [ref=e2878]: first
+                    - radio "next" [ref=e2879] [cursor=pointer]:
+                      - generic [ref=e2880]: next
+                    - radio "middle" [ref=e2881] [cursor=pointer]:
+                      - generic [ref=e2882]: middle
+                    - radio "later" [checked] [ref=e2883] [cursor=pointer]:
+                      - generic [ref=e2884]: later
+                    - radio "last" [ref=e2885] [cursor=pointer]:
+                      - generic [ref=e2886]: last
+                    - radio "menu" [ref=e2887] [cursor=pointer]:
+                      - generic [ref=e2888]: menu
+                    - radio "ref" [ref=e2889] [cursor=pointer]:
+                      - generic [ref=e2890]: ref
+                - generic [ref=e2891]:
+                  - generic [ref=e2892] [cursor=pointer]:
+                    - heading "View Options" [level=3] [ref=e2893]
+                    - generic [ref=e2894]: 
+                  - generic [ref=e2895]:
+                    - generic [ref=e2896]:
+                      - heading "Sort by" [level=6] [ref=e2897]
+                      - text: Sort the rows by one or more columns.
+                    - button "Add" [ref=e2900] [cursor=pointer]:
+                      - generic [ref=e2901]: Add
+                  - generic [ref=e2902]:
+                    - generic [ref=e2903]:
+                      - heading "Group by" [level=6] [ref=e2904]
+                      - text: Group rows by the values in one or more of their columns.
+                    - generic [ref=e2905]:
+                      - generic [ref=e2907]:
+                        - generic [ref=e2908]:
+                          - generic [ref=e2910] [cursor=pointer]: drag_indicator
+                          - generic [ref=e2911]:
+                            - generic [ref=e2912]:
+                              - button "ReminderStatus" [ref=e2913] [cursor=pointer]
+                              - textbox: ReminderStatus
+                              - img
+                              - group
+                            - combobox "Select an option" [ref=e2915]:
+                              - option "Ascending" [selected]
+                              - option "Descending"
+                          - button "Remove Item" [ref=e2916] [cursor=pointer]:
+                            - img [ref=e2918]
+                        - button "Edit this column" [ref=e2923] [cursor=pointer]:
+                          - generic [ref=e2925]: edit
+                      - button "Add" [ref=e2927] [cursor=pointer]:
+                        - generic [ref=e2928]: Add
+                  - generic [ref=e2929]:
+                    - generic [ref=e2930]:
+                      - heading "Group aggregate" [level=6] [ref=e2931]
+                      - text: Display a numeric summary of the rows in each group.
+                    - combobox "Select an option" [ref=e2933]:
+                      - option "NONE" [selected]
+                      - option "COUNT"
+                  - generic [ref=e2934]:
+                    - generic [ref=e2935]:
+                      - heading "Column order" [level=6] [ref=e2936]
+                      - generic "description" [ref=e2937]:
+                        - text: Automatically or manually order columns displayed in view.
+                        - link "Learn more" [ref=e2938] [cursor=pointer]:
+                          - /url: https://support.google.com/appsheet?p=column-order
+                    - generic [ref=e2939]:
+                      - radiogroup [ref=e2940]:
+                        - radio "Automatic" [ref=e2941] [cursor=pointer]:
+                          - generic [ref=e2942]: Automatic
+                        - radio "Manual" [checked] [ref=e2943] [cursor=pointer]:
+                          - generic [ref=e2944]: Manual
+                      - generic [ref=e3071]:
+                        - generic [ref=e3072]:
+                          - button "Select all" [ref=e3073] [cursor=pointer]:
+                            - generic [ref=e3074]: Select all
+                          - generic [ref=e3075]:
+                            - generic [ref=e3076]:
+                              - button "Move to" [disabled]:
+                                - generic:
+                                  - generic:
+                                    - img
+                                  - generic: Move to
+                            - button "Add" [ref=e3078] [cursor=pointer]:
+                              - generic [ref=e3079]:
+                                - img [ref=e3081]
+                                - generic [ref=e3083]: Add
+                            - button "Remove" [disabled]:
+                              - generic:
+                                - generic:
+                                  - img
+                                - generic: Remove
+                        - generic [ref=e3084]:
+                          - img [ref=e3085]
+                          - textbox "search box" [ref=e3087]:
+                            - /placeholder: Search column name
+                          - group
+                        - generic [ref=e3089]:
+                          - generic [ref=e3093]:
+                            - generic [ref=e3097] [cursor=pointer]:
+                              - generic [ref=e3099]:
+                                - checkbox "방문예정일" [ref=e3100]
+                                - img [ref=e3101]
+                              - generic [ref=e3103]: 방문예정일
+                            - generic [ref=e3104]:
+                              - button "Edit" [ref=e3105] [cursor=pointer]:
+                                - img [ref=e3107]
+                              - generic "Add" [ref=e3109]:
+                                - button "Add" [ref=e3110] [cursor=pointer]:
+                                  - img [ref=e3112]
+                              - button "Remove" [ref=e3114] [cursor=pointer]:
+                                - img [ref=e3116]
+                          - generic [ref=e3121]:
+                            - generic [ref=e3125] [cursor=pointer]:
+                              - generic [ref=e3127]:
+                                - checkbox "대상자" [ref=e3128]
+                                - img [ref=e3129]
+                              - generic [ref=e3131]: 대상자
+                            - generic [ref=e3132]:
+                              - button "Edit" [ref=e3133] [cursor=pointer]:
+                                - img [ref=e3135]
+                              - generic "Add" [ref=e3137]:
+                                - button "Add" [ref=e3138] [cursor=pointer]:
+                                  - img [ref=e3140]
+                              - button "Remove" [ref=e3142] [cursor=pointer]:
+                                - img [ref=e3144]
+                          - generic [ref=e3149]:
+                            - generic [ref=e3153] [cursor=pointer]:
+                              - generic [ref=e3155]:
+                                - checkbox "회차" [ref=e3156]
+                                - img [ref=e3157]
+                              - generic [ref=e3159]: 회차
+                            - generic [ref=e3160]:
+                              - button "Edit" [ref=e3161] [cursor=pointer]:
+                                - img [ref=e3163]
+                              - generic "Add" [ref=e3165]:
+                                - button "Add" [ref=e3166] [cursor=pointer]:
+                                  - img [ref=e3168]
+                              - button "Remove" [ref=e3170] [cursor=pointer]:
+                                - img [ref=e3172]
+                          - generic [ref=e3177]:
+                            - generic [ref=e3181] [cursor=pointer]:
+                              - generic [ref=e3183]:
+                                - checkbox "방문완료일" [ref=e3184]
+                                - img [ref=e3185]
+                              - generic [ref=e3187]: 방문완료일
+                            - generic [ref=e3188]:
+                              - button "Edit" [ref=e3189] [cursor=pointer]:
+                                - img [ref=e3191]
+                              - generic "Add" [ref=e3193]:
+                                - button "Add" [ref=e3194] [cursor=pointer]:
+                                  - img [ref=e3196]
+                              - button "Remove" [ref=e3198] [cursor=pointer]:
+                                - img [ref=e3200]
+                          - generic [ref=e3205]:
+                            - generic [ref=e3209] [cursor=pointer]:
+                              - generic [ref=e3211]:
+                                - checkbox "상태" [ref=e3212]
+                                - img [ref=e3213]
+                              - generic [ref=e3215]: 상태
+                            - generic [ref=e3216]:
+                              - button "Edit" [ref=e3217] [cursor=pointer]:
+                                - img [ref=e3219]
+                              - generic "Add" [ref=e3221]:
+                                - button "Add" [ref=e3222] [cursor=pointer]:
+                                  - img [ref=e3224]
+                              - button "Remove" [ref=e3226] [cursor=pointer]:
+                                - img [ref=e3228]
+                          - generic [ref=e3233]:
+                            - generic [ref=e3237] [cursor=pointer]:
+                              - generic [ref=e3239]:
+                                - checkbox "메모" [ref=e3240]
+                                - img [ref=e3241]
+                              - generic [ref=e3243]: 메모
+                            - generic [ref=e3244]:
+                              - button "Edit" [ref=e3245] [cursor=pointer]:
+                                - img [ref=e3247]
+                              - generic "Add" [ref=e3249]:
+                                - button "Add" [ref=e3250] [cursor=pointer]:
+                                  - img [ref=e3252]
+                              - button "Remove" [ref=e3254] [cursor=pointer]:
+                                - img [ref=e3256]
+                          - generic [ref=e3261]:
+                            - generic [ref=e3265] [cursor=pointer]:
+                              - generic [ref=e3267]:
+                                - checkbox "방문유형" [ref=e3268]
+                                - img [ref=e3269]
+                              - generic [ref=e3271]: 방문유형
+                            - generic [ref=e3272]:
+                              - button "Edit" [ref=e3273] [cursor=pointer]:
+                                - img [ref=e3275]
+                              - generic "Add" [ref=e3277]:
+                                - button "Add" [ref=e3278] [cursor=pointer]:
+                                  - img [ref=e3280]
+                              - button "Remove" [ref=e3282] [cursor=pointer]:
+                                - img [ref=e3284]
+                          - generic [ref=e3289]:
+                            - generic [ref=e3293] [cursor=pointer]:
+                              - generic [ref=e3295]:
+                                - checkbox "방문시작일" [ref=e3296]
+                                - img [ref=e3297]
+                              - generic [ref=e3299]: 방문시작일
+                            - generic [ref=e3300]:
+                              - button "Edit" [ref=e3301] [cursor=pointer]:
+                                - img [ref=e3303]
+                              - generic "Add" [ref=e3305]:
+                                - button "Add" [ref=e3306] [cursor=pointer]:
+                                  - img [ref=e3308]
+                              - button "Remove" [ref=e3310] [cursor=pointer]:
+                                - img [ref=e3312]
+                          - generic [ref=e3317]:
+                            - generic [ref=e3321] [cursor=pointer]:
+                              - generic [ref=e3323]:
+                                - checkbox "ReminderStatus" [ref=e3324]
+                                - img [ref=e3325]
+                              - generic [ref=e3327]: ReminderStatus
+                            - generic [ref=e3328]:
+                              - button "Edit" [ref=e3329] [cursor=pointer]:
+                                - img [ref=e3331]
+                              - generic "Add" [ref=e3333]:
+                                - button "Add" [ref=e3334] [cursor=pointer]:
+                                  - img [ref=e3336]
+                              - button "Remove" [ref=e3338] [cursor=pointer]:
+                                - img [ref=e3340]
+                        - button "Show more" [ref=e3342] [cursor=pointer]:
+                          - img [ref=e3344]
+                  - generic [ref=e3037]:
+                    - generic [ref=e3038]:
+                      - heading "Column width" [level=6] [ref=e3039]
+                      - text: How wide columns should be. Narrower widths let you fit more data on the screen.
+                    - radiogroup [ref=e3040]:
+                      - radio "Default" [checked] [ref=e3041] [cursor=pointer]:
+                        - generic [ref=e3042]: Default
+                      - radio "Narrow" [ref=e3043] [cursor=pointer]:
+                        - generic [ref=e3044]: Narrow
+                      - radio "Wide" [ref=e3045] [cursor=pointer]:
+                        - generic [ref=e3046]: Wide
+                  - generic [ref=e3047]:
+                    - generic [ref=e3048]:
+                      - heading "Enable QuickEdit (beta)" [level=6] [ref=e3049]
+                      - text: Allow edits to be made directly in the table view. This is an experimental feature and still under development.
+                    - checkbox [ref=e3055] [cursor=pointer]
+                - generic [ref=e3059]:
+                  - generic [ref=e3060] [cursor=pointer]:
+                    - heading "Display" [level=3] [ref=e3061]
+                    - generic [ref=e3062]: 
+                  - text:                                                                                                                                                       
+                - generic [ref=e3064] [cursor=pointer]:
+                  - heading "Behavior" [level=3] [ref=e3065]
+                  - generic [ref=e3066]: 
+                - generic [ref=e3068] [cursor=pointer]:
+                  - heading "Documentation" [level=3] [ref=e3069]
+                  - generic [ref=e3070]: 
+          - generic [ref=e523]:
+            - button "Close right panel" [ref=e524] [cursor=pointer]:
+              - generic [ref=e525]: 
+            - generic [ref=e526]:
+              - generic [ref=e527]:
+                - generic [ref=e528]:
+                  - button "Mobile" [ref=e529] [cursor=pointer]:
+                    - generic [ref=e531]: stay_primary_portrait
+                  - button "Tablet" [ref=e532] [cursor=pointer]:
+                    - generic [ref=e534]: tablet
+                  - button "Desktop" [ref=e535] [cursor=pointer]:
+                    - generic [ref=e537]: Computer
+                - generic [ref=e538]:
+                  - generic [ref=e541] [cursor=pointer]:
+                    - checkbox "Edit" [checked] [ref=e545]
+                    - generic [ref=e548]: Edit
+                  - button "info-closed" [ref=e549] [cursor=pointer]:
+                    - img [ref=e550]
+                - link "open_in_new" [ref=e552] [cursor=pointer]:
+                  - /url: /start/e025ca1a-f7cb-4111-ad37-e4071c83a1a5?platform=desktop
+                  - generic [ref=e553]: open_in_new
+              - generic [ref=e554]:
+                - generic [ref=e558]:
+                  - iframe [ref=e560]:
+                    - generic [active] [ref=f3e1]:
+                      - banner [ref=f3e8]:
+                        - generic [ref=f3e9]:
+                          - button "Toggle Menu" [ref=f3e13] [cursor=pointer]:
+                            - generic [ref=f3e14]:
+                              - img [ref=f3e16]
+                              - generic [ref=f3e21]: Toggle Menu
+                          - paragraph
+                          - generic [ref=f3e22]:
+                            - button "Search" [ref=f3e25] [cursor=pointer]:
+                              - generic [ref=f3e26]:
+                                - img [ref=f3e27]
+                                - generic [ref=f3e31]: Search
+                            - button "" [ref=f3e32] [cursor=pointer]:
+                              - generic [ref=f3e34]: 
+                            - button "sync" [ref=f3e37] [cursor=pointer]:
+                              - generic [ref=f3e39]: 
+                      - generic: 
+                      - generic:
+                        - generic: 
+                      - text: 
+                      - generic [ref=f3e41]:
+                        - text:     
+                        - generic [ref=f3e44]:
+                          - button " Overdue Visits" [ref=f3e47] [cursor=pointer]:
+                            - generic [ref=f3e48]:
+                              - generic [ref=f3e49]: 
+                              - generic [ref=f3e50]: Overdue Visits
+                          - button " 간호사" [ref=f3e54] [cursor=pointer]:
+                            - generic [ref=f3e55]:
+                              - generic [ref=f3e56]: 
+                              - generic [ref=f3e57]: 간호사
+                          - button " 대상자" [ref=f3e61] [cursor=pointer]:
+                            - generic [ref=f3e62]:
+                              - generic [ref=f3e63]: 
+                              - generic [ref=f3e64]: 대상자
+                          - button " 방문일정" [ref=f3e68] [cursor=pointer]:
+                            - generic [ref=f3e69]:
+                              - generic [ref=f3e70]: 
+                              - generic [ref=f3e71]: 방문일정
+                          - button " Active Visits" [ref=f3e75] [cursor=pointer]:
+                            - generic [ref=f3e76]:
+                              - generic [ref=f3e77]: 
+                              - generic [ref=f3e78]: Active Visits
+                      - generic [ref=f3e2027]:
+                        - generic [ref=f3e2030]:
+                          - generic [ref=f3e2033]:
+                            - generic [ref=f3e2034]: 
+                            - generic [ref=f3e2035]:
+                              - generic [ref=f3e2036]: Pull to sync.
+                              - generic [ref=f3e2037]: Last updated less than 1m ago.
+                          - generic [ref=f3e2042]:
+                            - generic [ref=f3e2043]:
+                              - generic [ref=f3e2044]:
+                                - button "방문예정일" [ref=f3e2045] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2046]
+                              - generic [ref=f3e2047]:
+                                - button "대상자" [ref=f3e2048] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2049]
+                              - generic [ref=f3e2050]:
+                                - button "회차" [ref=f3e2051] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2052]
+                              - generic [ref=f3e2053]:
+                                - button "방문완료일" [ref=f3e2054] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2055]
+                              - generic [ref=f3e2056]:
+                                - button "상태" [ref=f3e2057] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2058]
+                              - generic [ref=f3e2059]:
+                                - button "메모" [ref=f3e2060] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2061]
+                              - generic [ref=f3e2062]:
+                                - button "방문유형" [ref=f3e2063] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2064]
+                              - generic [ref=f3e2065]:
+                                - button "방문시작일" [ref=f3e2066] [cursor=pointer]
+                                - button "Resize column" [ref=f3e2067]
+                              - button "ReminderStatus" [ref=f3e2069] [cursor=pointer]
+                            - generic [ref=f3e2074]:
+                              - generic [ref=f3e2077]: Active
+                              - button "2026.06.12. 홍길선 임신2차 예정 Pregnancy 2026.06.12. Active " [ref=f3e2078] [cursor=pointer]:
+                                - generic [ref=f3e2080]: 2026.06.12.
+                                - generic [ref=f3e2084]: 홍길선
+                                - generic [ref=f3e2086]: 임신2차
+                                - generic [ref=f3e2090]: 예정
+                                - generic [ref=f3e2094]: Pregnancy
+                                - generic [ref=f3e2096]: 2026.06.12.
+                                - generic [ref=f3e2098]: Active
+                                - generic [ref=f3e2101]: 
+                        - button "Add" [ref=f3e2105] [cursor=pointer]:
+                          - generic [ref=f3e2107]: 
+                  - generic [ref=e561]:
+                    - generic [ref=e562]:
+                      - generic [ref=e563]: Preview app as
+                      - button "info-closed" [ref=e565] [cursor=pointer]:
+                        - img [ref=e566]
+                    - generic [ref=e568]:
+                      - text: account_circle_filled
+                      - textbox "User Email" [ref=e569]: realks2002@gmail.com
+                      - button "Apply" [disabled] [ref=e570]
+                  - generic [ref=e572]:
+                    - generic [ref=e573]: "View:"
+                    - generic [ref=e574]: Active Visits
+                    - text: "|"
+                    - generic [ref=e575]: "Table:"
+                    - generic [ref=e576]: Active Visits
+                - generic:
+                  - generic:
+                    - generic:
+                      - img [ref=e577]
+                      - paragraph [ref=e589]: Automation settings
+                - generic:
+                  - generic:
+                    - heading "Test step" [level=6] [ref=e590]
+                    - alert [ref=e591]:
+                      - img [ref=e593]
+                      - generic:
+                        - paragraph: Step testing is unavailable for this task.
+                        - link "Learn more" [ref=e595] [cursor=pointer]:
+                          - /url: https://support.google.com/appsheet/answer/15960410
+                          - text: Learn more
+                          - img [ref=e596]
+                - generic:
+                  - generic:
+                    - paragraph [ref=e598]: Chat app overview
+                    - paragraph [ref=e599]: First message
+                    - paragraph [ref=e600]: Your chat app sends a primary menu card when it is first added to a Google Chat space. The card includes buttons corresponding to your app's primary menu views.
+                    - img "Bot lists views" [ref=e601]
+                    - paragraph [ref=e602]: Slash commands
+                    - paragraph [ref=e603]: When the app is added, you can open the slash command menu by typing "/" in the Google Chat reply box. You can customize which views are available with slash commands.
+                    - img "Bot lists slash commands" [ref=e604]
+  - tooltip "Save ⌘S":
+    - generic: Save ⌘S

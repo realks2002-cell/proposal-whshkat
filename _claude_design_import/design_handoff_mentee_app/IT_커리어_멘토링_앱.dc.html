@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/isoplan-3d-design-system-a9a281bd-cd2f-4383-9fbf-edc7c6c116c0/colors_and_type.css">
+<script src="_ds/isoplan-3d-design-system-a9a281bd-cd2f-4383-9fbf-edc7c6c116c0/_ds_bundle.js"></script>
+<style>
+  *{box-sizing:border-box;}
+  ::-webkit-scrollbar{width:0;height:0;}
+</style>
+</helmet>
+
+<div style="width:max-content;min-width:100%;min-height:100vh;box-sizing:border-box;padding:48px;background:#e9e6e0;font-family:var(--font-sans);">
+
+  <!-- ============ INTRO / SYSTEM NOTE ============ -->
+  <div style="max-width:1080px;background:#fff;border:1px solid #e5e5e5;padding:40px 44px;margin-bottom:40px;">
+    <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">ISOPLAN × CAREER · MENTEE APP</div>
+    <div style="font-size:38px;font-weight:900;letter-spacing:-0.03em;color:#171717;line-height:1.1;margin-top:14px;">IT 커리어 매칭 플랫폼 — 멘티 앱</div>
+    <div style="font-size:15px;line-height:1.6;color:#404040;margin-top:14px;max-width:680px;">5단계 자가진단 → AI 커리어 로드맵 → 멘토 매칭 → 예약·결제 → 화상 상담 → 리뷰까지, 멘티의 전체 여정을 9개 핵심 화면으로 구성했습니다. 주요 화면(진단·AI 리포트·멘토 매칭)은 2안씩 탐색안을 함께 담았습니다.</div>
+    <div style="display:flex;gap:32px;flex-wrap:wrap;margin-top:26px;padding-top:24px;border-top:2px solid #171717;">
+      <div><div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#a3a3a3;">서체</div><div style="font-size:14px;font-weight:600;color:#171717;margin-top:4px;">Pretendard Variable</div></div>
+      <div><div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#a3a3a3;">컬러</div><div style="display:flex;align-items:center;gap:8px;margin-top:6px;"><span style="width:16px;height:16px;background:#171717;display:inline-block;"></span><span style="width:16px;height:16px;background:#d43e76;display:inline-block;"></span><span style="font-size:13px;color:#404040;">Ink + 마젠타 + Neutral</span></div></div>
+      <div><div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#a3a3a3;">디바이스</div><div style="font-size:14px;font-weight:600;color:#171717;margin-top:4px;">Android · 412 × 892</div></div>
+      <div><div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#a3a3a3;">인터랙션</div><div style="font-size:14px;font-weight:600;color:#171717;margin-top:4px;">선택·진행·필터 라이브</div></div>
+    </div>
+  </div>
+
+  <!-- ============ SECTION 0 — 진입 & 공통 ============ -->
+  <div style="margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #171717;padding-bottom:10px;max-width:920px;">
+    <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">STEP 00</div><div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;color:#171717;margin-top:4px;">진입 · 공통 화면</div></div>
+    <div style="font-size:12px;font-weight:600;color:#a3a3a3;">로그인 · 홈 · 진단 인트로 · 알림 · 고객지원</div>
+  </div>
+  <div style="display:flex;gap:48px;align-items:flex-start;margin-bottom:56px;">
+
+    <!-- 00a 로그인 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">00 · 로그인</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fafafa;font-family:var(--font-sans);justify-content:center;padding:0 26px;">
+          <div style="display:flex;flex-direction:column;align-items:center;margin-bottom:34px;">
+            <div style="width:60px;height:60px;border-radius:16px;background:#171717;display:flex;align-items:center;justify-content:center;"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#d43e76" stroke="none"/></svg></div>
+            <div style="margin-top:16px;font-size:26px;font-weight:900;letter-spacing:-0.02em;color:#171717;">PATH<span style="color:#d43e76;">FINDER</span></div>
+            <div style="font-size:13px;color:#737373;margin-top:6px;">AI로 찾는 나의 IT 커리어</div>
+          </div>
+          <div style="background:#fff;border-radius:16px;border:1px solid #ececec;padding:24px 22px;">
+            <div style="font-size:11px;font-weight:700;color:#a3a3a3;letter-spacing:0.1em;margin-bottom:7px;">아이디</div>
+            <div style="border:1px solid #d4d4d4;border-radius:8px;padding:13px 14px;font-size:14px;color:#171717;">hyunwoo_dev</div>
+            <div style="font-size:11px;font-weight:700;color:#a3a3a3;letter-spacing:0.1em;margin:16px 0 7px;">비밀번호</div>
+            <div style="border:1.5px solid #171717;border-radius:8px;padding:13px 14px;font-size:14px;color:#a3a3a3;letter-spacing:0.2em;">••••••••</div>
+            <button style="width:100%;margin-top:20px;padding:15px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">로그인</button>
+            <div style="text-align:center;margin-top:14px;font-size:12px;color:#a3a3a3;">아이디 찾기 · 비밀번호 찾기</div>
+            <div style="display:flex;align-items:center;gap:10px;margin:20px 0;"><div style="flex:1;height:1px;background:#eee;"></div><span style="font-size:11px;color:#a3a3a3;">또는</span><div style="flex:1;height:1px;background:#eee;"></div></div>
+            <button style="width:100%;padding:14px;border-radius:8px;border:0;background:#fee500;color:#171717;font-size:14px;font-weight:700;cursor:pointer;">카카오로 시작하기</button>
+          </div>
+          <div style="text-align:center;margin-top:22px;font-size:13px;color:#404040;">처음이신가요? <span style="font-weight:700;color:#171717;">회원가입</span></div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 00b 홈 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">00 · 홈 / 대시보드</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fafafa;font-family:var(--font-sans);">
+          <div style="padding:14px 20px;flex:none;display:flex;align-items:center;background:#fafafa;">
+            <div><div style="font-size:13px;color:#737373;">안녕하세요,</div><div style="font-size:20px;font-weight:900;color:#171717;letter-spacing:-0.01em;">현우님 👋</div></div>
+            <div style="margin-left:auto;position:relative;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span style="position:absolute;top:-1px;right:-1px;width:8px;height:8px;border-radius:50%;background:#d43e76;border:1.5px solid #fafafa;"></span></div>
+          </div>
+          <div style="flex:1;overflow:auto;padding:6px 16px 20px;">
+            <div style="background:#171717;border-radius:18px;padding:22px;position:relative;overflow:hidden;">
+              <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.22em;color:#d43e76;">AI SELF-CHECK</div>
+              <div style="font-size:20px;font-weight:800;color:#fff;line-height:1.35;margin-top:10px;">5분 자가진단으로<br>내게 맞는 IT 직무 찾기</div>
+              <button style="margin-top:16px;padding:11px 18px;border-radius:8px;border:0;background:#d43e76;color:#fff;font-size:13px;font-weight:700;cursor:pointer;">진단 시작하기 →</button>
+            </div>
+            <div style="margin-top:16px;background:#fff;border:1px solid #ececec;border-radius:16px;padding:16px 18px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:#a3a3a3;">다가오는 상담</span><span style="font-size:11px;font-weight:700;color:#d43e76;">D-2</span></div>
+              <div style="display:flex;align-items:center;gap:12px;margin-top:12px;"><div style="width:44px;height:44px;border-radius:12px;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;">김</div><div style="flex:1;"><div style="font-size:14px;font-weight:800;color:#171717;">김도현 · 백엔드 1:1</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">6/16(수) 오후 2:00 · Zoom</div></div><button style="padding:9px 13px;border-radius:8px;border:1px solid #d4d4d4;background:#fff;font-size:12px;font-weight:700;color:#404040;cursor:pointer;">입장</button></div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin:24px 2px 12px;"><span style="font-size:15px;font-weight:800;color:#171717;">추천 멘토</span><span style="font-size:12px;font-weight:600;color:#a3a3a3;">더보기 →</span></div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <sc-for list="{{ homeMentors }}" as="m" hint-placeholder-count="2">
+                <div style="display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #ececec;border-radius:14px;padding:13px;">
+                  <div style="width:44px;height:44px;border-radius:12px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;color:#171717;flex-shrink:0;">{{ m.init }}</div>
+                  <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:800;color:#171717;">{{ m.name }} · {{ m.role }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">{{ m.meta }}</div></div>
+                  <sc-if value="{{ showMatch }}" hint-placeholder-val="{{ true }}"><span style="{{ m.matchStyle }}">{{ m.match }}%</span></sc-if>
+                </div>
+              </sc-for>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin:24px 2px 12px;"><span style="font-size:15px;font-weight:800;color:#171717;">추천 프로그램</span><span style="font-size:12px;font-weight:600;color:#a3a3a3;">더보기 →</span></div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <sc-for list="{{ homePrograms }}" as="p" hint-placeholder-count="2">
+                <div style="background:#fff;border:1px solid #ececec;border-radius:14px;padding:14px 16px;"><div style="display:flex;align-items:center;gap:8px;"><span style="font-size:11px;font-weight:700;color:#d43e76;">{{ p.cat }}</span><span style="margin-left:auto;font-size:10px;font-weight:700;color:#fff;background:#171717;padding:3px 8px;border-radius:4px;">{{ p.tag }}</span></div><div style="font-size:14px;font-weight:800;color:#171717;margin-top:6px;">{{ p.title }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:4px;">{{ p.org }} · {{ p.date }}</div></div>
+              </sc-for>
+            </div>
+          </div>
+          <div style="display:flex;border-top:1px solid #f0f0f0;background:#fff;flex:none;">
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d43e76" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span style="font-size:10px;font-weight:700;color:#d43e76;">홈</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><path d="m9 14 2 2 4-4"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">진단</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">멘토</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">교육</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">마이</span></div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 00c 진단 인트로 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">00 · 진단 시작 인트로</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </div>
+          <div style="flex:1;overflow:auto;padding:8px 22px 20px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">SELF-DIAGNOSIS</div>
+            <div style="font-size:26px;font-weight:900;color:#171717;letter-spacing:-0.02em;line-height:1.25;margin-top:10px;">5단계로 알아보는<br>나의 IT 커리어</div>
+            <div style="font-size:14px;color:#404040;line-height:1.6;margin-top:14px;">가치관부터 강점까지, 다섯 가지 축으로 당신을 진단합니다. 결과는 Claude AI가 분석해 맞춤 직무와 로드맵으로 정리해 드려요.</div>
+            <div style="display:flex;flex-direction:column;gap:0;margin-top:26px;">
+              <div style="display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #f3f3f3;"><div style="width:30px;height:30px;border-radius:50%;border:1.5px solid #171717;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">1</div><div><div style="font-size:15px;font-weight:700;color:#171717;">가치관</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">무엇을 중요하게 여기는가</div></div></div>
+              <div style="display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #f3f3f3;"><div style="width:30px;height:30px;border-radius:50%;border:1.5px solid #171717;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">2</div><div><div style="font-size:15px;font-weight:700;color:#171717;">흥미</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">어떤 일에 끌리는가</div></div></div>
+              <div style="display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #f3f3f3;"><div style="width:30px;height:30px;border-radius:50%;border:1.5px solid #171717;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">3</div><div><div style="font-size:15px;font-weight:700;color:#171717;">성격</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">일하는 방식과 태도</div></div></div>
+              <div style="display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #f3f3f3;"><div style="width:30px;height:30px;border-radius:50%;border:1.5px solid #171717;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">4</div><div><div style="font-size:15px;font-weight:700;color:#171717;">행동</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">문제를 대하는 패턴</div></div></div>
+              <div style="display:flex;align-items:center;gap:14px;padding:15px 0;"><div style="width:30px;height:30px;border-radius:50%;border:1.5px solid #171717;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">5</div><div><div style="font-size:15px;font-weight:700;color:#171717;">강점</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">남보다 잘하는 것</div></div></div>
+            </div>
+            <div style="display:flex;gap:18px;margin-top:24px;padding:16px 18px;background:#fafafa;border-radius:12px;">
+              <div><div style="font-size:11px;color:#a3a3a3;">소요 시간</div><div style="font-size:15px;font-weight:800;color:#171717;margin-top:2px;">약 5분</div></div>
+              <div style="width:1px;background:#e5e5e5;"></div>
+              <div><div style="font-size:11px;color:#a3a3a3;">문항 수</div><div style="font-size:15px;font-weight:800;color:#171717;margin-top:2px;">30문항</div></div>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="width:100%;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">진단 시작하기 →</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 00d 알림 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">00 · 알림 (알림톡 연동)</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">알림</span>
+            <span style="margin-left:auto;font-size:12px;font-weight:600;color:#a3a3a3;">모두 읽음</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:8px 16px 16px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:#a3a3a3;margin:8px 2px 10px;">오늘</div>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              <sc-for list="{{ notiToday }}" as="n" hint-placeholder-count="2">
+                <div style="display:flex;gap:13px;padding:13px 8px;align-items:flex-start;border-radius:12px;">
+                  <div style="{{ n.iconStyle }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+                  <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:700;color:#171717;">{{ n.title }}</div><div style="font-size:12px;color:#737373;margin-top:2px;line-height:1.45;">{{ n.sub }}</div><div style="font-size:11px;color:#c4c4c4;margin-top:4px;">{{ n.time }}</div></div>
+                  <sc-if value="{{ n.unread }}" hint-placeholder-val="{{ true }}"><span style="width:8px;height:8px;border-radius:50%;background:#d43e76;flex-shrink:0;margin-top:5px;"></span></sc-if>
+                </div>
+              </sc-for>
+            </div>
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:#a3a3a3;margin:18px 2px 10px;">이전 알림</div>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              <sc-for list="{{ notiEarlier }}" as="n" hint-placeholder-count="3">
+                <div style="display:flex;gap:13px;padding:13px 8px;align-items:flex-start;">
+                  <div style="{{ n.iconStyle }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+                  <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:700;color:#404040;">{{ n.title }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:2px;line-height:1.45;">{{ n.sub }}</div><div style="font-size:11px;color:#c4c4c4;margin-top:4px;">{{ n.time }}</div></div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 00e 고객지원 / FAQ -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">00 · 고객지원 (공지·FAQ·문의)</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">고객지원</span>
+          </div>
+          <div style="padding:4px 16px 14px;flex:none;display:flex;gap:18px;border-bottom:1px solid #f0f0f0;">
+            <span style="font-size:14px;font-weight:700;color:#a3a3a3;padding-bottom:10px;">공지사항</span>
+            <span style="font-size:14px;font-weight:800;color:#171717;padding-bottom:10px;border-bottom:2px solid #171717;">자주 묻는 질문</span>
+            <span style="font-size:14px;font-weight:700;color:#a3a3a3;padding-bottom:10px;">1:1 문의</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:4px 18px 16px;">
+            <sc-for list="{{ faqData }}" as="f" hint-placeholder-count="4">
+              <div style="{{ f.rowStyle }}" onClick="{{ f.onClick }}">
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span style="font-size:14px;font-weight:700;color:#d43e76;flex-shrink:0;">Q</span>
+                  <span style="flex:1;font-size:14px;font-weight:700;color:#171717;line-height:1.4;">{{ f.q }}</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2" style="{{ f.chevStyle }}"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+                <sc-if value="{{ f.open }}" hint-placeholder-val="{{ true }}">
+                  <div style="font-size:13px;color:#737373;line-height:1.6;margin-top:11px;padding-left:24px;">{{ f.a }}</div>
+                </sc-if>
+              </div>
+            </sc-for>
+            <div style="margin-top:22px;background:#fafafa;border-radius:14px;padding:18px;text-align:center;">
+              <div style="font-size:14px;font-weight:700;color:#171717;">원하는 답변을 찾지 못하셨나요?</div>
+              <div style="font-size:12px;color:#a3a3a3;margin-top:4px;">평일 10:00–18:00 · 보통 1시간 내 답변</div>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="width:100%;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">1:1 문의하기</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+  </div>
+
+  <!-- ============ SECTION 1 — 자가진단 ============ -->
+  <div style="margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #171717;padding-bottom:10px;max-width:920px;">
+    <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">STEP 01</div><div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;color:#171717;margin-top:4px;">5단계 자가진단</div></div>
+    <div style="font-size:12px;font-weight:600;color:#a3a3a3;">2 explorations</div>
+  </div>
+  <div style="display:flex;gap:48px;align-items:flex-start;margin-bottom:56px;">
+
+    <!-- 1A 카드 선택형 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">A · 카드 선택형 (인터랙티브)</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px 12px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">자가진단</span>
+          </div>
+          <div style="padding:0 16px 14px;flex:none;">
+            <div style="display:flex;gap:5px;margin-bottom:8px;">
+              <sc-for list="{{ steps }}" as="st" hint-placeholder-count="5"><div style="{{ st.barStyle }}"></div></sc-for>
+            </div>
+            <div style="display:flex;gap:5px;">
+              <sc-for list="{{ steps }}" as="st" hint-placeholder-count="5"><div style="{{ st.labelStyle }}">{{ st.nm }}</div></sc-for>
+            </div>
+          </div>
+          <div style="flex:1;overflow:auto;padding:8px 16px 16px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#d43e76;">{{ diagStageLabel }}</div>
+            <div style="font-size:21px;font-weight:800;color:#171717;line-height:1.3;letter-spacing:-0.01em;margin-top:10px;margin-bottom:20px;">{{ diagQuestion }}</div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <sc-for list="{{ diagOptions }}" as="o" hint-placeholder-count="4">
+                <div style="{{ o.cardStyle }}" onClick="{{ o.onClick }}">
+                  <div style="{{ o.markStyle }}"></div>
+                  <div><div style="{{ o.titleStyle }}">{{ o.t }}</div><div style="font-size:12px;color:#737373;margin-top:2px;">{{ o.d }}</div></div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="{{ nextBtnStyle }}" onClick="{{ onNextDiag }}">{{ canNextLabel }}</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 1B 척도형 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">B · 5점 척도형 (Likert)</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px 12px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">자가진단</span>
+            <span style="margin-left:auto;font-size:12px;font-weight:700;color:#a3a3a3;">12 / 30</span>
+          </div>
+          <div style="height:4px;background:#f5f5f5;flex:none;"><div style="width:40%;height:100%;background:#171717;"></div></div>
+          <div style="flex:1;overflow:auto;padding:24px 16px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#d43e76;">STEP 03 / 05 · 성격</div>
+            <div style="background:#fafafa;border:1px solid #f0f0f0;border-radius:16px;padding:28px 22px;margin-top:18px;text-align:center;">
+              <div style="font-size:13px;color:#a3a3a3;margin-bottom:10px;">다음 문장에 얼마나 동의하나요?</div>
+              <div style="font-size:20px;font-weight:800;color:#171717;line-height:1.4;letter-spacing:-0.01em;">“나는 일을 시작하기 전에<br>전체 구조를 먼저 그려본다.”</div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:40px;padding:0 6px;">
+              <sc-for list="{{ likertDots }}" as="d" hint-placeholder-count="5">
+                <div style="{{ d.dotStyle }}" onClick="{{ d.onClick }}"></div>
+              </sc-for>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-top:14px;padding:0 2px;">
+              <span style="font-size:11px;color:#a3a3a3;">전혀 아니다</span>
+              <span style="font-size:11px;color:#a3a3a3;">매우 그렇다</span>
+            </div>
+            <div style="margin-top:36px;background:#fff;border:1px dashed #d4d4d4;border-radius:12px;padding:14px 16px;display:flex;gap:10px;align-items:flex-start;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <div style="font-size:12px;color:#737373;line-height:1.5;">정답은 없습니다. 직관적으로 답할수록 진단이 정확해져요.</div>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;display:flex;gap:10px;">
+            <button style="width:96px;padding:16px;border-radius:8px;border:1px solid #d4d4d4;background:#fff;font-size:14px;font-weight:700;color:#404040;cursor:pointer;">이전</button>
+            <button style="flex:1;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">다음 →</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+  </div>
+
+  <!-- ============ SECTION 2 — AI 커리어 로드맵 ============ -->
+  <div style="margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #171717;padding-bottom:10px;max-width:920px;">
+    <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">STEP 02</div><div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;color:#171717;margin-top:4px;">AI 커리어 로드맵 리포트</div></div>
+    <div style="font-size:12px;font-weight:600;color:#a3a3a3;">2 explorations</div>
+  </div>
+  <div style="display:flex;gap:48px;align-items:flex-start;margin-bottom:56px;">
+
+    <!-- 2A 로드맵 타임라인 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">A · 결과 + 로드맵 타임라인</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">진단 리포트</span>
+            <svg style="margin-left:auto;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="2"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          </div>
+          <div style="flex:1;overflow:auto;">
+            <div style="background:#171717;padding:26px 22px 24px;">
+              <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">AI CAREER REPORT</div>
+              <div style="font-size:13px;color:#a3a3a3;margin-top:14px;">당신에게 가장 잘 맞는 직무</div>
+              <div style="display:flex;align-items:baseline;gap:12px;margin-top:6px;">
+                <div style="font-size:30px;font-weight:900;color:#fff;letter-spacing:-0.02em;">백엔드 개발자</div>
+              </div>
+              <sc-if value="{{ showMatch }}" hint-placeholder-val="{{ true }}">
+                <div style="display:inline-block;margin-top:14px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:9999px;padding:6px 14px;font-size:13px;font-weight:700;color:#fff;">적합도 <span style="color:#d43e76;">96%</span></div>
+              </sc-if>
+            </div>
+            <div style="padding:22px 20px;">
+              <div style="font-size:13px;line-height:1.65;color:#404040;">논리적 문제해결과 시스템 사고가 뛰어나, 복잡한 구조를 설계하는 백엔드 직무에 강하게 부합합니다. 다음 12개월 로드맵을 추천합니다.</div>
+              <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#a3a3a3;margin:26px 0 14px;">강점 프로필</div>
+              <div style="display:flex;flex-direction:column;gap:13px;">
+                <sc-for list="{{ strengths }}" as="s" hint-placeholder-count="4">
+                  <div>
+                    <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="font-size:13px;font-weight:600;color:#171717;">{{ s.l }}</span><span style="font-size:12px;font-weight:700;color:#737373;">{{ s.p }}</span></div>
+                    <div style="height:7px;background:#f0f0f0;border-radius:9999px;overflow:hidden;"><div style="{{ s.fillStyle }}"></div></div>
+                  </div>
+                </sc-for>
+              </div>
+              <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#a3a3a3;margin:30px 0 16px;">성장 로드맵</div>
+              <sc-for list="{{ roadmap }}" as="r" hint-placeholder-count="4">
+                <div style="display:flex;gap:14px;">
+                  <div style="display:flex;flex-direction:column;align-items:center;width:54px;flex-shrink:0;">
+                    <div style="font-size:11px;font-weight:800;color:#171717;white-space:nowrap;">{{ r.t }}</div>
+                    <div style="width:11px;height:11px;border-radius:50%;background:#d43e76;margin-top:6px;"></div>
+                    <div style="flex:1;width:2px;background:#e5e5e5;margin-top:2px;min-height:14px;"></div>
+                  </div>
+                  <div style="padding-bottom:18px;"><div style="font-size:15px;font-weight:700;color:#171717;">{{ r.h }}</div><div style="font-size:12px;color:#737373;margin-top:3px;line-height:1.5;">{{ r.d }}</div></div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;display:flex;gap:10px;">
+            <button style="width:120px;padding:15px;border-radius:8px;border:1px solid #d4d4d4;background:#fff;font-size:13px;font-weight:700;color:#404040;cursor:pointer;">PDF 저장</button>
+            <button style="flex:1;padding:15px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">추천 멘토 보기 →</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 2B 적합도 대시보드 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">B · 적합도 분석 대시보드</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">적합도 분석</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:18px 20px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">JOB FIT</div>
+            <div style="font-size:24px;font-weight:900;color:#171717;letter-spacing:-0.02em;margin-top:8px;margin-bottom:18px;line-height:1.25;">진단 결과,<br>가장 잘 맞는 직무 3</div>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <sc-for list="{{ altJobs }}" as="j" hint-placeholder-count="3">
+                <div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px;"><span style="font-size:15px;font-weight:700;color:#171717;">{{ j.l }}</span><span style="{{ j.pctStyle }}">{{ j.p }}</span></div>
+                  <div style="height:9px;background:#f0f0f0;border-radius:9999px;overflow:hidden;"><div style="{{ j.fillStyle }}"></div></div>
+                </div>
+              </sc-for>
+            </div>
+            <div style="margin-top:30px;display:flex;gap:14px;">
+              <div style="flex:1;"><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:#a3a3a3;margin-bottom:10px;">핵심 가치</div>
+                <div style="display:flex;flex-wrap:wrap;gap:7px;"><sc-for list="{{ valueTags }}" as="v" hint-placeholder-count="3"><span style="padding:6px 12px;background:#171717;color:#fff;border-radius:9999px;font-size:12px;font-weight:600;">{{ v }}</span></sc-for></div>
+              </div>
+            </div>
+            <div style="margin-top:26px;"><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:#a3a3a3;margin-bottom:10px;">추천 학습 키워드</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;"><sc-for list="{{ keywords }}" as="k" hint-placeholder-count="7"><span style="padding:7px 13px;background:#fafafa;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">{{ k }}</span></sc-for></div>
+            </div>
+            <div style="margin-top:26px;background:#fafafa;border-radius:16px;padding:18px 18px;display:flex;align-items:center;gap:14px;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d43e76" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <div><div style="font-size:14px;font-weight:700;color:#171717;">다음 단계는 멘토와 함께</div><div style="font-size:12px;color:#737373;margin-top:2px;">백엔드 현직 멘토 12명 매칭됨</div></div>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="width:100%;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">맞춤 멘토 추천 받기 →</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+  </div>
+
+  <!-- ============ SECTION 3 — 멘토 매칭 ============ -->
+  <div style="margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #171717;padding-bottom:10px;max-width:920px;">
+    <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">STEP 03</div><div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;color:#171717;margin-top:4px;">멘토 매칭 · 추천 리스트</div></div>
+    <div style="font-size:12px;font-weight:600;color:#a3a3a3;">2 explorations</div>
+  </div>
+  <div style="display:flex;gap:48px;align-items:flex-start;margin-bottom:56px;">
+
+    <!-- 3A 리스트형 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">A · 추천 리스트</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="padding:16px 16px 12px;flex:none;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">AI MATCHED</div>
+            <div style="font-size:22px;font-weight:900;color:#171717;letter-spacing:-0.02em;margin-top:4px;">맞춤 멘토 12명</div>
+          </div>
+          <div style="flex:1;overflow:auto;padding:4px 16px 16px;display:flex;flex-direction:column;gap:12px;">
+            <sc-for list="{{ mentors }}" as="m" hint-placeholder-count="4">
+              <div style="display:flex;gap:13px;padding:15px;border:1px solid #ececec;border-radius:14px;">
+                <div style="width:52px;height:52px;border-radius:14px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#171717;flex-shrink:0;">{{ m.init }}</div>
+                <div style="flex:1;min-width:0;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;"><span style="font-size:16px;font-weight:800;color:#171717;">{{ m.name }}</span><sc-if value="{{ showMatch }}" hint-placeholder-val="{{ true }}"><span style="{{ m.matchStyle }}">{{ m.match }}% 일치</span></sc-if></div>
+                  <div style="font-size:13px;color:#404040;margin-top:2px;">{{ m.role }}</div>
+                  <div style="font-size:12px;color:#a3a3a3;margin-top:2px;">{{ m.meta }}</div>
+                  <div style="display:flex;align-items:center;gap:8px;margin-top:9px;">
+                    <span style="display:flex;align-items:center;gap:3px;font-size:12px;font-weight:700;color:#171717;"><svg width="13" height="13" viewBox="0 0 24 24" fill="#d43e76" stroke="none"><polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"/></svg>{{ m.rating }}</span>
+                    <span style="font-size:12px;color:#a3a3a3;">리뷰 {{ m.reviews }}</span>
+                    <span style="margin-left:auto;font-size:14px;font-weight:800;color:#171717;">₩{{ m.price }}<span style="font-size:11px;font-weight:500;color:#a3a3a3;">/회</span></span>
+                  </div>
+                  <div style="display:flex;gap:6px;margin-top:10px;"><sc-for list="{{ m.tags }}" as="t" hint-placeholder-count="2"><span style="padding:4px 9px;background:#fafafa;border:1px solid #eee;border-radius:6px;font-size:11px;font-weight:600;color:#525252;">{{ t }}</span></sc-for></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 3B 피처드 + 필터 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">B · 피처드 멘토 + 필터</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="padding:16px 16px 12px;flex:none;display:flex;align-items:center;">
+            <span style="font-size:18px;font-weight:900;color:#171717;letter-spacing:-0.01em;">멘토 찾기</span>
+            <svg style="margin-left:auto;" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <div style="flex:1;overflow:auto;padding:0 16px 16px;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#d43e76;margin-bottom:10px;">FEATURED · 최고 매칭</div>
+            <div style="border:1.5px solid #171717;border-radius:16px;padding:20px;">
+              <div style="display:flex;gap:14px;align-items:center;">
+                <div style="width:60px;height:60px;border-radius:16px;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;">{{ featured.init }}</div>
+                <div><div style="font-size:18px;font-weight:800;color:#171717;">{{ featured.name }}</div><div style="font-size:13px;color:#404040;margin-top:2px;">{{ featured.role }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">{{ featured.meta }}</div></div>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid #f0f0f0;">
+                <span style="display:flex;align-items:center;gap:3px;font-size:13px;font-weight:700;color:#171717;"><svg width="14" height="14" viewBox="0 0 24 24" fill="#d43e76"><polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"/></svg>{{ featured.rating }}</span>
+                <sc-if value="{{ showMatch }}" hint-placeholder-val="{{ true }}"><span style="font-size:13px;font-weight:800;color:#d43e76;">{{ featured.match }}% 일치</span></sc-if>
+                <span style="margin-left:auto;font-size:16px;font-weight:800;color:#171717;">₩{{ featured.price }}</span>
+              </div>
+              <button style="width:100%;margin-top:14px;padding:13px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:13px;font-weight:700;cursor:pointer;">프로필 보기 →</button>
+            </div>
+            <div style="display:flex;gap:7px;flex-wrap:wrap;margin:18px 0;">
+              <span style="padding:7px 14px;background:#171717;color:#fff;border-radius:9999px;font-size:12px;font-weight:600;">전체</span>
+              <span style="padding:7px 14px;background:#fff;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">백엔드</span>
+              <span style="padding:7px 14px;background:#fff;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">프론트</span>
+              <span style="padding:7px 14px;background:#fff;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">데이터</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0;">
+              <sc-for list="{{ mentors }}" as="m" hint-placeholder-count="4">
+                <div style="display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #f3f3f3;">
+                  <div style="width:44px;height:44px;border-radius:12px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;color:#171717;flex-shrink:0;">{{ m.init }}</div>
+                  <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:700;color:#171717;">{{ m.name }} · {{ m.role }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">{{ m.meta }}</div></div>
+                  <div style="text-align:right;"><sc-if value="{{ showMatch }}" hint-placeholder-val="{{ true }}"><div style="{{ m.matchStyle }}">{{ m.match }}%</div></sc-if><div style="font-size:13px;font-weight:800;color:#171717;margin-top:2px;">₩{{ m.price }}</div></div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+  </div>
+
+  <!-- ============ SECTION 4 — 단일 화면들 ============ -->
+  <div style="margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid #171717;padding-bottom:10px;max-width:920px;">
+    <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">STEP 04 — 09</div><div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;color:#171717;margin-top:4px;">예약 · 결제 · 상담 · 리뷰 · 교육 · 마이</div></div>
+  </div>
+  <div style="display:flex;gap:48px;align-items:flex-start;">
+
+    <!-- 4 멘토 프로필 + 예약 캘린더 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">04 · 멘토 프로필 & 예약 캘린더</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <svg style="margin-left:auto;" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <div style="flex:1;overflow:auto;">
+            <div style="padding:4px 20px 20px;display:flex;gap:16px;align-items:center;">
+              <div style="width:64px;height:64px;border-radius:18px;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;">김</div>
+              <div><div style="font-size:20px;font-weight:800;color:#171717;">김도현</div><div style="font-size:13px;color:#404040;margin-top:2px;">백엔드 개발자 · 우아한형제들</div><div style="display:flex;align-items:center;gap:3px;margin-top:5px;font-size:12px;font-weight:700;color:#171717;"><svg width="13" height="13" viewBox="0 0 24 24" fill="#d43e76"><polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"/></svg>4.9 <span style="font-weight:500;color:#a3a3a3;">· 리뷰 127</span></div></div>
+            </div>
+            <div style="padding:0 20px 18px;font-size:13px;line-height:1.65;color:#404040;border-bottom:8px solid #f5f5f5;">8년차 백엔드 개발자입니다. 대규모 트래픽 시스템 설계와 신입 개발자 온보딩 경험을 살려, 커리어 전환·취업 준비를 현실적으로 도와드립니다.</div>
+            <div style="padding:20px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;"><span style="font-size:15px;font-weight:800;color:#171717;">날짜 선택</span><span style="font-size:13px;font-weight:600;color:#737373;">2026년 6월</span></div>
+              <div style="display:flex;gap:7px;">
+                <sc-for list="{{ dates }}" as="d" hint-placeholder-count="6">
+                  <div style="{{ d.boxStyle }}" onClick="{{ d.onClick }}"><span style="{{ d.wdStyle }}">{{ d.wd }}</span><span style="{{ d.dStyle }}">{{ d.d }}</span><span style="{{ d.dotStyle }}"></span></div>
+                </sc-for>
+              </div>
+              <div style="font-size:15px;font-weight:800;color:#171717;margin:22px 0 12px;">시간 선택</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+                <sc-for list="{{ timeSlots }}" as="t" hint-placeholder-count="6"><div style="{{ t.chipStyle }}" onClick="{{ t.onClick }}">{{ t.t }}</div></sc-for>
+              </div>
+            </div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;display:flex;align-items:center;gap:14px;">
+            <div><div style="font-size:11px;color:#a3a3a3;">60분 · {{ calTimeLabel }}</div><div style="font-size:18px;font-weight:800;color:#171717;">₩45,000</div></div>
+            <button style="flex:1;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">예약하기 →</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 5 결제 (포트원) -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">05 · 결제 (포트원)</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">결제</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:6px 20px 20px;">
+            <div style="background:#fafafa;border-radius:16px;padding:18px;">
+              <div style="display:flex;gap:13px;align-items:center;"><div style="width:48px;height:48px;border-radius:12px;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;">김</div><div><div style="font-size:15px;font-weight:800;color:#171717;">김도현 멘토 · 1:1 상담</div><div style="font-size:12px;color:#737373;margin-top:2px;">6/16(수) 14:00 · 60분 · Zoom</div></div></div>
+            </div>
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#a3a3a3;margin:24px 0 12px;">결제 수단</div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <sc-for list="{{ payMethods }}" as="p" hint-placeholder-count="3">
+                <div style="{{ p.rowStyle }}" onClick="{{ p.onClick }}"><div style="{{ p.markStyle }}"></div><div><div style="font-size:14px;font-weight:700;color:#171717;">{{ p.label }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;">{{ p.sub }}</div></div></div>
+              </sc-for>
+            </div>
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.2em;color:#a3a3a3;margin:24px 0 12px;">결제 금액</div>
+            <div style="display:flex;justify-content:space-between;padding:7px 0;font-size:13px;color:#404040;"><span>멘토링 60분</span><span>₩45,000</span></div>
+            <div style="display:flex;justify-content:space-between;padding:7px 0;font-size:13px;color:#404040;"><span>플랫폼 이용료</span><span>₩2,000</span></div>
+            <div style="display:flex;justify-content:space-between;padding:7px 0;font-size:13px;color:#d43e76;"><span>첫 결제 할인</span><span>-₩5,000</span></div>
+            <div style="display:flex;justify-content:space-between;padding:14px 0 0;margin-top:8px;border-top:1px solid #e5e5e5;"><span style="font-size:15px;font-weight:800;color:#171717;">총 결제금액</span><span style="font-size:18px;font-weight:900;color:#171717;">₩42,000</span></div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="width:100%;padding:16px;border-radius:8px;border:0;background:#d43e76;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">₩42,000 결제하기</button>
+            <div style="font-size:11px;color:#a3a3a3;text-align:center;margin-top:9px;">VAT 포함 · 상담 24시간 전 무료 취소</div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 6 Zoom 안내 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">06 · 화상 상담(Zoom) 안내</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">예약 완료</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:10px 20px 20px;">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 0 24px;">
+              <div style="width:64px;height:64px;border-radius:50%;background:#171717;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div style="font-size:21px;font-weight:900;color:#171717;letter-spacing:-0.01em;margin-top:16px;">예약이 확정됐어요</div>
+              <div style="font-size:13px;color:#737373;margin-top:6px;line-height:1.5;">멘토와 멘티 모두에게 화상 회의실<br>링크가 전송되었습니다.</div>
+            </div>
+            <div style="border:1px solid #ececec;border-radius:16px;overflow:hidden;">
+              <div style="padding:16px 18px;border-bottom:1px solid #f3f3f3;display:flex;justify-content:space-between;"><span style="font-size:13px;color:#a3a3a3;">멘토</span><span style="font-size:13px;font-weight:700;color:#171717;">김도현 · 백엔드</span></div>
+              <div style="padding:16px 18px;border-bottom:1px solid #f3f3f3;display:flex;justify-content:space-between;"><span style="font-size:13px;color:#a3a3a3;">일정</span><span style="font-size:13px;font-weight:700;color:#171717;">6/16(수) 오후 2:00</span></div>
+              <div style="padding:16px 18px;display:flex;justify-content:space-between;"><span style="font-size:13px;color:#a3a3a3;">소요 시간</span><span style="font-size:13px;font-weight:700;color:#171717;">60분</span></div>
+            </div>
+            <div style="margin-top:16px;background:#fafafa;border-radius:16px;padding:18px;display:flex;align-items:center;gap:13px;">
+              <div style="width:42px;height:42px;border-radius:10px;background:#2563eb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></div>
+              <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:700;color:#171717;">Zoom 회의실</div><div style="font-size:12px;color:#a3a3a3;margin-top:1px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;">zoom.us/j/8842019 · ID 884 2019</div></div>
+            </div>
+            <div style="margin-top:14px;background:#fff;border:1px dashed #d4d4d4;border-radius:12px;padding:14px 16px;font-size:12px;color:#737373;line-height:1.55;">상담 10분 전 알림톡으로 입장 링크를 다시 보내드려요. 캘린더에 일정이 자동 추가됩니다.</div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;display:flex;gap:10px;">
+            <button style="width:120px;padding:16px;border-radius:8px;border:1px solid #d4d4d4;background:#fff;font-size:13px;font-weight:700;color:#404040;cursor:pointer;">캘린더 추가</button>
+            <button style="flex:1;padding:16px;border-radius:8px;border:0;background:#2563eb;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">화상 상담 입장</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 7 리뷰 작성 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">07 · 리뷰 작성</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="display:flex;align-items:center;gap:10px;padding:14px 16px;flex:none;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            <span style="font-size:16px;font-weight:800;color:#171717;letter-spacing:-0.01em;">리뷰 작성</span>
+          </div>
+          <div style="flex:1;overflow:auto;padding:14px 20px 20px;">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;">
+              <div style="width:56px;height:56px;border-radius:16px;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;">김</div>
+              <div style="font-size:16px;font-weight:800;color:#171717;margin-top:12px;">김도현 멘토와의 상담은<br>어떠셨나요?</div>
+              <div style="display:flex;gap:8px;margin-top:20px;">
+                <sc-for list="{{ stars }}" as="s" hint-placeholder-count="5">
+                  <span onClick="{{ s.onClick }}" style="cursor:pointer;">
+                    <sc-if value="{{ s.filled }}" hint-placeholder-val="{{ true }}"><svg width="36" height="36" viewBox="0 0 24 24" fill="#d43e76"><polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"/></svg></sc-if>
+                    <sc-if value="{{ s.filled }}" hint-placeholder-val="{{ false }}"></sc-if>
+                  </span>
+                </sc-for>
+              </div>
+              <div style="font-size:14px;font-weight:700;color:#d43e76;margin-top:14px;min-height:20px;">{{ reviewLabel }}</div>
+            </div>
+            <div style="font-size:12px;font-weight:700;color:#404040;margin:26px 0 10px;">어떤 점이 좋았나요?</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <span style="padding:8px 14px;border:1px solid #171717;background:#171717;color:#fff;border-radius:9999px;font-size:12px;font-weight:600;">설명이 명확해요</span>
+              <span style="padding:8px 14px;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">현실 조언</span>
+              <span style="padding:8px 14px;border:1px solid #e5e5e5;border-radius:9999px;font-size:12px;font-weight:600;color:#404040;">친절해요</span>
+              <span style="padding:8px 14px;border:1px solid #171717;background:#171717;color:#fff;border-radius:9999px;font-size:12px;font-weight:600;">시간 준수</span>
+            </div>
+            <div style="margin-top:20px;border:1px solid #e5e5e5;border-radius:12px;padding:14px 16px;font-size:13px;color:#a3a3a3;line-height:1.6;min-height:96px;">포트폴리오 방향을 구체적으로 짚어주셔서 다음에 뭘 해야 할지 명확해졌어요. 특히…</div>
+          </div>
+          <div style="padding:14px 16px;border-top:1px solid #f0f0f0;flex:none;">
+            <button style="width:100%;padding:16px;border-radius:8px;border:0;background:#171717;color:#fff;font-size:14px;font-weight:700;cursor:pointer;">리뷰 등록</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 8 교육/세미나 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">08 · 교육 / 세미나 프로그램</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="padding:16px 16px 12px;flex:none;">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.25em;color:#d43e76;">PROGRAMS</div>
+            <div style="font-size:22px;font-weight:900;color:#171717;letter-spacing:-0.02em;margin-top:4px;">역량 · 자격 · 세미나</div>
+          </div>
+          <div style="padding:0 16px 12px;flex:none;display:flex;gap:8px;overflow-x:auto;">
+            <sc-for list="{{ progCats }}" as="c" hint-placeholder-count="5"><div style="{{ c.pillStyle }}" onClick="{{ c.onClick }}">{{ c.c }}</div></sc-for>
+          </div>
+          <div style="flex:1;overflow:auto;padding:4px 16px 16px;display:flex;flex-direction:column;gap:12px;">
+            <sc-for list="{{ programs }}" as="p" hint-placeholder-count="4">
+              <div style="border:1px solid #ececec;border-radius:14px;overflow:hidden;">
+                <div style="height:104px;background:#f0eee9;display:flex;align-items:center;justify-content:center;position:relative;">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#c4bfb6" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                  <span style="position:absolute;top:12px;left:12px;background:#171717;color:#fff;font-size:10px;font-weight:700;letter-spacing:0.08em;padding:4px 9px;border-radius:4px;">{{ p.tag }}</span>
+                </div>
+                <div style="padding:14px 16px;">
+                  <div style="font-size:11px;font-weight:700;color:#d43e76;letter-spacing:0.06em;">{{ p.cat }}</div>
+                  <div style="font-size:15px;font-weight:800;color:#171717;margin-top:5px;line-height:1.3;">{{ p.title }}</div>
+                  <div style="display:flex;align-items:center;gap:8px;margin-top:9px;"><span style="font-size:12px;color:#a3a3a3;">{{ p.org }}</span><span style="font-size:12px;color:#d4d4d4;">·</span><span style="font-size:12px;color:#737373;">{{ p.date }}</span><span style="margin-left:auto;font-size:14px;font-weight:800;color:#171717;">₩{{ p.price }}</span></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- 9 마이페이지 -->
+    <div style="flex:none;width:412px;">
+      <div style="font-size:12px;font-weight:700;color:#404040;margin-bottom:12px;">09 · 마이페이지 / 히스토리</div>
+      <x-import component="AndroidDevice" from="./android-frame.jsx" hint-size="412px,892px">
+        <div style="height:100%;display:flex;flex-direction:column;background:#fff;font-family:var(--font-sans);">
+          <div style="padding:18px 20px;flex:none;display:flex;align-items:center;gap:14px;border-bottom:8px solid #f5f5f5;">
+            <div style="width:56px;height:56px;border-radius:50%;background:#171717;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;">정</div>
+            <div style="flex:1;"><div style="font-size:18px;font-weight:800;color:#171717;">정현우</div><div style="font-size:13px;color:#737373;margin-top:2px;">예비 백엔드 개발자 · 진단 3회</div></div>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+          </div>
+          <div style="padding:14px 16px 10px;flex:none;">
+            <div style="display:flex;gap:4px;background:#f5f5f5;border-radius:10px;padding:4px;">
+              <div style="{{ tabHist }}" onClick="{{ setMyTab.history }}">진단 히스토리</div>
+              <div style="{{ tabBook }}" onClick="{{ setMyTab.booking }}">예약 내역</div>
+            </div>
+          </div>
+          <div style="flex:1;overflow:auto;padding:6px 16px 16px;">
+            <sc-if value="{{ myHistTab }}" hint-placeholder-val="{{ true }}">
+              <div style="display:flex;flex-direction:column;gap:11px;">
+                <sc-for list="{{ histList }}" as="h" hint-placeholder-count="3">
+                  <div style="border:1px solid #ececec;border-radius:14px;padding:16px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font-size:12px;color:#a3a3a3;">{{ h.date }}</span><sc-if value="{{ h.latest }}" hint-placeholder-val="{{ true }}"><span style="font-size:10px;font-weight:700;color:#d43e76;background:#fdf0f5;padding:3px 8px;border-radius:9999px;">최신</span></sc-if></div>
+                    <div style="font-size:16px;font-weight:800;color:#171717;margin-top:8px;">{{ h.title }}</div>
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;"><span style="font-size:13px;font-weight:700;color:#737373;">{{ h.sub }}</span><span style="display:flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#171717;">리포트 PDF <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></div>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{ myHistTab }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-direction:column;gap:11px;">
+                <sc-for list="{{ bookList }}" as="b" hint-placeholder-count="3">
+                  <div style="border:1px solid #ececec;border-radius:14px;padding:16px;display:flex;gap:13px;align-items:center;">
+                    <div style="width:46px;height:46px;border-radius:12px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#171717;flex-shrink:0;">{{ b.name }}</div>
+                    <div style="flex:1;min-width:0;"><div style="font-size:14px;font-weight:800;color:#171717;">{{ b.topic }}</div><div style="font-size:12px;color:#a3a3a3;margin-top:2px;">{{ b.when }}</div></div>
+                    <span style="{{ b.statusStyle }}">{{ b.status }}</span>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+          </div>
+          <div style="display:flex;border-top:1px solid #f0f0f0;background:#fff;flex:none;">
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><path d="m9 14 2 2 4-4"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">진단</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">멘토</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a3a3a3" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span style="font-size:10px;font-weight:600;color:#a3a3a3;">교육</span></div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d43e76" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span style="font-size:10px;font-weight:700;color:#d43e76;">마이</span></div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#d43e76&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showMatch&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;corners&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;soft&quot;,&quot;options&quot;:[&quot;soft&quot;,&quot;sharp&quot;],&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = {
+    diagStage: 0, diagSel: null,
+    likert: 4,
+    payMethod: 'kakao',
+    calDate: 16, calTime: '14:00',
+    reviewStars: 4,
+    myTab: 'history',
+    progCat: '전체',
+    faqOpen: 0,
+  };
+
+  renderVals() {
+    const S = this.state;
+    const ink = '#171717', n700 = '#404040', n500 = '#737373', n400 = '#a3a3a3',
+          n300 = '#d4d4d4', n200 = '#e5e5e5', n100 = '#f5f5f5', n50 = '#fafafa';
+    const A = this.props.accent || '#d43e76';
+    const sharp = this.props.corners === 'sharp';
+    const r = sharp ? 0 : 12, r2 = sharp ? 0 : 8;
+    const showMatch = this.props.showMatch !== false;
+
+    // ---------- DIAGNOSIS (variant A) ----------
+    const QS = [
+      { stage: '가치관', q: '일을 선택할 때 당신이 가장 중요하게 여기는 가치는?',
+        opts: [['안정성', '예측 가능한 환경과 꾸준한 성장'], ['자율성', '스스로 방식과 일정을 정하는 자유'],
+               ['영향력', '사람과 사회에 변화를 만드는 일'], ['전문성', '한 분야를 깊게 파고드는 숙련']] },
+      { stage: '흥미', q: '주말에 더 끌리는 활동은 무엇인가요?',
+        opts: [['만들기', '직접 무언가를 설계하고 조립한다'], ['분석', '데이터·현상의 패턴을 파헤친다'],
+               ['소통', '사람을 모으고 이야기를 나눈다'], ['표현', '글·그림·영상으로 표현한다']] },
+      { stage: '성격', q: '새로운 과제를 받았을 때 나는?',
+        opts: [['계획형', '먼저 전체 흐름을 설계한다'], ['실행형', '일단 부딪혀 보며 배운다'],
+               ['신중형', '리스크를 충분히 검토한다'], ['협업형', '팀과 역할을 나눈다']] },
+      { stage: '행동', q: '문제가 막혔을 때 나의 첫 반응은?',
+        opts: [['탐색', '비슷한 사례·문서를 찾아본다'], ['질문', '아는 사람에게 바로 물어본다'],
+               ['실험', '작게 시도하며 검증한다'], ['분해', '문제를 잘게 쪼갠다']] },
+      { stage: '강점', q: '주변에서 자주 듣는 칭찬은?',
+        opts: [['끈기', '끝까지 해낸다'], ['논리', '설명이 명확하다'],
+               ['공감', '잘 들어준다'], ['창의', '아이디어가 신선하다']] },
+    ];
+    const cur = QS[S.diagStage];
+    const steps = QS.map((q, i) => ({
+      nm: q.stage,
+      barStyle: { flex: 1, height: 4, borderRadius: 2, background: i <= S.diagStage ? ink : n200, transition: 'background .2s' },
+      labelStyle: { fontSize: 10, fontWeight: i === S.diagStage ? 700 : 500, color: i === S.diagStage ? ink : n400, textAlign: 'center', flex: 1 },
+    }));
+    const diagOptions = cur.opts.map((o, i) => {
+      const sel = S.diagSel === i;
+      return {
+        t: o[0], d: o[1], selected: sel,
+        onClick: () => this.setState({ diagSel: i }),
+        cardStyle: { display: 'flex', alignItems: 'center', gap: 13, padding: '15px 16px', borderRadius: r,
+          cursor: 'pointer', transition: 'all .15s', border: sel ? `1.5px solid ${ink}` : `1px solid ${n200}`,
+          background: sel ? n50 : '#fff' },
+        markStyle: { width: 22, height: 22, borderRadius: '50%', flexShrink: 0,
+          border: sel ? `7px solid ${ink}` : `2px solid ${n300}`, background: '#fff', transition: 'all .15s' },
+        titleStyle: { fontSize: 15, fontWeight: 700, color: ink, lineHeight: 1.2 },
+      };
+    });
+    const canNext = S.diagSel != null;
+    const diagStageLabel = 'STEP 0' + (S.diagStage + 1) + ' / 05 · ' + cur.stage;
+    const onNextDiag = () => { if (S.diagSel == null) return;
+      this.setState(s => ({ diagStage: (s.diagStage + 1) % QS.length, diagSel: null })); };
+    const nextBtnStyle = { width: '100%', padding: '16px', borderRadius: r2, border: 0, fontSize: 14,
+      fontWeight: 700, cursor: canNext ? 'pointer' : 'default', letterSpacing: '0.02em',
+      background: canNext ? ink : n200, color: canNext ? '#fff' : n400, transition: 'all .2s' };
+
+    // ---------- DIAGNOSIS (variant B — Likert) ----------
+    const likertDots = [1, 2, 3, 4, 5].map(n => {
+      const sel = S.likert === n;
+      const sz = 18 + (Math.abs(n - 3)) * 4;
+      return { n, onClick: () => this.setState({ likert: n }),
+        dotStyle: { width: sz, height: sz, borderRadius: '50%', cursor: 'pointer', transition: 'all .15s',
+          border: sel ? `2px solid ${A}` : `2px solid ${n300}`, background: sel ? A : '#fff' } };
+    });
+
+    // ---------- AI REPORT (variant A) ----------
+    const strengths = [['논리적 문제해결', 92], ['시스템 사고', 85], ['학습 지구력', 78], ['협업 커뮤니케이션', 70]]
+      .map(([l, p]) => ({ l, p: p + '%', fillStyle: { width: p + '%', height: '100%', background: ink, borderRadius: 'inherit' } }));
+    const roadmap = [
+      ['NOW', '기초 다지기', '자료구조·알고리즘 · Git 워크플로우 습관화'],
+      ['3개월', '백엔드 입문', 'Node.js · REST API · 관계형 DB 설계'],
+      ['6개월', '실전 프로젝트', '토이프로젝트 2건 · Docker 배포 경험'],
+      ['12개월', '취업 준비', '포트폴리오 정리 · 멘토 모의면접'],
+    ].map(([t, h, d], i) => ({ t, h, d, last: i === 3 }));
+
+    // ---------- AI REPORT (variant B — fit dashboard) ----------
+    const altJobs = [['백엔드 개발자', 96], ['데이터 엔지니어', 88], ['DevOps 엔지니어', 81]]
+      .map(([l, p], i) => ({ l, p: p + '%', top: i === 0,
+        fillStyle: { width: p + '%', height: '100%', background: i === 0 ? A : ink, borderRadius: 'inherit' },
+        pctStyle: { fontSize: 13, fontWeight: 800, color: i === 0 ? A : ink } }));
+    const keywords = ['Node.js', 'SQL', '시스템설계', 'Docker', '알고리즘', 'REST API', '클라우드'];
+    const valueTags = ['성장지향', '전문성', '자율성'];
+
+    // ---------- MENTORS ----------
+    const mentors = [
+      ['김', '김도현', '백엔드 개발자', '우아한형제들 · 8년차', 4.9, 127, '45,000', 96, ['Node.js', '시스템설계']],
+      ['이', '이서연', '프로덕트 디자이너', '토스 · 6년차', 4.8, 89, '50,000', 91, ['UX리서치', '포트폴리오']],
+      ['박', '박준영', '데이터 엔지니어', '네이버 · 7년차', 5.0, 64, '55,000', 88, ['Python', '파이프라인']],
+      ['최', '최민지', '프론트엔드 개발자', '당근 · 5년차', 4.7, 53, '40,000', 85, ['React', '커리어전환']],
+    ].map(([init, name, role, meta, rating, reviews, price, match, tags]) => ({
+      init, name, role, meta, rating, reviews, price, match, tags,
+      matchStyle: { fontSize: 12, fontWeight: 800, color: A, whiteSpace: 'nowrap' },
+    }));
+    const featured = mentors[0];
+
+    // ---------- CALENDAR ----------
+    const dates = [['14', '월', false], ['15', '화', true], ['16', '수', true], ['17', '목', true], ['18', '금', false], ['19', '토', true]]
+      .map(([d, wd, avail]) => {
+        const sel = S.calDate === Number(d);
+        return { d, wd, avail, onClick: avail ? () => this.setState({ calDate: Number(d), calTime: null }) : null,
+          boxStyle: { flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 5, padding: '10px 0',
+            borderRadius: r2, cursor: avail ? 'pointer' : 'default', transition: 'all .15s',
+            border: sel ? `1.5px solid ${ink}` : `1px solid ${n100}`,
+            background: sel ? ink : (avail ? '#fff' : n50), opacity: avail ? 1 : 0.5 },
+          wdStyle: { fontSize: 10, fontWeight: 700, color: sel ? '#fff' : n400 },
+          dStyle: { fontSize: 16, fontWeight: 700, color: sel ? '#fff' : (avail ? ink : n400) },
+          dotStyle: { width: 4, height: 4, borderRadius: '50%', background: avail ? (sel ? '#fff' : A) : 'transparent' } };
+      });
+    const timeSlots = ['10:00', '11:00', '14:00', '15:00', '16:00', '17:00'].map(t => {
+      const sel = S.calTime === t;
+      return { t, onClick: () => this.setState({ calTime: t }),
+        chipStyle: { padding: '12px 0', textAlign: 'center', borderRadius: r2, fontSize: 14, fontWeight: 600,
+          cursor: 'pointer', transition: 'all .15s', border: sel ? `1.5px solid ${ink}` : `1px solid ${n200}`,
+          background: sel ? ink : '#fff', color: sel ? '#fff' : n700 } };
+    });
+
+    // ---------- PAYMENT ----------
+    const payMethods = [
+      ['kakao', '카카오페이', '간편결제 · 즉시 할인'],
+      ['toss', '토스페이', '토스 앱으로 간편 결제'],
+      ['card', '신용 / 체크카드', '국내 모든 카드'],
+    ].map(([id, label, sub]) => {
+      const sel = S.payMethod === id;
+      return { id, label, sub, onClick: () => this.setState({ payMethod: id }),
+        rowStyle: { display: 'flex', alignItems: 'center', gap: 13, padding: '15px 16px', borderRadius: r,
+          cursor: 'pointer', transition: 'all .15s', border: sel ? `1.5px solid ${ink}` : `1px solid ${n200}`, background: sel ? n50 : '#fff' },
+        markStyle: { width: 20, height: 20, borderRadius: '50%', flexShrink: 0,
+          border: sel ? `6px solid ${A}` : `2px solid ${n300}`, background: '#fff' } };
+    });
+
+    // ---------- REVIEW ----------
+    const stars = [1, 2, 3, 4, 5].map(n => ({ n, filled: n <= S.reviewStars, onClick: () => this.setState({ reviewStars: n }) }));
+    const reviewLabel = ['', '아쉬워요', '그저 그래요', '괜찮아요', '좋았어요', '최고예요'][S.reviewStars];
+
+    // ---------- PROGRAMS ----------
+    const allProg = [
+      ['정보처리기사 실기 단기완성', '자격증', 'ISOPLAN ACADEMY', '7/14 개강', '129,000', 'D-6'],
+      ['백엔드 부트캠프 12주 과정', '부트캠프', '코드스쿼드', '8/01 개강', '2,400,000', '마감임박'],
+      ['현직자가 말하는 IT 직무 세미나', '세미나', 'ISOPLAN', '7/09 19:00', '무료', 'LIVE'],
+      ['AI 시대 PM 커리어 특강', '특강', 'ISOPLAN', '7/20 14:00', '35,000', 'NEW'],
+      ['클라우드 자격(AWS) 대비반', '자격증', 'ISOPLAN ACADEMY', '7/28 개강', '189,000', '신규'],
+    ].map(([title, cat, org, date, price, tag]) => ({ title, cat, org, date, price, tag }));
+    const progCats = ['전체', '자격증', '부트캠프', '세미나', '특강'].map(c => {
+      const sel = S.progCat === c;
+      return { c, onClick: () => this.setState({ progCat: c }),
+        pillStyle: { padding: '8px 15px', borderRadius: 9999, fontSize: 13, fontWeight: 600, cursor: 'pointer',
+          whiteSpace: 'nowrap', transition: 'all .15s', border: sel ? `1px solid ${ink}` : `1px solid ${n200}`,
+          background: sel ? ink : '#fff', color: sel ? '#fff' : n700 } };
+    });
+    const programs = allProg.filter(p => S.progCat === '전체' || p.cat === S.progCat);
+
+    // ---------- MYPAGE ----------
+    const setMyTab = t => this.setState({ myTab: t });
+    const myHistTab = S.myTab === 'history';
+    const tabHist = { flex: 1, padding: '12px 0', textAlign: 'center', fontSize: 13, fontWeight: 700, cursor: 'pointer',
+      borderRadius: r2 - 2, background: myHistTab ? '#fff' : 'transparent', color: myHistTab ? ink : n500,
+      boxShadow: myHistTab ? '0 1px 2px rgb(0 0 0 / 0.05)' : 'none' };
+    const tabBook = { flex: 1, padding: '12px 0', textAlign: 'center', fontSize: 13, fontWeight: 700, cursor: 'pointer',
+      borderRadius: r2 - 2, background: !myHistTab ? '#fff' : 'transparent', color: !myHistTab ? ink : n500,
+      boxShadow: !myHistTab ? '0 1px 2px rgb(0 0 0 / 0.05)' : 'none' };
+    const histList = [
+      ['2026.06.18', '추천: 백엔드 개발자', '적합도 96%', true],
+      ['2026.05.02', '추천: 데이터 분석가', '적합도 89%', false],
+      ['2026.03.21', '추천: 프로덕트 매니저', '적합도 84%', false],
+    ].map(([date, title, sub, latest]) => ({ date, title, sub, latest }));
+    const bookList = [
+      ['김도현 멘토', '백엔드 커리어 1:1', '6/16(수) 14:00', '예정', A],
+      ['이서연 멘토', '포트폴리오 리뷰', '5/28(수) 16:00', '완료', n400],
+      ['박준영 멘토', '데이터 직무 상담', '5/10(토) 11:00', '완료', n400],
+    ].map(([name, topic, when, status, color]) => ({ name, topic, when, status, statusStyle: { fontSize: 11, fontWeight: 700, color } }));
+
+    // ---------- HOME ----------
+    const homeMentors = mentors.slice(0, 2);
+    const homePrograms = allProg.slice(0, 2);
+
+    // ---------- NOTIFICATIONS ----------
+    const notiToday = [
+      ['예약이 확정됐어요', '김도현 멘토 · 6/16(수) 14:00', '방금', true],
+      ['AI 리포트가 완성됐어요', '백엔드 개발자 · 적합도 96%', '1시간 전', true],
+    ].map(([title, sub, time, unread]) => ({ title, sub, time, unread,
+      iconStyle: { width: 40, height: 40, borderRadius: 12, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', background: unread ? ink : n100 } }));
+    const notiEarlier = [
+      ['상담 10분 전입니다', '곧 화상 상담이 시작돼요', '어제', false],
+      ['리뷰를 남겨주세요', '이서연 멘토와의 상담은 어떠셨나요?', '3일 전', false],
+      ['신청한 세미나가 내일이에요', '현직자 IT 직무 세미나 · D-1', '3일 전', false],
+    ].map(([title, sub, time, unread]) => ({ title, sub, time, unread,
+      iconStyle: { width: 40, height: 40, borderRadius: 12, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', background: unread ? ink : n100 } }));
+
+    // ---------- FAQ ----------
+    const faqData = [
+      ['자가진단은 얼마나 걸리나요?', '5단계 30문항으로 약 5분 정도 소요됩니다. 중간에 저장하고 이어서 풀 수 있어요.'],
+      ['AI 로드맵은 어떻게 만들어지나요?', '진단 응답을 Claude AI가 분석해 직무 적합도와 단계별 학습 로드맵을 자동으로 생성합니다.'],
+      ['멘토링은 어떻게 진행되나요?', '예약이 확정되면 Zoom 회의실이 자동 생성되고, 상담 10분 전 알림톡으로 입장 링크를 보내드립니다.'],
+      ['결제 후 취소·환불이 가능한가요?', '상담 시작 24시간 전까지 무료로 취소되며 전액 환불됩니다.'],
+    ].map(([q, a], i) => {
+      const open = S.faqOpen === i;
+      return { q, a, open, onClick: () => this.setState(s => ({ faqOpen: s.faqOpen === i ? -1 : i })),
+        rowStyle: { borderBottom: `1px solid ${n100}`, padding: '16px 2px', cursor: 'pointer' },
+        chevStyle: { transform: open ? 'rotate(180deg)' : 'none', transition: 'transform .2s', flexShrink: 0 } };
+    });
+
+    const accent = A, eyebrowAccent = A;
+
+    return {
+      accent, eyebrowAccent, showMatch,
+      homeMentors, homePrograms, notiToday, notiEarlier, faqData,
+      steps, diagStageLabel, diagQuestion: cur.q, diagOptions, onNextDiag, nextBtnStyle,
+      canNextLabel: S.diagStage === 4 ? '결과 분석하기 →' : '다음 →',
+      likertDots,
+      strengths, roadmap,
+      altJobs, keywords, valueTags,
+      mentors, featured,
+      dates, timeSlots, calTimeLabel: S.calTime || '시간 선택',
+      payMethods,
+      stars, reviewLabel,
+      progCats, programs,
+      setMyTab, myHistTab, tabHist, tabBook, histList, bookList,
+    };
+  }
+}
+</script>
+</body>
+</html>
