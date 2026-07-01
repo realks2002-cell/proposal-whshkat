@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GA 수수료·시책 통합 정산/대사 시스템 — 목업 데모</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{
+  --accent:#d43e76; --accent-hover:#b93366; --ink:#171717; --paper:#fff;
+  --n50:#fafafa; --n100:#f5f5f5; --n200:#e5e5e5; --n300:#d4d4d4; --n400:#a3a3a3;
+  --n500:#737373; --n600:#525252; --n700:#404040; --n800:#262626; --n900:#171717;
+  --success:#10b981; --success50:#ecfdf5; --success700:#047857;
+  --danger:#ef4444; --danger50:#fef2f2; --danger700:#b91c1c;
+  --warn:#f59e0b; --warn50:#fffbeb; --warn700:#b45309;
+  --info:#2563eb; --info50:#eff6ff;
+  --font:'Pretendard Variable',Pretendard,ui-sans-serif,system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+  --mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:var(--font);color:var(--n900);background:var(--n50);-webkit-font-smoothing:antialiased}
+body{display:flex;min-height:100vh}
+a{text-decoration:none;color:inherit}
+.tabular{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--mono)}
+
+/* ---------- Sidebar ---------- */
+.sidebar{width:230px;flex-shrink:0;background:#fff;border-right:1px solid var(--n200);
+  position:sticky;top:0;height:100vh;display:flex;flex-direction:column}
+.sb-brand{height:64px;display:flex;align-items:center;gap:9px;padding:0 22px;border-bottom:1px solid var(--n200)}
+.sb-mark{width:30px;height:30px;border-radius:7px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.sb-mark svg{width:17px;height:17px;color:#fff}
+.sb-word{font-size:15px;font-weight:900;letter-spacing:-.02em;line-height:1}
+.sb-sub{font-size:9px;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-top:3px}
+.sb-nav{flex:1;overflow:auto;padding:16px 12px}
+.sb-group{font-size:9px;font-weight:800;color:var(--n400);text-transform:uppercase;letter-spacing:.18em;padding:14px 10px 7px}
+.sb-item{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;font-size:13px;font-weight:500;
+  color:var(--n600);cursor:pointer;position:relative;transition:background .15s,color .15s}
+.sb-item svg{width:16px;height:16px;flex-shrink:0;stroke-width:2}
+.sb-item:hover{background:var(--n100);color:var(--n900)}
+.sb-item.active{background:var(--n100);color:var(--n900);font-weight:700}
+.sb-item.active::before{content:"";position:absolute;left:-12px;top:7px;bottom:7px;width:3px;background:var(--accent);border-radius:0 3px 3px 0}
+.sb-badge{margin-left:auto;font-size:9px;font-weight:800;background:var(--accent);color:#fff;border-radius:9999px;padding:2px 6px;letter-spacing:.03em}
+.sb-foot{padding:14px 16px;border-top:1px solid var(--n200);display:flex;align-items:center;gap:10px}
+.sb-av{width:32px;height:32px;border-radius:9999px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.sb-foot .nm{font-size:12px;font-weight:700}
+.sb-foot .rl{font-size:10px;color:var(--n400);margin-top:1px}
+
+/* ---------- Main ---------- */
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{height:64px;background:#fff;border-bottom:1px solid var(--n200);display:flex;align-items:center;justify-content:space-between;
+  padding:0 32px;position:sticky;top:0;z-index:30}
+.tb-left{display:flex;align-items:baseline;gap:14px}
+.tb-crumb{font-size:11px;font-weight:700;color:var(--n400);text-transform:uppercase;letter-spacing:.2em}
+.tb-period{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--n600);border:1px solid var(--n200);border-radius:8px;padding:7px 12px}
+.tb-period svg{width:14px;height:14px;color:var(--n400)}
+.tb-period b{color:var(--n900);font-weight:800}
+.tb-right{display:flex;align-items:center;gap:10px}
+.content{padding:32px;max-width:1320px;width:100%}
+
+/* page show/hide */
+.page{display:none}
+.page.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- Generic bits ---------- */
+.eyebrow{font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.25em}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:26px}
+.page-head h1{font-size:30px;font-weight:900;letter-spacing:-.02em;margin-top:5px}
+.page-head .desc{font-size:13px;color:var(--n500);margin-top:7px;max-width:560px;line-height:1.55}
+.row{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:7px;border:0;cursor:pointer;font-family:var(--font);
+  font-size:12px;font-weight:700;padding:10px 16px;border-radius:8px;letter-spacing:.01em;transition:background .15s,border-color .15s,color .15s}
+.btn svg{width:15px;height:15px;stroke-width:2}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:var(--accent)}
+.btn-ghost{background:#fff;border:1px solid var(--n300);color:var(--n800)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{padding:7px 11px;font-size:11px}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-hover)}
+
+.card{background:#fff;border:1px solid var(--n200);border-radius:12px}
+.card-pad{padding:20px}
+.card-head{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--n200)}
+.card-head h3{font-size:14px;font-weight:800;letter-spacing:-.01em}
+.card-head .sub{font-size:11px;color:var(--n400);margin-top:2px}
+
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:9999px;line-height:1.5;letter-spacing:.01em}
+.badge .dot{width:5px;height:5px;border-radius:9999px;background:currentColor}
+.b-success{background:var(--success50);color:var(--success700)}
+.b-danger{background:var(--danger50);color:var(--danger700)}
+.b-warn{background:var(--warn50);color:var(--warn700)}
+.b-info{background:var(--info50);color:var(--info)}
+.b-neutral{background:var(--n100);color:var(--n600)}
+.b-ink{background:var(--ink);color:#fff}
+
+/* KPI cards */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.kpi{background:#fff;border:1px solid var(--n200);border-radius:12px;padding:18px 20px;position:relative;overflow:hidden}
+.kpi .kl{font-size:10px;font-weight:800;color:var(--n400);text-transform:uppercase;letter-spacing:.13em}
+.kpi .kn{font-size:30px;font-weight:900;letter-spacing:-.02em;margin-top:9px;line-height:1}
+.kpi .kn small{font-size:13px;color:var(--n400);font-weight:600;letter-spacing:0}
+.kpi .kf{font-size:11px;margin-top:9px;display:flex;align-items:center;gap:5px;color:var(--n500)}
+.kpi .kf svg{width:13px;height:13px}
+.kpi .accentbar{position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent)}
+.up{color:var(--success700)} .down{color:var(--danger700)}
+
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{font-size:10px;font-weight:800;color:var(--n500);text-transform:uppercase;letter-spacing:.08em;text-align:left;
+  padding:11px 16px;background:var(--n50);border-bottom:1px solid var(--n200);white-space:nowrap}
+thead th.r{text-align:right} td.r{text-align:right}
+tbody td{padding:13px 16px;border-bottom:1px solid var(--n100);white-space:nowrap;color:var(--n700)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--n50)}
+td .nm{font-weight:700;color:var(--n900)}
+.row-err{background:var(--danger50)!important}
+.row-err:hover{background:#fde8e8!important}
+.cell-flag{color:var(--danger700);font-weight:700}
+.diff-pos{color:var(--success700);font-weight:700}
+.diff-neg{color:var(--danger700);font-weight:700}
+
+.grid-2{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.grid-2b{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+
+/* progress / bars */
+.pbar{height:7px;background:var(--n100);border-radius:9999px;overflow:hidden}
+.pbar>i{display:block;height:100%;background:var(--success);border-radius:9999px}
+.pbar.ink>i{background:var(--ink)}
+
+/* mapping screen */
+.map-grid{display:grid;grid-template-columns:1fr 44px 1fr;gap:0 18px;align-items:center}
+.map-col-h{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.13em;color:var(--n400);padding-bottom:10px}
+.map-src,.map-dst{border:1px solid var(--n200);border-radius:8px;padding:11px 13px;font-size:13px;margin-bottom:10px;background:#fff;display:flex;align-items:center;justify-content:space-between}
+.map-src{background:var(--n50)}
+.map-src .mono,.map-dst .mono{font-size:11px;color:var(--n400)}
+.map-dst{border-color:var(--n300)}
+.map-dst.auto{border-color:var(--success);background:var(--success50)}
+.map-dst.warn{border-color:var(--warn);background:var(--warn50)}
+.map-arrow{display:flex;align-items:center;justify-content:center;color:var(--n300);margin-bottom:10px}
+.map-arrow svg{width:18px;height:18px}
+.map-dst select{border:0;background:transparent;font-family:var(--font);font-size:13px;font-weight:600;color:var(--n900);outline:none;cursor:pointer;width:100%}
+
+/* uploader */
+.dropzone{border:1.5px dashed var(--n300);border-radius:12px;padding:34px;text-align:center;background:var(--n50)}
+.dropzone svg{width:34px;height:34px;color:var(--n400);margin-bottom:12px;stroke-width:1.6}
+.dropzone .t{font-size:14px;font-weight:700}
+.dropzone .s{font-size:12px;color:var(--n500);margin-top:5px}
+
+/* rule builder */
+.rule-card{border:1px solid var(--n200);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.rule-top{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid var(--n100)}
+.rule-name{font-size:14px;font-weight:800;display:flex;align-items:center;gap:9px}
+.rule-body{padding:16px 18px;display:flex;flex-wrap:wrap;gap:9px;align-items:center;font-size:13px;color:var(--n600);background:var(--n50)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--n200);border-radius:8px;padding:7px 11px;font-size:12px;font-weight:600}
+.chip b{color:var(--n900)}
+.chip.op{background:var(--ink);color:#fff;border:0;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:10px}
+.chip.val{border-color:var(--accent);color:var(--accent);font-weight:700}
+.then{font-size:10px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.13em}
+
+/* recon / matching */
+.recon-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--n200);border-radius:12px;overflow:hidden;margin-bottom:24px}
+.recon-cell{padding:20px 22px;border-right:1px solid var(--n200)}
+.recon-cell:last-child{border-right:0}
+.recon-cell .l{font-size:10px;font-weight:800;color:var(--n400);text-transform:uppercase;letter-spacing:.13em}
+.recon-cell .v{font-size:26px;font-weight:900;letter-spacing:-.02em;margin-top:8px}
+.recon-cell.flag{background:var(--danger50)}
+.recon-cell.flag .v{color:var(--danger700)}
+
+/* steps for upload progress */
+.steps{display:flex;align-items:center;gap:0}
+.step{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;color:var(--n400)}
+.step .si{width:24px;height:24px;border-radius:9999px;background:var(--n100);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:var(--n500)}
+.step.done .si{background:var(--success);color:#fff}
+.step.active{color:var(--n900);font-weight:800}
+.step.active .si{background:var(--ink);color:#fff}
+.step-line{flex:1;height:1.5px;background:var(--n200);margin:0 12px;min-width:24px}
+
+.list-row{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--n100);font-size:13px}
+.list-row:last-child{border-bottom:0}
+.ins-ico{width:34px;height:34px;border-radius:8px;background:var(--n100);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:800;color:var(--n600)}
+
+.muted{color:var(--n400)}
+.hr{height:1px;background:var(--n200);margin:22px 0}
+.note{font-size:12px;color:var(--n500);line-height:1.6}
+.demo-flag{position:fixed;bottom:16px;right:18px;background:var(--ink);color:#fff;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:8px;z-index:50;opacity:.85}
+
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.grid-2,.grid-2b{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ============ SIDEBAR ============ -->
+<aside class="sidebar">
+  <div class="sb-brand">
+    <div class="sb-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+    <div><div class="sb-word">SETTLE<span style="color:var(--accent)">GA</span></div><div class="sb-sub">Commission Engine</div></div>
+  </div>
+  <nav class="sb-nav">
+    <div class="sb-group">정산 운영</div>
+    <div class="sb-item active" data-page="dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>정산 대시보드</div>
+    <div class="sb-item" data-page="mapping">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>원수사 데이터<span class="sb-badge">3</span></div>
+    <div class="sb-item" data-page="rules">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>시책 룰 빌더</div>
+    <div class="sb-item" data-page="recon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M21 16v5h-5"/><path d="M3 16v5h5"/><circle cx="12" cy="12" r="3"/></svg>정산 대사</div>
+    <div class="sb-item" data-page="payslip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>지급 내역서</div>
+    <div class="sb-group">관리</div>
+    <div class="sb-item" data-page="org">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>조직·권한</div>
+    <div class="sb-item" data-page="audit">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>감사 로그</div>
+  </nav>
+  <div class="sb-foot">
+    <div class="sb-av">정</div>
+    <div><div class="nm">정산팀 관리자</div><div class="rl">본사 · 정산실</div></div>
+  </div>
+</aside>
+
+<!-- ============ MAIN ============ -->
+<div class="main">
+  <div class="topbar">
+    <div class="tb-left">
+      <span class="tb-crumb" id="crumb">정산 운영 — 대시보드</span>
+    </div>
+    <div class="tb-right">
+      <div class="tb-period"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>정산 회차 <b>2026-06</b></div>
+      <button class="btn btn-ghost btn-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+    </div>
+  </div>
+
+  <div class="content">
+
+  <!-- ============ PAGE: DASHBOARD ============ -->
+  <section class="page active" id="dashboard">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">2026년 6월 정산 회차</div>
+        <h1>정산 대시보드</h1>
+        <p class="desc">30개 원수사 수수료·시책 데이터의 수신 → 매핑 → 정산 → 대사 → 마감 전 과정을 한 화면에서 추적합니다.</p>
+      </div>
+      <div class="row">
+        <button class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>마스터 엑셀 받기</button>
+        <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>월 정산 마감</button>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><div class="accentbar"></div><div class="kl">원수사 데이터 수신</div><div class="kn">27<small>/30</small></div><div class="kf"><span class="b-warn badge"><span class="dot"></span>미수신 3사</span></div></div>
+      <div class="kpi"><div class="kl">엑셀 자동 매핑 완료</div><div class="kn">27<small>/27</small></div><div class="kf up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"/></svg>전건 마스터 변환 완료</div></div>
+      <div class="kpi"><div class="kl">대사 차액 발생</div><div class="kn" style="color:var(--danger700)">4<small>건</small></div><div class="kf down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>−1,284,500원 미일치</div></div>
+      <div class="kpi"><div class="kl">정산 대상 설계사</div><div class="kn">1,842<small>명</small></div><div class="kf"><span class="badge b-neutral">본부 4 · 사업단 12 · 팀 86</span></div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head"><div><h3>원수사별 수신·매핑 현황</h3><div class="sub">엑셀 수신 후 마스터 포맷 자동 변환 결과</div></div><button class="btn btn-ghost btn-sm">전체 보기</button></div>
+        <table>
+          <thead><tr><th>원수사</th><th>수신 상태</th><th>매핑</th><th class="r">건수</th><th class="r">지급 총액</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nm">삼성생명</span></td><td><span class="badge b-success"><span class="dot"></span>수신</span></td><td><span class="badge b-success">자동 100%</span></td><td class="r tabular">3,204</td><td class="r tabular">412,880,400</td></tr>
+            <tr><td><span class="nm">한화생명</span></td><td><span class="badge b-success"><span class="dot"></span>수신</span></td><td><span class="badge b-success">자동 100%</span></td><td class="r tabular">2,718</td><td class="r tabular">355,120,000</td></tr>
+            <tr><td><span class="nm">교보생명</span></td><td><span class="badge b-success"><span class="dot"></span>수신</span></td><td><span class="badge b-warn">검토 2건</span></td><td class="r tabular">2,455</td><td class="r tabular">298,455,700</td></tr>
+            <tr><td><span class="nm">메리츠화재</span></td><td><span class="badge b-success"><span class="dot"></span>수신</span></td><td><span class="badge b-success">자동 100%</span></td><td class="r tabular">4,102</td><td class="r tabular">521,003,200</td></tr>
+            <tr><td><span class="nm">DB손해보험</span></td><td><span class="badge b-success"><span class="dot"></span>수신</span></td><td><span class="badge b-success">자동 100%</span></td><td class="r tabular">3,890</td><td class="r tabular">488,200,000</td></tr>
+            <tr><td><span class="nm">현대해상</span></td><td><span class="badge b-warn"><span class="dot"></span>미수신</span></td><td><span class="muted">—</span></td><td class="r muted">—</td><td class="r muted">—</td></tr>
+            <tr><td><span class="nm">KB손해보험</span></td><td><span class="badge b-warn"><span class="dot"></span>미수신</span></td><td><span class="muted">—</span></td><td class="r muted">—</td><td class="r muted">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800">이번 회차 진행률</h3>
+          <div style="margin-top:18px;display:flex;flex-direction:column;gap:16px">
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span style="font-weight:600">데이터 수신</span><span class="muted tabular">27/30 · 90%</span></div><div class="pbar"><i style="width:90%"></i></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span style="font-weight:600">엑셀 매핑·변환</span><span class="muted tabular">27/27 · 100%</span></div><div class="pbar"><i style="width:100%"></i></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span style="font-weight:600">시책 룰 적용</span><span class="muted tabular">25/27 · 93%</span></div><div class="pbar"><i style="width:93%"></i></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span style="font-weight:600">대사 검증</span><span class="muted tabular">23/27 · 85%</span></div><div class="pbar ink"><i style="width:85%"></i></div></div>
+          </div>
+        </div>
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800;margin-bottom:6px">처리 대기 작업</h3>
+          <div class="list-row"><div class="ins-ico" style="background:var(--danger50);color:var(--danger700)">!</div><div style="flex:1"><div style="font-weight:700">대사 차액 4건 보정 필요</div><div class="muted" style="font-size:11px;margin-top:1px">교보생명 외 2사</div></div><span class="badge b-danger">긴급</span></div>
+          <div class="list-row"><div class="ins-ico" style="background:var(--warn50);color:var(--warn700)">2</div><div style="flex:1"><div style="font-weight:700">가족계약 의심 2건 확인</div><div class="muted" style="font-size:11px;margin-top:1px">시책 제외 처리 검토</div></div><span class="badge b-warn">검토</span></div>
+          <div class="list-row"><div class="ins-ico">3</div><div style="flex:1"><div style="font-weight:700">미수신 3사 독촉</div><div class="muted" style="font-size:11px;margin-top:1px">현대해상·KB손보·NH농협</div></div><span class="badge b-neutral">대기</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: MAPPING ============ -->
+  <section class="page" id="mapping">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">원수사 엑셀 · 동적 매핑 엔진</div>
+        <h1>원수사 데이터 매핑</h1>
+        <p class="desc">원수사마다 다른 엑셀 양식을 업로드하면, 학습된 매핑 템플릿이 컬럼을 자동 인식하여 사내 마스터 포맷으로 변환합니다. 신규·변경 컬럼만 확인하면 됩니다.</p>
+      </div>
+      <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>새 엑셀 업로드</button>
+    </div>
+
+    <div style="margin-bottom:24px">
+      <div class="steps">
+        <div class="step done"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="width:11px;height:11px"><polyline points="20 6 9 17 4 12"/></svg></span>업로드</div>
+        <div class="step-line"></div>
+        <div class="step done"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="width:11px;height:11px"><polyline points="20 6 9 17 4 12"/></svg></span>양식 인식</div>
+        <div class="step-line"></div>
+        <div class="step active"><span class="si">3</span>컬럼 매핑 확인</div>
+        <div class="step-line"></div>
+        <div class="step"><span class="si">4</span>유효성 검사</div>
+        <div class="step-line"></div>
+        <div class="step"><span class="si">5</span>마스터 변환</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head">
+          <div><h3>컬럼 매핑 — 교보생명 2026-06.xlsx</h3><div class="sub">템플릿 자동 인식 92% · 사용자 확인 2건</div></div>
+          <span class="badge b-info"><span class="dot"></span>학습 템플릿 적용됨</span>
+        </div>
+        <div class="card-pad">
+          <div class="map-grid">
+            <div class="map-col-h">원수사 엑셀 컬럼</div><div></div><div class="map-col-h">마스터 표준 필드</div>
+
+            <div class="map-src"><span>계약자명</span><span class="mono">A열</span></div>
+            <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+            <div class="map-dst auto"><span>contractor_name</span><svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="3" style="width:15px;height:15px"><polyline points="20 6 9 17 4 12"/></svg></div>
+
+            <div class="map-src"><span>모집인코드</span><span class="mono">D열</span></div>
+            <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+            <div class="map-dst auto"><span>agent_code</span><svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="3" style="width:15px;height:15px"><polyline points="20 6 9 17 4 12"/></svg></div>
+
+            <div class="map-src"><span>수수료(원)</span><span class="mono">H열</span></div>
+            <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+            <div class="map-dst auto"><span>commission_amt</span><svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="3" style="width:15px;height:15px"><polyline points="20 6 9 17 4 12"/></svg></div>
+
+            <div class="map-src" style="border-color:var(--warn)"><span>특별시책(신규)</span><span class="mono">K열</span></div>
+            <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+            <div class="map-dst warn"><select><option>incentive_special ▾</option><option>제외(매핑 안 함)</option><option>commission_amt</option></select></div>
+
+            <div class="map-src" style="border-color:var(--warn)"><span>비고</span><span class="mono">M열</span></div>
+            <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+            <div class="map-dst warn"><select><option>memo ▾</option><option>제외(매핑 안 함)</option></select></div>
+          </div>
+          <div class="hr"></div>
+          <div class="row" style="justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm">매핑 템플릿으로 저장</button>
+            <button class="btn btn-primary btn-sm">유효성 검사 실행 →</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800;margin-bottom:4px">대용량 처리</h3>
+          <div class="sub muted" style="font-size:11px;margin-bottom:14px">비동기 백그라운드 변환 — 타임아웃 없음</div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px"><span style="font-weight:600">메리츠화재 · 42,180행</span><span class="muted tabular">변환 중 68%</span></div>
+          <div class="pbar ink"><i style="width:68%"></i></div>
+          <div class="note" style="margin-top:10px">예상 잔여 00:24 · 완료 시 알림</div>
+        </div>
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800;margin-bottom:4px;color:var(--danger700)">유효성 오류 행</h3>
+          <div class="sub muted" style="font-size:11px;margin-bottom:8px">변환 전 자동 검사 결과 — 3건</div>
+          <div class="list-row"><span class="badge b-danger">행 1,204</span><div style="flex:1;font-size:12px">모집인코드 미존재 <span class="muted">(조직도 미동기화)</span></div></div>
+          <div class="list-row"><span class="badge b-danger">행 2,889</span><div style="flex:1;font-size:12px">수수료 값 비숫자 <span class="muted">("-" 입력)</span></div></div>
+          <div class="list-row"><span class="badge b-warn">행 3,051</span><div style="flex:1;font-size:12px">계약자명 공백 <span class="muted">확인 필요</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: RULES ============ -->
+  <section class="page" id="rules">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">시책 · 예외 룰 엔진</div>
+        <h1>시책 룰 빌더</h1>
+        <p class="desc">매월 변동되는 시책(프로모션) 지급률·고정액을 코드 없이 조건식으로 설정합니다. 가족계약 등 예외 케이스는 시스템이 자동 감지하여 시책 지급에서 제외합니다.</p>
+      </div>
+      <div class="row">
+        <button class="btn btn-ghost">2026-05 룰 복제</button>
+        <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>새 룰 추가</button>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="rule-card">
+          <div class="rule-top">
+            <div class="rule-name"><span class="badge b-ink">시책</span> 6월 생명보험 신규 프로모션</div>
+            <span class="badge b-success"><span class="dot"></span>활성</span>
+          </div>
+          <div class="rule-body">
+            <span class="then">IF</span>
+            <span class="chip">원수사 <b>= 삼성·한화·교보</b></span>
+            <span class="chip op">AND</span>
+            <span class="chip">상품군 <b>= 종신/CI</b></span>
+            <span class="chip op">AND</span>
+            <span class="chip">계약일 <b>2026-06-01 ~ 06-30</b></span>
+            <span class="then" style="margin-left:auto">THEN</span>
+          </div>
+          <div class="rule-body" style="background:#fff;border-top:1px solid var(--n100)">
+            <span class="then">지급</span>
+            <span class="chip val">수수료 × 15% 추가</span>
+            <span class="muted" style="font-size:12px">· 월 1인 한도 50만원</span>
+          </div>
+        </div>
+
+        <div class="rule-card">
+          <div class="rule-top">
+            <div class="rule-name"><span class="badge b-ink">시책</span> 손보 장기인보험 정액 인센티브</div>
+            <span class="badge b-success"><span class="dot"></span>활성</span>
+          </div>
+          <div class="rule-body">
+            <span class="then">IF</span>
+            <span class="chip">원수사 <b>= 메리츠·DB·현대</b></span>
+            <span class="chip op">AND</span>
+            <span class="chip">월납환산보험료 <b>≥ 100,000</b></span>
+            <span class="then" style="margin-left:auto">THEN</span>
+          </div>
+          <div class="rule-body" style="background:#fff;border-top:1px solid var(--n100)">
+            <span class="then">지급</span>
+            <span class="chip val">건당 고정 30,000원</span>
+          </div>
+        </div>
+
+        <div class="rule-card" style="border-color:var(--accent)">
+          <div class="rule-top" style="background:var(--n50)">
+            <div class="rule-name"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" style="width:17px;height:17px"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M17 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>가족계약 자동 감지 — 시책 제외</div>
+            <span class="badge b-success"><span class="dot"></span>활성</span>
+          </div>
+          <div class="rule-body">
+            <span class="then" style="color:var(--accent)">감지 조건</span>
+            <span class="chip">계약자 <b>생년월일 + 성(姓)</b> 일치</span>
+            <span class="chip op">OR</span>
+            <span class="chip">계약자 주소 <b>= 설계사 주소</b></span>
+            <span class="chip op">OR</span>
+            <span class="chip">수익자 <b>= 설계사 본인</b></span>
+          </div>
+          <div class="rule-body" style="background:#fff;border-top:1px solid var(--n100)">
+            <span class="then" style="color:var(--accent)">처리</span>
+            <span class="chip val">시책 지급 제외 + 관리자 확인 큐 등록</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800;margin-bottom:4px">이번 회차 룰 적용 요약</h3>
+          <div class="sub muted" style="font-size:11px;margin-bottom:16px">2026-06 시뮬레이션 기준</div>
+          <div class="list-row"><div style="flex:1;font-weight:600">활성 시책 룰</div><b class="tabular">8개</b></div>
+          <div class="list-row"><div style="flex:1;font-weight:600">시책 적용 건수</div><b class="tabular">3,417건</b></div>
+          <div class="list-row"><div style="flex:1;font-weight:600">시책 지급 예상액</div><b class="tabular">94,280,000원</b></div>
+          <div class="list-row"><div style="flex:1;font-weight:600;color:var(--accent)">가족계약 감지·제외</div><b class="tabular" style="color:var(--accent)">12건</b></div>
+        </div>
+        <div class="card card-pad">
+          <h3 style="font-size:14px;font-weight:800;margin-bottom:4px;color:var(--accent)">가족계약 확인 큐</h3>
+          <div class="sub muted" style="font-size:11px;margin-bottom:8px">자동 감지 → 관리자 최종 확인</div>
+          <div class="list-row"><div class="ins-ico">김</div><div style="flex:1"><div style="font-weight:700">김O수 → 김O희 계약</div><div class="muted" style="font-size:11px">생년월일+성 일치 · 삼성생명</div></div><span class="badge b-warn">검토</span></div>
+          <div class="list-row"><div class="ins-ico">박</div><div style="flex:1"><div style="font-weight:700">박O진 → 본인 수익자</div><div class="muted" style="font-size:11px">수익자=설계사 · 메리츠화재</div></div><span class="badge b-warn">검토</span></div>
+          <div class="row" style="margin-top:14px;justify-content:flex-end"><button class="btn btn-accent btn-sm">큐 전체 검토 →</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: RECON ============ -->
+  <section class="page" id="recon">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">대사 · Matching</div>
+        <h1>정산 대사</h1>
+        <p class="desc">원수사가 지급한 총액과 시스템이 룰 적용 후 계산한 총액을 자동 대조합니다. 차액이 발생한 건만 추출하여 관리자가 보정하며, 모든 수정은 감사 로그에 남습니다.</p>
+      </div>
+      <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M21 16v5h-5"/><path d="M3 16v5h5"/><circle cx="12" cy="12" r="3"/></svg>전체 대사 재실행</button>
+    </div>
+
+    <div class="recon-sum">
+      <div class="recon-cell"><div class="l">원수사 지급 총액</div><div class="v tabular">2,475,659,300<span style="font-size:13px;color:var(--n400)">원</span></div></div>
+      <div class="recon-cell"><div class="l">시스템 계산 총액</div><div class="v tabular">2,474,374,800<span style="font-size:13px;color:var(--n400)">원</span></div></div>
+      <div class="recon-cell flag"><div class="l">미일치 차액</div><div class="v tabular">−1,284,500<span style="font-size:13px">원 · 4건</span></div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><div><h3>차액 발생 건</h3><div class="sub">원수사 지급액 ≠ 시스템 계산액 — 빨강 행은 보정 필요</div></div>
+        <div class="row"><span class="badge b-neutral">전체 4</span><span class="badge b-danger">미보정 3</span><span class="badge b-success">보정완료 1</span></div></div>
+      <table>
+        <thead><tr><th>원수사</th><th>설계사</th><th>계약/증권</th><th class="r">원수사 지급</th><th class="r">시스템 계산</th><th class="r">차액</th><th>원인 추정</th><th>상태</th></tr></thead>
+        <tbody>
+          <tr class="row-err">
+            <td><span class="nm">교보생명</span></td><td>이O민 <span class="muted">(강남2팀)</span></td><td class="mono muted">KB-20260612-0934</td>
+            <td class="r tabular">1,820,000</td><td class="r tabular">1,400,000</td><td class="r diff-neg">−420,000</td>
+            <td><span class="badge b-warn">신규 시책 미반영</span></td><td><span class="badge b-danger"><span class="dot"></span>보정 필요</span></td>
+          </tr>
+          <tr class="row-err">
+            <td><span class="nm">메리츠화재</span></td><td>최O아 <span class="muted">(분당1팀)</span></td><td class="mono muted">MZ-20260603-7781</td>
+            <td class="r tabular">0</td><td class="r tabular">315,500</td><td class="r diff-pos">+315,500</td>
+            <td><span class="badge b-warn">가족계약 제외 누락</span></td><td><span class="badge b-danger"><span class="dot"></span>보정 필요</span></td>
+          </tr>
+          <tr class="row-err">
+            <td><span class="nm">DB손해보험</span></td><td>정O호 <span class="muted">(수원3팀)</span></td><td class="mono muted">DB-20260620-1102</td>
+            <td class="r tabular">730,000</td><td class="r tabular">1,200,000</td><td class="r diff-pos">+470,000</td>
+            <td><span class="badge b-warn">환수 미차감</span></td><td><span class="badge b-danger"><span class="dot"></span>보정 필요</span></td>
+          </tr>
+          <tr>
+            <td><span class="nm">삼성생명</span></td><td>한O서 <span class="muted">(일산1팀)</span></td><td class="mono muted">SS-20260608-4420</td>
+            <td class="r tabular">540,000</td><td class="r tabular">540,000</td><td class="r"><span class="muted">0</span></td>
+            <td><span class="muted">반올림 보정 완료</span></td><td><span class="badge b-success"><span class="dot"></span>보정완료</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="padding:16px 20px;border-top:1px solid var(--n200);display:flex;align-items:center;justify-content:space-between">
+        <span class="note">선택 건 일괄 보정 시 사유 입력이 필요하며, 보정 내역은 감사 로그에 자동 기록됩니다.</span>
+        <div class="row"><button class="btn btn-ghost btn-sm">CSV 내보내기</button><button class="btn btn-accent btn-sm">선택 건 수동 보정 →</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: PAYSLIP ============ -->
+  <section class="page" id="payslip">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">지급 내역서 · 팀장 발급</div>
+        <h1>지급 내역서</h1>
+        <p class="desc">팀장은 소속 설계사의 개별 지급 내역서를 한 번에 생성·다운로드할 수 있습니다. 급여 이체용 마스터 파일과 설계사별 PDF 명세서를 동시에 출력합니다.</p>
+      </div>
+      <div class="row">
+        <button class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>이체용 마스터(.xlsx)</button>
+        <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg>전체 명세서 PDF</button>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head"><div><h3>강남2팀 · 소속 설계사 12명</h3><div class="sub">2026-06 회차 · 지급 확정 대기</div></div><button class="btn btn-ghost btn-sm">팀 변경 ▾</button></div>
+        <table>
+          <thead><tr><th>설계사</th><th class="r">수수료</th><th class="r">시책</th><th class="r">차감/환수</th><th class="r">실지급액</th><th>명세서</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nm">이O민</span><div class="muted" style="font-size:11px">사번 GA-10293</div></td><td class="r tabular">3,420,000</td><td class="r tabular">512,000</td><td class="r tabular" style="color:var(--danger700)">−120,000</td><td class="r tabular"><b>3,812,000</b></td><td><button class="btn btn-ghost btn-sm">PDF</button></td></tr>
+            <tr><td><span class="nm">최O아</span><div class="muted" style="font-size:11px">사번 GA-10417</div></td><td class="r tabular">2,880,000</td><td class="r tabular">340,000</td><td class="r tabular muted">0</td><td class="r tabular"><b>3,220,000</b></td><td><button class="btn btn-ghost btn-sm">PDF</button></td></tr>
+            <tr><td><span class="nm">정O호</span><div class="muted" style="font-size:11px">사번 GA-10550</div></td><td class="r tabular">4,150,000</td><td class="r tabular">780,000</td><td class="r tabular" style="color:var(--danger700)">−300,000</td><td class="r tabular"><b>4,630,000</b></td><td><button class="btn btn-ghost btn-sm">PDF</button></td></tr>
+            <tr><td><span class="nm">한O서</span><div class="muted" style="font-size:11px">사번 GA-10612</div></td><td class="r tabular">1,960,000</td><td class="r tabular">210,000</td><td class="r tabular muted">0</td><td class="r tabular"><b>2,170,000</b></td><td><button class="btn btn-ghost btn-sm">PDF</button></td></tr>
+            <tr><td><span class="nm">윤O경</span><div class="muted" style="font-size:11px">사번 GA-10788</div></td><td class="r tabular">3,070,000</td><td class="r tabular">455,000</td><td class="r tabular muted">0</td><td class="r tabular"><b>3,525,000</b></td><td><button class="btn btn-ghost btn-sm">PDF</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><div><h3>명세서 미리보기</h3><div class="sub">이O민 · 2026년 6월</div></div><span class="badge b-info">PDF</span></div>
+        <div class="card-pad">
+          <div style="border:1px solid var(--n200);border-radius:8px;padding:22px;background:#fff">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:14px">
+              <div><div style="font-size:16px;font-weight:900;letter-spacing:-.02em">2026년 6월 수수료 지급 명세서</div><div class="muted" style="font-size:11px;margin-top:4px">강남2팀 · 이O민 · GA-10293</div></div>
+              <div class="sb-mark" style="width:36px;height:36px"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+            </div>
+            <table style="margin-top:6px">
+              <tbody style="font-size:13px">
+                <tr><td style="padding-left:0">기본 수수료</td><td class="r tabular" style="padding-right:0">3,420,000</td></tr>
+                <tr><td style="padding-left:0">시책 인센티브 <span class="muted">(6월 생명보험 프로모션)</span></td><td class="r tabular" style="padding-right:0">+512,000</td></tr>
+                <tr><td style="padding-left:0;color:var(--danger700)">환수 <span class="muted">(전월 해약분)</span></td><td class="r tabular" style="padding-right:0;color:var(--danger700)">−120,000</td></tr>
+                <tr><td style="padding-left:0;color:var(--n400)">원천세 등 공제는 급여 단계 처리</td><td class="r muted" style="padding-right:0">별도</td></tr>
+              </tbody>
+            </table>
+            <div style="border-top:2px solid var(--ink);margin-top:6px;padding-top:14px;display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:13px;font-weight:700">실지급액</span>
+              <span style="font-size:24px;font-weight:900;letter-spacing:-.02em" class="tabular">3,812,000<span style="font-size:13px;color:var(--n400);font-weight:600">원</span></span>
+            </div>
+          </div>
+          <div class="row" style="margin-top:16px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm">카카오 전송</button>
+            <button class="btn btn-primary btn-sm">PDF 다운로드</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: ORG ============ -->
+  <section class="page" id="org">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">조직 · 권한</div>
+        <h1>조직·권한 관리</h1>
+        <p class="desc">본부–사업단–팀–설계사 다단계 조직도를 ERP 엑셀로 일괄 동기화하고, 직책별 데이터 접근 권한을 제어합니다.</p>
+      </div>
+      <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>ERP 조직도 동기화</button>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head"><div><h3>조직도</h3><div class="sub">본부 4 · 사업단 12 · 팀 86 · 설계사 1,842</div></div></div>
+        <div class="card-pad" style="font-size:13px">
+          <div class="list-row"><span class="badge b-ink">본부</span><div style="flex:1;font-weight:700">수도권사업본부</div><span class="muted">사업단 4 · 설계사 612</span></div>
+          <div class="list-row" style="padding-left:20px"><span class="badge b-neutral">사업단</span><div style="flex:1;font-weight:600">강남사업단</div><span class="muted">팀 8 · 설계사 142</span></div>
+          <div class="list-row" style="padding-left:40px"><span class="badge b-neutral">팀</span><div style="flex:1">강남2팀 <span class="muted">팀장 김O철</span></div><span class="muted">설계사 12</span></div>
+          <div class="list-row" style="padding-left:40px"><span class="badge b-neutral">팀</span><div style="flex:1">강남3팀 <span class="muted">팀장 오O정</span></div><span class="muted">설계사 15</span></div>
+          <div class="list-row" style="padding-left:20px"><span class="badge b-neutral">사업단</span><div style="flex:1;font-weight:600">분당사업단</div><span class="muted">팀 6 · 설계사 98</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><div><h3>직책별 접근 권한</h3><div class="sub">데이터 노출 범위 · IP 접속 제한</div></div></div>
+        <table>
+          <thead><tr><th>직책</th><th>조회 범위</th><th>대사 보정</th><th>마감</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nm">정산 관리자</span></td><td>전사</td><td><span class="badge b-success">가능</span></td><td><span class="badge b-success">가능</span></td></tr>
+            <tr><td><span class="nm">본부장</span></td><td>소속 본부</td><td><span class="badge b-neutral">불가</span></td><td><span class="badge b-neutral">불가</span></td></tr>
+            <tr><td><span class="nm">팀장</span></td><td>소속 팀 설계사</td><td><span class="badge b-neutral">불가</span></td><td><span class="badge b-neutral">불가</span></td></tr>
+            <tr><td><span class="nm">설계사</span></td><td>본인 내역</td><td><span class="badge b-neutral">불가</span></td><td><span class="badge b-neutral">불가</span></td></tr>
+          </tbody>
+        </table>
+        <div class="card-pad" style="border-top:1px solid var(--n200)">
+          <div class="row" style="align-items:center;gap:10px"><svg viewBox="0 0 24 24" fill="none" stroke="var(--success700)" stroke-width="2" style="width:16px;height:16px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span style="font-size:12px;font-weight:600">관리자 접속 IP 제한 <span class="badge b-success" style="margin-left:6px">활성</span></span><span class="muted" style="font-size:11px">허용 IP 3개 등록됨</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE: AUDIT ============ -->
+  <section class="page" id="audit">
+    <div class="page-head">
+      <div>
+        <div class="eyebrow">감사 로그 · 마감</div>
+        <h1>감사 로그</h1>
+        <p class="desc">모든 수동 보정·데이터 수정 이력을 사용자·시각·변경 전후 값과 함께 기록합니다. 월 정산 마감 후에는 데이터 수정이 잠깁니다.</p>
+      </div>
+      <button class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>로그 내보내기</button>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th>시각</th><th>사용자</th><th>작업</th><th>대상</th><th class="r">변경 전</th><th class="r">변경 후</th><th>사유</th></tr></thead>
+        <tbody>
+          <tr><td class="mono muted">06-28 14:22</td><td class="nm">정산 관리자</td><td><span class="badge b-warn">대사 보정</span></td><td class="mono">KB-20260612-0934</td><td class="r tabular">1,400,000</td><td class="r tabular">1,820,000</td><td>신규 시책 K열 반영</td></tr>
+          <tr><td class="mono muted">06-28 14:05</td><td class="nm">정산 관리자</td><td><span class="badge b-accent" style="background:var(--accent);color:#fff">시책 제외</span></td><td class="mono">MZ-20260603-7781</td><td class="r tabular">315,500</td><td class="r tabular">0</td><td>가족계약 확정(수익자 본인)</td></tr>
+          <tr><td class="mono muted">06-27 17:48</td><td class="nm">정산 관리자</td><td><span class="badge b-info">룰 수정</span></td><td>6월 생명 프로모션</td><td class="r">12%</td><td class="r">15%</td><td>본사 지침 변경</td></tr>
+          <tr><td class="mono muted">06-27 09:12</td><td class="nm">시스템</td><td><span class="badge b-neutral">자동 변환</span></td><td>메리츠화재 42,180행</td><td class="r muted">—</td><td class="r muted">—</td><td>마스터 포맷 변환 완료</td></tr>
+          <tr><td class="mono muted">06-25 11:30</td><td class="nm">정산 관리자</td><td><span class="badge b-ink">회차 개시</span></td><td>2026-06 정산</td><td class="r muted">—</td><td class="r muted">—</td><td>6월 정산 회차 생성</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  </div><!-- /content -->
+</div><!-- /main -->
+
+<div class="demo-flag">목업 데모 · 더미 데이터</div>
+
+<script>
+const items=document.querySelectorAll('.sb-item');
+const pages=document.querySelectorAll('.page');
+const crumb=document.getElementById('crumb');
+const labels={dashboard:'정산 운영 — 대시보드',mapping:'원수사 데이터 — 동적 매핑',rules:'시책 룰 빌더',recon:'정산 대사 — Matching',payslip:'지급 내역서',org:'조직·권한 관리',audit:'감사 로그'};
+items.forEach(it=>it.addEventListener('click',()=>{
+  const id=it.dataset.page;
+  items.forEach(x=>x.classList.remove('active'));
+  it.classList.add('active');
+  pages.forEach(p=>p.classList.toggle('active',p.id===id));
+  crumb.textContent=labels[id]||'';
+  document.querySelector('.content').scrollTo&&window.scrollTo(0,0);
+}));
+</script>
+</body>
+</html>

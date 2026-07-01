@@ -1,0 +1,104 @@
+- generic [active] [ref=f122e1]:
+  - generic:
+    - link "본문 바로가기":
+      - /url: "#ct"
+  - generic [ref=f122e2]:
+    - generic [ref=f122e3]:
+      - heading "블로그" [level=1] [ref=f122e4]:
+        - link "블로그" [ref=f122e5] [cursor=pointer]:
+          - /url: /Recommendation.naver
+          - generic [ref=f122e6]: 블로그
+      - heading "카테고리 이동 사업계획서를부탁해 | 스타트업에이치알디" [level=2] [ref=f122e7]:
+        - generic [ref=f122e8]:
+          - link "카테고리 이동" [ref=f122e10] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=f122e11]: 카테고리 이동
+          - link "사업계획서를부탁해 | 스타트업에이치알디" [ref=f122e13] [cursor=pointer]:
+            - /url: /PostList.naver?blogId=startuphrd
+            - generic [ref=f122e14]: 사업계획서를부탁해 | 스타트업에이치알디
+    - generic [ref=f122e15]:
+      - link "검색" [ref=f122e16] [cursor=pointer]:
+        - /url: /PostSearchList.naver?blogId=startuphrd
+        - generic [ref=f122e17]: 검색
+      - button "MY메뉴 열기" [ref=f122e18] [cursor=pointer]:
+        - generic [ref=f122e19]: MY메뉴 열기
+  - main [ref=f122e21]:
+    - generic [ref=f122e24]:
+      - generic [ref=f122e27]:
+        - link "소개서" [ref=f122e29] [cursor=pointer]:
+          - /url: /PostList.naver?blogId=startuphrd&categoryNo=47&logCode=0&categoryName=%EC%86%8C%EA%B0%9C%EC%84%9C#postlist_block
+        - paragraph [ref=f122e31]:
+          - generic [ref=f122e32]: 소프트웨어 개발 회사소개서
+        - generic [ref=f122e33]:
+          - link "프로필" [ref=f122e34] [cursor=pointer]:
+            - /url: /PostList.naver?blogId=startuphrd
+            - img "프로필" [ref=f122e36]
+          - generic [ref=f122e37]:
+            - generic [ref=f122e38]:
+              - link "스타트업에이치알디" [ref=f122e39] [cursor=pointer]:
+                - /url: /PostList.naver?blogId=startuphrd
+                - strong [ref=f122e40]: 스타트업에이치알디
+              - generic [ref=f122e42]: 공식블로그
+            - paragraph [ref=f122e43]: 2020. 8. 25. 9:13
+        - generic:
+          - link "이웃추가" [ref=f122e44] [cursor=pointer]:
+            - /url: "#"
+            - text: 이웃추가
+          - button "본문 기타 기능" [ref=f122e47] [cursor=pointer]:
+            - generic [ref=f122e48]: 본문 기타 기능
+      - generic [ref=f122e49]:
+        - generic [ref=f122e54]:
+          - link [ref=f122e57] [cursor=pointer]:
+            - /url: "#"
+          - link [ref=f122e60] [cursor=pointer]:
+            - /url: "#"
+          - link [ref=f122e63] [cursor=pointer]:
+            - /url: "#"
+        - link [ref=f122e68] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f122e72] [cursor=pointer]:
+          - link [ref=f122e73]:
+            - /url: https://www.okbizform.com/product-page/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C
+          - link "소프트웨어 개발 | 오케이비즈폼 - 사업계획서, 제안서, 소개서 샘플 다운로드 HOME > 소프트웨어 개발 소프트웨어 개발 정가 ₩30,000 할인가 ₩15,000 리뷰 작성 PPT 증정 안내 구매완료 후 정성스러운 댓글을 남겨주신 분들께 무료 PPT 1종 추가로 드립니다. Contact 페이지 에서 신청양식을 작성해주세요. PPT를 선택하시면 별도로 전달드리게 됩니다. 평일 업무시간 기준 1일 이내 발송됩니다. 샘플자료가 왜 필요한가요? \"투자제안서, 작성에 막막하신가요?\" \"실제 투자받은 사업계획서는 어떻게 작성되었는지 확인하고 싶으신가요?\" 잘 만든 사업계획서를 참조하는 것이 사업계획서를 만드는데 가장 ... www.okbizform.com" [ref=f122e74]:
+            - /url: https://www.okbizform.com/product-page/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C
+            - generic [ref=f122e75]:
+              - strong [ref=f122e76]: 소프트웨어 개발 | 오케이비즈폼 - 사업계획서, 제안서, 소개서 샘플 다운로드
+              - paragraph [ref=f122e77]: HOME > 소프트웨어 개발 소프트웨어 개발 정가 ₩30,000 할인가 ₩15,000 리뷰 작성 PPT 증정 안내 구매완료 후 정성스러운 댓글을 남겨주신 분들께 무료 PPT 1종 추가로 드립니다. Contact 페이지 에서 신청양식을 작성해주세요. PPT를 선택하시면 별도로 전달드리게 됩니다. 평일 업무시간 기준 1일 이내 발송됩니다. 샘플자료가 왜 필요한가요? "투자제안서, 작성에 막막하신가요?" "실제 투자받은 사업계획서는 어떻게 작성되었는지 확인하고 싶으신가요?" 잘 만든 사업계획서를 참조하는 것이 사업계획서를 만드는데 가장 ...
+              - paragraph [ref=f122e78]: www.okbizform.com
+        - generic [ref=f122e82]:
+          - paragraph [ref=f122e83]:
+            - generic [ref=f122e84]: 설명
+          - paragraph [ref=f122e85]: 다양한 기업용(B2B) 소프트웨어 개발 및 유통사의 제품, 회사 소개서입니다.
+          - paragraph [ref=f122e86]: 기본 회사 설립, 형성 내역부터, 회사 기능 구성, 상세한 제품 설명까지 정형적인 회사 소개의 틀로 내용이 구성, 작성 되어, 사업 소개 뿐 아니라, 제품 소개를 겸할 수 있는 다용도의 소개서 입니다.
+          - paragraph [ref=f122e87]: 화려한 디자인을 피하되, 전달 항목별로 필요 내용을 정리한 실전형 소개서입니다.
+          - paragraph [ref=f122e88]
+          - paragraph [ref=f122e89]:
+            - generic [ref=f122e90]: 개요
+          - paragraph [ref=f122e91]: "비율: 4:3"
+          - paragraph [ref=f122e92]: "페이지 수: 15페이지"
+          - paragraph [ref=f122e93]
+          - paragraph [ref=f122e94]:
+            - generic [ref=f122e95]: 제품 구성
+          - paragraph [ref=f122e96]: 제품 구매시 제공되는 압축파일에서는 아래의 파일을 확인하실 수 있습니다.
+          - paragraph [ref=f122e97]: 구매 샘플 PPT 원본파일
+          - paragraph [ref=f122e98]: "[별첨1] 파워포인트파일 변경 간단 가이드 PDF"
+          - paragraph [ref=f122e99]: "[별첨2] 기업문서종합컨설팅 소개"
+          - paragraph [ref=f122e100]: 폰트파일 2종 (폰트를 설치해주세요)
+          - paragraph [ref=f122e101]
+          - paragraph [ref=f122e102]:
+            - generic [ref=f122e103]: 목차
+          - paragraph [ref=f122e104]: 회사 개요
+          - paragraph [ref=f122e105]: 주요 연혁
+          - paragraph [ref=f122e106]: 비전
+          - paragraph [ref=f122e107]: 사업 소개
+          - paragraph [ref=f122e108]: 조직도
+          - paragraph [ref=f122e109]: 엔지니어 현황
+          - paragraph [ref=f122e110]: 제품 History
+          - paragraph [ref=f122e111]: 제품 소개
+          - paragraph [ref=f122e112]: 사업 파트너
+          - paragraph [ref=f122e113]: 고객사
+          - paragraph [ref=f122e114]
+          - paragraph [ref=f122e115]
+          - paragraph [ref=f122e116]:
+            - generic [ref=f122e117]: "#회사소개서 #소프트웨어개발 #소프트웨어 #소개서 #보안소프트웨어 #VMWare #B2B Software #PPT다운로드 #오케이비즈폼"
+  - img

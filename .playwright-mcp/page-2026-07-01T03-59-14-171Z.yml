@@ -1,0 +1,743 @@
+- generic [active] [ref=f120e1]:
+  - banner [ref=f120e2]:
+    - generic [ref=f120e4]:
+      - generic [ref=f120e5]: Wednesday, July 1, 2026
+      - generic [ref=f120e6]: PORTFOLIO EDITION
+      - link "위시켓 프로필" [ref=f120e7] [cursor=pointer]:
+        - /url: https://www.wishket.com/partners/p/realks22/
+        - text: 위시켓 프로필
+        - img [ref=f120e8]
+    - generic [ref=f120e12]:
+      - generic [ref=f120e13]: EST. 2025
+      - link "Bizstart" [ref=f120e14] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f120e15]: 22 STORIES
+    - navigation [ref=f120e16]:
+      - generic [ref=f120e17]:
+        - link "About" [ref=f120e18] [cursor=pointer]:
+          - /url: /#about
+        - link "Services" [ref=f120e19] [cursor=pointer]:
+          - /url: /#services
+        - link "Team" [ref=f120e20] [cursor=pointer]:
+          - /url: /#team
+        - link "Work" [ref=f120e21] [cursor=pointer]:
+          - /url: /#work
+        - link "Contact" [ref=f120e22] [cursor=pointer]:
+          - /url: /#contact
+    - generic [ref=f120e24]:
+      - generic [ref=f120e25]: Available
+      - generic [ref=f120e30]:
+        - generic [ref=f120e31]:
+          - text: "[구현데모]제조업 B2B 구매 시스템"
+          - generic [ref=f120e32]: ◆
+        - generic [ref=f120e33]:
+          - text: 건설회사 현장 통합 관리 플랫폼
+          - generic [ref=f120e34]: ◆
+        - generic [ref=f120e35]:
+          - text: 학원 키오스크 제작
+          - generic [ref=f120e36]: ◆
+        - generic [ref=f120e37]:
+          - text: 알바 구직사이트 매칭앱 개발(O2O)
+          - generic [ref=f120e38]: ◆
+        - generic [ref=f120e39]:
+          - text: Tubelet
+          - generic [ref=f120e40]: ◆
+        - generic [ref=f120e41]:
+          - text: 인테리어 3D랜더링 시뮬레이션 SaaS
+          - generic [ref=f120e42]: ◆
+        - generic [ref=f120e43]:
+          - text: 미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템
+          - generic [ref=f120e44]: ◆
+        - generic [ref=f120e45]:
+          - text: 가사도우미 매칭 플랫폼
+          - generic [ref=f120e46]: ◆
+        - generic [ref=f120e47]:
+          - text: 알바/구직 매칭 플랫폼
+          - generic [ref=f120e48]: ◆
+        - generic [ref=f120e49]:
+          - text: OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템
+          - generic [ref=f120e50]: ◆
+        - generic [ref=f120e51]:
+          - text: AI 실시간 영어회화 코칭 앱 MVP
+          - generic [ref=f120e52]: ◆
+        - generic [ref=f120e53]:
+          - text: 인력 도급 업체 홈페이지 제작
+          - generic [ref=f120e54]: ◆
+        - generic [ref=f120e55]:
+          - text: 동서대학교 학생 진로 로드맵 디자인 제작 납품
+          - generic [ref=f120e56]: ◆
+        - generic [ref=f120e57]:
+          - text: 경영정보시스템(EIS) 구축
+          - generic [ref=f120e58]: ◆
+        - generic [ref=f120e59]:
+          - text: 가사도우미, 동행서비스 플랫폼
+          - generic [ref=f120e60]: ◆
+        - generic [ref=f120e61]:
+          - text: 중소여행사 결재연동 홈페이지 구축
+          - generic [ref=f120e62]: ◆
+        - generic [ref=f120e63]:
+          - text: IT기업 홈페이지 제작
+          - generic [ref=f120e64]: ◆
+        - generic [ref=f120e65]:
+          - text: 인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축
+          - generic [ref=f120e66]: ◆
+        - generic [ref=f120e67]:
+          - text: 센서 제조기업 다국어 지원 홈페이지 구축
+          - generic [ref=f120e68]: ◆
+        - generic [ref=f120e69]:
+          - text: Audio 합성 플랫폼 (BGM/성우 합성 )
+          - generic [ref=f120e70]: ◆
+        - generic [ref=f120e71]:
+          - text: 독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작
+          - generic [ref=f120e72]: ◆
+        - generic [ref=f120e73]:
+          - text: 학원 홈페이지 및 학생 관리 플랫폼 개발
+          - generic [ref=f120e74]: ◆
+        - generic [ref=f120e75]:
+          - text: "[구현데모]제조업 B2B 구매 시스템"
+          - generic [ref=f120e76]: ◆
+        - generic [ref=f120e77]:
+          - text: 건설회사 현장 통합 관리 플랫폼
+          - generic [ref=f120e78]: ◆
+        - generic [ref=f120e79]:
+          - text: 학원 키오스크 제작
+          - generic [ref=f120e80]: ◆
+        - generic [ref=f120e81]:
+          - text: 알바 구직사이트 매칭앱 개발(O2O)
+          - generic [ref=f120e82]: ◆
+        - generic [ref=f120e83]:
+          - text: Tubelet
+          - generic [ref=f120e84]: ◆
+        - generic [ref=f120e85]:
+          - text: 인테리어 3D랜더링 시뮬레이션 SaaS
+          - generic [ref=f120e86]: ◆
+        - generic [ref=f120e87]:
+          - text: 미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템
+          - generic [ref=f120e88]: ◆
+        - generic [ref=f120e89]:
+          - text: 가사도우미 매칭 플랫폼
+          - generic [ref=f120e90]: ◆
+        - generic [ref=f120e91]:
+          - text: 알바/구직 매칭 플랫폼
+          - generic [ref=f120e92]: ◆
+        - generic [ref=f120e93]:
+          - text: OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템
+          - generic [ref=f120e94]: ◆
+        - generic [ref=f120e95]:
+          - text: AI 실시간 영어회화 코칭 앱 MVP
+          - generic [ref=f120e96]: ◆
+        - generic [ref=f120e97]:
+          - text: 인력 도급 업체 홈페이지 제작
+          - generic [ref=f120e98]: ◆
+        - generic [ref=f120e99]:
+          - text: 동서대학교 학생 진로 로드맵 디자인 제작 납품
+          - generic [ref=f120e100]: ◆
+        - generic [ref=f120e101]:
+          - text: 경영정보시스템(EIS) 구축
+          - generic [ref=f120e102]: ◆
+        - generic [ref=f120e103]:
+          - text: 가사도우미, 동행서비스 플랫폼
+          - generic [ref=f120e104]: ◆
+        - generic [ref=f120e105]:
+          - text: 중소여행사 결재연동 홈페이지 구축
+          - generic [ref=f120e106]: ◆
+        - generic [ref=f120e107]:
+          - text: IT기업 홈페이지 제작
+          - generic [ref=f120e108]: ◆
+        - generic [ref=f120e109]:
+          - text: 인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축
+          - generic [ref=f120e110]: ◆
+        - generic [ref=f120e111]:
+          - text: 센서 제조기업 다국어 지원 홈페이지 구축
+          - generic [ref=f120e112]: ◆
+        - generic [ref=f120e113]:
+          - text: Audio 합성 플랫폼 (BGM/성우 합성 )
+          - generic [ref=f120e114]: ◆
+        - generic [ref=f120e115]:
+          - text: 독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작
+          - generic [ref=f120e116]: ◆
+        - generic [ref=f120e117]:
+          - text: 학원 홈페이지 및 학생 관리 플랫폼 개발
+          - generic [ref=f120e118]: ◆
+  - main [ref=f120e119]:
+    - generic [ref=f120e120]:
+      - generic [ref=f120e122]:
+        - paragraph [ref=f120e123]: Business Start, Never Stop
+        - heading "대표님의 아이디어를 현실로, 기획부터 배포까지 한 번에." [level=1] [ref=f120e124]:
+          - text: 대표님의 아이디어를 현실로,
+          - text: 기획부터 배포까지 한 번에.
+        - paragraph [ref=f120e125]: 비즈스타트는 웹 · 모바일 · AI · 자동화 프로젝트를 직접 기획하고, 디자인하고, 개발해 실제로 배포·운영하는 개발 조직입니다.
+      - generic [ref=f120e127]:
+        - generic [ref=f120e128]:
+          - img [ref=f120e129]
+          - generic [ref=f120e133]: "22"
+          - generic [ref=f120e134]: 완료 프로젝트
+        - generic [ref=f120e135]:
+          - img [ref=f120e136]
+          - generic [ref=f120e139]: "8"
+          - generic [ref=f120e140]: 서비스 영역
+        - generic [ref=f120e141]:
+          - img [ref=f120e142]
+          - generic [ref=f120e145]: 25+
+          - generic [ref=f120e146]: 산업 분야
+        - generic [ref=f120e147]:
+          - img [ref=f120e148]
+          - generic [ref=f120e153]: "3"
+          - generic [ref=f120e154]: 인 개발 조직
+      - generic [ref=f120e155]:
+        - generic [ref=f120e156]:
+          - generic [ref=f120e157]:
+            - generic [ref=f120e158]:
+              - paragraph [ref=f120e159]: About · 회사소개
+              - heading "단순 자동화부터 복잡한 설계까지." [level=2] [ref=f120e160]:
+                - text: 단순 자동화부터
+                - text: 복잡한 설계까지.
+              - paragraph [ref=f120e161]: 비즈스타트는 대표님의 아이디어를 실제로 작동하는 제품으로 만드는 개발 파트너입니다. 직접 만들고 운영해 본 경험을 바탕으로, 홈페이지·앱·쇼핑몰부터 AI 도입과 업무 자동화까지 다양한 산업군의 고객사와 함께해 왔습니다.
+              - paragraph [ref=f120e162]: (주)비즈스타트 · Bizstart
+            - blockquote [ref=f120e164]:
+              - text: “어떤 아이디어든 가능합니다.
+              - text: 포기하지 마세요.”
+          - generic [ref=f120e165]:
+            - generic [ref=f120e166]:
+              - generic [ref=f120e167]: "01"
+              - heading "직접 만들고 운영한 경험" [level=3] [ref=f120e168]
+              - paragraph [ref=f120e169]: 여러 제품을 직접 개발하고 성공적으로 운영해 본 관점에서, 될 것과 안 될 것을 솔직하게 조언합니다.
+            - generic [ref=f120e170]:
+              - generic [ref=f120e171]: "02"
+              - heading "풀스택 한 팀" [level=3] [ref=f120e172]
+              - paragraph [ref=f120e173]: 기획·디자인·프론트·백엔드·CS까지 한 팀 안에서. 받은 일을 다시 외주로 넘기지 않습니다.
+            - generic [ref=f120e174]:
+              - generic [ref=f120e175]: "03"
+              - heading "주도적으로 끌고 갑니다" [level=3] [ref=f120e176]
+              - paragraph [ref=f120e177]: 요구사항이 모호해도 함께 정리하고, 다음 할 일을 먼저 제안하며 프로젝트를 앞으로 밀어붙입니다.
+        - generic [ref=f120e178]:
+          - generic [ref=f120e179]:
+            - heading "Services · 무엇을 만드나요" [level=2] [ref=f120e180]
+            - generic [ref=f120e181]: 기획부터 배포까지 한 팀
+          - generic [ref=f120e182]:
+            - generic [ref=f120e183]:
+              - img [ref=f120e185]
+              - heading "홈페이지 제작" [level=3] [ref=f120e188]
+              - paragraph [ref=f120e189]: 브랜드·기업·랜딩 사이트를 반응형으로. 기획·디자인·퍼블리싱까지 한 흐름.
+            - generic [ref=f120e190]:
+              - img [ref=f120e192]
+              - heading "앱 개발" [level=3] [ref=f120e194]
+              - paragraph [ref=f120e195]: iOS·안드로이드 앱을 React Native·Flutter로 빠르게 설계·출시.
+            - generic [ref=f120e196]:
+              - img [ref=f120e198]
+              - heading "쇼핑몰·커머스" [level=3] [ref=f120e202]
+              - paragraph [ref=f120e203]: 주문·결제·정산까지 갖춘 온라인 판매 플랫폼 구축.
+            - generic [ref=f120e204]:
+              - img [ref=f120e206]
+              - heading "AI 도입 (GPT·Claude)" [level=3] [ref=f120e209]
+              - paragraph [ref=f120e210]: 문서분석·자동응답·업무 보조를 실제 서비스에 연결하는 AI 도입.
+            - generic [ref=f120e211]:
+              - img [ref=f120e213]
+              - heading "업무·엑셀 자동화" [level=3] [ref=f120e217]
+              - paragraph [ref=f120e218]: 반복되는 사무·엑셀 작업을 자동화해 사람의 시간을 되돌려 드립니다.
+            - generic [ref=f120e219]:
+              - img [ref=f120e221]
+              - heading "GPS 위치추적 플랫폼" [level=3] [ref=f120e224]
+              - paragraph [ref=f120e225]: 실시간 위치·출퇴근·배차 등 위치기반 서비스를 안정적으로 구축.
+            - generic [ref=f120e226]:
+              - img [ref=f120e228]
+              - heading "OCR 문자인식" [level=3] [ref=f120e233]
+              - paragraph [ref=f120e234]: 영수증·명세서·서류를 이미지에서 자동 인식해 데이터로 만듭니다.
+            - generic [ref=f120e235]:
+              - img [ref=f120e237]
+              - heading "예약·매칭 플랫폼" [level=3] [ref=f120e240]
+              - paragraph [ref=f120e241]: 예약·스케줄·양면 매칭이 필요한 O2O 플랫폼 설계·개발.
+          - generic [ref=f120e242]:
+            - paragraph [ref=f120e243]: Tech Stack
+            - generic [ref=f120e244]:
+              - generic [ref=f120e245]: Next.js
+              - generic [ref=f120e246]: React
+              - generic [ref=f120e247]: Supabase
+              - generic [ref=f120e248]: JavaScript
+              - generic [ref=f120e249]: PostgreSQL
+              - generic [ref=f120e250]: Vercel
+              - generic [ref=f120e251]: Node.js
+              - generic [ref=f120e252]: TypeScript
+              - generic [ref=f120e253]: PG 연동
+              - generic [ref=f120e254]: MySQL
+              - generic [ref=f120e255]: Recharts
+              - generic [ref=f120e256]: shadcn/ui
+              - generic [ref=f120e257]: FCM
+              - generic [ref=f120e258]: AWS
+              - generic [ref=f120e259]: MariaDB
+              - generic [ref=f120e260]: Database
+              - generic [ref=f120e261]: PHP
+              - generic [ref=f120e262]: React Native
+              - generic [ref=f120e263]: Tailwind CSS
+              - generic [ref=f120e264]: Google API
+              - generic [ref=f120e265]: Firebase
+              - generic [ref=f120e266]: HTML/CSS/jQuery
+        - generic [ref=f120e267]:
+          - generic [ref=f120e268]:
+            - generic [ref=f120e269]:
+              - paragraph [ref=f120e270]: Team · 조직
+              - heading "소수 정예 3인 개발 조직." [level=2] [ref=f120e271]:
+                - text: 소수 정예
+                - text: 3인 개발 조직.
+              - paragraph [ref=f120e272]: 전달 단계가 짧아 결정이 빠르고, 프로젝트마다 담당자가 기획부터 배포까지 끝까지 함께합니다.
+            - generic [ref=f120e273]:
+              - generic [ref=f120e274]:
+                - img [ref=f120e276]
+                - heading "기획 · 풀스택 리드" [level=3] [ref=f120e281]
+                - paragraph [ref=f120e282]: 요구사항 정의와 범위 산정, 시스템 아키텍처 설계, 핵심 기능 개발을 책임집니다.
+              - generic [ref=f120e283]:
+                - img [ref=f120e285]
+                - heading "프론트엔드 · 디자인" [level=3] [ref=f120e291]
+                - paragraph [ref=f120e292]: 디자인 시스템과 반응형 UI, 사용성까지 — 보기 좋고 쓰기 편한 화면을 만듭니다.
+              - generic [ref=f120e293]:
+                - img [ref=f120e295]
+                - heading "백엔드 · AI · 인프라" [level=3] [ref=f120e298]
+                - paragraph [ref=f120e299]: DB·API·외부 연동, AI(GPT·Claude) 적용, 배포·모니터링·운영을 담당합니다.
+          - generic [ref=f120e300]:
+            - paragraph [ref=f120e301]: 일하는 방식 — 기획부터 배포까지
+            - generic [ref=f120e302]:
+              - generic [ref=f120e303]:
+                - generic [ref=f120e304]: "01"
+                - heading "기획 · PM" [level=3] [ref=f120e305]
+                - paragraph [ref=f120e306]: 요구사항 정의, 범위 산정, 화면·플로우 설계.
+              - generic [ref=f120e307]:
+                - generic [ref=f120e308]: "02"
+                - heading "디자인 · UX" [level=3] [ref=f120e309]
+                - paragraph [ref=f120e310]: 디자인 시스템과 반응형 UI, 군더더기 없는 사용성.
+              - generic [ref=f120e311]:
+                - generic [ref=f120e312]: "03"
+                - heading "풀스택 개발" [level=3] [ref=f120e313]
+                - paragraph [ref=f120e314]: Next.js·React Native·Node, DB·API·외부 연동 구현.
+              - generic [ref=f120e315]:
+                - generic [ref=f120e316]: "04"
+                - heading "배포 · 운영" [level=3] [ref=f120e317]
+                - paragraph [ref=f120e318]: Vercel·AWS 배포부터 모니터링과 유지보수까지.
+        - generic [ref=f120e319]:
+          - article [ref=f120e320]:
+            - paragraph [ref=f120e321]: Portfolio · 대표 프로젝트
+            - link "건설회사 현장 통합 관리 플랫폼 대표작 · ERP 전사자원관리 건설회사 현장 통합 관리 플랫폼" [ref=f120e322] [cursor=pointer]:
+              - /url: /work/298130
+              - img "건설회사 현장 통합 관리 플랫폼" [ref=f120e324]
+              - paragraph [ref=f120e325]: 대표작 · ERP 전사자원관리
+              - heading "건설회사 현장 통합 관리 플랫폼" [level=2] [ref=f120e326]
+            - paragraph [ref=f120e327]: GPS 자동 출퇴근, 자동 임금계산, 자재발주,관리, 인원관리, 안전관리, 장비관리등
+            - generic [ref=f120e328]:
+              - generic [ref=f120e329]: 기획,디자인,개발,배포
+              - generic [ref=f120e330]: 2026.02. ~ 2026.04.
+              - generic [ref=f120e331]: Next.js · Recharts · Supabase · React Native
+              - link "결과물 GitHub 보기" [ref=f120e332] [cursor=pointer]:
+                - /url: https://github.com/realks2002-cell/yeseong
+                - text: 결과물 GitHub 보기
+                - img [ref=f120e333]
+          - complementary [ref=f120e336]:
+            - generic [ref=f120e337]:
+              - paragraph [ref=f120e338]: More Stories
+              - generic [ref=f120e339]:
+                - link "[구현데모]제조업 B2B 구매 시스템 데이터 분석ㆍBI [구현데모]제조업 B2B 구매 시스템" [ref=f120e340] [cursor=pointer]:
+                  - /url: /work/302860
+                  - img "[구현데모]제조업 B2B 구매 시스템" [ref=f120e342]
+                  - generic [ref=f120e343]:
+                    - paragraph [ref=f120e344]: 데이터 분석ㆍBI
+                    - heading "[구현데모]제조업 B2B 구매 시스템" [level=3] [ref=f120e345]
+                - link "학원 키오스크 제작 POSㆍ키오스크 학원 키오스크 제작" [ref=f120e346] [cursor=pointer]:
+                  - /url: /work/301624
+                  - img "학원 키오스크 제작" [ref=f120e348]
+                  - generic [ref=f120e349]:
+                    - paragraph [ref=f120e350]: POSㆍ키오스크
+                    - heading "학원 키오스크 제작" [level=3] [ref=f120e351]
+                - link "알바 구직사이트 매칭앱 개발(O2O) 중개ㆍ매칭 플랫폼 알바 구직사이트 매칭앱 개발(O2O)" [ref=f120e352] [cursor=pointer]:
+                  - /url: /work/293105
+                  - img "알바 구직사이트 매칭앱 개발(O2O)" [ref=f120e354]
+                  - generic [ref=f120e355]:
+                    - paragraph [ref=f120e356]: 중개ㆍ매칭 플랫폼
+                    - heading "알바 구직사이트 매칭앱 개발(O2O)" [level=3] [ref=f120e357]
+                - link "Tubelet Gen AI 서비스 Tubelet" [ref=f120e358] [cursor=pointer]:
+                  - /url: /work/294573
+                  - img "Tubelet" [ref=f120e360]
+                  - generic [ref=f120e361]:
+                    - paragraph [ref=f120e362]: Gen AI 서비스
+                    - heading "Tubelet" [level=3] [ref=f120e363]
+                - link "인테리어 3D랜더링 시뮬레이션 SaaS SaaSㆍ솔루션 인테리어 3D랜더링 시뮬레이션 SaaS" [ref=f120e364] [cursor=pointer]:
+                  - /url: /work/294338
+                  - img "인테리어 3D랜더링 시뮬레이션 SaaS" [ref=f120e366]
+                  - generic [ref=f120e367]:
+                    - paragraph [ref=f120e368]: SaaSㆍ솔루션
+                    - heading "인테리어 3D랜더링 시뮬레이션 SaaS" [level=3] [ref=f120e369]
+        - generic [ref=f120e370]:
+          - generic [ref=f120e371]:
+            - heading "Selected Work" [level=2] [ref=f120e372]
+            - generic [ref=f120e373]: 전체 22편 · 클릭해 자세히
+          - generic [ref=f120e374]:
+            - generic [ref=f120e375]:
+              - button "전체22" [ref=f120e376]: 전체22
+              - button "매칭·플랫폼5" [ref=f120e378]
+              - button "AI·자동화4" [ref=f120e379]
+              - button "SaaS·솔루션7" [ref=f120e380]
+              - button "데이터·관리5" [ref=f120e381]
+              - button "웹·홈페이지9" [ref=f120e382]
+            - generic [ref=f120e383]:
+              - link "[구현데모]제조업 B2B 구매 시스템 데이터 분석ㆍBI [구현데모]제조업 B2B 구매 시스템 본 플랫폼은 제조사의 계열사 발주(구매 요청) 업무를 누구나 쉽게 쓸 수 있는 구성과 UI로 디지털화하여, 발주 생산성을 높이고 부품 오발주·단가 에러·수량 착오를 예방하기 위해 기획한 데모 플랫폼입니다. PostgreSQL · Vercel · Supabase 2026" [ref=f120e385] [cursor=pointer]:
+                - /url: /work/302860
+                - img "[구현데모]제조업 B2B 구매 시스템" [ref=f120e387]
+                - paragraph [ref=f120e388]: 데이터 분석ㆍBI
+                - heading "[구현데모]제조업 B2B 구매 시스템" [level=3] [ref=f120e389]
+                - paragraph [ref=f120e390]: 본 플랫폼은 제조사의 계열사 발주(구매 요청) 업무를 누구나 쉽게 쓸 수 있는 구성과 UI로 디지털화하여, 발주 생산성을 높이고 부품 오발주·단가 에러·수량 착오를 예방하기 위해 기획한 데모 플랫폼입니다.
+                - paragraph [ref=f120e391]:
+                  - generic [ref=f120e392]: PostgreSQL
+                  - generic [ref=f120e393]:
+                    - generic [ref=f120e394]: ·
+                    - text: Vercel
+                  - generic [ref=f120e395]:
+                    - generic [ref=f120e396]: ·
+                    - text: Supabase
+                  - generic [ref=f120e397]: "2026"
+              - link "건설회사 현장 통합 관리 플랫폼 ERP 전사자원관리 건설회사 현장 통합 관리 플랫폼 GPS 자동 출퇴근, 자동 임금계산, 자재발주,관리, 인원관리, 안전관리, 장비관리등 Next.js · Recharts · Supabase 2026" [ref=f120e399] [cursor=pointer]:
+                - /url: /work/298130
+                - img "건설회사 현장 통합 관리 플랫폼" [ref=f120e401]
+                - paragraph [ref=f120e402]: ERP 전사자원관리
+                - heading "건설회사 현장 통합 관리 플랫폼" [level=3] [ref=f120e403]
+                - paragraph [ref=f120e404]: GPS 자동 출퇴근, 자동 임금계산, 자재발주,관리, 인원관리, 안전관리, 장비관리등
+                - paragraph [ref=f120e405]:
+                  - generic [ref=f120e406]: Next.js
+                  - generic [ref=f120e407]:
+                    - generic [ref=f120e408]: ·
+                    - text: Recharts
+                  - generic [ref=f120e409]:
+                    - generic [ref=f120e410]: ·
+                    - text: Supabase
+                  - generic [ref=f120e411]: "2026"
+              - link "학원 키오스크 제작 POSㆍ키오스크 학원 키오스크 제작 QR등원/ 퇴원, 수강신청, 면담신청, 자습실 자리 예약, 학부모 알림 등 Vercel · Tailwind CSS · Supabase 2026" [ref=f120e413] [cursor=pointer]:
+                - /url: /work/301624
+                - img "학원 키오스크 제작" [ref=f120e415]
+                - paragraph [ref=f120e416]: POSㆍ키오스크
+                - heading "학원 키오스크 제작" [level=3] [ref=f120e417]
+                - paragraph [ref=f120e418]: QR등원/ 퇴원, 수강신청, 면담신청, 자습실 자리 예약, 학부모 알림 등
+                - paragraph [ref=f120e419]:
+                  - generic [ref=f120e420]: Vercel
+                  - generic [ref=f120e421]:
+                    - generic [ref=f120e422]: ·
+                    - text: Tailwind CSS
+                  - generic [ref=f120e423]:
+                    - generic [ref=f120e424]: ·
+                    - text: Supabase
+                  - generic [ref=f120e425]: "2026"
+              - link "알바 구직사이트 매칭앱 개발(O2O) 중개ㆍ매칭 플랫폼 알바 구직사이트 매칭앱 개발(O2O) 구직.구인 공고. GPS기반 자동 출퇴근, 전자계약서 체결, 자동급여계산, 업무자동화, 이력서 관리, 구글시트연동, 알림기능 FCM · TypeScript · shadcn/ui 2026" [ref=f120e427] [cursor=pointer]:
+                - /url: /work/293105
+                - img "알바 구직사이트 매칭앱 개발(O2O)" [ref=f120e429]
+                - paragraph [ref=f120e430]: 중개ㆍ매칭 플랫폼
+                - heading "알바 구직사이트 매칭앱 개발(O2O)" [level=3] [ref=f120e431]
+                - paragraph [ref=f120e432]: 구직.구인 공고. GPS기반 자동 출퇴근, 전자계약서 체결, 자동급여계산, 업무자동화, 이력서 관리, 구글시트연동, 알림기능
+                - paragraph [ref=f120e433]:
+                  - generic [ref=f120e434]: FCM
+                  - generic [ref=f120e435]:
+                    - generic [ref=f120e436]: ·
+                    - text: TypeScript
+                  - generic [ref=f120e437]:
+                    - generic [ref=f120e438]: ·
+                    - text: shadcn/ui
+                  - generic [ref=f120e439]: "2026"
+              - link "Tubelet Gen AI 서비스 Tubelet 구독하는 YouTube를 매일 아침 한 장의 다이제스트로... Claude · TypeScript · PostgreSQL 2026" [ref=f120e441] [cursor=pointer]:
+                - /url: /work/294573
+                - img "Tubelet" [ref=f120e443]
+                - paragraph [ref=f120e444]: Gen AI 서비스
+                - heading "Tubelet" [level=3] [ref=f120e445]
+                - paragraph [ref=f120e446]: 구독하는 YouTube를 매일 아침 한 장의 다이제스트로...
+                - paragraph [ref=f120e447]:
+                  - generic [ref=f120e448]: Claude
+                  - generic [ref=f120e449]:
+                    - generic [ref=f120e450]: ·
+                    - text: TypeScript
+                  - generic [ref=f120e451]:
+                    - generic [ref=f120e452]: ·
+                    - text: PostgreSQL
+                  - generic [ref=f120e453]: "2026"
+              - link "인테리어 3D랜더링 시뮬레이션 SaaS SaaSㆍ솔루션 인테리어 3D랜더링 시뮬레이션 SaaS ISOPLAN 3D, AI연동 3D 자동 랜더링, 동적 프롬프트 최적화 Canvas · TypeScript · PostgreSQL 2026" [ref=f120e455] [cursor=pointer]:
+                - /url: /work/294338
+                - img "인테리어 3D랜더링 시뮬레이션 SaaS" [ref=f120e457]
+                - paragraph [ref=f120e458]: SaaSㆍ솔루션
+                - heading "인테리어 3D랜더링 시뮬레이션 SaaS" [level=3] [ref=f120e459]
+                - paragraph [ref=f120e460]: ISOPLAN 3D, AI연동 3D 자동 랜더링, 동적 프롬프트 최적화
+                - paragraph [ref=f120e461]:
+                  - generic [ref=f120e462]: Canvas
+                  - generic [ref=f120e463]:
+                    - generic [ref=f120e464]: ·
+                    - text: TypeScript
+                  - generic [ref=f120e465]:
+                    - generic [ref=f120e466]: ·
+                    - text: PostgreSQL
+                  - generic [ref=f120e467]: "2026"
+              - 'link "미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템 데이터 분석ㆍBI 미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템 # USFK Procurement Intelligence Platform TypeScript · PostgreSQL · Tailwind CSS 2026" [ref=f120e469] [cursor=pointer]':
+                - /url: /work/294334
+                - img "미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템" [ref=f120e471]
+                - paragraph [ref=f120e472]: 데이터 분석ㆍBI
+                - heading "미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템" [level=3] [ref=f120e473]
+                - paragraph [ref=f120e474]: "# USFK Procurement Intelligence Platform"
+                - paragraph [ref=f120e475]:
+                  - generic [ref=f120e476]: TypeScript
+                  - generic [ref=f120e477]:
+                    - generic [ref=f120e478]: ·
+                    - text: PostgreSQL
+                  - generic [ref=f120e479]:
+                    - generic [ref=f120e480]: ·
+                    - text: Tailwind CSS
+                  - generic [ref=f120e481]: "2026"
+              - link "가사도우미 매칭 플랫폼 중개ㆍ매칭 플랫폼 가사도우미 매칭 플랫폼 O2O, 매칭플랫폼 React Native · FCM · PG 연동 2026" [ref=f120e483] [cursor=pointer]:
+                - /url: /work/292957
+                - img "가사도우미 매칭 플랫폼" [ref=f120e485]
+                - paragraph [ref=f120e486]: 중개ㆍ매칭 플랫폼
+                - heading "가사도우미 매칭 플랫폼" [level=3] [ref=f120e487]
+                - paragraph [ref=f120e488]: O2O, 매칭플랫폼
+                - paragraph [ref=f120e489]:
+                  - generic [ref=f120e490]: React Native
+                  - generic [ref=f120e491]:
+                    - generic [ref=f120e492]: ·
+                    - text: FCM
+                  - generic [ref=f120e493]:
+                    - generic [ref=f120e494]: ·
+                    - text: PG 연동
+                  - generic [ref=f120e495]: "2026"
+              - link "알바/구직 매칭 플랫폼 중개ㆍ매칭 플랫폼 알바/구직 매칭 플랫폼 Web/App 개발 — GPS위치기반 출퇴근 관리, 실시간 알바공고&지원, 앱내 전자 계약서 체결, AI 회원 쳇봇 FCM · Google Maps API · PostgreSQL 2025" [ref=f120e497] [cursor=pointer]:
+                - /url: /work/288156
+                - img "알바/구직 매칭 플랫폼" [ref=f120e499]
+                - paragraph [ref=f120e500]: 중개ㆍ매칭 플랫폼
+                - heading "알바/구직 매칭 플랫폼" [level=3] [ref=f120e501]
+                - paragraph [ref=f120e502]: Web/App 개발 — GPS위치기반 출퇴근 관리, 실시간 알바공고&지원, 앱내 전자 계약서 체결, AI 회원 쳇봇
+                - paragraph [ref=f120e503]:
+                  - generic [ref=f120e504]: FCM
+                  - generic [ref=f120e505]:
+                    - generic [ref=f120e506]: ·
+                    - text: Google Maps API
+                  - generic [ref=f120e507]:
+                    - generic [ref=f120e508]: ·
+                    - text: PostgreSQL
+                  - generic [ref=f120e509]: "2025"
+              - link "OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템 SaaSㆍ솔루션 OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템 SaaSㆍ솔루션 · 업무자동화ㆍRPA Google API · OpenAI API · Next.js 2025" [ref=f120e511] [cursor=pointer]:
+                - /url: /work/282477
+                - img "OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템" [ref=f120e513]
+                - paragraph [ref=f120e514]: SaaSㆍ솔루션
+                - heading "OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템" [level=3] [ref=f120e515]
+                - paragraph [ref=f120e516]: SaaSㆍ솔루션 · 업무자동화ㆍRPA
+                - paragraph [ref=f120e517]:
+                  - generic [ref=f120e518]: Google API
+                  - generic [ref=f120e519]:
+                    - generic [ref=f120e520]: ·
+                    - text: OpenAI API
+                  - generic [ref=f120e521]:
+                    - generic [ref=f120e522]: ·
+                    - text: Next.js
+                  - generic [ref=f120e523]: "2025"
+              - link "AI 실시간 영어회화 코칭 앱 MVP SaaSㆍ솔루션 AI 실시간 영어회화 코칭 앱 MVP 기존 영어회화 앱의 한계였던 \"녹음 → 인식 → 답변 생성 → 음성 재생\"의 끊기는 흐름을 Vercel · Express · Node.js 2026" [ref=f120e525] [cursor=pointer]:
+                - /url: /work/300536
+                - img "AI 실시간 영어회화 코칭 앱 MVP" [ref=f120e527]
+                - paragraph [ref=f120e528]: SaaSㆍ솔루션
+                - heading "AI 실시간 영어회화 코칭 앱 MVP" [level=3] [ref=f120e529]
+                - paragraph [ref=f120e530]: 기존 영어회화 앱의 한계였던 "녹음 → 인식 → 답변 생성 → 음성 재생"의 끊기는 흐름을
+                - paragraph [ref=f120e531]:
+                  - generic [ref=f120e532]: Vercel
+                  - generic [ref=f120e533]:
+                    - generic [ref=f120e534]: ·
+                    - text: Express
+                  - generic [ref=f120e535]:
+                    - generic [ref=f120e536]: ·
+                    - text: Node.js
+                  - generic [ref=f120e537]: "2026"
+              - link "인력 도급 업체 홈페이지 제작 홈페이지ㆍ게시판 인력 도급 업체 홈페이지 제작 기업과 인력을 연결하는 HR 매칭 플랫폼 개발. 인력이 필요한 기업 담당자와 구직자를 대상으로, 단기 알바부터 장기 아웃소싱까지 빠르고 체계적인 인력 Next.js · Supabase · React 2025" [ref=f120e539] [cursor=pointer]:
+                - /url: /work/291447
+                - img "인력 도급 업체 홈페이지 제작" [ref=f120e541]
+                - paragraph [ref=f120e542]: 홈페이지ㆍ게시판
+                - heading "인력 도급 업체 홈페이지 제작" [level=3] [ref=f120e543]
+                - paragraph [ref=f120e544]: 기업과 인력을 연결하는 HR 매칭 플랫폼 개발. 인력이 필요한 기업 담당자와 구직자를 대상으로, 단기 알바부터 장기 아웃소싱까지 빠르고 체계적인 인력
+                - paragraph [ref=f120e545]:
+                  - generic [ref=f120e546]: Next.js
+                  - generic [ref=f120e547]:
+                    - generic [ref=f120e548]: ·
+                    - text: Supabase
+                  - generic [ref=f120e549]:
+                    - generic [ref=f120e550]: ·
+                    - text: React
+                  - generic [ref=f120e551]: "2025"
+              - link "동서대학교 학생 진로 로드맵 디자인 제작 납품 기타(IT 서비스 구축) 동서대학교 학생 진로 로드맵 디자인 제작 납품 ❍ 동서대학교 학과별 전공/진로 홍보 및 운영을 위한 전공-진로 로드맵 관리 시스템 구축 Figma 2025" [ref=f120e553] [cursor=pointer]:
+                - /url: /work/284563
+                - img "동서대학교 학생 진로 로드맵 디자인 제작 납품" [ref=f120e555]
+                - paragraph [ref=f120e556]: 기타(IT 서비스 구축)
+                - heading "동서대학교 학생 진로 로드맵 디자인 제작 납품" [level=3] [ref=f120e557]
+                - paragraph [ref=f120e558]: ❍ 동서대학교 학과별 전공/진로 홍보 및 운영을 위한 전공-진로 로드맵 관리 시스템 구축
+                - paragraph [ref=f120e559]:
+                  - generic [ref=f120e560]: Figma
+                  - generic [ref=f120e561]: "2025"
+              - link "경영정보시스템(EIS) 구축 기타(IT 서비스 구축) 경영정보시스템(EIS) 구축 본 EIS(Executive Information System)는 중견기업을 대상으로, 대표이사 및 임원진이 회사 전반의 경영 현황을 신속하고 정확하게 파악할 수 있도록 설계된 경영 의사결정 지원 시스템으로 개발되었습니다. AWS · MariaDB · ASP 2025" [ref=f120e563] [cursor=pointer]:
+                - /url: /work/284432
+                - img "경영정보시스템(EIS) 구축" [ref=f120e565]
+                - paragraph [ref=f120e566]: 기타(IT 서비스 구축)
+                - heading "경영정보시스템(EIS) 구축" [level=3] [ref=f120e567]
+                - paragraph [ref=f120e568]: 본 EIS(Executive Information System)는 중견기업을 대상으로, 대표이사 및 임원진이 회사 전반의 경영 현황을 신속하고 정확하게 파악할 수 있도록 설계된 경영 의사결정 지원 시스템으로 개발되었습니다.
+                - paragraph [ref=f120e569]:
+                  - generic [ref=f120e570]: AWS
+                  - generic [ref=f120e571]:
+                    - generic [ref=f120e572]: ·
+                    - text: MariaDB
+                  - generic [ref=f120e573]:
+                    - generic [ref=f120e574]: ·
+                    - text: ASP
+                  - generic [ref=f120e575]: "2025"
+              - link "가사도우미, 동행서비스 플랫폼 중개ㆍ매칭 플랫폼 가사도우미, 동행서비스 플랫폼 PG결재, 예약스케쥴 설정 기능, 실시간 매칭, GPS근거리 우선매칭, 백오피스 등 PG 연동 · PostgreSQL · Next.js 2025" [ref=f120e577] [cursor=pointer]:
+                - /url: /work/288265
+                - img "가사도우미, 동행서비스 플랫폼" [ref=f120e579]
+                - paragraph [ref=f120e580]: 중개ㆍ매칭 플랫폼
+                - heading "가사도우미, 동행서비스 플랫폼" [level=3] [ref=f120e581]
+                - paragraph [ref=f120e582]: PG결재, 예약스케쥴 설정 기능, 실시간 매칭, GPS근거리 우선매칭, 백오피스 등
+                - paragraph [ref=f120e583]:
+                  - generic [ref=f120e584]: PG 연동
+                  - generic [ref=f120e585]:
+                    - generic [ref=f120e586]: ·
+                    - text: PostgreSQL
+                  - generic [ref=f120e587]:
+                    - generic [ref=f120e588]: ·
+                    - text: Next.js
+                  - generic [ref=f120e589]: "2025"
+              - link "중소여행사 결재연동 홈페이지 구축 기타(커머스ㆍ쇼핑몰) 중소여행사 결재연동 홈페이지 구축 중소 여행사 및 소규모 여행업자는 온라인 홍보와 고객 유입의 중요성을 인지하고 있었으나, 과대한 비용문제로 홈페이지의 제작에 어려움을 겪고 있었음. Database · HTML/CSS/jQuery · JavaScript 2025" [ref=f120e591] [cursor=pointer]:
+                - /url: /work/282479
+                - img "중소여행사 결재연동 홈페이지 구축" [ref=f120e593]
+                - paragraph [ref=f120e594]: 기타(커머스ㆍ쇼핑몰)
+                - heading "중소여행사 결재연동 홈페이지 구축" [level=3] [ref=f120e595]
+                - paragraph [ref=f120e596]: 중소 여행사 및 소규모 여행업자는 온라인 홍보와 고객 유입의 중요성을 인지하고 있었으나, 과대한 비용문제로 홈페이지의 제작에 어려움을 겪고 있었음.
+                - paragraph [ref=f120e597]:
+                  - generic [ref=f120e598]: Database
+                  - generic [ref=f120e599]:
+                    - generic [ref=f120e600]: ·
+                    - text: HTML/CSS/jQuery
+                  - generic [ref=f120e601]:
+                    - generic [ref=f120e602]: ·
+                    - text: JavaScript
+                  - generic [ref=f120e603]: "2025"
+              - link "IT기업 홈페이지 제작 기타(IT 서비스 구축) IT기업 홈페이지 제작 기타(IT 서비스 구축) · GW(그룹웨어) · 홈페이지ㆍ게시판 AWS · Node.js · Next.js 2025" [ref=f120e605] [cursor=pointer]:
+                - /url: /work/284323
+                - img "IT기업 홈페이지 제작" [ref=f120e607]
+                - paragraph [ref=f120e608]: 기타(IT 서비스 구축)
+                - heading "IT기업 홈페이지 제작" [level=3] [ref=f120e609]
+                - paragraph [ref=f120e610]: 기타(IT 서비스 구축) · GW(그룹웨어) · 홈페이지ㆍ게시판
+                - paragraph [ref=f120e611]:
+                  - generic [ref=f120e612]: AWS
+                  - generic [ref=f120e613]:
+                    - generic [ref=f120e614]: ·
+                    - text: Node.js
+                  - generic [ref=f120e615]:
+                    - generic [ref=f120e616]: ·
+                    - text: Next.js
+                  - generic [ref=f120e617]: "2025"
+              - link "인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축 중개ㆍ매칭 플랫폼 인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축 전문 인재 공급 및 인력 관리 시스템으로 임시근로자와 인력 공급 기업을 연결하는 플랫폼으로 채용정보,근무자관리, 근무 스케줄·급여·계약서 체결, 수당계산등의 업무를 자동화, 디지털화로 운영 효율성과 투명한 관리 체계 구축 AWS · MariaDB · Database 2025" [ref=f120e619] [cursor=pointer]:
+                - /url: /work/281932
+                - img "인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축" [ref=f120e621]
+                - paragraph [ref=f120e622]: 중개ㆍ매칭 플랫폼
+                - heading "인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축" [level=3] [ref=f120e623]
+                - paragraph [ref=f120e624]: 전문 인재 공급 및 인력 관리 시스템으로 임시근로자와 인력 공급 기업을 연결하는 플랫폼으로 채용정보,근무자관리, 근무 스케줄·급여·계약서 체결, 수당계산등의 업무를 자동화, 디지털화로 운영 효율성과 투명한 관리 체계 구축
+                - paragraph [ref=f120e625]:
+                  - generic [ref=f120e626]: AWS
+                  - generic [ref=f120e627]:
+                    - generic [ref=f120e628]: ·
+                    - text: MariaDB
+                  - generic [ref=f120e629]:
+                    - generic [ref=f120e630]: ·
+                    - text: Database
+                  - generic [ref=f120e631]: "2025"
+              - link "센서 제조기업 다국어 지원 홈페이지 구축 홈페이지ㆍ게시판 센서 제조기업 다국어 지원 홈페이지 구축 클라이언트는 레벨센서 특허를 보유한 제조업체로 한국, 중국 , 영어권 고객을 홍보용 웹페이지 제작을 의뢰함. Next.js · shadcn/ui · React 2025" [ref=f120e633] [cursor=pointer]:
+                - /url: /work/290055
+                - img "센서 제조기업 다국어 지원 홈페이지 구축" [ref=f120e635]
+                - paragraph [ref=f120e636]: 홈페이지ㆍ게시판
+                - heading "센서 제조기업 다국어 지원 홈페이지 구축" [level=3] [ref=f120e637]
+                - paragraph [ref=f120e638]: 클라이언트는 레벨센서 특허를 보유한 제조업체로 한국, 중국 , 영어권 고객을 홍보용 웹페이지 제작을 의뢰함.
+                - paragraph [ref=f120e639]:
+                  - generic [ref=f120e640]: Next.js
+                  - generic [ref=f120e641]:
+                    - generic [ref=f120e642]: ·
+                    - text: shadcn/ui
+                  - generic [ref=f120e643]:
+                    - generic [ref=f120e644]: ·
+                    - text: React
+                  - generic [ref=f120e645]: "2025"
+              - link "Audio 합성 플랫폼 (BGM/성우 합성 ) SaaSㆍ솔루션 Audio 합성 플랫폼 (BGM/성우 합성 ) 문자 스크립트를 선택한 성우의 나래이션과 BGM을 합성하는 플랫폼 MariaDB · HTML · Node.js 2025" [ref=f120e647] [cursor=pointer]:
+                - /url: /work/283160
+                - img "Audio 합성 플랫폼 (BGM/성우 합성 )" [ref=f120e649]
+                - paragraph [ref=f120e650]: SaaSㆍ솔루션
+                - heading "Audio 합성 플랫폼 (BGM/성우 합성 )" [level=3] [ref=f120e651]
+                - paragraph [ref=f120e652]: 문자 스크립트를 선택한 성우의 나래이션과 BGM을 합성하는 플랫폼
+                - paragraph [ref=f120e653]:
+                  - generic [ref=f120e654]: MariaDB
+                  - generic [ref=f120e655]:
+                    - generic [ref=f120e656]: ·
+                    - text: HTML
+                  - generic [ref=f120e657]:
+                    - generic [ref=f120e658]: ·
+                    - text: Node.js
+                  - generic [ref=f120e659]: "2025"
+              - link "독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작 홈페이지ㆍ게시판 독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작 기존 재수학원은 강의 중심의 수업 방식과 획일화된 관리 시스템으로 인해 JavaScript · HTML/CSS · React 2025" [ref=f120e661] [cursor=pointer]:
+                - /url: /work/284046
+                - img "독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작" [ref=f120e663]
+                - paragraph [ref=f120e664]: 홈페이지ㆍ게시판
+                - heading "독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작" [level=3] [ref=f120e665]
+                - paragraph [ref=f120e666]: 기존 재수학원은 강의 중심의 수업 방식과 획일화된 관리 시스템으로 인해
+                - paragraph [ref=f120e667]:
+                  - generic [ref=f120e668]: JavaScript
+                  - generic [ref=f120e669]:
+                    - generic [ref=f120e670]: ·
+                    - text: HTML/CSS
+                  - generic [ref=f120e671]:
+                    - generic [ref=f120e672]: ·
+                    - text: React
+                  - generic [ref=f120e673]: "2025"
+              - link "학원 홈페이지 및 학생 관리 플랫폼 개발 홈페이지ㆍ게시판 학원 홈페이지 및 학생 관리 플랫폼 개발 1대1 화상코칭 시스템 연동 Database · CSS · HTML5 2025" [ref=f120e675] [cursor=pointer]:
+                - /url: /work/282480
+                - img "학원 홈페이지 및 학생 관리 플랫폼 개발" [ref=f120e677]
+                - paragraph [ref=f120e678]: 홈페이지ㆍ게시판
+                - heading "학원 홈페이지 및 학생 관리 플랫폼 개발" [level=3] [ref=f120e679]
+                - paragraph [ref=f120e680]: 1대1 화상코칭 시스템 연동
+                - paragraph [ref=f120e681]:
+                  - generic [ref=f120e682]: Database
+                  - generic [ref=f120e683]:
+                    - generic [ref=f120e684]: ·
+                    - text: CSS
+                  - generic [ref=f120e685]:
+                    - generic [ref=f120e686]: ·
+                    - text: HTML5
+                  - generic [ref=f120e687]: "2025"
+  - contentinfo [ref=f120e688]:
+    - generic [ref=f120e689]:
+      - generic [ref=f120e690]:
+        - link "Bizstart" [ref=f120e691] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f120e692]: 기획 · 디자인 · 개발 · 배포 — Full-stack Product Builder
+      - generic [ref=f120e693]:
+        - generic [ref=f120e694]:
+          - paragraph [ref=f120e695]: Contact
+          - generic [ref=f120e696]:
+            - link "위시켓 파트너 프로필" [ref=f120e697] [cursor=pointer]:
+              - /url: https://www.wishket.com/partners/p/realks22/
+              - text: 위시켓 파트너 프로필
+              - img [ref=f120e698]
+            - link "GitHub" [ref=f120e701] [cursor=pointer]:
+              - /url: https://github.com/realks2002-cell
+              - text: GitHub
+              - img [ref=f120e702]
+            - link "realks2002@gmail.com" [ref=f120e705] [cursor=pointer]:
+              - /url: mailto:realks2002@gmail.com
+              - text: realks2002@gmail.com
+              - img [ref=f120e706]
+        - generic [ref=f120e709]:
+          - paragraph [ref=f120e710]: Sections
+          - generic [ref=f120e711]:
+            - link "About · 회사소개" [ref=f120e712] [cursor=pointer]:
+              - /url: /#about
+            - link "Services · 서비스" [ref=f120e713] [cursor=pointer]:
+              - /url: /#services
+            - link "Team · 조직" [ref=f120e714] [cursor=pointer]:
+              - /url: /#team
+            - link "Work · 작업" [ref=f120e715] [cursor=pointer]:
+              - /url: /#work
+        - generic [ref=f120e716]:
+          - paragraph [ref=f120e717]: Colophon
+          - paragraph [ref=f120e718]: 새 프로젝트나 협업 문의는 위 채널로 편하게 연락 주세요. 기획부터 배포까지 한 흐름으로 함께 만듭니다.
+      - generic [ref=f120e719]:
+        - paragraph [ref=f120e720]: © 2026 Bizstart · 22 stories · 2025–2026
+        - paragraph [ref=f120e721]: Built with Next.js · Deployed on Vercel
+  - button "Open Next.js Dev Tools" [ref=f120e727] [cursor=pointer]:
+    - img [ref=f120e728]

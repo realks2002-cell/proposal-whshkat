@@ -1,0 +1,313 @@
+- generic [active] [ref=f74e1]:
+  - banner [ref=f74e2]:
+    - generic [ref=f74e3]:
+      - generic [ref=f74e5]:
+        - generic [ref=f74e6] [cursor=pointer]:
+          - img [ref=f74e7]
+          - generic [ref=f74e8]: 위시켓
+        - generic [ref=f74e10] [cursor=pointer]:
+          - img [ref=f74e11]
+          - generic [ref=f74e12]: 요즘IT
+        - generic [ref=f74e14] [cursor=pointer]:
+          - img [ref=f74e15]
+          - generic [ref=f74e16]: AIDP - AX
+        - generic [ref=f74e18] [cursor=pointer]:
+          - img [ref=f74e19]
+          - generic [ref=f74e20]: Rise ERP
+      - generic [ref=f74e21]:
+        - link:
+          - /url: /
+        - generic [ref=f74e24]:
+          - link "프로젝트 찾기" [ref=f74e25] [cursor=pointer]:
+            - /url: /project/#clear
+            - generic [ref=f74e26]:
+              - text: 프로젝트 찾기
+              - img [ref=f74e28]
+          - link "파트너스 찾기" [ref=f74e29] [cursor=pointer]:
+            - /url: /partners/#clear
+            - generic [ref=f74e30]: 파트너스 찾기
+          - link "이용방법" [ref=f74e31] [cursor=pointer]:
+            - /url: /customer-support/partner/use-guide
+            - generic [ref=f74e32]:
+              - text: 이용방법
+              - img [ref=f74e34]
+          - link "포트폴리오" [ref=f74e35] [cursor=pointer]:
+            - /url: /partners/wishket-portfolio/
+            - generic [ref=f74e36]:
+              - text: 포트폴리오
+              - img [ref=f74e38]
+          - link "비즈니스 솔루션" [ref=f74e40] [cursor=pointer]:
+            - /url: /store/wishket-packages/
+            - generic [ref=f74e41]:
+              - text: 비즈니스 솔루션
+              - generic [ref=f74e42]:
+                - img [ref=f74e43]
+                - img [ref=f74e44]
+        - generic [ref=f74e45]:
+          - link "내 프로필" [ref=f74e46] [cursor=pointer]:
+            - /url: /partners/p/realks22/
+            - generic [ref=f74e47]: 내 프로필
+          - generic [ref=f74e50] [cursor=pointer]:
+            - text: 내 프로젝트 관리
+            - img [ref=f74e53]
+          - link [ref=f74e54] [cursor=pointer]:
+            - /url: /accounts/notifications/
+            - img [ref=f74e56]
+          - img "realks22사진" [ref=f74e58] [cursor=pointer]
+      - generic [ref=f74e59]:
+        - generic [ref=f74e60]:
+          - generic [ref=f74e62]:
+            - link "프로젝트 찾기" [ref=f74e63] [cursor=pointer]:
+              - /url: /project/#clear
+            - link "유사사례 검색 AI" [ref=f74e64] [cursor=pointer]:
+              - /url: /project/similar-case-search/
+          - generic [ref=f74e66]:
+            - link "이용방법" [ref=f74e67] [cursor=pointer]:
+              - /url: /customer-support/client/use-guide
+            - link "파트너 등급" [ref=f74e68] [cursor=pointer]:
+              - /url: /customer-support/partner/grade/
+            - link "이용요금" [ref=f74e69] [cursor=pointer]:
+              - /url: /customer-support/price/
+            - link "고객센터" [ref=f74e70] [cursor=pointer]:
+              - /url: /customer-support/client/
+          - generic [ref=f74e71]:
+            - link "포트폴리오" [ref=f74e72] [cursor=pointer]:
+              - /url: /partners/wishket-portfolio/
+            - link "이용후기" [ref=f74e73] [cursor=pointer]:
+              - /url: /postscript/
+          - generic [ref=f74e74]:
+            - link "솔루션 마켓" [ref=f74e75] [cursor=pointer]:
+              - /url: /store/wishket-packages/
+            - link "스토어" [ref=f74e76] [cursor=pointer]:
+              - /url: /store/
+        - generic [ref=f74e77]:
+          - generic [ref=f74e78]: 프로필을 완성하고
+          - generic [ref=f74e79]:
+            - text: 더 많은 프로젝트를
+            - text: 수주받아보세요
+          - link "내 프로필 입력하기" [ref=f74e80] [cursor=pointer]:
+            - /url: /partners/p/realks22/
+            - text: 내 프로필 입력하기
+            - img [ref=f74e81]
+          - img "광고 배너" [ref=f74e83]
+  - generic [ref=f74e84]:
+    - generic [ref=f74e89]:
+      - generic [ref=f74e90]:
+        - img "프로필 이미지" [ref=f74e91]
+        - img [ref=f74e93] [cursor=pointer]
+      - generic [ref=f74e94]:
+        - text: realks22
+        - generic [ref=f74e96]:
+          - img [ref=f74e97]
+          - text: 신원 인증
+        - generic [ref=f74e99]:
+          - img [ref=f74e100]
+          - text: 활동 가능
+        - generic [ref=f74e101]: 회원가입일 2025.12.27.
+      - generic [ref=f74e102]:
+        - generic [ref=f74e103]:
+          - img [ref=f74e104]
+          - text: 개발
+        - generic [ref=f74e106]:
+          - img [ref=f74e107]
+          - text: 개인사업자
+        - generic [ref=f74e109]:
+          - img [ref=f74e110]
+          - text: 경기도 용인시 기흥구
+        - generic [ref=f74e112]: 외주 선호
+        - generic [ref=f74e113]:
+          - link "업데이트 하기":
+            - /url: /partners/p/realks22/info/update/
+            - generic [ref=f74e114] [cursor=pointer]: 업데이트 하기
+    - generic [ref=f74e115]:
+      - generic [ref=f74e116]:
+        - link "파트너 홈" [ref=f74e117] [cursor=pointer]:
+          - /url: /partners/p/realks22/
+          - generic [ref=f74e118]: 파트너 홈
+        - link "파트너 소개" [ref=f74e120] [cursor=pointer]:
+          - /url: /partners/p/realks22/introduction/
+          - generic [ref=f74e121]: 파트너 소개
+        - link "보유기술" [ref=f74e122] [cursor=pointer]:
+          - /url: /partners/p/realks22/skill/
+          - generic [ref=f74e123]: 보유기술
+        - link "회사 연혁" [ref=f74e124] [cursor=pointer]:
+          - /url: /partners/p/realks22/company_history/
+          - generic [ref=f74e125]: 회사 연혁
+        - link "협력업체 및 기관" [ref=f74e126] [cursor=pointer]:
+          - /url: /partners/p/realks22/cooperative_company/
+          - generic [ref=f74e127]: 협력업체 및 기관
+        - link "경력" [ref=f74e128] [cursor=pointer]:
+          - /url: /partners/p/realks22/employment/
+          - generic [ref=f74e129]: 경력
+        - link "수상이력" [ref=f74e130] [cursor=pointer]:
+          - /url: /partners/p/realks22/prize/
+          - generic [ref=f74e131]: 수상이력
+        - link "포트폴리오 22" [ref=f74e133] [cursor=pointer]:
+          - /url: /partners/p/realks22/portfolio/
+          - generic [ref=f74e134]:
+            - text: 포트폴리오
+            - generic [ref=f74e135]: "22"
+        - link "클라이언트의 평가" [ref=f74e137] [cursor=pointer]:
+          - /url: /partners/p/realks22/evaluation/
+          - generic [ref=f74e138]: 클라이언트의 평가
+        - link "위시켓에서 진행한 프로젝트" [ref=f74e139] [cursor=pointer]:
+          - /url: /partners/p/realks22/history/
+          - generic [ref=f74e140]: 위시켓에서 진행한 프로젝트
+        - link "레퍼런스 체크" [ref=f74e141] [cursor=pointer]:
+          - /url: /partners/p/realks22/reference-check/
+          - generic [ref=f74e142]: 레퍼런스 체크
+      - generic [ref=f74e143]:
+        - generic [ref=f74e145]:
+          - text: 포트폴리오
+          - button "업데이트 하기" [ref=f74e146] [cursor=pointer]
+        - generic [ref=f74e148]:
+          - generic [ref=f74e150] [cursor=pointer]: 업무 범위
+          - generic [ref=f74e152] [cursor=pointer]: 카테고리
+          - generic [ref=f74e154] [cursor=pointer]: 분야
+          - generic [ref=f74e157] [cursor=pointer]: 공개 여부
+          - generic [ref=f74e158] [cursor=pointer]:
+            - img [ref=f74e159]
+            - text: 위시켓 프로젝트 포트폴리오
+          - generic [ref=f74e160] [cursor=pointer]:
+            - img [ref=f74e161]
+            - generic [ref=f74e162]: 앨범형
+            - img [ref=f74e163]
+  - contentinfo [ref=f74e164]:
+    - generic [ref=f74e165]:
+      - generic [ref=f74e166]:
+        - generic [ref=f74e167]:
+          - generic [ref=f74e168]: 서비스 전체보기
+          - link "위시켓" [ref=f74e169] [cursor=pointer]:
+            - /url: https://www.wishket.com/
+            - img [ref=f74e170]
+            - text: 위시켓
+          - link "요즘IT" [ref=f74e171] [cursor=pointer]:
+            - /url: /magazine/
+            - img [ref=f74e172]
+            - text: 요즘IT
+          - link "AIDP - AX" [ref=f74e173] [cursor=pointer]:
+            - /url: https://ax.ai-delivery.work/
+            - img [ref=f74e174]
+            - text: AIDP - AX
+          - link "Rise ERP" [ref=f74e175] [cursor=pointer]:
+            - /url: https://rise.ai-delivery.work/
+            - img [ref=f74e176]
+            - text: Rise ERP
+        - generic [ref=f74e177]:
+          - link [ref=f74e178] [cursor=pointer]:
+            - /url: https://www.facebook.com/wishket
+            - img [ref=f74e179]
+          - link [ref=f74e180] [cursor=pointer]:
+            - /url: https://blog.wishket.com/
+            - img [ref=f74e181]
+          - link [ref=f74e182] [cursor=pointer]:
+            - /url: https://blog.naver.com/wishket/
+            - img [ref=f74e183]
+      - generic [ref=f74e184]:
+        - generic [ref=f74e185]:
+          - paragraph [ref=f74e186]:
+            - img [ref=f74e187]
+            - text: 고객 문의
+          - link "02-6925-4849" [ref=f74e188] [cursor=pointer]:
+            - /url: tel:02-6925-4849
+          - generic [ref=f74e189]:
+            - generic [ref=f74e190]: 10:00-18:00
+            - generic [ref=f74e191]: 주말·공휴일 제외
+            - link "help@wishket.com" [ref=f74e192] [cursor=pointer]:
+              - /url: mailto:help@wishket.com
+        - generic [ref=f74e193]:
+          - paragraph [ref=f74e194]: 위시켓
+          - link "위시켓 소개" [ref=f74e195] [cursor=pointer]:
+            - /url: /company-intro/
+          - link "신뢰와 안전" [ref=f74e196] [cursor=pointer]:
+            - /url: /trust-safety/
+        - generic [ref=f74e197]:
+          - paragraph [ref=f74e198]: 이용방법
+          - link "클라이언트 이용방법" [ref=f74e199] [cursor=pointer]:
+            - /url: /customer-support/client/use-guide
+          - link "파트너스 이용방법" [ref=f74e200] [cursor=pointer]:
+            - /url: /customer-support/partner/use-guide
+          - link "파트너 등급" [ref=f74e201] [cursor=pointer]:
+            - /url: /customer-support/partner/grade/
+          - link "이용요금" [ref=f74e202] [cursor=pointer]:
+            - /url: /customer-support/price/
+        - generic [ref=f74e203]:
+          - paragraph [ref=f74e204]: 고객센터
+          - link "클라이언트 고객센터" [ref=f74e205] [cursor=pointer]:
+            - /url: /customer-support/client/
+          - link "파트너스 고객센터" [ref=f74e206] [cursor=pointer]:
+            - /url: /customer-support/partner/
+        - generic [ref=f74e207]:
+          - link "뉴스센터" [ref=f74e208] [cursor=pointer]:
+            - /url: /news-center/all/
+          - link "위시켓 스토어" [ref=f74e209] [cursor=pointer]:
+            - /url: /store/
+          - link "솔루션 마켓" [ref=f74e210] [cursor=pointer]:
+            - /url: /store/wishket-packages/
+          - link "통합빌링 서비스" [ref=f74e211] [cursor=pointer]:
+            - /url: /unity_bill/
+      - generic [ref=f74e212]:
+        - link "이용약관" [ref=f74e213] [cursor=pointer]:
+          - /url: https://auth.wishket.com/terms/service
+        - link "개인정보 처리방침" [ref=f74e215] [cursor=pointer]:
+          - /url: https://auth.wishket.com/terms/privacy
+      - generic [ref=f74e216]:
+        - generic [ref=f74e217]:
+          - generic [ref=f74e218]: ㈜위시켓
+          - generic [ref=f74e220]: "대표이사 : 박우범"
+          - generic [ref=f74e222]: 서울특별시 강남구 테헤란로 211 한국고등교육재단빌딩 3층 ㈜위시켓
+        - generic [ref=f74e223]:
+          - generic [ref=f74e224]: "사업자등록번호 : 209-81-57303"
+          - generic [ref=f74e226]: "통신판매업신고 : 제2018-서울강남-02337 호"
+          - generic [ref=f74e228]: "직업정보제공사업 신고번호 : J1200020180019"
+        - generic [ref=f74e229]: © 2013 Wishket Corp.
+  - generic [ref=f74e230]:
+    - navigation [ref=f74e231]:
+      - generic [ref=f74e232]: 2026년 07월
+      - img [ref=f74e234] [cursor=pointer]
+    - generic [ref=f74e247]:
+      - generic [ref=f74e248]:
+        - generic [ref=f74e249]: 일
+        - generic [ref=f74e250]: 월
+        - generic [ref=f74e251]: 화
+        - generic [ref=f74e252]: 수
+        - generic [ref=f74e253]: 목
+        - generic [ref=f74e254]: 금
+        - generic [ref=f74e255]: 토
+      - generic [ref=f74e256]:
+        - generic [ref=f74e260] [cursor=pointer]: "1"
+        - generic [ref=f74e261] [cursor=pointer]: "2"
+        - generic [ref=f74e262] [cursor=pointer]: "3"
+        - generic [ref=f74e263] [cursor=pointer]: "4"
+        - generic [ref=f74e264] [cursor=pointer]: "5"
+        - generic [ref=f74e265] [cursor=pointer]: "6"
+        - generic [ref=f74e266] [cursor=pointer]: "7"
+        - generic [ref=f74e267] [cursor=pointer]: "8"
+        - generic [ref=f74e268] [cursor=pointer]: "9"
+        - generic [ref=f74e269] [cursor=pointer]: "10"
+        - generic [ref=f74e270] [cursor=pointer]: "11"
+        - generic [ref=f74e271] [cursor=pointer]: "12"
+        - generic [ref=f74e272] [cursor=pointer]: "13"
+        - generic [ref=f74e273] [cursor=pointer]: "14"
+        - generic [ref=f74e274] [cursor=pointer]: "15"
+        - generic [ref=f74e275] [cursor=pointer]: "16"
+        - generic [ref=f74e276] [cursor=pointer]: "17"
+        - generic [ref=f74e277] [cursor=pointer]: "18"
+        - generic [ref=f74e278] [cursor=pointer]: "19"
+        - generic [ref=f74e279] [cursor=pointer]: "20"
+        - generic [ref=f74e280] [cursor=pointer]: "21"
+        - generic [ref=f74e281] [cursor=pointer]: "22"
+        - generic [ref=f74e282] [cursor=pointer]: "23"
+        - generic [ref=f74e283] [cursor=pointer]: "24"
+        - generic [ref=f74e284] [cursor=pointer]: "25"
+        - generic [ref=f74e285] [cursor=pointer]: "26"
+        - generic [ref=f74e286] [cursor=pointer]: "27"
+        - generic [ref=f74e287] [cursor=pointer]: "28"
+        - generic [ref=f74e288] [cursor=pointer]: "29"
+        - generic [ref=f74e289] [cursor=pointer]: "30"
+        - generic [ref=f74e290] [cursor=pointer]: "31"
+  - button "위시켓(wishket) 상담 버튼 , there are unread messages" [ref=f74e293]:
+    - generic [ref=f74e294] [cursor=pointer]:
+      - generic [ref=f74e295]: 위시켓(wishket) 상담 버튼
+      - img [ref=f74e297]
+      - status ", there are unread messages" [ref=f74e299]

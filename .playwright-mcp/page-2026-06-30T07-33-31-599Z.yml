@@ -1,0 +1,137 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e2]:
+    - complementary [ref=f17e3]:
+      - generic [ref=f17e4]:
+        - img [ref=f17e6]
+        - generic [ref=f17e9]:
+          - generic [ref=f17e10]: TradeCore ERP
+          - generic [ref=f17e11]: 무역·수출입 통합관리
+      - navigation [ref=f17e12]:
+        - generic [ref=f17e13]:
+          - generic [ref=f17e14]: 현황
+          - link "대시보드" [ref=f17e15] [cursor=pointer]:
+            - /url: /demo
+            - img [ref=f17e16]
+            - generic [ref=f17e21]: 대시보드
+        - generic [ref=f17e22]:
+          - generic [ref=f17e23]: 영업·물류
+          - link "견적서" [ref=f17e24] [cursor=pointer]:
+            - /url: /demo/quotes
+            - img [ref=f17e25]
+            - generic [ref=f17e28]: 견적서
+          - link "발주 관리 (PO)" [ref=f17e29] [cursor=pointer]:
+            - /url: /demo/orders
+            - img [ref=f17e30]
+            - generic [ref=f17e33]: 발주 관리 (PO)
+          - link "선적 스케줄" [ref=f17e34] [cursor=pointer]:
+            - /url: /demo/shipments
+            - img [ref=f17e35]
+            - generic [ref=f17e39]: 선적 스케줄
+          - link "클레임 관리" [ref=f17e40] [cursor=pointer]:
+            - /url: /demo/claims
+            - img [ref=f17e41]
+            - generic [ref=f17e43]: 클레임 관리
+        - generic [ref=f17e44]:
+          - generic [ref=f17e45]: AI 자동화
+          - link "AI 메일함 2" [ref=f17e46] [cursor=pointer]:
+            - /url: /demo/mail
+            - img [ref=f17e47]
+            - generic [ref=f17e51]: AI 메일함
+            - generic [ref=f17e52]: "2"
+          - link "자연어 검색" [ref=f17e53] [cursor=pointer]:
+            - /url: /demo/search
+            - img [ref=f17e54]
+            - generic [ref=f17e57]: 자연어 검색
+            - img [ref=f17e58]
+        - generic [ref=f17e61]:
+          - generic [ref=f17e62]: 재무·기준정보
+          - link "매입·매출 재무" [ref=f17e63] [cursor=pointer]:
+            - /url: /demo/finance
+            - img [ref=f17e64]
+            - generic [ref=f17e67]: 매입·매출 재무
+          - link "기준정보 관리" [ref=f17e68] [cursor=pointer]:
+            - /url: /demo/masters
+            - img [ref=f17e69]
+            - generic [ref=f17e73]: 기준정보 관리
+      - generic [ref=f17e74]:
+        - button "데모 초기화" [ref=f17e75]:
+          - img [ref=f17e76]
+          - text: 데모 초기화
+        - link "제안서로 돌아가기" [ref=f17e79] [cursor=pointer]:
+          - /url: /
+          - img [ref=f17e80]
+          - text: 제안서로 돌아가기
+    - generic [ref=f17e82]:
+      - banner [ref=f17e83]:
+        - generic [ref=f17e85]:
+          - img [ref=f17e86]
+          - 'textbox "자연어로 검색 — 예: 일본 거래처 미회신 메일, 납기 임박 발주" [ref=f17e89]'
+          - generic [ref=f17e90]: ✦ AI
+        - generic [ref=f17e91]:
+          - generic "미회신 2건" [ref=f17e92]:
+            - img [ref=f17e93]
+          - generic [ref=f17e97]:
+            - button "영업" [ref=f17e98]
+            - button "관리자" [ref=f17e99]
+      - generic [ref=f17e100]:
+        - img [ref=f17e101]
+        - text: 시연용 데모 — 실제 데이터·로그인 없이 동작합니다. AI 분석/검색은 목업이며, 실제 구축 시 OpenAI API로 연동됩니다.
+      - main [ref=f17e104]:
+        - generic [ref=f17e105]:
+          - generic [ref=f17e106]:
+            - generic [ref=f17e107]:
+              - heading "클레임 관리" [level=1] [ref=f17e108]
+              - paragraph [ref=f17e109]: 클레임 접수·처리 이력·상태 관리. AI 메일함에서 선별된 클레임도 여기로 등록됩니다.
+            - button "클레임 접수" [ref=f17e111]:
+              - img [ref=f17e112]
+              - text: 클레임 접수
+          - generic [ref=f17e113]:
+            - generic [ref=f17e115]:
+              - generic [ref=f17e116]: 접수
+              - generic [ref=f17e117]: 0건
+            - generic [ref=f17e119]:
+              - generic [ref=f17e120]: 처리중
+              - generic [ref=f17e121]: 1건
+            - generic [ref=f17e123]:
+              - generic [ref=f17e124]: 완료
+              - generic [ref=f17e125]: 1건
+          - table [ref=f17e128]:
+            - rowgroup [ref=f17e129]:
+              - row "클레임번호 프로젝트 유형 내용 접수일 상태 처리" [ref=f17e130]:
+                - columnheader "클레임번호" [ref=f17e131]
+                - columnheader "프로젝트" [ref=f17e132]
+                - columnheader "유형" [ref=f17e133]
+                - columnheader "내용" [ref=f17e134]
+                - columnheader "접수일" [ref=f17e135]
+                - columnheader "상태" [ref=f17e136]
+                - columnheader "처리" [ref=f17e137]
+            - rowgroup [ref=f17e138]:
+              - row "CL-2606-003 上海远洋 특수강 정기 품질 불량 특수강 환봉 표면 스크래치 12건 — 上海远洋 검수 반려 2026-06-18 처리중 완료" [ref=f17e139]:
+                - cell "CL-2606-003" [ref=f17e140]
+                - cell "上海远洋 특수강 정기" [ref=f17e141]
+                - cell "품질 불량" [ref=f17e142]:
+                  - generic [ref=f17e143]: 품질 불량
+                - cell "특수강 환봉 표면 스크래치 12건 — 上海远洋 검수 반려" [ref=f17e144]
+                - cell "2026-06-18" [ref=f17e145]
+                - cell "처리중" [ref=f17e146]:
+                  - generic [ref=f17e147]: 처리중
+                - cell "완료" [ref=f17e148]:
+                  - button "완료" [ref=f17e149]:
+                    - text: 완료
+                    - img [ref=f17e150]
+              - row "CL-2605-008 Sakura 정밀부품 1차 수량 부족 베어링 하우징 5EA 부족분 익월 선적 합의 2026-05-22 완료 종결" [ref=f17e152]:
+                - cell "CL-2605-008" [ref=f17e153]
+                - cell "Sakura 정밀부품 1차" [ref=f17e154]
+                - cell "수량 부족" [ref=f17e155]:
+                  - generic [ref=f17e156]: 수량 부족
+                - cell "베어링 하우징 5EA 부족분 익월 선적 합의" [ref=f17e157]
+                - cell "2026-05-22" [ref=f17e158]
+                - cell "완료" [ref=f17e159]:
+                  - generic [ref=f17e160]: 완료
+                - cell "종결" [ref=f17e161]:
+                  - generic [ref=f17e162]:
+                    - img [ref=f17e163]
+                    - text: 종결
+  - button "Open Next.js Dev Tools" [ref=f17e170] [cursor=pointer]:
+    - img [ref=f17e171]
+  - alert [ref=f17e174]

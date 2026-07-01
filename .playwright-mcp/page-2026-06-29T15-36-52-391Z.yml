@@ -1,0 +1,370 @@
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - generic [ref=e3]:
+      - img [ref=e5]
+      - generic [ref=e9]:
+        - generic [ref=e10]: Humend HR
+        - generic [ref=e11]: 관리자 콘솔
+    - navigation [ref=e12]:
+      - generic [ref=e13]: 운영
+      - generic [ref=e14] [cursor=pointer]:
+        - img [ref=e15]
+        - text: 대시보드
+      - generic [ref=e20] [cursor=pointer]:
+        - img [ref=e21]
+        - text: 분석 대시보드
+      - generic [ref=e24] [cursor=pointer]:
+        - img [ref=e25]
+        - text: 출근 관제
+        - generic [ref=e28]: LIVE
+      - generic [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+        - text: 근무표 관리
+      - generic [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - text: 지원 관리
+        - generic [ref=e38]: "7"
+      - generic [ref=e39]: 인력 · 거래처
+      - generic [ref=e40] [cursor=pointer]:
+        - img [ref=e41]
+        - text: 회원 관리
+      - generic [ref=e46] [cursor=pointer]:
+        - img [ref=e47]
+        - text: 고객사 관리
+      - generic [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - text: 공고 관리
+      - generic [ref=e55]: 정산 · 문서
+      - generic [ref=e56] [cursor=pointer]:
+        - img [ref=e57]
+        - text: 급여 관리
+      - generic [ref=e60] [cursor=pointer]:
+        - img [ref=e61]
+        - text: 계약 관리
+      - generic [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: 알림 관리
+    - generic [ref=e69]:
+      - generic [ref=e70]: 관
+      - generic [ref=e71]:
+        - generic [ref=e72]: 김관리
+        - generic [ref=e73]: 최고 관리자
+      - img [ref=e75]
+  - generic [ref=e77]:
+    - generic [ref=e78]:
+      - generic [ref=e79]: 대시보드
+      - generic [ref=e80]: Humend HR · 운영 현황
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - heading "대시보드" [level=1] [ref=e84]
+          - generic [ref=e85]: 2026년 6월 · 전체 현장 요약
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - text: 전체 현장
+            - img [ref=e88]
+          - generic [ref=e90]:
+            - img [ref=e91]
+            - text: "2026.06"
+          - generic [ref=e93]:
+            - img [ref=e94]
+            - text: 리포트
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e100]: 오늘 출근
+            - generic [ref=e101]:
+              - img [ref=e102]
+              - text: "+5"
+          - generic [ref=e104]: 47명
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: 이번달 인건비
+            - generic [ref=e110]:
+              - img [ref=e111]
+              - text: 8.9%
+          - generic [ref=e113]: 6,100만
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]: 누적 근무(연)
+            - generic [ref=e119]:
+              - img [ref=e120]
+              - text: 12%
+          - generic [ref=e122]: 9,840일
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]: 평균 일당
+            - generic [ref=e128]:
+              - img [ref=e129]
+              - text: 1.1%
+          - generic [ref=e131]: 18.2만
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - generic [ref=e136]: 진행 현장
+            - generic [ref=e137]: 고객사 24
+          - generic [ref=e138]: 12곳
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - generic [ref=e143]: 미정산
+            - generic [ref=e144]: 대기
+          - generic [ref=e145]: 8건
+      - generic [ref=e148]:
+        - generic [ref=e150]:
+          - generic [ref=e151]: 월별 인건비 · 평균일당
+          - generic [ref=e152]:
+            - generic [ref=e153]: 인건비(만)
+            - generic [ref=e155]: 평균일당
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - generic [ref=e162]: 누적 인건비 (YTD)
+            - generic [ref=e163]: 연초 대비 누적 · 단위 만원
+          - generic [ref=e164]: ● 2.93억
+      - generic [ref=e167]:
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - generic [ref=e171]: 일별 출근 추이
+            - generic [ref=e172]: 최근 30일
+          - generic [ref=e173]: ● 평균 42명/일
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - generic [ref=e178]: 현장별 급여형태 구성
+            - generic [ref=e179]:
+              - generic [ref=e180]: 시급
+              - generic [ref=e182]: 일급
+              - generic [ref=e184]: 월급
+          - generic [ref=e186]:
+            - generic [ref=e187]:
+              - generic [ref=e190]: 15명
+              - generic [ref=e191]: 강남 물류
+            - generic [ref=e192]:
+              - generic [ref=e195]: 11명
+              - generic [ref=e196]: 코엑스
+            - generic [ref=e197]:
+              - generic [ref=e200]: 8명
+              - generic [ref=e201]: 일산 공장
+            - generic [ref=e202]:
+              - generic [ref=e205]: 4명
+              - generic [ref=e206]: 판교 DC
+      - generic [ref=e207]:
+        - generic [ref=e208]:
+          - generic [ref=e209]:
+            - generic [ref=e210]: 6월 출근 캘린더
+            - generic [ref=e211]:
+              - text: 낮음
+              - text: 높음
+          - generic [ref=e216]:
+            - generic [ref=e217]: 월
+            - generic [ref=e218]: 화
+            - generic [ref=e219]: 수
+            - generic [ref=e220]: 목
+            - generic [ref=e221]: 금
+            - generic [ref=e222]: 토
+            - generic [ref=e223]: 일
+            - generic [ref=e224]:
+              - generic [ref=e225]: "1"
+              - generic [ref=e226]: "88"
+            - generic [ref=e227]:
+              - generic [ref=e228]: "2"
+              - generic [ref=e229]: "80"
+            - generic [ref=e230]:
+              - generic [ref=e231]: "3"
+              - generic [ref=e232]: "93"
+            - generic [ref=e233]:
+              - generic [ref=e234]: "4"
+              - generic [ref=e235]: "67"
+            - generic [ref=e236]:
+              - generic [ref=e237]: "5"
+              - generic [ref=e238]: "72"
+            - generic [ref=e239]:
+              - generic [ref=e240]: "6"
+              - generic [ref=e241]: "36"
+            - generic [ref=e242]:
+              - generic [ref=e243]: "7"
+              - generic [ref=e244]: "15"
+            - generic [ref=e245]:
+              - generic [ref=e246]: "8"
+              - generic [ref=e247]: "72"
+            - generic [ref=e248]:
+              - generic [ref=e249]: "9"
+              - generic [ref=e250]: "88"
+            - generic [ref=e251]:
+              - generic [ref=e252]: "10"
+              - generic [ref=e253]: "100"
+            - generic [ref=e254]:
+              - generic [ref=e255]: "11"
+              - generic [ref=e256]: "72"
+            - generic [ref=e257]:
+              - generic [ref=e258]: "12"
+              - generic [ref=e259]: "100"
+            - generic [ref=e260]:
+              - generic [ref=e261]: "13"
+              - generic [ref=e262]: "36"
+            - generic [ref=e263]:
+              - generic [ref=e264]: "14"
+              - generic [ref=e265]: "8"
+            - generic [ref=e266]:
+              - generic [ref=e267]: "15"
+              - generic [ref=e268]: "72"
+            - generic [ref=e269]:
+              - generic [ref=e270]: "16"
+              - generic [ref=e271]: "93"
+            - generic [ref=e272]:
+              - generic [ref=e273]: "17"
+              - generic [ref=e274]: "72"
+            - generic [ref=e275]:
+              - generic [ref=e276]: "18"
+              - generic [ref=e277]: "80"
+            - generic [ref=e278]:
+              - generic [ref=e279]: "19"
+              - generic [ref=e280]: "79"
+            - generic [ref=e281]:
+              - generic [ref=e282]: "20"
+              - generic [ref=e283]: "80"
+            - generic [ref=e284]:
+              - generic [ref=e285]: "21"
+              - generic [ref=e286]: "15"
+            - generic [ref=e287]:
+              - generic [ref=e288]: "22"
+              - generic [ref=e289]: "72"
+            - generic [ref=e290]:
+              - generic [ref=e291]: "23"
+              - generic [ref=e292]: "72"
+            - generic [ref=e293]:
+              - generic [ref=e294]: "24"
+              - generic [ref=e295]: "76"
+            - generic [ref=e296]:
+              - generic [ref=e297]: "25"
+              - generic [ref=e298]: "100"
+            - generic [ref=e299]:
+              - generic [ref=e300]: "26"
+              - generic [ref=e301]: "72"
+            - generic [ref=e302]:
+              - generic [ref=e303]: "27"
+              - generic [ref=e304]: "35"
+            - generic [ref=e305]:
+              - generic [ref=e306]: "28"
+              - generic [ref=e307]: "15"
+            - generic [ref=e308]:
+              - generic [ref=e309]: "29"
+              - generic [ref=e310]: "67"
+            - generic [ref=e311]:
+              - generic [ref=e312]: "30"
+              - generic [ref=e313]: "100"
+        - generic [ref=e314]:
+          - generic [ref=e316]: 현장별 출근 현황
+          - generic [ref=e317]:
+            - generic [ref=e319]:
+              - generic [ref=e320]: 강남 물류센터 A동
+              - generic [ref=e321]: 15명
+            - generic [ref=e325]:
+              - generic [ref=e326]: 코엑스 행사장 B동
+              - generic [ref=e327]: 11명
+            - generic [ref=e331]:
+              - generic [ref=e332]: 일산 제조공장
+              - generic [ref=e333]: 8명
+            - generic [ref=e337]:
+              - generic [ref=e338]: 판교 데이터센터
+              - generic [ref=e339]: 4명
+          - generic [ref=e342]:
+            - generic [ref=e343]:
+              - generic [ref=e344]: 94%
+              - generic [ref=e345]: 평균 출근률
+            - generic [ref=e346]:
+              - generic [ref=e347]: "38"
+              - generic [ref=e348]: 정상 출근
+        - generic [ref=e349]:
+          - generic [ref=e351]: 급여형태 비중
+          - generic [ref=e354]:
+            - text: "92"
+            - generic [ref=e355]: 명
+          - generic [ref=e356]:
+            - generic [ref=e357]:
+              - generic [ref=e359]: 시급
+              - generic [ref=e360]: 55%
+            - generic [ref=e361]:
+              - generic [ref=e363]: 일급
+              - generic [ref=e364]: 30%
+            - generic [ref=e365]:
+              - generic [ref=e367]: 월급
+              - generic [ref=e368]: 15%
+      - generic [ref=e369]:
+        - generic [ref=e370]:
+          - generic [ref=e372]:
+            - generic [ref=e373]: 고객사별 인건비
+            - generic [ref=e374]: "단위: 만원"
+          - generic [ref=e375]:
+            - generic [ref=e377]:
+              - generic [ref=e378]: 코엑스 행사장
+              - generic [ref=e379]: 2,460
+            - generic [ref=e383]:
+              - generic [ref=e384]: 강남 물류센터
+              - generic [ref=e385]: 2,010
+            - generic [ref=e389]:
+              - generic [ref=e390]: 일산 제조공장
+              - generic [ref=e391]: 1,340
+            - generic [ref=e395]:
+              - generic [ref=e396]: 판교 데이터센터
+              - generic [ref=e397]: "980"
+            - generic [ref=e401]:
+              - generic [ref=e402]: 기타 현장
+              - generic [ref=e403]: "610"
+        - generic [ref=e406]:
+          - generic [ref=e407]:
+            - generic [ref=e408]:
+              - generic [ref=e409]: 근로자 출근 TOP 5
+              - generic [ref=e410]: 이번 달 기준
+            - generic [ref=e411]: 누적 출근일
+          - table [ref=e412]:
+            - rowgroup [ref=e413]:
+              - row "근로자 주요 현장 출근 예상 급여 형태" [ref=e414]:
+                - columnheader "근로자" [ref=e415]
+                - columnheader "주요 현장" [ref=e416]
+                - columnheader "출근" [ref=e417]
+                - columnheader "예상 급여" [ref=e418]
+                - columnheader "형태" [ref=e419]
+            - rowgroup [ref=e420]:
+              - row "정 정현우 강남 물류센터 24일 312만 시급" [ref=e421]:
+                - cell "정 정현우" [ref=e422]:
+                  - generic [ref=e423]:
+                    - generic [ref=e424]: 정
+                    - text: 정현우
+                - cell "강남 물류센터" [ref=e425]
+                - cell "24일" [ref=e426]
+                - cell "312만" [ref=e427]
+                - cell "시급" [ref=e428]
+              - row "한 한지민 코엑스 행사장 22일 286만 일급" [ref=e429]:
+                - cell "한 한지민" [ref=e430]:
+                  - generic [ref=e431]:
+                    - generic [ref=e432]: 한
+                    - text: 한지민
+                - cell "코엑스 행사장" [ref=e433]
+                - cell "22일" [ref=e434]
+                - cell "286만" [ref=e435]
+                - cell "일급" [ref=e436]
+              - row "오 오세훈 일산 제조공장 21일 273만 시급" [ref=e437]:
+                - cell "오 오세훈" [ref=e438]:
+                  - generic [ref=e439]:
+                    - generic [ref=e440]: 오
+                    - text: 오세훈
+                - cell "일산 제조공장" [ref=e441]
+                - cell "21일" [ref=e442]
+                - cell "273만" [ref=e443]
+                - cell "시급" [ref=e444]
+              - row "배 배수지 코엑스 행사장 20일 260만 일급" [ref=e445]:
+                - cell "배 배수지" [ref=e446]:
+                  - generic [ref=e447]:
+                    - generic [ref=e448]: 배
+                    - text: 배수지
+                - cell "코엑스 행사장" [ref=e449]
+                - cell "20일" [ref=e450]
+                - cell "260만" [ref=e451]
+                - cell "일급" [ref=e452]
+              - row "류 류준열 판교 데이터센터 19일 285만 월급" [ref=e453]:
+                - cell "류 류준열" [ref=e454]:
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: 류
+                    - text: 류준열
+                - cell "판교 데이터센터" [ref=e457]
+                - cell "19일" [ref=e458]
+                - cell "285만" [ref=e459]
+                - cell "월급" [ref=e460]

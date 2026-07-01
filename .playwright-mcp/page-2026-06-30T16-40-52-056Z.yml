@@ -1,0 +1,276 @@
+- generic [active] [ref=f105e1]:
+  - generic [ref=f105e2]:
+    - complementary [ref=f105e3]:
+      - generic [ref=f105e4]:
+        - img [ref=f105e6]
+        - generic [ref=f105e9]:
+          - generic [ref=f105e10]: TradeCore ERP
+          - generic [ref=f105e11]: 무역·수출입 통합관리
+      - navigation [ref=f105e12]:
+        - generic [ref=f105e13]:
+          - generic [ref=f105e14]: 현황
+          - link "대시보드" [ref=f105e15] [cursor=pointer]:
+            - /url: /demo
+            - img [ref=f105e16]
+            - generic [ref=f105e21]: 대시보드
+        - generic [ref=f105e22]:
+          - generic [ref=f105e23]: 영업·물류
+          - link "견적서" [ref=f105e24] [cursor=pointer]:
+            - /url: /demo/quotes
+            - img [ref=f105e25]
+            - generic [ref=f105e28]: 견적서
+          - link "발주 관리 (PO)" [ref=f105e29] [cursor=pointer]:
+            - /url: /demo/orders
+            - img [ref=f105e30]
+            - generic [ref=f105e33]: 발주 관리 (PO)
+          - link "선적 스케줄" [ref=f105e34] [cursor=pointer]:
+            - /url: /demo/shipments
+            - img [ref=f105e35]
+            - generic [ref=f105e39]: 선적 스케줄
+          - link "클레임 관리" [ref=f105e40] [cursor=pointer]:
+            - /url: /demo/claims
+            - img [ref=f105e41]
+            - generic [ref=f105e43]: 클레임 관리
+        - generic [ref=f105e44]:
+          - generic [ref=f105e45]: AI 자동화
+          - link "AI 메일함 2" [ref=f105e46] [cursor=pointer]:
+            - /url: /demo/mail
+            - img [ref=f105e47]
+            - generic [ref=f105e51]: AI 메일함
+            - generic [ref=f105e52]: "2"
+          - link "자연어 검색" [ref=f105e53] [cursor=pointer]:
+            - /url: /demo/search
+            - img [ref=f105e54]
+            - generic [ref=f105e57]: 자연어 검색
+            - img [ref=f105e58]
+        - generic [ref=f105e61]:
+          - generic [ref=f105e62]: 재무·기준정보
+          - link "매입·매출 재무" [ref=f105e63] [cursor=pointer]:
+            - /url: /demo/finance
+            - img [ref=f105e64]
+            - generic [ref=f105e67]: 매입·매출 재무
+          - link "기준정보 관리" [ref=f105e68] [cursor=pointer]:
+            - /url: /demo/masters
+            - img [ref=f105e69]
+            - generic [ref=f105e73]: 기준정보 관리
+      - generic [ref=f105e74]:
+        - button "데모 초기화" [ref=f105e75]:
+          - img [ref=f105e76]
+          - text: 데모 초기화
+        - link "제안서로 돌아가기" [ref=f105e79] [cursor=pointer]:
+          - /url: /
+          - img [ref=f105e80]
+          - text: 제안서로 돌아가기
+    - generic [ref=f105e82]:
+      - banner [ref=f105e83]:
+        - generic [ref=f105e85]:
+          - img [ref=f105e86]
+          - 'textbox "자연어로 검색 — 예: 일본 거래처 미회신 메일, 납기 임박 발주" [ref=f105e89]'
+          - generic [ref=f105e90]: ✦ AI
+        - generic [ref=f105e91]:
+          - generic "미회신 2건" [ref=f105e92]:
+            - img [ref=f105e93]
+          - generic [ref=f105e97]:
+            - button "영업" [ref=f105e98]
+            - button "관리자" [ref=f105e99]
+      - generic [ref=f105e100]:
+        - img [ref=f105e101]
+        - text: 시연용 데모 — 실제 데이터·로그인 없이 동작합니다. AI 분석/검색은 목업이며, 실제 구축 시 OpenAI API로 연동됩니다.
+      - main [ref=f105e104]:
+        - generic [ref=f105e105]:
+          - generic [ref=f105e107]:
+            - heading "대시보드" [level=1] [ref=f105e108]
+            - paragraph [ref=f105e109]: 기준일 2026-06-30 · 부산 무역상사 · 선적·재무 실시간 현황
+          - generic [ref=f105e110]:
+            - generic [ref=f105e112]:
+              - generic [ref=f105e113]:
+                - generic [ref=f105e114]: 이번달 매출(수주)
+                - img [ref=f105e116]
+              - generic [ref=f105e119]: ₩146,373,700
+              - generic [ref=f105e120]: 견적 수주확정 합계
+            - generic [ref=f105e122]:
+              - generic [ref=f105e123]:
+                - generic [ref=f105e124]: 이번달 매입(발주)
+                - img [ref=f105e126]
+              - generic [ref=f105e129]: ₩114,212,600
+              - generic [ref=f105e130]: 발주(PO) 합계
+            - generic [ref=f105e132]:
+              - generic [ref=f105e133]:
+                - generic [ref=f105e134]: 미지급 잔액
+                - img [ref=f105e136]
+              - generic [ref=f105e139]: ₩97,983,800
+              - generic [ref=f105e140]: 미완료 발주 기준
+            - generic [ref=f105e142]:
+              - generic [ref=f105e143]:
+                - generic [ref=f105e144]: 진행중 선적
+                - img [ref=f105e146]
+              - generic [ref=f105e150]: 4건
+              - generic [ref=f105e151]: 통관완료 제외
+          - generic [ref=f105e152]:
+            - generic [ref=f105e153]:
+              - generic [ref=f105e154]:
+                - heading "월별 선적 스케줄" [level=2] [ref=f105e155]
+                - generic [ref=f105e156]:
+                  - button [ref=f105e157]:
+                    - img [ref=f105e158]
+                  - generic [ref=f105e160]: "2026.06"
+                  - button [ref=f105e161]:
+                    - img [ref=f105e162]
+              - generic [ref=f105e164]:
+                - generic [ref=f105e165]:
+                  - generic [ref=f105e166]: 일
+                  - generic [ref=f105e167]: 월
+                  - generic [ref=f105e168]: 화
+                  - generic [ref=f105e169]: 수
+                  - generic [ref=f105e170]: 목
+                  - generic [ref=f105e171]: 금
+                  - generic [ref=f105e172]: 토
+                - generic [ref=f105e173]:
+                  - generic [ref=f105e176]: "1"
+                  - generic [ref=f105e178]: "2"
+                  - generic [ref=f105e180]: "3"
+                  - generic [ref=f105e182]: "4"
+                  - generic [ref=f105e184]: "5"
+                  - generic [ref=f105e186]: "6"
+                  - generic [ref=f105e188]: "7"
+                  - generic [ref=f105e189]:
+                    - generic [ref=f105e190]: "8"
+                    - generic [ref=f105e192]: 009 Shanghai
+                  - generic [ref=f105e194]: "9"
+                  - generic [ref=f105e196]: "10"
+                  - generic [ref=f105e197]:
+                    - generic [ref=f105e198]: "11"
+                    - generic [ref=f105e200]: 009 도착
+                  - generic [ref=f105e202]: "12"
+                  - generic [ref=f105e204]: "13"
+                  - generic [ref=f105e206]: "14"
+                  - generic [ref=f105e208]: "15"
+                  - generic [ref=f105e210]: "16"
+                  - generic [ref=f105e212]: "17"
+                  - generic [ref=f105e214]: "18"
+                  - generic [ref=f105e216]: "19"
+                  - generic [ref=f105e218]: "20"
+                  - generic [ref=f105e220]: "21"
+                  - generic [ref=f105e222]: "22"
+                  - generic [ref=f105e224]: "23"
+                  - generic [ref=f105e226]: "24"
+                  - generic [ref=f105e228]: "25"
+                  - generic [ref=f105e229]:
+                    - generic [ref=f105e230]: "26"
+                    - generic [ref=f105e232]: 010 Oakland
+                  - generic [ref=f105e234]: "27"
+                  - generic [ref=f105e236]: "28"
+                  - generic [ref=f105e238]: "29"
+                  - generic [ref=f105e239]:
+                    - generic [ref=f105e240]: "30"
+                    - generic [ref=f105e242]: 011 Hakata
+              - generic [ref=f105e243]:
+                - generic [ref=f105e244]: ETD(출항)
+                - generic [ref=f105e246]: ETA(도착)
+            - generic [ref=f105e248]:
+              - generic [ref=f105e249]:
+                - heading "납기 임박·지연" [level=2] [ref=f105e251]:
+                  - img [ref=f105e252]
+                  - text: 납기 임박·지연
+                - generic [ref=f105e254]:
+                  - link "PO-2604-031 九州産業 밸브 2차 2일 지연" [ref=f105e255] [cursor=pointer]:
+                    - /url: /demo/orders
+                    - generic [ref=f105e256]:
+                      - generic [ref=f105e257]: PO-2604-031
+                      - generic [ref=f105e258]: 九州産業 밸브 2차
+                    - generic [ref=f105e259]: 2일 지연
+                  - link "PO-2606-025 Golden Harvest 밸브 수출 D-2" [ref=f105e260] [cursor=pointer]:
+                    - /url: /demo/orders
+                    - generic [ref=f105e261]:
+                      - generic [ref=f105e262]: PO-2606-025
+                      - generic [ref=f105e263]: Golden Harvest 밸브 수출
+                    - generic [ref=f105e264]: D-2
+                  - link "PO-2606-022 Sakura 정밀부품 1차 D-5" [ref=f105e265] [cursor=pointer]:
+                    - /url: /demo/orders
+                    - generic [ref=f105e266]:
+                      - generic [ref=f105e267]: PO-2606-022
+                      - generic [ref=f105e268]: Sakura 정밀부품 1차
+                    - generic [ref=f105e269]: D-5
+              - generic [ref=f105e270]:
+                - heading "미회신 메일" [level=2] [ref=f105e272]:
+                  - img [ref=f105e273]
+                  - text: 미회신 메일
+                - generic [ref=f105e276]:
+                  - 'link "Re: Connector samples follow-up Sarah Kim (Pacific Rim) 6일째" [ref=f105e277] [cursor=pointer]':
+                    - /url: /demo/mail
+                    - generic [ref=f105e278]:
+                      - generic [ref=f105e279]: "Re: Connector samples follow-up"
+                      - generic [ref=f105e280]: Sarah Kim (Pacific Rim)
+                    - generic [ref=f105e281]: 6일째
+                  - link "Globe Valve 納期確認のお願い 山本 健司 (九州産業) 8일째" [ref=f105e282] [cursor=pointer]:
+                    - /url: /demo/mail
+                    - generic [ref=f105e283]:
+                      - generic [ref=f105e284]: Globe Valve 納期確認のお願い
+                      - generic [ref=f105e285]: 山本 健司 (九州産業)
+                    - generic [ref=f105e286]: 8일째
+          - generic [ref=f105e287]:
+            - generic [ref=f105e288]:
+              - heading "선적 진행 현황" [level=2] [ref=f105e289]
+              - link "전체 보기" [ref=f105e290] [cursor=pointer]:
+                - /url: /demo/shipments
+                - text: 전체 보기
+                - img [ref=f105e291]
+            - table [ref=f105e294]:
+              - rowgroup [ref=f105e295]:
+                - row "선적번호 프로젝트 선명 구간 ETD ETA 상태" [ref=f105e296]:
+                  - columnheader "선적번호" [ref=f105e297]
+                  - columnheader "프로젝트" [ref=f105e298]
+                  - columnheader "선명" [ref=f105e299]
+                  - columnheader "구간" [ref=f105e300]
+                  - columnheader "ETD" [ref=f105e301]
+                  - columnheader "ETA" [ref=f105e302]
+                  - columnheader "상태" [ref=f105e303]
+              - rowgroup [ref=f105e304]:
+                - row "SH-2605-009 上海远洋 특수강 정기 HMM ROTTERDAM Busan → Shanghai 2026-06-08 2026-06-11 통관완료" [ref=f105e305]:
+                  - cell "SH-2605-009" [ref=f105e306]
+                  - cell "上海远洋 특수강 정기" [ref=f105e307]
+                  - cell "HMM ROTTERDAM" [ref=f105e308]
+                  - cell "Busan → Shanghai" [ref=f105e309]
+                  - cell "2026-06-08" [ref=f105e310]
+                  - cell "2026-06-11" [ref=f105e311]
+                  - cell "통관완료" [ref=f105e312]:
+                    - generic [ref=f105e313]: 통관완료
+                - row "SH-2606-012 Sakura 정밀부품 1차 ONE COMMITMENT Busan → Yokohama 2026-07-08 2026-07-11 부킹" [ref=f105e314]:
+                  - cell "SH-2606-012" [ref=f105e315]
+                  - cell "Sakura 정밀부품 1차" [ref=f105e316]
+                  - cell "ONE COMMITMENT" [ref=f105e317]
+                  - cell "Busan → Yokohama" [ref=f105e318]
+                  - cell "2026-07-08" [ref=f105e319]
+                  - cell "2026-07-11" [ref=f105e320]
+                  - cell "부킹" [ref=f105e321]:
+                    - generic [ref=f105e322]: 부킹
+                - row "SH-2606-013 Golden Harvest 밸브 수출 MAERSK SELETAR Busan → Long Beach 2026-07-04 2026-07-22 부킹" [ref=f105e323]:
+                  - cell "SH-2606-013" [ref=f105e324]
+                  - cell "Golden Harvest 밸브 수출" [ref=f105e325]
+                  - cell "MAERSK SELETAR" [ref=f105e326]
+                  - cell "Busan → Long Beach" [ref=f105e327]
+                  - cell "2026-07-04" [ref=f105e328]
+                  - cell "2026-07-22" [ref=f105e329]
+                  - cell "부킹" [ref=f105e330]:
+                    - generic [ref=f105e331]: 부킹
+                - row "SH-2606-010 Pacific Rim 커넥터 EVER GIVEN Busan → Oakland 2026-06-26 2026-07-14 운송중" [ref=f105e332]:
+                  - cell "SH-2606-010" [ref=f105e333]
+                  - cell "Pacific Rim 커넥터" [ref=f105e334]
+                  - cell "EVER GIVEN" [ref=f105e335]
+                  - cell "Busan → Oakland" [ref=f105e336]
+                  - cell "2026-06-26" [ref=f105e337]
+                  - cell "2026-07-14" [ref=f105e338]
+                  - cell "운송중" [ref=f105e339]:
+                    - generic [ref=f105e340]: 운송중
+                - row "SH-2606-011 九州産業 밸브 2차 ONE HARMONY Busan → Hakata 2026-06-30 2026-07-02 선적중" [ref=f105e341]:
+                  - cell "SH-2606-011" [ref=f105e342]
+                  - cell "九州産業 밸브 2차" [ref=f105e343]
+                  - cell "ONE HARMONY" [ref=f105e344]
+                  - cell "Busan → Hakata" [ref=f105e345]
+                  - cell "2026-06-30" [ref=f105e346]
+                  - cell "2026-07-02" [ref=f105e347]
+                  - cell "선적중" [ref=f105e348]:
+                    - generic [ref=f105e349]: 선적중
+  - button "Open Next.js Dev Tools" [ref=f105e355] [cursor=pointer]:
+    - img [ref=f105e356]
+  - alert [ref=f105e359]

@@ -1,0 +1,460 @@
+- generic [active] [ref=f66e1]:
+  - banner [ref=f66e2]:
+    - generic [ref=f66e3]:
+      - generic [ref=f66e5]:
+        - generic [ref=f66e6] [cursor=pointer]:
+          - img [ref=f66e7]
+          - generic [ref=f66e8]: 위시켓
+        - generic [ref=f66e10] [cursor=pointer]:
+          - img [ref=f66e11]
+          - generic [ref=f66e12]: 요즘IT
+        - generic [ref=f66e14] [cursor=pointer]:
+          - img [ref=f66e15]
+          - generic [ref=f66e16]: AIDP - AX
+        - generic [ref=f66e18] [cursor=pointer]:
+          - img [ref=f66e19]
+          - generic [ref=f66e20]: Rise ERP
+      - generic [ref=f66e21]:
+        - link:
+          - /url: /
+        - generic [ref=f66e24]:
+          - link "프로젝트 찾기" [ref=f66e25] [cursor=pointer]:
+            - /url: /project/#clear
+            - generic [ref=f66e26]:
+              - text: 프로젝트 찾기
+              - img [ref=f66e28]
+          - link "파트너스 찾기" [ref=f66e29] [cursor=pointer]:
+            - /url: /partners/#clear
+            - generic [ref=f66e30]: 파트너스 찾기
+          - link "이용방법" [ref=f66e31] [cursor=pointer]:
+            - /url: /customer-support/partner/use-guide
+            - generic [ref=f66e32]:
+              - text: 이용방법
+              - img [ref=f66e34]
+          - link "포트폴리오" [ref=f66e35] [cursor=pointer]:
+            - /url: /partners/wishket-portfolio/
+            - generic [ref=f66e36]:
+              - text: 포트폴리오
+              - img [ref=f66e38]
+          - link "비즈니스 솔루션" [ref=f66e40] [cursor=pointer]:
+            - /url: /store/wishket-packages/
+            - generic [ref=f66e41]:
+              - text: 비즈니스 솔루션
+              - generic [ref=f66e42]:
+                - img [ref=f66e43]
+                - img [ref=f66e44]
+        - generic [ref=f66e45]:
+          - link "내 프로필" [ref=f66e46] [cursor=pointer]:
+            - /url: /partners/p/realks22/
+            - generic [ref=f66e47]: 내 프로필
+          - generic [ref=f66e50] [cursor=pointer]:
+            - text: 내 프로젝트 관리
+            - img [ref=f66e53]
+          - link [ref=f66e54] [cursor=pointer]:
+            - /url: /accounts/notifications/
+            - img [ref=f66e56]
+          - img "realks22사진" [ref=f66e58] [cursor=pointer]
+      - generic [ref=f66e59]:
+        - generic [ref=f66e60]:
+          - generic [ref=f66e62]:
+            - link "프로젝트 찾기" [ref=f66e63] [cursor=pointer]:
+              - /url: /project/#clear
+            - link "유사사례 검색 AI" [ref=f66e64] [cursor=pointer]:
+              - /url: /project/similar-case-search/
+          - generic [ref=f66e66]:
+            - link "이용방법" [ref=f66e67] [cursor=pointer]:
+              - /url: /customer-support/client/use-guide
+            - link "파트너 등급" [ref=f66e68] [cursor=pointer]:
+              - /url: /customer-support/partner/grade/
+            - link "이용요금" [ref=f66e69] [cursor=pointer]:
+              - /url: /customer-support/price/
+            - link "고객센터" [ref=f66e70] [cursor=pointer]:
+              - /url: /customer-support/client/
+          - generic [ref=f66e71]:
+            - link "포트폴리오" [ref=f66e72] [cursor=pointer]:
+              - /url: /partners/wishket-portfolio/
+            - link "이용후기" [ref=f66e73] [cursor=pointer]:
+              - /url: /postscript/
+          - generic [ref=f66e74]:
+            - link "솔루션 마켓" [ref=f66e75] [cursor=pointer]:
+              - /url: /store/wishket-packages/
+            - link "스토어" [ref=f66e76] [cursor=pointer]:
+              - /url: /store/
+        - generic [ref=f66e77]:
+          - generic [ref=f66e78]: 프로필을 완성하고
+          - generic [ref=f66e79]:
+            - text: 더 많은 프로젝트를
+            - text: 수주받아보세요
+          - link "내 프로필 입력하기" [ref=f66e80] [cursor=pointer]:
+            - /url: /partners/p/realks22/
+            - text: 내 프로필 입력하기
+            - img [ref=f66e81]
+          - img "광고 배너" [ref=f66e83]
+  - generic [ref=f66e86]:
+    - generic [ref=f66e87]:
+      - generic [ref=f66e88]:
+        - generic [ref=f66e89]:
+          - generic [ref=f66e90]:
+            - generic [ref=f66e91]: 알바/구직 매칭 플랫폼 - Web/App 개발 - GPS위치기반 출퇴근 관리, 실시간 알바공고&지원, 앱내 전자 계약서 체결, AI 회원 쳇봇
+            - button "URL 복사" [ref=f66e92] [cursor=pointer]:
+              - img [ref=f66e93]
+              - text: URL 복사
+          - generic [ref=f66e94]:
+            - text: 개발 · 디자인 · 기획
+            - text: 웹 · 안드로이드 · iOS
+            - text: 중개ㆍ매칭 플랫폼, SaaSㆍ솔루션
+        - generic [ref=f66e99]:
+          - generic [ref=f66e100]: 프로젝트 상세
+          - generic [ref=f66e101]:
+            - text: 인력파견 업체를 위한 **올인원 인력 관리 플랫폼**입니다.
+            - text: 파견 근로자(회원)와 파견업체(관리자) 두 역할을 지원하며, 채용공고 등록부터 지원/배정/출근확인/급여/계약까지 인력파견 업무 전 과정을 디지털화합니다.
+            - text: "- **웹**: https://humendhr.com (Next.js 16, Vercel 배포)"
+            - text: "- **Android 앱**: Capacitor 하이브리드 앱 (Google Play 배포)"
+            - text: "- **iOS 앱**: Capacitor 하이브리드 앱 (TestFlight/App Store 배포)"
+            - text: "### 기술 스택"
+            - text: "| 분류 | 기술 |"
+            - text: "|------|------|"
+            - text: "| 프레임워크 | Next.js 16 (App Router, Server Components, Server Actions) |"
+            - text: "| 언어 | TypeScript (strict mode) |"
+            - text: "| 인증/DB | Supabase (Auth + PostgreSQL + Storage + RLS) |"
+            - text: "| 스타일링 | TailwindCSS v4 + shadcn/ui (Radix UI) |"
+            - text: "| 모바일 앱 | Capacitor 8 (Android + iOS 하이브리드) |"
+            - text: "| 파일 저장 | Vercel Blob Storage |"
+            - text: "| 아이콘 | Lucide Icons |"
+            - text: "| 기타 | date-fns, recharts, jspdf, signature_pad, tiptap, resend, @dnd-kit, googleapis |"
+            - text: "---"
+            - text: "## 2) 작업 범위"
+            - text: "### 회원(파견 근로자) 기능"
+            - text: "- 회원가입/로그인 (전화번호, 구글 OAuth, Apple 로그인)"
+            - text: "- 채용공고 검색 및 지원"
+            - text: "- 이력서 관리 (프로필 사진, 건강검진증 업로드)"
+            - text: "- 근무 배정 확인 및 출근 체크 (GPS 지오펜싱)"
+            - text: "- 근무내역/급여 확인"
+            - text: "- 계약서 전자서명 (PDF 생성)"
+            - text: "- 푸시 알림 수신 (FCM)"
+            - text: "### 관리자(파견업체) 기능"
+            - text: "- 고객사(파견처) 관리 (위치 좌표, 현장 사진)"
+            - text: "- 채용공고 등록/관리 (시급제/기간제)"
+            - text: "- 지원자 승인/거절"
+            - text: "- 근무표 관리 (배정 등록/수정/삭제, 드래그앤드롭)"
+            - text: "- 출근 현황 실시간 모니터링 (ON/OFF/출근/노쇼/이탈)"
+            - text: "- FCM 푸시 알림 발송 (자동/수동)"
+            - text: "- 급여 관리 (Google Sheets 연동, 급여 계산)"
+            - text: "- 계약서 관리 (전자서명 확인)"
+            - text: "- 파트너 제휴 문의 관리"
+            - text: "### 시스템 기능"
+            - text: "- GPS 자동 출퇴근 확인"
+            - text: "- 실시간 채용공고&지원"
+            - text: "- 앱내 전자 근로계약서 체결"
+            - text: "- 이력서 관리 / 나이스 신원조회 기능"
+            - text: "- 자동 급여 정산 시스템 (구글시트 연동)"
+            - text: "- 알바생용 AI쳇봇 기능"
+            - text: "- FCM 푸시 알림 기능 (배정/출근/노쇼 자동 알림)"
+            - text: "- 인앱알림 기능"
+            - text: "- Cron 기반 출근 체크 (5분 간격, 최대 5회 알림 후 노쇼 처리)"
+            - text: "- RLS(Row Level Security) 기반 데이터 접근 제어"
+            - text: "- 웹/앱 오버레이 빌드 시스템 (app-native → app 덮어쓰기)"
+            - text: "---"
+            - text: "## 3) 주요 업무"
+            - text: "### 프론트엔드"
+            - text: "- Next.js 16 App Router 기반 웹 애플리케이션 개발"
+            - text: "- 서버 컴포넌트 / 클라이언트 컴포넌트 분리 설계"
+            - text: "- Server Actions를 활용한 데이터 뮤테이션"
+            - text: "- shadcn/ui 기반 반응형 UI 구현"
+            - text: "- 관리자 대시보드 (근무표, 급여, 계약서 등)"
+            - text: "### 백엔드"
+            - text: "- Supabase PostgreSQL 스키마 설계 (12+ 테이블)"
+            - text: "- RLS 정책 설계 (회원은 본인 데이터만, 관리자는 전체 접근)"
+            - text: "- API Routes 개발 (인증, 출근, 푸시, 파일 업로드 등)"
+            - text: "- Cron Job 구현 (출근 알림 자동 발송, 노쇼 처리)"
+            - text: "- Google Sheets API 연동 (급여 데이터 Import)"
+            - text: "### 모바일 앱"
+            - text: "- Capacitor 8 기반 Android/iOS 하이브리드 앱 개발"
+            - text: "- 웹/앱 오버레이 패턴 설계 (app-native 분리)"
+            - text: "- GPS 지오펜싱 출근 확인 시스템 구축"
+            - text: "- 백그라운드 위치 추적 (background-geolocation 플러그인)"
+            - text: "- FCM 푸시 알림 (토큰 관리, 채널 설정)"
+            - text: "- Google/Apple 네이티브 소셜 로그인"
+            - text: "- 앱 빌드 자동화 스크립트 (8단계 빌드 파이프라인)"
+            - text: "### 인프라/배포"
+            - text: "- Vercel 프로덕션 배포 (웹)"
+            - text: "- Android APK/AAB 빌드 및 Google Play 배포"
+            - text: "- iOS Archive 및 TestFlight/App Store 배포"
+            - text: "- Supabase 마이그레이션 관리 (40+ 마이그레이션)"
+            - text: "---"
+            - text: "## 4) 주안점"
+            - text: "### 지오펜싱 출근 확인 시스템"
+            - text: 인력파견 업무의 핵심인 **출근 확인을 자동화**했습니다. 실시간 위치 추적이 아닌 이벤트 기반 지오펜싱으로 배터리 소모를 최소화하면서 정확한 출근/이탈 기록을 남깁니다. 2km 접근 → 100m 도착 → 500m 이탈의 3단계 감지와, 하루 다수 근무의 순차 처리를 지원합니다.
+            - text: "### 웹/앱 코드 통합 관리"
+            - text: "하나의 코드베이스로 웹과 모바일 앱을 동시에 관리합니다. `app-native/` 오버레이 패턴으로 앱 전용 UI/로직을 분리하고, 빌드 스크립트가 자동으로 합성합니다. Server Actions는 웹에서만 동작하므로 앱용 API 레이어(`native-api/`)를 별도로 구성했습니다."
+            - text: "### 보안 설계"
+            - text: Supabase RLS로 데이터베이스 레벨에서 접근 제어를 적용했습니다. 회원은 본인 데이터만 조회/수정 가능하고, 관리자는 admins 테이블 존재 여부로 권한을 검증합니다. 서비스 키는 서버 전용으로 분리하고, 클라이언트에서는 anon key + RLS로만 접근합니다.
+            - text: "### 관리자 중심 운영 도구"
+            - text: 파견업체 실무자가 바로 사용할 수 있는 **운영 중심 관리자 페이지**를 구현했습니다. 근무표에서 배정/알림/출근 상태를 한 화면에서 확인하고, FCM 수동 발송, 급여 일괄 처리, 계약서 전자서명 관리 등 실무 업무를 효율화했습니다.
+            - text: "### 점진적 권한 요청"
+            - text: 설치 시 모든 권한을 한꺼번에 요청하지 않고, 필요한 시점에 단계적으로 요청합니다. 회원가입 시 기본 위치 권한, 지오펜싱 시작 시 백그라운드 권한, 권한 부족 시 설정 화면 유도로 사용자 거부감을 최소화했습니다.
+          - generic [ref=f66e102]:
+            - img [ref=f66e104]
+            - generic [ref=f66e105]:
+              - img [ref=f66e106]
+              - generic [ref=f66e107]: 안드로이드 앱
+            - generic [ref=f66e108]:
+              - img [ref=f66e109]
+              - generic [ref=f66e110]: 채용공고
+            - generic [ref=f66e111]:
+              - img [ref=f66e112]
+              - generic [ref=f66e113]: 회원 마이페이지
+            - generic [ref=f66e114]:
+              - img [ref=f66e115]
+              - generic [ref=f66e116]: 회원 급여요청 페이지
+            - generic [ref=f66e117]:
+              - img [ref=f66e118]
+              - generic [ref=f66e119]: 관리자 대시보드
+        - generic [ref=f66e122]:
+          - generic [ref=f66e123]:
+            - text: 파트너의 전체 포트폴리오
+            - generic [ref=f66e124]: 3/6
+          - generic [ref=f66e125]:
+            - link "알바/구직 매칭 플랫폼 - Web/App 개발 - GPS위치기반 출퇴근 관리, 실시간 알바공고&지원, 앱내 전자 계약서 체결, AI 회원 쳇봇" [ref=f66e126] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/288156
+              - generic [ref=f66e127]:
+                - img [ref=f66e130]
+                - generic [ref=f66e131]: 알바/구직 매칭 플랫폼 - Web/App 개발 - GPS위치기반 출퇴근 관리, 실시간 알바공고&지원, 앱내 전자 계약서 체결, AI 회원 쳇봇
+            - link "OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템" [ref=f66e132] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/282477
+              - generic [ref=f66e133]:
+                - img [ref=f66e136]
+                - generic [ref=f66e137]: OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템
+            - link "AI 실시간 영어회화 코칭 앱 MVP" [ref=f66e138] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/300536
+              - generic [ref=f66e139]:
+                - img [ref=f66e142]
+                - generic [ref=f66e143]: AI 실시간 영어회화 코칭 앱 MVP
+            - link "인력 도급 업체 홈페이지 제작" [ref=f66e144] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/291447
+              - generic [ref=f66e145]:
+                - img [ref=f66e148]
+                - generic [ref=f66e149]: 인력 도급 업체 홈페이지 제작
+            - paragraph
+          - img [ref=f66e151] [cursor=pointer]
+          - img [ref=f66e153] [cursor=pointer]
+        - generic [ref=f66e156]:
+          - generic [ref=f66e157]:
+            - text: 파트너의 유사한 포트폴리오
+            - generic [ref=f66e158]: 1/5
+          - generic [ref=f66e159]:
+            - link "플러스 [구현데모]제조업 B2B 구매 시스템" [ref=f66e160] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/302860
+              - generic [ref=f66e161]:
+                - generic [ref=f66e162]:
+                  - generic [ref=f66e164]:
+                    - img [ref=f66e165]
+                    - text: 플러스
+                  - img [ref=f66e167]
+                - generic [ref=f66e168]: "[구현데모]제조업 B2B 구매 시스템"
+            - link "플러스 건설회사 현장 통합 관리 플랫폼 - GPS 자동 출퇴근, 자동 임금계산, 자재발주,관리, 인원관리, 안전관리, 장비관리등" [ref=f66e169] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/298130
+              - generic [ref=f66e170]:
+                - generic [ref=f66e171]:
+                  - generic [ref=f66e173]:
+                    - img [ref=f66e174]
+                    - text: 플러스
+                  - img [ref=f66e176]
+                - generic [ref=f66e177]: 건설회사 현장 통합 관리 플랫폼 - GPS 자동 출퇴근, 자동 임금계산, 자재발주,관리, 인원관리, 안전관리, 장비관리등
+            - link "플러스 알바 구직사이트 매칭앱 개발(O2O) - 구직.구인 공고. GPS기반 자동 출퇴근, 전자계약서 체결, 자동급여계산, 업무자동화, 이력서 관리, 구글시트연동, 알림기능" [ref=f66e178] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/293105
+              - generic [ref=f66e179]:
+                - generic [ref=f66e180]:
+                  - generic [ref=f66e182]:
+                    - img [ref=f66e183]
+                    - text: 플러스
+                  - img [ref=f66e185]
+                - generic [ref=f66e186]: 알바 구직사이트 매칭앱 개발(O2O) - 구직.구인 공고. GPS기반 자동 출퇴근, 전자계약서 체결, 자동급여계산, 업무자동화, 이력서 관리, 구글시트연동, 알림기능
+            - link "Tubelet — 구독하는 YouTube를 매일 아침 한 장의 다이제스트로..." [ref=f66e187] [cursor=pointer]:
+              - /url: /partners/p/realks22/portfolio/294573
+              - generic [ref=f66e188]:
+                - img [ref=f66e191]
+                - generic [ref=f66e192]: Tubelet — 구독하는 YouTube를 매일 아침 한 장의 다이제스트로...
+            - paragraph
+          - img [ref=f66e194] [cursor=pointer]
+      - generic [ref=f66e196]:
+        - generic [ref=f66e197]:
+          - img [ref=f66e198]
+          - generic [ref=f66e199]:
+            - link "realks22" [ref=f66e200] [cursor=pointer]:
+              - /url: /partners/p/realks22/
+              - generic [ref=f66e201]: realks22
+            - generic [ref=f66e202]: 개발 · 개인사업자
+        - generic [ref=f66e203]:
+          - generic [ref=f66e204]:
+            - generic [ref=f66e205]: 참여 기간
+            - generic [ref=f66e206]: 2025.10. ~ 2025.12.
+          - generic [ref=f66e207]:
+            - generic [ref=f66e208]: 참여율
+            - img [ref=f66e211] [cursor=pointer]
+            - generic [ref=f66e212]: 100%
+          - generic [ref=f66e213]:
+            - generic [ref=f66e214]: 고객사
+            - generic [ref=f66e215]: Humend HR
+          - generic [ref=f66e216]:
+            - generic [ref=f66e217]: 역할
+            - generic [ref=f66e218]: 기획 개발
+          - generic [ref=f66e219]:
+            - generic [ref=f66e220]: 관련 기술
+            - generic [ref=f66e221]:
+              - generic [ref=f66e222]: fcm
+              - generic [ref=f66e223]: Google Maps API
+              - generic [ref=f66e224]: PostgreSQL
+              - generic [ref=f66e225]: vercel
+              - generic [ref=f66e226]: next.js
+              - generic [ref=f66e227]: supabase
+              - generic [ref=f66e228]: Firebase
+              - generic [ref=f66e229]: React
+          - link "결과물 확인하기" [ref=f66e230] [cursor=pointer]:
+            - /url: https://humendhr.com/
+            - generic [ref=f66e231]:
+              - text: 결과물 확인하기
+              - img [ref=f66e232]
+        - generic [ref=f66e233]:
+          - button "삭제" [ref=f66e234] [cursor=pointer]
+          - button "수정" [ref=f66e235] [cursor=pointer]
+    - paragraph
+  - contentinfo [ref=f66e236]:
+    - generic [ref=f66e237]:
+      - generic [ref=f66e238]:
+        - generic [ref=f66e239]:
+          - generic [ref=f66e240]: 서비스 전체보기
+          - link "위시켓" [ref=f66e241] [cursor=pointer]:
+            - /url: https://www.wishket.com/
+            - img [ref=f66e242]
+            - text: 위시켓
+          - link "요즘IT" [ref=f66e243] [cursor=pointer]:
+            - /url: /magazine/
+            - img [ref=f66e244]
+            - text: 요즘IT
+          - link "AIDP - AX" [ref=f66e245] [cursor=pointer]:
+            - /url: https://ax.ai-delivery.work/
+            - img [ref=f66e246]
+            - text: AIDP - AX
+          - link "Rise ERP" [ref=f66e247] [cursor=pointer]:
+            - /url: https://rise.ai-delivery.work/
+            - img [ref=f66e248]
+            - text: Rise ERP
+        - generic [ref=f66e249]:
+          - link [ref=f66e250] [cursor=pointer]:
+            - /url: https://www.facebook.com/wishket
+            - img [ref=f66e251]
+          - link [ref=f66e252] [cursor=pointer]:
+            - /url: https://blog.wishket.com/
+            - img [ref=f66e253]
+          - link [ref=f66e254] [cursor=pointer]:
+            - /url: https://blog.naver.com/wishket/
+            - img [ref=f66e255]
+      - generic [ref=f66e256]:
+        - generic [ref=f66e257]:
+          - paragraph [ref=f66e258]:
+            - img [ref=f66e259]
+            - text: 고객 문의
+          - link "02-6925-4849" [ref=f66e260] [cursor=pointer]:
+            - /url: tel:02-6925-4849
+          - generic [ref=f66e261]:
+            - generic [ref=f66e262]: 10:00-18:00
+            - generic [ref=f66e263]: 주말·공휴일 제외
+            - link "help@wishket.com" [ref=f66e264] [cursor=pointer]:
+              - /url: mailto:help@wishket.com
+        - generic [ref=f66e265]:
+          - paragraph [ref=f66e266]: 위시켓
+          - link "위시켓 소개" [ref=f66e267] [cursor=pointer]:
+            - /url: /company-intro/
+          - link "신뢰와 안전" [ref=f66e268] [cursor=pointer]:
+            - /url: /trust-safety/
+        - generic [ref=f66e269]:
+          - paragraph [ref=f66e270]: 이용방법
+          - link "클라이언트 이용방법" [ref=f66e271] [cursor=pointer]:
+            - /url: /customer-support/client/use-guide
+          - link "파트너스 이용방법" [ref=f66e272] [cursor=pointer]:
+            - /url: /customer-support/partner/use-guide
+          - link "파트너 등급" [ref=f66e273] [cursor=pointer]:
+            - /url: /customer-support/partner/grade/
+          - link "이용요금" [ref=f66e274] [cursor=pointer]:
+            - /url: /customer-support/price/
+        - generic [ref=f66e275]:
+          - paragraph [ref=f66e276]: 고객센터
+          - link "클라이언트 고객센터" [ref=f66e277] [cursor=pointer]:
+            - /url: /customer-support/client/
+          - link "파트너스 고객센터" [ref=f66e278] [cursor=pointer]:
+            - /url: /customer-support/partner/
+        - generic [ref=f66e279]:
+          - link "뉴스센터" [ref=f66e280] [cursor=pointer]:
+            - /url: /news-center/all/
+          - link "위시켓 스토어" [ref=f66e281] [cursor=pointer]:
+            - /url: /store/
+          - link "솔루션 마켓" [ref=f66e282] [cursor=pointer]:
+            - /url: /store/wishket-packages/
+          - link "통합빌링 서비스" [ref=f66e283] [cursor=pointer]:
+            - /url: /unity_bill/
+      - generic [ref=f66e284]:
+        - link "이용약관" [ref=f66e285] [cursor=pointer]:
+          - /url: https://auth.wishket.com/terms/service
+        - link "개인정보 처리방침" [ref=f66e287] [cursor=pointer]:
+          - /url: https://auth.wishket.com/terms/privacy
+      - generic [ref=f66e288]:
+        - generic [ref=f66e289]:
+          - generic [ref=f66e290]: ㈜위시켓
+          - generic [ref=f66e292]: "대표이사 : 박우범"
+          - generic [ref=f66e294]: 서울특별시 강남구 테헤란로 211 한국고등교육재단빌딩 3층 ㈜위시켓
+        - generic [ref=f66e295]:
+          - generic [ref=f66e296]: "사업자등록번호 : 209-81-57303"
+          - generic [ref=f66e298]: "통신판매업신고 : 제2018-서울강남-02337 호"
+          - generic [ref=f66e300]: "직업정보제공사업 신고번호 : J1200020180019"
+        - generic [ref=f66e301]: © 2013 Wishket Corp.
+  - generic [ref=f66e302]:
+    - navigation [ref=f66e303]:
+      - generic [ref=f66e304]: 2026년 07월
+      - img [ref=f66e306] [cursor=pointer]
+    - generic [ref=f66e319]:
+      - generic [ref=f66e320]:
+        - generic [ref=f66e321]: 일
+        - generic [ref=f66e322]: 월
+        - generic [ref=f66e323]: 화
+        - generic [ref=f66e324]: 수
+        - generic [ref=f66e325]: 목
+        - generic [ref=f66e326]: 금
+        - generic [ref=f66e327]: 토
+      - generic [ref=f66e328]:
+        - generic [ref=f66e332] [cursor=pointer]: "1"
+        - generic [ref=f66e333] [cursor=pointer]: "2"
+        - generic [ref=f66e334] [cursor=pointer]: "3"
+        - generic [ref=f66e335] [cursor=pointer]: "4"
+        - generic [ref=f66e336] [cursor=pointer]: "5"
+        - generic [ref=f66e337] [cursor=pointer]: "6"
+        - generic [ref=f66e338] [cursor=pointer]: "7"
+        - generic [ref=f66e339] [cursor=pointer]: "8"
+        - generic [ref=f66e340] [cursor=pointer]: "9"
+        - generic [ref=f66e341] [cursor=pointer]: "10"
+        - generic [ref=f66e342] [cursor=pointer]: "11"
+        - generic [ref=f66e343] [cursor=pointer]: "12"
+        - generic [ref=f66e344] [cursor=pointer]: "13"
+        - generic [ref=f66e345] [cursor=pointer]: "14"
+        - generic [ref=f66e346] [cursor=pointer]: "15"
+        - generic [ref=f66e347] [cursor=pointer]: "16"
+        - generic [ref=f66e348] [cursor=pointer]: "17"
+        - generic [ref=f66e349] [cursor=pointer]: "18"
+        - generic [ref=f66e350] [cursor=pointer]: "19"
+        - generic [ref=f66e351] [cursor=pointer]: "20"
+        - generic [ref=f66e352] [cursor=pointer]: "21"
+        - generic [ref=f66e353] [cursor=pointer]: "22"
+        - generic [ref=f66e354] [cursor=pointer]: "23"
+        - generic [ref=f66e355] [cursor=pointer]: "24"
+        - generic [ref=f66e356] [cursor=pointer]: "25"
+        - generic [ref=f66e357] [cursor=pointer]: "26"
+        - generic [ref=f66e358] [cursor=pointer]: "27"
+        - generic [ref=f66e359] [cursor=pointer]: "28"
+        - generic [ref=f66e360] [cursor=pointer]: "29"
+        - generic [ref=f66e361] [cursor=pointer]: "30"
+        - generic [ref=f66e362] [cursor=pointer]: "31"
+  - button "위시켓(wishket) 상담 버튼 , there are unread messages" [ref=f66e365]:
+    - generic [ref=f66e366] [cursor=pointer]:
+      - generic [ref=f66e367]: 위시켓(wishket) 상담 버튼
+      - img [ref=f66e369]
+      - status ", there are unread messages" [ref=f66e371]

@@ -1,0 +1,156 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - img [ref=f1e6]
+        - generic [ref=f1e9]:
+          - generic [ref=f1e10]: TradeCore ERP
+          - generic [ref=f1e11]: 무역·수출입 통합관리
+      - generic [ref=f1e13]: 메뉴
+      - navigation [ref=f1e14]:
+        - link "대시보드" [ref=f1e15] [cursor=pointer]:
+          - /url: /demo
+          - img [ref=f1e16]
+          - generic [ref=f1e21]: 대시보드
+        - link "견적서" [ref=f1e22] [cursor=pointer]:
+          - /url: /demo/quotes
+          - img [ref=f1e23]
+          - generic [ref=f1e26]: 견적서
+        - link "발주 관리 (PO)" [ref=f1e27] [cursor=pointer]:
+          - /url: /demo/orders
+          - img [ref=f1e28]
+          - generic [ref=f1e31]: 발주 관리 (PO)
+        - link "선적 스케줄" [ref=f1e32] [cursor=pointer]:
+          - /url: /demo/shipments
+          - img [ref=f1e33]
+          - generic [ref=f1e37]: 선적 스케줄
+        - link "AI 메일함 2" [ref=f1e38] [cursor=pointer]:
+          - /url: /demo/mail
+          - img [ref=f1e39]
+          - generic [ref=f1e43]: AI 메일함
+          - generic [ref=f1e44]: "2"
+        - link "자연어 검색" [ref=f1e45] [cursor=pointer]:
+          - /url: /demo/search
+          - img [ref=f1e46]
+          - generic [ref=f1e49]: 자연어 검색
+          - img [ref=f1e50]
+      - generic [ref=f1e53]:
+        - button "데모 초기화" [ref=f1e54]:
+          - img [ref=f1e55]
+          - text: 데모 초기화
+        - link "제안서로 돌아가기" [ref=f1e58] [cursor=pointer]:
+          - /url: /
+          - img [ref=f1e59]
+          - text: 제안서로 돌아가기
+    - generic [ref=f1e61]:
+      - banner [ref=f1e62]:
+        - generic [ref=f1e64]:
+          - img [ref=f1e65]
+          - 'textbox "자연어로 검색 — 예: 일본 거래처 미회신 메일, 납기 임박 발주" [ref=f1e68]'
+          - generic [ref=f1e69]: ✦ AI
+        - generic [ref=f1e70]:
+          - generic "미회신 2건" [ref=f1e71]:
+            - img [ref=f1e72]
+          - generic [ref=f1e76]:
+            - button "영업" [ref=f1e77]
+            - button "관리자" [ref=f1e78]
+      - generic [ref=f1e79]:
+        - img [ref=f1e80]
+        - text: 시연용 데모 — 실제 데이터·로그인 없이 동작합니다. AI 분석/검색은 목업이며, 실제 구축 시 OpenAI API로 연동됩니다.
+      - main [ref=f1e83]:
+        - generic [ref=f1e84]:
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]:
+              - heading "AI 메일함" [level=1] [ref=f1e87]
+              - paragraph [ref=f1e88]: "사내 메일 동기화 → 다국어 분석·클레임 선별·자동 견적·미회신 탐지. (데모: 분석 결과는 목업, 실제는 OpenAI 연동)"
+            - generic [ref=f1e90]:
+              - img [ref=f1e91]
+              - text: 2 미열람
+          - generic [ref=f1e94]:
+            - generic [ref=f1e96]:
+              - button "田中 浩 (Sakura Trading) 🇯🇵 見積依頼：精密シャフト追加発注の件 견적 요청" [ref=f1e97]:
+                - generic [ref=f1e98]:
+                  - generic [ref=f1e101]: 田中 浩 (Sakura Trading)
+                  - generic [ref=f1e102]: 🇯🇵
+                - generic [ref=f1e103]: 見積依頼：精密シャフト追加発注の件
+                - generic [ref=f1e105]: 견적 요청
+              - button "李伟 (上海远洋贸易) 🇨🇳 关于特殊钢表面质量问题的索赔 클레임" [ref=f1e106]:
+                - generic [ref=f1e107]:
+                  - generic [ref=f1e110]: 李伟 (上海远洋贸易)
+                  - generic [ref=f1e111]: 🇨🇳
+                - generic [ref=f1e112]: 关于特殊钢表面质量问题的索赔
+                - generic [ref=f1e114]: 클레임
+              - button "Michael Brooks (Golden Harvest) 🇺🇸 PO-2606-025 shipping schedule confirmation 선적/납기" [ref=f1e115]:
+                - generic [ref=f1e116]:
+                  - generic [ref=f1e118]: Michael Brooks (Golden Harvest)
+                  - generic [ref=f1e119]: 🇺🇸
+                - generic [ref=f1e120]: PO-2606-025 shipping schedule confirmation
+                - generic [ref=f1e122]: 선적/납기
+              - 'button "Sarah Kim (Pacific Rim) 🇺🇸 Re: Connector samples follow-up 견적 요청 6일 미회신" [ref=f1e123]':
+                - generic [ref=f1e124]:
+                  - generic [ref=f1e126]: Sarah Kim (Pacific Rim)
+                  - generic [ref=f1e127]: 🇺🇸
+                - generic [ref=f1e128]: "Re: Connector samples follow-up"
+                - generic [ref=f1e129]:
+                  - generic [ref=f1e130]: 견적 요청
+                  - generic [ref=f1e131]:
+                    - img [ref=f1e132]
+                    - text: 6일 미회신
+              - button "山本 健司 (九州産業) 🇯🇵 Globe Valve 納期確認のお願い 선적/납기 8일 미회신" [ref=f1e135]:
+                - generic [ref=f1e136]:
+                  - generic [ref=f1e138]: 山本 健司 (九州産業)
+                  - generic [ref=f1e139]: 🇯🇵
+                - generic [ref=f1e140]: Globe Valve 納期確認のお願い
+                - generic [ref=f1e141]:
+                  - generic [ref=f1e142]: 선적/납기
+                  - generic [ref=f1e143]:
+                    - img [ref=f1e144]
+                    - text: 8일 미회신
+            - generic [ref=f1e147]:
+              - generic [ref=f1e148]:
+                - generic [ref=f1e149]:
+                  - generic [ref=f1e150]:
+                    - heading "見積依頼：精密シャフト追加発注の件" [level=2] [ref=f1e151]
+                    - generic [ref=f1e152]: 2026-06-29 09:14
+                  - generic [ref=f1e153]: 田中 浩 (Sakura Trading) · tanaka@sakura-trading.co.jp · 日本語 🇯🇵
+                - generic [ref=f1e154]: いつもお世話になっております。 精密シャフトA-200を追加で800個、ベアリングハウジングBH-12を400個、見積をお願いいたします。 納期は8月上旬を希望します。FOB Busan建てでお願いします。
+              - generic [ref=f1e155]:
+                - generic [ref=f1e156]:
+                  - generic [ref=f1e157]:
+                    - img [ref=f1e158]
+                    - text: AI 분석
+                  - generic [ref=f1e161]:
+                    - generic [ref=f1e162]: 견적 요청
+                    - generic [ref=f1e163]: 긴급
+                - generic [ref=f1e164]:
+                  - generic [ref=f1e165]:
+                    - generic [ref=f1e166]:
+                      - img [ref=f1e167]
+                      - text: 요약
+                    - paragraph [ref=f1e170]: 정밀 샤프트 A-200 800EA, 베어링 하우징 BH-12 400EA 추가 발주 견적 요청. 납기 8월 초 희망, FOB Busan.
+                  - generic [ref=f1e171]:
+                    - generic [ref=f1e172]:
+                      - img [ref=f1e173]
+                      - text: 한국어 번역
+                    - paragraph [ref=f1e177]: 늘 신세 지고 있습니다. 정밀 샤프트 A-200 800개, 베어링 하우징 BH-12 400개 견적 부탁드립니다. 납기는 8월 초 희망, FOB Busan 조건으로 부탁드립니다.
+                  - generic [ref=f1e178]:
+                    - generic [ref=f1e179]:
+                      - img [ref=f1e180]
+                      - text: 추출된 견적 품목
+                    - table [ref=f1e183]:
+                      - rowgroup [ref=f1e184]:
+                        - row "정밀 샤프트 A-200 800EA ¥3,200" [ref=f1e185]:
+                          - cell "정밀 샤프트 A-200" [ref=f1e186]
+                          - cell "800EA" [ref=f1e187]
+                          - cell "¥3,200" [ref=f1e188]
+                        - row "베어링 하우징 BH-12 400EA ¥1,850" [ref=f1e189]:
+                          - cell "베어링 하우징 BH-12" [ref=f1e190]
+                          - cell "400EA" [ref=f1e191]
+                          - cell "¥1,850" [ref=f1e192]
+                  - generic [ref=f1e193]:
+                    - button "견적 초안 AI 자동생성" [ref=f1e194]:
+                      - img [ref=f1e195]
+                      - text: 견적 초안 AI 자동생성
+                    - generic [ref=f1e198]: 거래처 · Sakura Trading Co., Ltd.
+  - button "Open Next.js Dev Tools" [ref=f1e204] [cursor=pointer]:
+    - img [ref=f1e205]

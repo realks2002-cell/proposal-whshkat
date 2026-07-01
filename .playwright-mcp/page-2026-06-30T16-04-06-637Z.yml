@@ -1,0 +1,287 @@
+- generic [active] [ref=f95e1]:
+  - banner [ref=f95e2]:
+    - generic [ref=f95e4]:
+      - generic [ref=f95e5]: Wednesday, July 1, 2026
+      - generic [ref=f95e6]: PORTFOLIO EDITION
+      - link "위시켓 프로필" [ref=f95e7] [cursor=pointer]:
+        - /url: https://www.wishket.com/partners/p/realks22/
+        - text: 위시켓 프로필
+        - img [ref=f95e8]
+    - generic [ref=f95e12]:
+      - generic [ref=f95e13]: EST. 2025
+      - link "Bizstart" [ref=f95e14] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f95e15]: 22 STORIES
+    - navigation [ref=f95e16]:
+      - generic [ref=f95e17]:
+        - link "Work" [ref=f95e18] [cursor=pointer]:
+          - /url: /#work
+        - link "About" [ref=f95e19] [cursor=pointer]:
+          - /url: /#about
+        - link "GitHub" [ref=f95e20] [cursor=pointer]:
+          - /url: https://github.com/realks2002-cell
+        - link "Contact" [ref=f95e21] [cursor=pointer]:
+          - /url: /#contact
+    - generic [ref=f95e23]:
+      - generic [ref=f95e24]: Available
+      - generic [ref=f95e29]:
+        - generic [ref=f95e30]:
+          - text: "[구현데모]제조업 B2B 구매 시스템"
+          - generic [ref=f95e31]: ◆
+        - generic [ref=f95e32]:
+          - text: 건설회사 현장 통합 관리 플랫폼
+          - generic [ref=f95e33]: ◆
+        - generic [ref=f95e34]:
+          - text: 학원 키오스크 제작
+          - generic [ref=f95e35]: ◆
+        - generic [ref=f95e36]:
+          - text: 알바 구직사이트 매칭앱 개발(O2O)
+          - generic [ref=f95e37]: ◆
+        - generic [ref=f95e38]:
+          - text: Tubelet
+          - generic [ref=f95e39]: ◆
+        - generic [ref=f95e40]:
+          - text: 인테리어 3D랜더링 시뮬레이션 SaaS
+          - generic [ref=f95e41]: ◆
+        - generic [ref=f95e42]:
+          - text: 미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템
+          - generic [ref=f95e43]: ◆
+        - generic [ref=f95e44]:
+          - text: 가사도우미 매칭 플랫폼
+          - generic [ref=f95e45]: ◆
+        - generic [ref=f95e46]:
+          - text: 알바/구직 매칭 플랫폼
+          - generic [ref=f95e47]: ◆
+        - generic [ref=f95e48]:
+          - text: OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템
+          - generic [ref=f95e49]: ◆
+        - generic [ref=f95e50]:
+          - text: AI 실시간 영어회화 코칭 앱 MVP
+          - generic [ref=f95e51]: ◆
+        - generic [ref=f95e52]:
+          - text: 인력 도급 업체 홈페이지 제작
+          - generic [ref=f95e53]: ◆
+        - generic [ref=f95e54]:
+          - text: 동서대학교 학생 진로 로드맵 디자인 제작 납품
+          - generic [ref=f95e55]: ◆
+        - generic [ref=f95e56]:
+          - text: 경영정보시스템(EIS) 구축
+          - generic [ref=f95e57]: ◆
+        - generic [ref=f95e58]:
+          - text: 가사도우미, 동행서비스 플랫폼
+          - generic [ref=f95e59]: ◆
+        - generic [ref=f95e60]:
+          - text: 중소여행사 결재연동 홈페이지 구축
+          - generic [ref=f95e61]: ◆
+        - generic [ref=f95e62]:
+          - text: IT기업 홈페이지 제작
+          - generic [ref=f95e63]: ◆
+        - generic [ref=f95e64]:
+          - text: 인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축
+          - generic [ref=f95e65]: ◆
+        - generic [ref=f95e66]:
+          - text: 센서 제조기업 다국어 지원 홈페이지 구축
+          - generic [ref=f95e67]: ◆
+        - generic [ref=f95e68]:
+          - text: Audio 합성 플랫폼 (BGM/성우 합성 )
+          - generic [ref=f95e69]: ◆
+        - generic [ref=f95e70]:
+          - text: 독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작
+          - generic [ref=f95e71]: ◆
+        - generic [ref=f95e72]:
+          - text: 학원 홈페이지 및 학생 관리 플랫폼 개발
+          - generic [ref=f95e73]: ◆
+        - generic [ref=f95e74]:
+          - text: "[구현데모]제조업 B2B 구매 시스템"
+          - generic [ref=f95e75]: ◆
+        - generic [ref=f95e76]:
+          - text: 건설회사 현장 통합 관리 플랫폼
+          - generic [ref=f95e77]: ◆
+        - generic [ref=f95e78]:
+          - text: 학원 키오스크 제작
+          - generic [ref=f95e79]: ◆
+        - generic [ref=f95e80]:
+          - text: 알바 구직사이트 매칭앱 개발(O2O)
+          - generic [ref=f95e81]: ◆
+        - generic [ref=f95e82]:
+          - text: Tubelet
+          - generic [ref=f95e83]: ◆
+        - generic [ref=f95e84]:
+          - text: 인테리어 3D랜더링 시뮬레이션 SaaS
+          - generic [ref=f95e85]: ◆
+        - generic [ref=f95e86]:
+          - text: 미국정보 조달 입찰 정보 자동.수집분석 인텔리전트 시스템
+          - generic [ref=f95e87]: ◆
+        - generic [ref=f95e88]:
+          - text: 가사도우미 매칭 플랫폼
+          - generic [ref=f95e89]: ◆
+        - generic [ref=f95e90]:
+          - text: 알바/구직 매칭 플랫폼
+          - generic [ref=f95e91]: ◆
+        - generic [ref=f95e92]:
+          - text: OCR과 쳇GPT를 이용한 계약서 자동 분석 및 관리시스템
+          - generic [ref=f95e93]: ◆
+        - generic [ref=f95e94]:
+          - text: AI 실시간 영어회화 코칭 앱 MVP
+          - generic [ref=f95e95]: ◆
+        - generic [ref=f95e96]:
+          - text: 인력 도급 업체 홈페이지 제작
+          - generic [ref=f95e97]: ◆
+        - generic [ref=f95e98]:
+          - text: 동서대학교 학생 진로 로드맵 디자인 제작 납품
+          - generic [ref=f95e99]: ◆
+        - generic [ref=f95e100]:
+          - text: 경영정보시스템(EIS) 구축
+          - generic [ref=f95e101]: ◆
+        - generic [ref=f95e102]:
+          - text: 가사도우미, 동행서비스 플랫폼
+          - generic [ref=f95e103]: ◆
+        - generic [ref=f95e104]:
+          - text: 중소여행사 결재연동 홈페이지 구축
+          - generic [ref=f95e105]: ◆
+        - generic [ref=f95e106]:
+          - text: IT기업 홈페이지 제작
+          - generic [ref=f95e107]: ◆
+        - generic [ref=f95e108]:
+          - text: 인력 아웃소싱업체 웹페이지 및 관리 플렛폼 구축
+          - generic [ref=f95e109]: ◆
+        - generic [ref=f95e110]:
+          - text: 센서 제조기업 다국어 지원 홈페이지 구축
+          - generic [ref=f95e111]: ◆
+        - generic [ref=f95e112]:
+          - text: Audio 합성 플랫폼 (BGM/성우 합성 )
+          - generic [ref=f95e113]: ◆
+        - generic [ref=f95e114]:
+          - text: 독학재수학원 반응형 웹사이트 및 관리형 플랫폼 제작
+          - generic [ref=f95e115]: ◆
+        - generic [ref=f95e116]:
+          - text: 학원 홈페이지 및 학생 관리 플랫폼 개발
+          - generic [ref=f95e117]: ◆
+  - main [ref=f95e118]:
+    - article [ref=f95e119]:
+      - link "전체 작업" [ref=f95e120] [cursor=pointer]:
+        - /url: /#work
+        - img [ref=f95e121]
+        - text: 전체 작업
+      - generic [ref=f95e123]:
+        - paragraph [ref=f95e124]: POSㆍ키오스크
+        - heading "학원 키오스크 제작" [level=1] [ref=f95e125]
+        - paragraph [ref=f95e126]: QR등원/ 퇴원, 수강신청, 면담신청, 자습실 자리 예약, 학부모 알림 등
+        - generic [ref=f95e127]:
+          - generic [ref=f95e128]: 역할 기획,디자인,개발,배포
+          - generic [ref=f95e129]: 기간 2026.02. – 2026.02.
+          - generic [ref=f95e130]: 고객사 국풍국어학원
+          - link "결과물 GitHub 보기" [ref=f95e131] [cursor=pointer]:
+            - /url: https://github.com/realks2002-cell/kiosk
+            - text: 결과물 GitHub 보기
+            - img [ref=f95e132]
+      - figure [ref=f95e135]:
+        - img "학원 키오스크 제작" [ref=f95e136]
+      - generic [ref=f95e137]:
+        - generic [ref=f95e138]:
+          - heading "핵심 기능" [level=3] [ref=f95e139]: 핵심 기능
+          - figure [ref=f95e141]:
+            - img "화면" [ref=f95e142]
+          - paragraph [ref=f95e143]: QR코드 등원 체크인
+          - paragraph [ref=f95e144]: 학생이 키오스크에서 QR코드로 등원을 체크하는 기능입니다. 체크인시 학부모에게 알림이 자동 발송 됩니다.
+          - figure [ref=f95e145]:
+            - img "화면" [ref=f95e146]
+          - paragraph [ref=f95e147]: 교재신청
+          - paragraph [ref=f95e148]: 키오스크를 통해 교재를 신청하는 화면 입니다. 관리자가 교재를 등록하고 학생이 신청하면 배포하는 구조 입니다.
+          - figure [ref=f95e149]:
+            - img "화면" [ref=f95e150]
+          - paragraph [ref=f95e151]: 수강신청
+          - paragraph [ref=f95e152]: 학생이 다음달 수강신청을 키오스크에서 하는 기능입니다. 관리자가 다음달 과정을 등록하면 키오스크에서 수강신청이 가능하게 됩니다.
+          - figure [ref=f95e153]:
+            - img "화면" [ref=f95e154]
+          - paragraph [ref=f95e155]: 담당 선생님 면담신청
+          - paragraph [ref=f95e156]: 학생이 필요할 경우 담당 선생님과 면담을 신청할 수 있습니다. 선생님이 가능시간을 미리 스케쥴에 등록하면 학생이 신청하여 면담이 성사됩니다.
+          - figure [ref=f95e157]:
+            - img "화면" [ref=f95e158]
+          - paragraph [ref=f95e159]: 자습실 자리 예약
+          - paragraph [ref=f95e160]: 미리 자습실의 좌석현황을 확인하고 좌석을 예약하여 자습을 할 수 있습니다. 자습실 관리에 필요한 기능 입니다..
+          - heading "프로젝트 상세" [level=3] [ref=f95e161]: 프로젝트 상세
+          - paragraph [ref=f95e163]: 본 앱 및 서비스는 국풍국어학원-신갈관에서 실제 운영되고 있는 서비스 입니다. 다른 개발자의 데모 포토폴리오와는 다르다는 점을 알려 드립니다. 이점을 개발자 선정시 꼭 확인하셔야 사전에 피해를 막을수 있습니다.
+          - paragraph [ref=f95e164]: 1) 포트폴리오 소개
+          - paragraph [ref=f95e165]: 중·고등 학원을 위한 무인 출결·자습실 관리 키오스크입니다. 국풍국어학원-신갈관을 대상으로, 학생이
+          - paragraph [ref=f95e166]: 직접 등하원을 체크인하고 자습실 좌석·수강·교재·면담을 셀프로 신청하는 태블릿 키오스크를
+          - paragraph [ref=f95e167]: 개발했습니다. 데스크 업무를 줄이고, 등하원 시 학부모에게 즉시 알림이 가도록 설계한 교육(EduTech)
+          - paragraph [ref=f95e168]: 카테고리 서비스입니다.
+          - paragraph [ref=f95e169]: 2) 작업 범위
+          - paragraph [ref=f95e170]: 화면 설계(IA), UI/UX 디자인, 디자인 시스템(컬러 토큰·타이포·컴포넌트) 구축, 프론트엔드 개발을
+          - paragraph [ref=f95e171]: 진행했습니다. 태블릿 세로(포트레이트) 화면에 최적화했으며, 안드로이드/아이패드 태블릿 거치형 +
+          - paragraph [ref=f95e172]: 키오스크 모드(화면 고정) 환경을 지원합니다. 브라우저에서 바로 구동되는 무빌드 웹앱 형태로, 별도
+          - paragraph [ref=f95e173]: 설치 없이 태블릿에 띄워 키오스크로 사용할 수 있습니다.
+          - paragraph [ref=f95e174]: 3) 주요 업무
+          - paragraph [ref=f95e175]: 핵심 기능으로 ① QR·PIN 이중 방식 등하원 체크인과 학부모 알림톡 발송, ② 자습실 좌석 예약(1·2자습실
+          - paragraph [ref=f95e176]: 좌석맵, 빈자리·사용중·내 선택·점검중 상태 구분, 이용 시간 지정), ③ 고등부 국어
+          - paragraph [ref=f95e177]: 수강신청(강사·시간·잔여석 선택), ④ 교재신청(복수 선택·합계 계산), ⑤ 선생님·날짜·시간 기반 면담
+          - paragraph [ref=f95e178]: 예약을 구현했습니다. 메인 홈, 체크인, 좌석맵, 신청, 완료(알림톡 미리보기) 페이지를 구성하고, 작업
+          - paragraph [ref=f95e179]: 완료 후 자동 홈 복귀 흐름까지 처리했습니다.
+          - paragraph [ref=f95e180]: 4) 주안점
+          - paragraph [ref=f95e181]: 키오스크 특성상 누구나 직관적으로 쓸 수 있는 큰 터치 영역과 명확한 동선을 최우선으로 했습니다.
+          - paragraph [ref=f95e182]: 디자인은 Radix 기반 컬러 토큰과 4/8 그리드 여백 시스템으로 일관성을 확보했고, WCAG AA 대비를
+          - paragraph [ref=f95e183]: 충족하도록 색을 검증했습니다. 또한 등하원 시 학부모 알림을 통한 안심 서비스, 좌석 노쇼 방지를 위한
+          - paragraph [ref=f95e184]: 체크인 연동 등 학원 운영의 실제 페인포인트 해결에 중점을 두었습니다.
+          - figure "키오스크 화면에 학생이 QR로 접속한 화면입니다. 로그인과 동시에 등원이 처리되고 수강신청, 교재신청, 자습실 자리 예약을 할 수 있습니다." [ref=f95e185]:
+            - img "키오스크 화면에 학생이 QR로 접속한 화면입니다. 로그인과 동시에 등원이 처리되고 수강신청, 교재신청, 자습실 자리 예약을 할 수 있습니다." [ref=f95e186]
+            - generic [ref=f95e187]: 키오스크 화면에 학생이 QR로 접속한 화면입니다. 로그인과 동시에 등원이 처리되고 수강신청, 교재신청, 자습실 자리 예약을 할 수 있습니다.
+          - figure "수강신청 화면입니다." [ref=f95e188]:
+            - img "수강신청 화면입니다." [ref=f95e189]
+            - generic [ref=f95e190]: 수강신청 화면입니다.
+        - link "관리자 편집" [ref=f95e191] [cursor=pointer]:
+          - /url: /work/301624?edit
+          - img [ref=f95e192]
+          - text: 관리자 편집
+      - generic [ref=f95e195]: Stack Vercel · Tailwind CSS · Supabase · Next.js · shadcn/ui
+      - navigation [ref=f95e196]:
+        - link "이전 기사 건설회사 현장 통합 관리 플랫폼" [ref=f95e197] [cursor=pointer]:
+          - /url: /work/298130
+          - generic [ref=f95e198]:
+            - img [ref=f95e199]
+            - text: 이전 기사
+          - paragraph [ref=f95e201]: 건설회사 현장 통합 관리 플랫폼
+        - link "다음 기사 알바 구직사이트 매칭앱 개발(O2O)" [ref=f95e202] [cursor=pointer]:
+          - /url: /work/293105
+          - generic [ref=f95e203]:
+            - text: 다음 기사
+            - img [ref=f95e204]
+          - paragraph [ref=f95e206]: 알바 구직사이트 매칭앱 개발(O2O)
+  - contentinfo [ref=f95e207]:
+    - generic [ref=f95e208]:
+      - generic [ref=f95e209]:
+        - link "Bizstart" [ref=f95e210] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f95e211]: 기획 · 디자인 · 개발 · 배포 — Full-stack Product Builder
+      - generic [ref=f95e212]:
+        - generic [ref=f95e213]:
+          - paragraph [ref=f95e214]: Contact
+          - generic [ref=f95e215]:
+            - link "위시켓 파트너 프로필" [ref=f95e216] [cursor=pointer]:
+              - /url: https://www.wishket.com/partners/p/realks22/
+              - text: 위시켓 파트너 프로필
+              - img [ref=f95e217]
+            - link "GitHub" [ref=f95e220] [cursor=pointer]:
+              - /url: https://github.com/realks2002-cell
+              - text: GitHub
+              - img [ref=f95e221]
+            - link "realks2002@gmail.com" [ref=f95e224] [cursor=pointer]:
+              - /url: mailto:realks2002@gmail.com
+              - text: realks2002@gmail.com
+              - img [ref=f95e225]
+        - generic [ref=f95e228]:
+          - paragraph [ref=f95e229]: Sections
+          - generic [ref=f95e230]:
+            - link "Work" [ref=f95e231] [cursor=pointer]:
+              - /url: /#work
+            - link "About" [ref=f95e232] [cursor=pointer]:
+              - /url: /#about
+            - link "Contact" [ref=f95e233] [cursor=pointer]:
+              - /url: /#contact
+        - generic [ref=f95e234]:
+          - paragraph [ref=f95e235]: Colophon
+          - paragraph [ref=f95e236]: 새 프로젝트나 협업 문의는 위 채널로 편하게 연락 주세요. 기획부터 배포까지 한 흐름으로 함께 만듭니다.
+      - generic [ref=f95e237]:
+        - paragraph [ref=f95e238]: © 2026 Bizstart · 22 stories · 2025–2026
+        - paragraph [ref=f95e239]: Built with Next.js · Deployed on Vercel
+  - alert [ref=f95e240]
