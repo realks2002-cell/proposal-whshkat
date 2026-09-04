@@ -1,0 +1,260 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>브랜드 디자인 시스템 — Modern Light</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#FAFAFC; --soft:#F4F2FF; --line:#E8E5F3;
+  --ink:#1A1726; --ink-2:#413C56; --muted:#6A6680; --faint:#A8A4BC;
+  --brand:#1D4ED8; --brand-2:#14B8A6; --brand-hover:#1E40AF; --brand-soft:#EEF4FF;
+  --ok:#047857; --warn:#B45309; --bad:#B91C1C;
+  --ring:0 0 0 4px color-mix(in srgb, var(--brand) 20%, transparent);
+  --grad:linear-gradient(100deg,var(--brand) 0%,var(--brand-2) 100%);
+  --r:16px; --r-sm:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:56px 24px 120px}
+h1{font-size:39px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin:0 0 8px}
+.lede{color:var(--muted);font-size:16px;margin:0 0 16px}
+h2{font-size:25px;font-weight:700;letter-spacing:-.02em;margin:80px 0 6px;padding-top:32px;border-top:1px solid var(--line)}
+h3{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin:36px 0 14px}
+.note{color:var(--muted);font-size:14px;margin:0 0 24px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.sw{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+.sw .c{height:88px}
+.sw .m{padding:12px 14px}
+.sw b{display:block;font-size:13px;font-weight:700}
+.sw code{font-size:11px;color:var(--muted);font-family:ui-monospace,monospace}
+.sw .t{display:inline-block;margin-top:6px;font-size:10px;font-weight:700;border-radius:4px;padding:2px 6px;background:#ECFDF5;color:#047857}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;
+  border-radius:999px;padding:0 26px;height:50px;font:600 16px/1 inherit;font-family:inherit;cursor:pointer;
+  transition:transform .15s cubic-bezier(.22,1,.36,1),box-shadow .15s,background .15s}
+.btn:focus-visible{outline:none;box-shadow:var(--ring)}
+.btn:hover{transform:translateY(-1px)}
+.b-grad{background:var(--grad);color:#fff}
+.b-solid{background:var(--brand);color:#fff}
+.b-solid:hover{background:var(--brand-hover)}
+.b-out{background:#fff;color:var(--ink);border-color:var(--line)}
+.b-out:hover{background:var(--soft)}
+.b-ghost{background:transparent;color:var(--brand)}
+.btn[disabled]{background:#EFEEF5;color:var(--faint);cursor:not-allowed;transform:none}
+.btn.sm{height:40px;padding:0 18px;font-size:14px}
+
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600}
+.p-brand{background:var(--brand-soft);color:var(--brand)}
+.p-soft{background:var(--soft);color:var(--ink-2)}
+.p-grad{background:var(--grad);color:#fff}
+.p-ok{background:#ECFDF5;color:var(--ok)}
+.p-warn{background:#FFFBEB;color:var(--warn)}
+.dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+
+.field{display:block;margin-bottom:18px}
+.field>span{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.inp{width:100%;height:50px;border:1px solid var(--line);border-radius:var(--r-sm);padding:0 16px;
+  font:400 16px/1 inherit;font-family:inherit;color:var(--ink);background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+.inp::placeholder{color:var(--faint)}
+.inp:focus{border-color:var(--brand);box-shadow:var(--ring)}
+.inp.err{border-color:var(--bad)}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.hint.err{color:var(--bad)}
+
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);padding:72px 48px;background:#fff}
+.blob{position:absolute;border-radius:50%;filter:blur(72px);opacity:.28;pointer-events:none}
+.ph{border-radius:var(--r);aspect-ratio:4/3;background:var(--grad);opacity:.9;display:grid;place-items:center;color:#fff;font-size:28px}
+.feat{border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s}
+.feat:hover{transform:translateY(-3px);box-shadow:0 12px 32px -12px rgba(26,23,38,.16)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:20px;font-weight:800}
+
+.rise{animation:rise .5s cubic-bezier(.22,1,.36,1) both}
+.rise:nth-child(2){animation-delay:.08s}.rise:nth-child(3){animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.scale{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid var(--line);padding:14px 0}
+.scale code{font-size:12px;color:var(--muted);width:88px;flex-shrink:0;font-family:ui-monospace,monospace}
+pre{background:var(--ink);color:#EDEBF5;border-radius:var(--r-sm);padding:22px 26px;overflow-x:auto;
+  font-size:13px;line-height:1.8;font-family:ui-monospace,SFMono-Regular,monospace}
+.pickrow{display:flex;gap:10px;flex-wrap:wrap}
+.pickrow button{height:42px;padding:0 8px;min-width:64px;border-radius:999px;border:2px solid transparent;cursor:pointer;color:#fff;font:600 12px inherit;font-family:inherit}
+.pickrow button.on{border-color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}.btn:hover,.feat:hover{transform:none}}
+</style></head><body>
+<div class="wrap">
+
+<h1>브랜드 디자인 시스템<br><span class="gt">Modern Light</span></h1>
+<p class="lede">랜딩 · 소비자 앱 · 커머스 · 구독 서비스 — <b>흰 바탕 + 브랜드 그라데이션 + 넉넉한 여백</b></p>
+<div class="card" style="background:var(--brand-soft);border-color:transparent;padding:22px 26px">
+  <b>설계 원칙</b>
+  <p style="margin:6px 0 0;color:var(--ink-2);font-size:15px">뼈대(여백 · 타이포 · 라운드 · 모션)는 모든 프로젝트가 공유하고,
+  <b>브랜드 2색만 프로젝트마다 교체</b>합니다. 오피셜 트랙과 달리 여기서는 색이 곧 정체성입니다.</p>
+</div>
+
+<h2>브랜드 컬러 교체</h2>
+<p class="note">눌러 보세요. 그라데이션 · 버튼 · 아이콘 · 포커스링이 한 번에 바뀝니다.</p>
+<div class="pickrow" id="pick"></div>
+
+<h2>팔레트</h2>
+<h3>브랜드</h3>
+<div class="grid g4">
+  <div class="sw"><div class="c" id="c1"></div><div class="m"><b>Brand</b><code id="t1"></code></div></div>
+  <div class="sw"><div class="c" id="c2"></div><div class="m"><b>Brand 2 (그라데 끝)</b><code id="t2"></code></div></div>
+  <div class="sw"><div class="c" id="c3"></div><div class="m"><b>Brand Soft</b><code id="t3"></code></div></div>
+  <div class="sw"><div class="c" id="c4" style="background:var(--grad)"></div><div class="m"><b>Gradient</b><code>100deg · 제목 · CTA</code></div></div>
+</div>
+<h3>중립</h3>
+<div class="grid g4">
+  <div class="sw"><div class="c" style="background:#FFFFFF;border-bottom:1px solid #E8E5F3"></div><div class="m"><b>Background</b><code>#FFFFFF</code></div></div>
+  <div class="sw"><div class="c" style="background:#F4F2FF"></div><div class="m"><b>Soft</b><code>#F4F2FF</code></div></div>
+  <div class="sw"><div class="c" style="background:#E8E5F3"></div><div class="m"><b>Line</b><code>#E8E5F3</code></div></div>
+  <div class="sw"><div class="c" style="background:#A8A4BC"></div><div class="m"><b>Faint</b><code>#A8A4BC · placeholder</code></div></div>
+  <div class="sw"><div class="c" style="background:#6A6680"></div><div class="m"><b>Muted</b><code>#6A6680</code><span class="t">5.6:1 AA</span></div></div>
+  <div class="sw"><div class="c" style="background:#413C56"></div><div class="m"><b>Ink 2</b><code>#413C56</code><span class="t">10.1:1 AAA</span></div></div>
+  <div class="sw"><div class="c" style="background:#1A1726"></div><div class="m"><b>Ink</b><code>#1A1726</code><span class="t">16.4:1 AAA</span></div></div>
+  <div class="sw"><div class="c" style="background:#047857"></div><div class="m"><b>성공 / 경고 / 위험</b><code>emerald · amber · red</code></div></div>
+</div>
+
+<h2>컴포넌트</h2>
+<h3>버튼 · pill</h3>
+<div class="card">
+  <div class="row" style="margin-bottom:20px">
+    <button class="btn b-grad">지금 시작하기</button>
+    <button class="btn b-solid">신청하기</button>
+    <button class="btn b-out">더 알아보기</button>
+    <button class="btn b-ghost">건너뛰기</button>
+    <button class="btn b-solid" disabled>준비 중</button>
+  </div>
+  <div class="row">
+    <span class="pill p-grad">NEW</span>
+    <span class="pill p-brand"><i class="dot"></i>구독 중</span>
+    <span class="pill p-soft">무료 체험</span>
+    <span class="pill p-ok"><i class="dot"></i>결제 완료</span>
+    <span class="pill p-warn"><i class="dot"></i>결제 대기</span>
+  </div>
+</div>
+
+<h3>폼</h3>
+<div class="card grid g3">
+  <div>
+    <label class="field"><span>이메일</span><input class="inp" placeholder="name@example.com"></label>
+    <label class="field"><span>비밀번호</span><input class="inp" type="password" value="12345678"></label>
+  </div>
+  <div>
+    <label class="field"><span>이름</span><input class="inp err" value="ㅎ">
+      <span class="hint err">이름을 2자 이상 입력해 주세요</span></label>
+    <label class="field"><span>휴대폰</span><input class="inp" placeholder="숫자만 입력">
+      <span class="hint">인증번호가 문자로 발송됩니다</span></label>
+  </div>
+  <div>
+    <label class="field"><span>포커스 상태</span>
+      <input class="inp" value="클릭해 보세요" style="border-color:var(--brand);box-shadow:var(--ring)"></label>
+    <p class="note" style="margin:0">입력 높이 50px · 라운드 10px · 본문 16px.
+    소비자 화면은 손가락 터치 기준이라 관리자보다 크게 잡습니다.</p>
+  </div>
+</div>
+
+<h2>실제 화면</h2>
+<p class="note">위 토큰만으로 조립한 랜딩입니다. 브랜드 색을 바꾸면 이 화면도 함께 바뀝니다.</p>
+<div class="hero">
+  <div class="blob" id="bl1" style="width:380px;height:380px;top:-140px;right:-90px"></div>
+  <div class="blob" id="bl2" style="width:300px;height:300px;bottom:-150px;left:-60px"></div>
+  <div style="position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center">
+    <div>
+      <span class="pill p-brand rise" style="margin-bottom:20px">매일 아침 7시 발송</span>
+      <h2 style="border:0;padding:0;margin:12px 0 0;font-size:39px;font-weight:800;letter-spacing:-.03em;line-height:1.2" class="rise">
+        매일 하나씩,<br><span class="gt">깊어지는 시간</span>
+      </h2>
+      <p class="rise" style="color:var(--muted);font-size:18px;margin:18px 0 30px;max-width:420px">
+        고전 인문학 5분 영상을 매일 한 편씩. 짧은 서사로 시작해 오늘의 문장으로 남습니다.
+      </p>
+      <div class="row rise">
+        <button class="btn b-grad">7일 무료로 시작</button>
+        <button class="btn b-out">어떤 내용인가요</button>
+      </div>
+    </div>
+    <div class="ph">▶</div>
+  </div>
+</div>
+
+<div class="grid g3" style="margin-top:16px">
+  <div class="feat"><div class="ico">01</div>
+    <h3 style="margin:16px 0 6px;color:var(--ink);font-size:18px;text-transform:none;letter-spacing:-.01em">하루 5분</h3>
+    <p style="margin:0;color:var(--muted);font-size:15px">출근길 한 편이면 충분합니다. 길지 않게, 대신 매일.</p></div>
+  <div class="feat"><div class="ico">02</div>
+    <h3 style="margin:16px 0 6px;color:var(--ink);font-size:18px;text-transform:none;letter-spacing:-.01em">문장으로 남기기</h3>
+    <p style="margin:0;color:var(--muted);font-size:15px">마음에 닿은 문장을 카드로 저장하고 공유합니다.</p></div>
+  <div class="feat"><div class="ico">03</div>
+    <h3 style="margin:16px 0 6px;color:var(--ink);font-size:18px;text-transform:none;letter-spacing:-.01em">나의 서재</h3>
+    <p style="margin:0;color:var(--muted);font-size:15px">읽은 만큼 책장이 채워집니다. 기록이 곧 동기가 됩니다.</p></div>
+</div>
+
+<h2>타이포 · 여백 · 모션</h2>
+<div class="card">
+  <div class="scale"><code>39px / 800</code><span style="font-size:39px;font-weight:800;letter-spacing:-.03em;line-height:1.2">히어로 제목</span></div>
+  <div class="scale"><code>31px / 700</code><span style="font-size:31px;font-weight:700;letter-spacing:-.02em">섹션 제목</span></div>
+  <div class="scale"><code>25px / 700</code><span style="font-size:25px;font-weight:700">서브 제목</span></div>
+  <div class="scale"><code>18px / 400</code><span style="font-size:18px">리드 문장 — 히어로 설명</span></div>
+  <div class="scale"><code>16px / 400</code><span style="font-size:16px">본문 기본</span></div>
+  <div class="scale"><code>14px / 400</code><span style="font-size:14px;color:var(--muted)">보조 설명</span></div>
+  <p class="note" style="margin:20px 0 0">
+    여백은 <b>16 · 24 · 32 · 48 · 64 · 96</b> — 오피셜보다 한 단계 크게 · 반경 <b>16px</b>(카드) / <b>10px</b>(입력) / <b>999px</b>(버튼·pill)<br>
+    모션은 등장 <b>420~500ms</b> ease-out + <b>80ms 스태거</b>, hover는 <b>150ms</b>에 <b>translateY(-1~3px)</b>만.
+    <code>transform</code>·<code>opacity</code> 외에는 애니메이트하지 않고, <code>prefers-reduced-motion</code>에서 모두 정지합니다.
+  </p>
+</div>
+
+<h2>토큰</h2>
+<pre>:root {
+  /* 중립 — 고정 */
+  --bg:      #FFFFFF;
+  --soft:    #F4F2FF;
+  --line:    #E8E5F3;
+  --faint:   #A8A4BC;
+  --muted:   #6A6680;
+  --ink-2:   #413C56;
+  --ink:     #1A1726;
+
+  /* 브랜드 — 프로젝트마다 이 4줄만 교체 */
+  --brand:       #1D4ED8;
+  --brand-2:     #14B8A6;   /* 그라데이션 끝점 — 텍스트 단독 사용 금지 */
+  --brand-hover: #1E40AF;
+  --brand-soft:  #EEF4FF;
+
+  /* 기능색 — 고정 */
+  --ok: #047857;  --warn: #B45309;  --bad: #B91C1C;
+
+  /* 파생 */
+  --grad: linear-gradient(100deg, var(--brand) 0%, var(--brand-2) 100%);
+  --ring: 0 0 0 4px color-mix(in srgb, var(--brand) 20%, transparent);
+  --r: 16px;  --r-sm: 10px;
+}</pre>
+
+</div>
+<script>
+const B=[
+ {n:"블루틸",a:"#1D4ED8",b:"#14B8A6",h:"#1E40AF",s:"#EEF4FF"},
+ {n:"바이올렛",a:"#6D28D9",b:"#DB2777",h:"#5B21B6",s:"#F5F3FF"},
+ {n:"선셋",a:"#EA580C",b:"#F59E0B",h:"#C2410C",s:"#FFF7ED"},
+ {n:"포레스트",a:"#15803D",b:"#65A30D",h:"#166534",s:"#F0FDF4"},
+ {n:"미드나잇",a:"#1E293B",b:"#0EA5E9",h:"#0F172A",s:"#F1F5F9"},
+ {n:"로즈",a:"#9F1239",b:"#F43F5E",h:"#881337",s:"#FFF1F2"},
+];
+const pick=document.getElementById("pick");
+const set=(c,on)=>{const r=document.documentElement.style;
+ r.setProperty("--brand",c.a);r.setProperty("--brand-2",c.b);
+ r.setProperty("--brand-hover",c.h);r.setProperty("--brand-soft",c.s);
+ c1.style.background=c.a;c2.style.background=c.b;c3.style.background=c.s;
+ t1.textContent=c.a+" · --brand";t2.textContent=c.b+" · --brand-2";t3.textContent=c.s+" · --brand-soft";
+ bl1.style.background=c.a;bl2.style.background=c.b;
+ [...pick.children].forEach(x=>x.classList.remove("on"));on&&on.classList.add("on");};
+B.forEach((c,i)=>{const b=document.createElement("button");b.style.background="linear-gradient(100deg,"+c.a+","+c.b+")";
+ b.textContent=c.n;b.onclick=()=>set(c,b);if(i===0)b.classList.add("on");pick.appendChild(b);});
+set(B[0],pick.children[0]);
+</script>
+</body></html>

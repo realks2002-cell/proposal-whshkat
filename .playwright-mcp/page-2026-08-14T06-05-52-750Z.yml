@@ -1,0 +1,208 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - button "뒤로" [ref=f2e4]
+      - heading "청담추모관 장례식장" [level=1] [ref=f2e7]
+      - link "1588-0119" [ref=f2e9] [cursor=pointer]:
+        - /url: tel:1588-0119
+  - main [ref=f2e13]:
+    - generic [ref=f2e14]:
+      - heading "청담추모관 장례식장" [level=2] [ref=f2e15]
+      - generic [ref=f2e16]:
+        - paragraph [ref=f2e17]: 서울특별시 강남구 삼성로 512
+        - paragraph [ref=f2e21]:
+          - generic [ref=f2e24]: 02-541-0119
+      - generic [ref=f2e25]:
+        - generic [ref=f2e26]: 엘리베이터
+        - generic [ref=f2e27]: 유족 휴게실
+        - generic [ref=f2e28]: 샤워실
+        - generic [ref=f2e29]: 수유실
+        - generic [ref=f2e30]: 장애인 화장실
+      - paragraph [ref=f2e31]: 지하 1층 접객실 별도 운영, 조문객 100명 이상 시 사전 협의
+    - generic [ref=f2e32]:
+      - heading "빈소 현황" [level=3] [ref=f2e33]
+      - generic [ref=f2e34]:
+        - table [ref=f2e36]:
+          - rowgroup [ref=f2e37]:
+            - row [ref=f2e38]:
+              - columnheader "빈소" [ref=f2e39]
+              - columnheader "오늘 14" [ref=f2e40]:
+                - generic [ref=f2e41]: 오늘
+                - text: "14"
+              - columnheader "토 15" [ref=f2e42]:
+                - generic [ref=f2e43]: 토
+                - text: "15"
+              - columnheader "일 16" [ref=f2e44]:
+                - generic [ref=f2e45]: 일
+                - text: "16"
+              - columnheader "월 17" [ref=f2e46]:
+                - generic [ref=f2e47]: 월
+                - text: "17"
+              - columnheader "화 18" [ref=f2e48]:
+                - generic [ref=f2e49]: 화
+                - text: "18"
+              - columnheader "수 19" [ref=f2e50]:
+                - generic [ref=f2e51]: 수
+                - text: "19"
+              - columnheader "목 20" [ref=f2e52]:
+                - generic [ref=f2e53]: 목
+                - text: "20"
+          - rowgroup [ref=f2e54]:
+            - row [ref=f2e55]:
+              - cell "특1호실 62평 · 120석" [ref=f2e56]:
+                - generic [ref=f2e57]: 특1호실
+                - generic [ref=f2e58]: 62평 · 120석
+              - cell "가능" [ref=f2e59]
+              - cell "가능" [ref=f2e61]
+              - cell "마감임박" [ref=f2e63]
+              - cell "가능" [ref=f2e65]
+              - cell "사용중" [ref=f2e67]
+              - cell "사용중" [ref=f2e69]
+              - cell "가능" [ref=f2e71]
+            - row [ref=f2e73]:
+              - cell "1호실 44평 · 80석" [ref=f2e74]:
+                - generic [ref=f2e75]: 1호실
+                - generic [ref=f2e76]: 44평 · 80석
+              - cell "사용중" [ref=f2e77]
+              - cell "사용중" [ref=f2e79]
+              - cell "가능" [ref=f2e81]
+              - cell "가능" [ref=f2e83]
+              - cell "가능" [ref=f2e85]
+              - cell "가능" [ref=f2e87]
+              - cell "가능" [ref=f2e89]
+            - row [ref=f2e91]:
+              - cell "2호실 31평 · 55석" [ref=f2e92]:
+                - generic [ref=f2e93]: 2호실
+                - generic [ref=f2e94]: 31평 · 55석
+              - cell "가능" [ref=f2e95]
+              - cell "가능" [ref=f2e97]
+              - cell "가능" [ref=f2e99]
+              - cell "마감임박" [ref=f2e101]
+              - cell "가능" [ref=f2e103]
+              - cell "마감임박" [ref=f2e105]
+              - cell "사용중" [ref=f2e107]
+            - row [ref=f2e109]:
+              - cell "3호실 24평 · 40석" [ref=f2e110]:
+                - generic [ref=f2e111]: 3호실
+                - generic [ref=f2e112]: 24평 · 40석
+              - cell "사용중" [ref=f2e113]
+              - cell "사용중" [ref=f2e115]
+              - cell "마감임박" [ref=f2e117]
+              - cell "가능" [ref=f2e119]
+              - cell "사용중" [ref=f2e121]
+              - cell "가능" [ref=f2e123]
+              - cell "가능" [ref=f2e125]
+        - generic [ref=f2e127]:
+          - generic [ref=f2e128]: 예약 가능
+          - generic [ref=f2e130]: 마감 임박
+          - generic [ref=f2e132]: 사용 중
+    - generic [ref=f2e134]:
+      - heading "빈소 선택" [level=3] [ref=f2e135]
+      - generic [ref=f2e136]:
+        - paragraph [ref=f2e137]: 입실일
+        - generic [ref=f2e138]:
+          - button "오늘 14" [ref=f2e139]:
+            - generic [ref=f2e140]: 오늘
+            - generic [ref=f2e141]: "14"
+          - button "토 15" [ref=f2e142]:
+            - generic [ref=f2e143]: 토
+            - generic [ref=f2e144]: "15"
+          - button "일 16" [ref=f2e145]:
+            - generic [ref=f2e146]: 일
+            - generic [ref=f2e147]: "16"
+          - button "월 17" [ref=f2e148]:
+            - generic [ref=f2e149]: 월
+            - generic [ref=f2e150]: "17"
+          - button "화 18" [ref=f2e151]:
+            - generic [ref=f2e152]: 화
+            - generic [ref=f2e153]: "18"
+          - button "수 19" [ref=f2e154]:
+            - generic [ref=f2e155]: 수
+            - generic [ref=f2e156]: "19"
+          - button "목 20" [ref=f2e157]:
+            - generic [ref=f2e158]: 목
+            - generic [ref=f2e159]: "20"
+        - generic [ref=f2e160]:
+          - paragraph [ref=f2e161]: 장례 일정
+          - generic [ref=f2e162]:
+            - button "2일장" [ref=f2e163]
+            - button "3일장" [ref=f2e164]
+      - generic [ref=f2e165]:
+        - button "특1호실 62평 · 접객실 120석 마감 임박 빈소 사용료 · 3일 5,400,000원 안치·시설 이용료 450,000원 합계 5,850,000원" [ref=f2e166]:
+          - generic [ref=f2e167]:
+            - generic [ref=f2e168]:
+              - generic [ref=f2e169]: 특1호실
+              - generic [ref=f2e170]: 62평 · 접객실 120석
+            - generic [ref=f2e171]: 마감 임박
+          - generic [ref=f2e173]:
+            - generic [ref=f2e174]:
+              - term [ref=f2e175]: 빈소 사용료 · 3일
+              - definition [ref=f2e176]: 5,400,000원
+            - generic [ref=f2e177]:
+              - term [ref=f2e178]: 안치·시설 이용료
+              - definition [ref=f2e179]: 450,000원
+            - generic [ref=f2e180]:
+              - term [ref=f2e181]: 합계
+              - definition [ref=f2e182]: 5,850,000원
+        - button "1호실 44평 · 접객실 80석 기간 중 사용 중 빈소 사용료 · 3일 3,600,000원 안치·시설 이용료 350,000원 합계 3,950,000원" [disabled] [ref=f2e183]:
+          - generic [ref=f2e184]:
+            - generic [ref=f2e185]:
+              - generic [ref=f2e186]: 1호실
+              - generic [ref=f2e187]: 44평 · 접객실 80석
+            - generic [ref=f2e188]: 기간 중 사용 중
+          - generic [ref=f2e190]:
+            - generic [ref=f2e191]:
+              - term [ref=f2e192]: 빈소 사용료 · 3일
+              - definition [ref=f2e193]: 3,600,000원
+            - generic [ref=f2e194]:
+              - term [ref=f2e195]: 안치·시설 이용료
+              - definition [ref=f2e196]: 350,000원
+            - generic [ref=f2e197]:
+              - term [ref=f2e198]: 합계
+              - definition [ref=f2e199]: 3,950,000원
+        - button "2호실 31평 · 접객실 55석 예약 가능 빈소 사용료 · 3일 2,550,000원 안치·시설 이용료 280,000원 합계 2,830,000원" [ref=f2e200]:
+          - generic [ref=f2e201]:
+            - generic [ref=f2e202]:
+              - generic [ref=f2e203]: 2호실
+              - generic [ref=f2e204]: 31평 · 접객실 55석
+            - generic [ref=f2e205]: 예약 가능
+          - generic [ref=f2e207]:
+            - generic [ref=f2e208]:
+              - term [ref=f2e209]: 빈소 사용료 · 3일
+              - definition [ref=f2e210]: 2,550,000원
+            - generic [ref=f2e211]:
+              - term [ref=f2e212]: 안치·시설 이용료
+              - definition [ref=f2e213]: 280,000원
+            - generic [ref=f2e214]:
+              - term [ref=f2e215]: 합계
+              - definition [ref=f2e216]: 2,830,000원
+        - button "3호실 24평 · 접객실 40석 기간 중 사용 중 빈소 사용료 · 3일 1,920,000원 안치·시설 이용료 240,000원 합계 2,160,000원" [disabled] [ref=f2e217]:
+          - generic [ref=f2e218]:
+            - generic [ref=f2e219]:
+              - generic [ref=f2e220]: 3호실
+              - generic [ref=f2e221]: 24평 · 접객실 40석
+            - generic [ref=f2e222]: 기간 중 사용 중
+          - generic [ref=f2e224]:
+            - generic [ref=f2e225]:
+              - term [ref=f2e226]: 빈소 사용료 · 3일
+              - definition [ref=f2e227]: 1,920,000원
+            - generic [ref=f2e228]:
+              - term [ref=f2e229]: 안치·시설 이용료
+              - definition [ref=f2e230]: 240,000원
+            - generic [ref=f2e231]:
+              - term [ref=f2e232]: 합계
+              - definition [ref=f2e233]: 2,160,000원
+    - generic [ref=f2e235]:
+      - paragraph [ref=f2e237]: 빈소를 선택해 주세요
+      - button "예약 신청" [disabled] [ref=f2e238]
+  - navigation [ref=f2e239]:
+    - generic [ref=f2e240]:
+      - link "빈소 찾기" [ref=f2e241] [cursor=pointer]:
+        - /url: /
+      - link "용품 견적" [ref=f2e245] [cursor=pointer]:
+        - /url: /estimate
+      - link "부고장" [ref=f2e248] [cursor=pointer]:
+        - /url: /obituary
+      - link "내 예약" [ref=f2e252] [cursor=pointer]:
+        - /url: /bookings
+  - button "Open Next.js Dev Tools" [ref=f2e261] [cursor=pointer]

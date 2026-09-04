@@ -1,0 +1,71 @@
+- generic [active] [ref=f14e1]:
+  - banner [ref=f14e2]:
+    - generic [ref=f14e3]:
+      - generic [ref=f14e4]: 마
+      - generic [ref=f14e5]: 마음결
+    - navigation [ref=f14e6]:
+      - link "이용자 앱" [ref=f14e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f14e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f14e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f14e22]
+  - main [ref=f14e27]:
+    - generic [ref=f14e28]:
+      - complementary [ref=f14e29]:
+        - generic [ref=f14e30]:
+          - generic [ref=f14e31]: 관
+          - generic [ref=f14e32]:
+            - generic [ref=f14e33]: 마스터 관리자
+            - generic [ref=f14e34]: 운영팀
+        - navigation [ref=f14e35]:
+          - link "대시보드" [ref=f14e36] [cursor=pointer]:
+            - /url: /admin
+          - link "의사 회원 관리" [ref=f14e42] [cursor=pointer]:
+            - /url: /admin/doctors
+          - link "상담 관리" [ref=f14e47] [cursor=pointer]:
+            - /url: /admin/consults
+          - link "결제 · 정산" [ref=f14e51] [cursor=pointer]:
+            - /url: /admin/payments
+          - link "후기 관리" [ref=f14e55] [cursor=pointer]:
+            - /url: /admin/reviews
+          - link "처방 가능 성분" [ref=f14e60] [cursor=pointer]:
+            - /url: /admin/ingredients
+      - generic [ref=f14e65]:
+        - generic [ref=f14e67]:
+          - heading "의사 회원 관리" [level=1] [ref=f14e68]
+          - paragraph [ref=f14e69]: 가입 신청 2건 대기 중
+        - generic [ref=f14e70]:
+          - button "대기 2" [ref=f14e137]
+          - button "승인 3" [ref=f14e138]
+          - button "반려 1" [ref=f14e73]
+          - button "전체 6" [ref=f14e74]
+        - list [ref=f14e76]:
+          - listitem [ref=f14e94]:
+            - generic [ref=f14e95]: 임
+            - generic [ref=f14e96]:
+              - generic [ref=f14e97]:
+                - generic [ref=f14e98]: 임도현
+                - generic [ref=f14e99]: 전문의 13년
+                - generic [ref=f14e100]: 대기
+              - generic [ref=f14e101]: 한강마인드케어 · 공황 · 불면 · 면허 제 104533 호
+            - generic [ref=f14e102]: 신청 8월 28일 (금)
+            - generic [ref=f14e103]:
+              - button "승인" [ref=f14e104]
+              - button "반려" [ref=f14e107]
+          - listitem [ref=f14e111]:
+            - generic [ref=f14e112]: 송
+            - generic [ref=f14e113]:
+              - generic [ref=f14e114]:
+                - generic [ref=f14e115]: 송가은
+                - generic [ref=f14e116]: 전문의 6년
+                - generic [ref=f14e117]: 대기
+              - generic [ref=f14e118]: 봄날정신건강의학과 · 청소년 · ADHD · 면허 제 129011 호
+            - generic [ref=f14e119]: 신청 8월 27일 (목)
+            - generic [ref=f14e120]:
+              - button "승인" [ref=f14e121]
+              - button "반려" [ref=f14e124]
+  - button "Open Next.js Dev Tools" [ref=f14e133] [cursor=pointer]
+  - alert [ref=f14e139]
+  - generic: 노은영 원장 가입을 승인했습니다

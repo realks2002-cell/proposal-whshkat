@@ -1,0 +1,29 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - generic [ref=f3e4]: 마
+      - generic [ref=f3e5]: 마음결
+    - navigation [ref=f3e6]:
+      - link "이용자 앱" [ref=f3e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f3e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f3e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f3e22]
+  - main [ref=f3e27]:
+    - generic [ref=f3e30]:
+      - generic [ref=f3e31]: 9:41
+      - generic [ref=f3e348]:
+        - generic [ref=f3e349]:
+          - paragraph [ref=f3e350]: 재진 상담 · 15분
+          - generic [ref=f3e351]: 김
+          - paragraph [ref=f3e353]: 김서윤
+          - paragraph [ref=f3e354]: 마음결정신건강의학과의원
+          - paragraph [ref=f3e358]: 연결하는 중
+        - generic [ref=f3e359]:
+          - button "음소거" [ref=f3e360]
+          - button "상담 종료" [ref=f3e364]
+          - button "스피커" [pressed] [ref=f3e369]
+  - button "Open Next.js Dev Tools" [ref=f3e316] [cursor=pointer]
+  - alert [ref=f3e320]

@@ -51,7 +51,7 @@ export default function OrdersPage() {
 
       <Card>
         <div className="overflow-x-auto">
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead>
               <tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]">
                 <Th>발주번호</Th><Th>프로젝트</Th><Th>제조사</Th><Th>발주일</Th><Th>납기일</Th><Th className="text-right">금액</Th><Th>진행</Th><Th></Th>
@@ -106,10 +106,10 @@ export default function OrdersPage() {
 }
 
 function Th({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <th className={`px-3 py-2 text-left font-semibold ${className}`}>{children}</th>;
+  return <th className={`px-4 py-2.5 text-left font-semibold ${className}`}>{children}</th>;
 }
 function Td({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return <td className={`px-3 py-2.5 ${className}`}>{children}</td>;
+  return <td className={`px-4 py-3 ${className}`}>{children}</td>;
 }
 
 function OrderForm({ onClose }: { onClose: () => void }) {

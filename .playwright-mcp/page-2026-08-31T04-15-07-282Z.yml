@@ -1,0 +1,151 @@
+- generic [active] [ref=f8e1]:
+  - banner [ref=f8e2]:
+    - generic [ref=f8e3]:
+      - generic [ref=f8e4]: 마
+      - generic [ref=f8e5]: 마음결
+    - navigation [ref=f8e6]:
+      - link "이용자 앱" [ref=f8e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f8e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f8e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f8e22]
+  - main [ref=f8e27]:
+    - generic [ref=f8e28]:
+      - complementary [ref=f8e29]:
+        - generic [ref=f8e30]:
+          - generic [ref=f8e31]: 관
+          - generic [ref=f8e32]:
+            - generic [ref=f8e33]: 마스터 관리자
+            - generic [ref=f8e34]: 운영팀
+        - navigation [ref=f8e35]:
+          - link "대시보드" [ref=f8e36] [cursor=pointer]:
+            - /url: /admin
+          - link "의사 회원 관리" [ref=f8e42] [cursor=pointer]:
+            - /url: /admin/doctors
+          - link "상담 관리" [ref=f8e47] [cursor=pointer]:
+            - /url: /admin/consults
+          - link "결제 · 정산" [ref=f8e51] [cursor=pointer]:
+            - /url: /admin/payments
+          - link "후기 관리" [ref=f8e55] [cursor=pointer]:
+            - /url: /admin/reviews
+          - link "처방 가능 성분" [ref=f8e60] [cursor=pointer]:
+            - /url: /admin/ingredients
+      - generic [ref=f8e65]:
+        - generic [ref=f8e67]:
+          - heading "대시보드" [level=1] [ref=f8e68]
+          - paragraph [ref=f8e69]: 2026년 8월 기준
+        - generic [ref=f8e70]:
+          - generic [ref=f8e71]:
+            - generic [ref=f8e72]: 예약 완결률
+            - paragraph [ref=f8e75]: 96%
+            - paragraph [ref=f8e76]: 예약 대비 상담 완료
+          - generic [ref=f8e77]:
+            - generic [ref=f8e78]: 상담 정시 연결률
+            - paragraph [ref=f8e81]: 97%
+            - paragraph [ref=f8e82]: 예약 시각 ±2분 이내 연결
+          - generic [ref=f8e83]:
+            - generic [ref=f8e84]: 재진 전환율
+            - paragraph [ref=f8e87]: 57%
+            - paragraph [ref=f8e88]: 초진 후 30일 내 재진
+          - generic [ref=f8e89]:
+            - generic [ref=f8e90]: 평균 평점
+            - paragraph [ref=f8e93]: "4.8"
+            - paragraph [ref=f8e94]: 누적 후기 1053건
+        - generic [ref=f8e95]:
+          - generic [ref=f8e96]:
+            - heading "기간별 추이" [level=2] [ref=f8e97]
+            - generic [ref=f8e98]:
+              - button "예약 완결률" [ref=f8e99]
+              - button "상담 정시 연결률" [ref=f8e100]
+              - button "재진 전환율" [ref=f8e101]
+              - button "평균 평점" [ref=f8e102]
+          - generic [ref=f8e104]:
+            - generic [ref=f8e105]:
+              - generic [ref=f8e106]: 34%
+              - generic [ref=f8e109]: 3월
+            - generic [ref=f8e110]:
+              - generic [ref=f8e111]: 38%
+              - generic [ref=f8e114]: 4월
+            - generic [ref=f8e115]:
+              - generic [ref=f8e116]: 41%
+              - generic [ref=f8e119]: 5월
+            - generic [ref=f8e120]:
+              - generic [ref=f8e121]: 46%
+              - generic [ref=f8e124]: 6월
+            - generic [ref=f8e125]:
+              - generic [ref=f8e126]: 51%
+              - generic [ref=f8e129]: 7월
+            - generic [ref=f8e130]:
+              - generic [ref=f8e131]: 57%
+              - generic [ref=f8e134]: 8월
+        - generic [ref=f8e135]:
+          - generic [ref=f8e136]:
+            - generic [ref=f8e137]: 의사 가입 승인 대기
+            - paragraph [ref=f8e140]: 3건
+            - paragraph [ref=f8e141]: 의사 회원 관리에서 처리
+          - generic [ref=f8e142]:
+            - generic [ref=f8e143]: 비노출 처리 후기
+            - paragraph [ref=f8e146]: 1건
+            - paragraph [ref=f8e147]: 신고 · 운영정책 위반
+          - generic [ref=f8e148]:
+            - generic [ref=f8e149]: 결제 순액
+            - paragraph [ref=f8e152]: 401,000원
+            - paragraph [ref=f8e153]: 취소 · 환불 반영
+        - generic [ref=f8e154]:
+          - heading "최근 상담" [level=2] [ref=f8e156]
+          - table [ref=f8e158]:
+            - rowgroup [ref=f8e159]:
+              - row [ref=f8e160]:
+                - columnheader "일시" [ref=f8e161]
+                - columnheader "환자" [ref=f8e162]
+                - columnheader "담당 의사" [ref=f8e163]
+                - columnheader "유형" [ref=f8e164]
+                - columnheader "상담 시간" [ref=f8e165]
+                - columnheader "상태" [ref=f8e166]
+            - rowgroup [ref=f8e167]:
+              - row [ref=f8e168]:
+                - cell "2026-08-31 14:00" [ref=f8e169]
+                - cell "윤가영" [ref=f8e170]
+                - cell "김서윤" [ref=f8e171]
+                - cell "재진" [ref=f8e172]
+                - cell "15분" [ref=f8e173]
+                - cell "예정" [ref=f8e174]
+              - row [ref=f8e176]:
+                - cell "2026-08-31 15:30" [ref=f8e177]
+                - cell "조민석" [ref=f8e178]
+                - cell "김서윤" [ref=f8e179]
+                - cell "초진" [ref=f8e180]
+                - cell "30분" [ref=f8e181]
+                - cell "예정" [ref=f8e182]
+              - row [ref=f8e184]:
+                - cell "2026-08-30 19:00" [ref=f8e185]
+                - cell "임채원" [ref=f8e186]
+                - cell "이하람" [ref=f8e187]
+                - cell "초진" [ref=f8e188]
+                - cell "35분" [ref=f8e189]
+                - cell "완료" [ref=f8e190]
+              - row [ref=f8e192]:
+                - cell "2026-08-30 16:20" [ref=f8e193]
+                - cell "고은수" [ref=f8e194]
+                - cell "정민아" [ref=f8e195]
+                - cell "재진" [ref=f8e196]
+                - cell "15분" [ref=f8e197]
+                - cell "완료" [ref=f8e198]
+              - row [ref=f8e200]:
+                - cell "2026-08-30 11:00" [ref=f8e201]
+                - cell "백지훈" [ref=f8e202]
+                - cell "박준호" [ref=f8e203]
+                - cell "초진" [ref=f8e204]
+                - cell "-" [ref=f8e205]
+                - cell "취소" [ref=f8e206]
+              - row [ref=f8e208]:
+                - cell "2026-08-29 20:00" [ref=f8e209]
+                - cell "노아린" [ref=f8e210]
+                - cell "한지수" [ref=f8e211]
+                - cell "초진" [ref=f8e212]
+                - cell "30분" [ref=f8e213]
+                - cell "완료" [ref=f8e214]
+  - button "Open Next.js Dev Tools" [ref=f8e221] [cursor=pointer]
+  - alert [ref=f8e225]

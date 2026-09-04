@@ -1,0 +1,111 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: GA
+        - generic [ref=e6]:
+          - generic [ref=e7]: 정산센터
+          - generic [ref=e8]: GA Commission Ops
+      - generic [ref=e9]: 정산
+      - button "운영 대시보드" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: 운영 대시보드
+      - button "정산 대사" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - text: 정산 대사
+      - button "설계사 수수료" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 설계사 수수료
+      - generic [ref=e27]: 기준정보
+      - button "원수사 관리" [ref=e28]:
+        - img [ref=e29]
+        - text: 원수사 관리
+      - button "시책 관리" [ref=e31]:
+        - img [ref=e32]
+        - text: 시책 관리
+      - generic [ref=e34]: ● DEMO — 로그인·DB 없이 동작하는 샘플. 상단 기간·데이터는 시연용입니다.
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 정산 / 정산 대사
+        - generic [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: 2026년 7월 마감
+        - generic [ref=e41]: 관
+      - generic [ref=e182]:
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - heading "정산 대사" [level=1] [ref=e185]
+            - paragraph [ref=e186]: 원수사 지급내역과 시스템 산출액을 대조해 차이·미매칭을 잡아냅니다.
+          - generic [ref=e187]:
+            - combobox [ref=e188]:
+              - option "삼성생명" [selected]
+              - option "한화생명"
+              - option "교보생명"
+              - option "메리츠화재"
+              - option "DB손해보험"
+              - option "KB손해보험"
+              - option "현대해상"
+            - button "초기화" [ref=e189] [cursor=pointer]:
+              - img [ref=e190]
+              - text: 초기화
+        - generic [ref=e193]:
+          - generic [ref=e231]:
+            - generic [ref=e232]: ✓
+            - generic [ref=e233]:
+              - text: 파일 업로드
+              - generic [ref=e234]: 원수사 지급내역
+          - generic [ref=e236]:
+            - generic [ref=e237]: "2"
+            - generic [ref=e238]:
+              - text: 컬럼 매핑
+              - generic [ref=e239]: 표준 필드 매칭
+          - generic [ref=e241]:
+            - generic [ref=e242]: "3"
+            - generic [ref=e243]:
+              - text: 대사 실행
+              - generic [ref=e244]: 차이·미매칭 검출
+          - generic [ref=e246]:
+            - generic [ref=e247]: "4"
+            - generic [ref=e248]:
+              - text: 월마감
+              - generic [ref=e249]: 정산 확정
+        - generic [ref=e250]:
+          - generic [ref=e251]:
+            - generic [ref=e252]:
+              - heading "컬럼 매핑 확인" [level=2] [ref=e253]
+              - generic [ref=e254]: 원수사 양식 컬럼을 표준 필드로 자동 매핑했습니다 · 8건
+            - generic [ref=e255]: 자동 매핑 5/5
+          - generic [ref=e256]:
+            - generic [ref=e257]:
+              - generic [ref=e258]: 증권번호
+              - generic [ref=e259]: →
+              - generic [ref=e260]: 정책번호
+              - generic [ref=e261]: 신뢰도 99%
+            - generic [ref=e262]:
+              - generic [ref=e263]: 고객명
+              - generic [ref=e264]: →
+              - generic [ref=e265]: 계약자
+              - generic [ref=e266]: 신뢰도 99%
+            - generic [ref=e267]:
+              - generic [ref=e268]: 모집인
+              - generic [ref=e269]: →
+              - generic [ref=e270]: 설계사
+              - generic [ref=e271]: 신뢰도 97%
+            - generic [ref=e272]:
+              - generic [ref=e273]: 상품명
+              - generic [ref=e274]: →
+              - generic [ref=e275]: 상품
+              - generic [ref=e276]: 신뢰도 95%
+            - generic [ref=e277]:
+              - generic [ref=e278]: 지급수수료
+              - generic [ref=e279]: →
+              - generic [ref=e280]: 원수사 지급액
+              - generic [ref=e281]: 신뢰도 98%
+          - generic [ref=e282]:
+            - button "이전" [ref=e283] [cursor=pointer]
+            - button "대사 실행" [ref=e284] [cursor=pointer]:
+              - img [ref=e285]
+              - text: 대사 실행
+  - generic:
+    - img
+    - generic: 삼성생명 8건 업로드 완료

@@ -1,0 +1,67 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e5]:
+          - img [ref=f5e7]
+          - generic [ref=f5e10]:
+            - paragraph [ref=f5e11]: 동네링크
+            - paragraph [ref=f5e12]: 위치기반 제휴매장 중개 · 데모
+          - generic [ref=f5e13]: DEMO
+        - generic [ref=f5e14]:
+          - generic [ref=f5e15]:
+            - button "사용자" [ref=f5e16]:
+              - img [ref=f5e17]
+              - text: 사용자
+            - button "관리자" [ref=f5e20]:
+              - img [ref=f5e21]
+              - text: 관리자
+          - button "초기화" [ref=f5e24]:
+            - img [ref=f5e25]
+            - generic [ref=f5e28]: 초기화
+    - main [ref=f5e29]:
+      - generic [ref=f5e30]:
+        - generic [ref=f5e32]:
+          - button "주변 탐색" [ref=f5e33]:
+            - img [ref=f5e34]
+            - text: 주변 탐색
+          - button "내 예약" [ref=f5e38]:
+            - img [ref=f5e39]
+            - text: 내 예약
+          - button "커뮤니티" [ref=f5e42]:
+            - img [ref=f5e43]
+            - text: 커뮤니티
+        - generic [ref=f5e46]:
+          - generic [ref=f5e47]:
+            - generic [ref=f5e48]:
+              - generic [ref=f5e49]:
+                - img [ref=f5e50]
+                - generic [ref=f5e53]: 현재 위치
+                - generic [ref=f5e54]: 강남역
+              - generic [ref=f5e55]:
+                - button "전체" [ref=f5e56]
+                - button "뷰티" [ref=f5e57]
+                - button "헬스" [ref=f5e58]
+                - button "공방" [ref=f5e59]
+                - button "스터디카페" [ref=f5e60]
+                - button "반려동물" [ref=f5e61]
+                - button "카페" [ref=f5e62]
+              - generic [ref=f5e63]:
+                - generic [ref=f5e64]:
+                  - generic [ref=f5e65]:
+                    - img [ref=f5e66]
+                    - text: 검색 반경
+                  - generic [ref=f5e67]: 3km 이내
+                - slider "검색 반경" [ref=f5e68]: "1"
+                - generic [ref=f5e69]:
+                  - generic [ref=f5e70]: 1km
+                  - generic [ref=f5e71]: 3km
+                  - generic [ref=f5e72]: 5km
+            - generic [ref=f5e73]:
+              - generic [ref=f5e74]: 9곳 · 거리순
+              - generic [ref=f5e75]: 샘플 데이터
+          - generic [ref=f5e108]:
+            - img [ref=f5e110]
+            - generic: 지도의 핀을 클릭하거나 카드에 마우스를 올려보세요
+  - button "Open Next.js Dev Tools" [ref=f5e117] [cursor=pointer]:
+    - img [ref=f5e118]

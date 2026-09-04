@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --soft: #F4F2FF;
+  --line: #E8E5F3;
+  --ink: #1A1726;
+  --muted: #6A6680;
+  --primary: #1D4ED8;
+  --primary-hover: #1E40AF;
+  --accent: #0F766E;
+
+  /* Aurora 효과용 */
+  --white: #fff;
+  --black: #000;
+  --transparent: transparent;
+  --blue-300: #93c5fd;
+  --blue-400: #60a5fa;
+  --blue-500: #3b82f6;
+  --indigo-300: #a5b4fc;
+  --violet-200: #ddd6fe;
+}
+
+@keyframes aurora {
+  from { background-position: 50% 50%, 50% 50%; }
+  to { background-position: 350% 50%, 350% 50%; }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+
+  --font-sans: "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.9375rem;
+  --text-3xl: 2.4375rem;
+  --text-4xl: 3.25rem;
+  --text-5xl: 4rem;
+
+  --radius-sm: 5px;
+  --radius-md: 5px;
+  --radius-lg: 5px;
+
+  --animate-aurora: aurora 60s linear infinite;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-color: #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.gradient-text {
+  background: linear-gradient(100deg, #1D4ED8 0%, #14B8A6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow {
+  background:
+    radial-gradient(55% 55% at 16% 0%, rgba(124, 108, 255, 0.14), transparent 60%),
+    radial-gradient(50% 50% at 92% 10%, rgba(45, 212, 191, 0.12), transparent 55%);
+}
+
+/* 폰 프레임 내부: 데스크톱 뷰포트에서도 앱 화면을 모바일 단일 컬럼으로 강제.
+   (Tailwind 반응형 prefix는 뷰포트 기준이라 좁은 프레임 안에서도 lg:/md:가 켜지는 문제 차단) */
+.phone-scope [class*="lg:grid-cols-"],
+.phone-scope [class*="md:grid-cols-"],
+.phone-scope [class*="sm:grid-cols-4"] {
+  grid-template-columns: 1fr !important;
+}
+.phone-scope [class*="sm:grid-cols-3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+.phone-scope [class~="sm:flex-row"] {
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+/* lg:block 으로 되살아나던 hidden 요소를 다시 숨겨 목록/상세 토글이 모바일처럼 하나씩 보이게 */
+.phone-scope [class~="hidden"][class~="lg:block"] {
+  display: none !important;
+}
+.phone-scope * {
+  min-width: 0;
+}

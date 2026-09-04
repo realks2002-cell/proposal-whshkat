@@ -1,0 +1,161 @@
+- generic [active] [ref=f38e1]:
+  - generic [ref=f38e2]:
+    - complementary [ref=f38e3]:
+      - generic [ref=f38e4]:
+        - generic [ref=f38e11]:
+          - paragraph [ref=f38e12]: DUST MONITOR
+          - paragraph [ref=f38e13]: ROAD PM SENSING
+        - generic [ref=f38e14]:
+          - paragraph [ref=f38e15]: Device
+          - generic [ref=f38e16]:
+            - combobox "장치 선택" [ref=f38e17]:
+              - option "RD-001 · 강남대로" [selected]
+              - option "RD-002 · 올림픽대로"
+              - option "RD-003 · 세종대로"
+              - option "RD-004 · 본사 성능시험실"
+            - generic: ▼
+          - generic [ref=f38e18]:
+            - generic [ref=f38e19]: 정상
+            - generic [ref=f38e21]: 주기 10초
+        - navigation [ref=f38e22]:
+          - paragraph [ref=f38e23]: Monitoring
+          - list [ref=f38e24]:
+            - listitem [ref=f38e25]:
+              - link "실시간 모니터링" [ref=f38e26] [cursor=pointer]:
+                - /url: /demo
+            - listitem [ref=f38e30]:
+              - link "장치 목록" [ref=f38e31] [cursor=pointer]:
+                - /url: /demo/devices
+            - listitem [ref=f38e36]:
+              - link "로우 데이터" [ref=f38e37] [cursor=pointer]:
+                - /url: /demo/data
+            - listitem [ref=f38e41]:
+              - link "결측·재전송" [ref=f38e42] [cursor=pointer]:
+                - /url: /demo/gaps
+            - listitem [ref=f38e48]:
+              - link "장치 설정" [ref=f38e49] [cursor=pointer]:
+                - /url: /demo/settings
+        - generic [ref=f38e55]:
+          - paragraph [ref=f38e56]: Ingest Engine
+          - generic [ref=f38e57]:
+            - generic [ref=f38e58]:
+              - generic [ref=f38e59]: 가동 중
+              - generic [ref=f38e61]: MQTT
+            - generic [ref=f38e68]:
+              - generic [ref=f38e69]:
+                - term [ref=f38e70]: 오늘 적재
+                - definition [ref=f38e71]: —행
+              - generic [ref=f38e72]:
+                - term [ref=f38e73]: 큐 지연
+                - definition [ref=f38e74]: 0.4s
+    - generic [ref=f38e75]:
+      - banner [ref=f38e76]:
+        - generic [ref=f38e77]:
+          - generic [ref=f38e78]: RD-001 · 강남대로
+          - generic [ref=f38e79]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+        - generic [ref=f38e80]:
+          - generic [ref=f38e81]: PM1.0 · PM2.5 · PM10 · 온도 · 습도
+          - generic [ref=f38e82]: "--:--:--"
+      - main [ref=f38e83]:
+        - generic [ref=f38e84]:
+          - generic [ref=f38e85]:
+            - generic [ref=f38e86]:
+              - heading "장치 설정" [level=1] [ref=f38e87]
+              - generic [ref=f38e88]: RD-001 · 강남대로
+            - generic [ref=f38e89]:
+              - button "되돌리기" [disabled] [ref=f38e90]
+              - button "설정 저장" [disabled] [ref=f38e91]
+          - generic [ref=f38e92]:
+            - generic [ref=f38e93]:
+              - generic [ref=f38e99]:
+                - heading "측정 주기" [level=2] [ref=f38e100]
+                - paragraph [ref=f38e101]: 장치가 센서를 읽고 서버로 전송하는 간격
+              - generic [ref=f38e102]:
+                - generic [ref=f38e103]:
+                  - button "10초" [ref=f38e104]
+                  - button "30초" [ref=f38e105]
+                  - button "1분" [ref=f38e106]
+                  - button "10분" [ref=f38e107]
+                  - button "1시간" [ref=f38e108]
+                - generic [ref=f38e109]:
+                  - generic [ref=f38e110]:
+                    - paragraph [ref=f38e111]: 하루 예상 수집
+                    - paragraph [ref=f38e112]: 8,640행
+                  - generic [ref=f38e113]:
+                    - paragraph [ref=f38e114]: 1년 예상 행 수
+                    - paragraph [ref=f38e115]: 3,153,600행
+                  - generic [ref=f38e116]:
+                    - paragraph [ref=f38e117]: 1년 예상 용량
+                    - paragraph [ref=f38e118]: 378 MB
+                - generic [ref=f38e120]:
+                  - generic [ref=f38e121]: 장치 1대 · 5개 항목 · 1행 120 bytes 기준
+                  - generic [ref=f38e122]: 장치 4대 = 1.51 GB / 년
+            - generic [ref=f38e125]:
+              - generic [ref=f38e131]:
+                - heading "전송·보관" [level=2] [ref=f38e132]
+                - paragraph [ref=f38e133]: 수집 서버 연결과 장치 내 임시 보관 정책
+              - generic [ref=f38e134]:
+                - generic [ref=f38e135]:
+                  - generic [ref=f38e136]:
+                    - generic [ref=f38e137]: 수집 서버 주소
+                    - textbox "수집 서버 주소" [ref=f38e138]: https://ingest.dust-monitor.kr
+                  - generic [ref=f38e139]:
+                    - generic [ref=f38e140]: 수집 엔드포인트
+                    - textbox "수집 엔드포인트" [ref=f38e141]: /v1/measurements
+                  - generic [ref=f38e142]:
+                    - generic [ref=f38e143]: 장치 식별자
+                    - textbox "장치 식별자" [ref=f38e144]: RD-001-8F2A41
+                  - generic [ref=f38e145]:
+                    - generic [ref=f38e146]: 재전송 재시도 간격
+                    - combobox "재전송 재시도 간격 연결 실패 시 재시도 주기" [ref=f38e147]:
+                      - option "10초"
+                      - option "30초" [selected]
+                      - option "1분"
+                      - option "5분"
+                    - generic [ref=f38e148]: 연결 실패 시 재시도 주기
+                  - generic [ref=f38e149]:
+                    - generic [ref=f38e150]: 장치 내 보관 한도
+                    - combobox "장치 내 보관 한도 최대 25,920행 버퍼" [ref=f38e151]:
+                      - option "24시간"
+                      - option "72시간" [selected]
+                      - option "7일"
+                      - option "30일"
+                    - generic [ref=f38e152]: 최대 25,920행 버퍼
+                - generic [ref=f38e153]:
+                  - generic [ref=f38e158]:
+                    - paragraph [ref=f38e159]: TLS 전송 암호화
+                    - paragraph [ref=f38e160]: HTTPS · 장치 인증서 기반
+                  - switch "TLS 전송 암호화" [checked] [ref=f38e162]
+          - generic [ref=f38e164]:
+            - generic [ref=f38e165]:
+              - generic [ref=f38e171]:
+                - heading "센서 자가진단" [level=2] [ref=f38e172]
+                - paragraph [ref=f38e173]: RD-001 장치의 센서·통신·버퍼 상태를 순차 점검
+              - button "자가진단 실행" [ref=f38e175]
+            - list [ref=f38e181]:
+              - listitem [ref=f38e182]:
+                - generic [ref=f38e185]:
+                  - paragraph [ref=f38e186]: PMS7003 UART 포트
+                  - paragraph [ref=f38e187]: /dev/ttyAMA0 · 9600bps
+                - generic [ref=f38e188]: 대기
+              - listitem [ref=f38e189]:
+                - generic [ref=f38e192]:
+                  - paragraph [ref=f38e193]: PMS7003 팬·레이저 구동
+                  - paragraph [ref=f38e194]: 예열 30초 후 안정화
+                - generic [ref=f38e195]: 대기
+              - listitem [ref=f38e196]:
+                - generic [ref=f38e199]:
+                  - paragraph [ref=f38e200]: BME280 I2C 응답
+                  - paragraph [ref=f38e201]: 주소 0x76 · chip id 0x60
+                - generic [ref=f38e202]: 대기
+              - listitem [ref=f38e203]:
+                - generic [ref=f38e206]:
+                  - paragraph [ref=f38e207]: 수집 서버 연결
+                  - paragraph [ref=f38e208]: TLS 핸드셰이크 · RTT 측정
+                - generic [ref=f38e209]: 대기
+              - listitem [ref=f38e210]:
+                - generic [ref=f38e213]:
+                  - paragraph [ref=f38e214]: 로컬 버퍼 무결성
+                  - paragraph [ref=f38e215]: SQLite WAL · 보관 큐 검사
+                - generic [ref=f38e216]: 대기
+  - button "Open Next.js Dev Tools" [ref=f38e222] [cursor=pointer]

@@ -1,0 +1,188 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: GA
+        - generic [ref=e6]:
+          - generic [ref=e7]: 정산센터
+          - generic [ref=e8]: GA Commission Ops
+      - generic [ref=e9]: 정산
+      - button "운영 대시보드" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: 운영 대시보드
+      - button "정산 대사" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - text: 정산 대사
+      - button "설계사 수수료" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 설계사 수수료
+      - generic [ref=e27]: 기준정보
+      - button "원수사 관리" [ref=e28]:
+        - img [ref=e29]
+        - text: 원수사 관리
+      - button "시책 관리" [ref=e31]:
+        - img [ref=e32]
+        - text: 시책 관리
+      - generic [ref=e34]: ● DEMO — 로그인·DB 없이 동작하는 샘플. 상단 기간·데이터는 시연용입니다.
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 정산 / 정산 대사
+        - generic [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: 2026년 7월 마감
+        - generic [ref=e41]: 관
+      - generic [ref=e182]:
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - heading "정산 대사" [level=1] [ref=e185]
+            - paragraph [ref=e186]: 원수사 지급내역과 시스템 산출액을 대조해 차이·미매칭을 잡아냅니다.
+          - generic [ref=e187]:
+            - combobox [ref=e188]:
+              - option "삼성생명" [selected]
+              - option "한화생명"
+              - option "교보생명"
+              - option "메리츠화재"
+              - option "DB손해보험"
+              - option "KB손해보험"
+              - option "현대해상"
+            - button "초기화" [ref=e189] [cursor=pointer]:
+              - img [ref=e190]
+              - text: 초기화
+        - generic [ref=e193]:
+          - generic [ref=e290]:
+            - generic [ref=e291]: ✓
+            - generic [ref=e292]:
+              - text: 파일 업로드
+              - generic [ref=e293]: 원수사 지급내역
+          - generic [ref=e295]:
+            - generic [ref=e296]: ✓
+            - generic [ref=e297]:
+              - text: 컬럼 매핑
+              - generic [ref=e298]: 표준 필드 매칭
+          - generic [ref=e300]:
+            - generic [ref=e301]: "3"
+            - generic [ref=e302]:
+              - text: 대사 실행
+              - generic [ref=e303]: 차이·미매칭 검출
+          - generic [ref=e305]:
+            - generic [ref=e306]: "4"
+            - generic [ref=e307]:
+              - text: 월마감
+              - generic [ref=e308]: 정산 확정
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: 총 대상
+              - generic [ref=e313]: 8건
+            - generic [ref=e314]:
+              - generic [ref=e315]: 일치
+              - generic [ref=e316]: "5"
+            - generic [ref=e317]:
+              - generic [ref=e318]: 금액 차이
+              - generic [ref=e319]: "2"
+            - generic [ref=e320]:
+              - generic [ref=e321]: 미매칭
+              - generic [ref=e322]: "1"
+          - generic [ref=e323]:
+            - img [ref=e324]
+            - text: 차이 2건·미매칭 1건이 있습니다. 검토 후 마감하면 해당 건은 이의신청 목록으로 이관됩니다.
+          - table [ref=e326]:
+            - rowgroup [ref=e327]:
+              - row "정책번호 계약자 설계사 상품 원수사 지급 시스템 산출 차이 결과" [ref=e328]:
+                - columnheader "정책번호" [ref=e329]
+                - columnheader "계약자" [ref=e330]
+                - columnheader "설계사" [ref=e331]
+                - columnheader "상품" [ref=e332]
+                - columnheader "원수사 지급" [ref=e333]
+                - columnheader "시스템 산출" [ref=e334]
+                - columnheader "차이" [ref=e335]
+                - columnheader "결과" [ref=e336]
+            - rowgroup [ref=e337]:
+              - row "202607-0417 김영호 김도현 종신보험 428,000 428,000 - 일치" [ref=e338]:
+                - cell "202607-0417" [ref=e339]
+                - cell "김영호" [ref=e340]
+                - cell "김도현" [ref=e341]
+                - cell "종신보험" [ref=e342]
+                - cell "428,000" [ref=e343]
+                - cell "428,000" [ref=e344]
+                - cell "-" [ref=e345]
+                - cell "일치" [ref=e346]:
+                  - generic [ref=e347]: 일치
+              - row "202607-0418 이정미 이수민 암보험 312,500 312,500 - 일치" [ref=e348]:
+                - cell "202607-0418" [ref=e349]
+                - cell "이정미" [ref=e350]
+                - cell "이수민" [ref=e351]
+                - cell "암보험" [ref=e352]
+                - cell "312,500" [ref=e353]
+                - cell "312,500" [ref=e354]
+                - cell "-" [ref=e355]
+                - cell "일치" [ref=e356]:
+                  - generic [ref=e357]: 일치
+              - row "202607-0419 박상철 박정우 변액연금 540,000 486,000 +54,000 차이" [ref=e358]:
+                - cell "202607-0419" [ref=e359]
+                - cell "박상철" [ref=e360]
+                - cell "박정우" [ref=e361]
+                - cell "변액연금" [ref=e362]
+                - cell "540,000" [ref=e363]
+                - cell "486,000" [ref=e364]
+                - cell "+54,000" [ref=e365]
+                - cell "차이" [ref=e366]:
+                  - generic [ref=e367]: 차이
+              - row "202607-0420 정수빈 최유나 어린이보험 198,000 198,000 - 일치" [ref=e368]:
+                - cell "202607-0420" [ref=e369]
+                - cell "정수빈" [ref=e370]
+                - cell "최유나" [ref=e371]
+                - cell "어린이보험" [ref=e372]
+                - cell "198,000" [ref=e373]
+                - cell "198,000" [ref=e374]
+                - cell "-" [ref=e375]
+                - cell "일치" [ref=e376]:
+                  - generic [ref=e377]: 일치
+              - row "202607-0421 강민준 김도현 종신보험 미지급 415,000 -415,000 미매칭" [ref=e378]:
+                - cell "202607-0421" [ref=e379]
+                - cell "강민준" [ref=e380]
+                - cell "김도현" [ref=e381]
+                - cell "종신보험" [ref=e382]
+                - cell "미지급" [ref=e383]
+                - cell "415,000" [ref=e384]
+                - cell "-415,000" [ref=e385]
+                - cell "미매칭" [ref=e386]:
+                  - generic [ref=e387]: 미매칭
+              - row "202607-0422 조은지 정민석 건강보험 276,300 276,300 - 일치" [ref=e388]:
+                - cell "202607-0422" [ref=e389]
+                - cell "조은지" [ref=e390]
+                - cell "정민석" [ref=e391]
+                - cell "건강보험" [ref=e392]
+                - cell "276,300" [ref=e393]
+                - cell "276,300" [ref=e394]
+                - cell "-" [ref=e395]
+                - cell "일치" [ref=e396]:
+                  - generic [ref=e397]: 일치
+              - row "202607-0423 임재현 한서영 연금저축 133,000 121,000 +12,000 차이" [ref=e398]:
+                - cell "202607-0423" [ref=e399]
+                - cell "임재현" [ref=e400]
+                - cell "한서영" [ref=e401]
+                - cell "연금저축" [ref=e402]
+                - cell "133,000" [ref=e403]
+                - cell "121,000" [ref=e404]
+                - cell "+12,000" [ref=e405]
+                - cell "차이" [ref=e406]:
+                  - generic [ref=e407]: 차이
+              - row "202607-0424 신아름 오지훈 암보험 305,000 305,000 - 일치" [ref=e408]:
+                - cell "202607-0424" [ref=e409]
+                - cell "신아름" [ref=e410]
+                - cell "오지훈" [ref=e411]
+                - cell "암보험" [ref=e412]
+                - cell "305,000" [ref=e413]
+                - cell "305,000" [ref=e414]
+                - cell "-" [ref=e415]
+                - cell "일치" [ref=e416]:
+                  - generic [ref=e417]: 일치
+          - generic [ref=e418]:
+            - button "차이 건 이의신청" [ref=e419] [cursor=pointer]
+            - button "삼성생명 월마감" [ref=e420] [cursor=pointer]:
+              - img [ref=e421]
+              - text: 삼성생명 월마감
+  - generic:
+    - img
+    - generic: 대사 완료 · 차이 2건, 미매칭 1건 검출

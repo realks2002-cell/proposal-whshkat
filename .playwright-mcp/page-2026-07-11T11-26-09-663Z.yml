@@ -1,0 +1,160 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: M
+        - text: 맞춤 헬퍼 매칭
+        - generic [ref=e6]: DEMO
+      - tablist "역할 전환" [ref=e7]:
+        - tab "유저" [selected] [ref=e8] [cursor=pointer]
+        - tab "헬퍼" [ref=e9] [cursor=pointer]
+      - button "초기화" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: 초기화
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - heading "어떤 도움이 필요하세요?" [level=1] [ref=e16]
+      - paragraph [ref=e17]: 조건을 골라 헬퍼를 찾고, 바로 매칭을 요청해 보세요. 요청은 실제로 저장됩니다.
+    - generic [ref=e18]:
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - button "전체" [ref=e21] [cursor=pointer]
+          - button "청소" [ref=e22] [cursor=pointer]
+          - button "돌봄" [ref=e23] [cursor=pointer]
+          - button "과외" [ref=e24] [cursor=pointer]
+          - button "반려동물" [ref=e25] [cursor=pointer]
+          - button "이사·운반" [ref=e26] [cursor=pointer]
+        - generic [ref=e27]:
+          - generic [ref=e28]: 총 8명의 헬퍼
+          - combobox "정렬" [ref=e29] [cursor=pointer]:
+            - option "평점 높은순" [selected]
+            - option "가격 낮은순"
+            - option "리뷰 많은순"
+        - generic [ref=e30]:
+          - article [ref=e31]:
+            - generic [ref=e32]:
+              - generic [ref=e33]: 박
+              - generic [ref=e34]:
+                - heading "박민지 ★ 5.0" [level=3] [ref=e35]:
+                  - text: 박민지
+                  - generic [ref=e36]: ★ 5.0
+                - generic [ref=e37]: 돌봄 · 경기 성남 · 리뷰 74
+            - generic [ref=e38]:
+              - generic [ref=e39]: 아동돌봄
+              - generic [ref=e40]: 응급처치자격
+              - generic [ref=e41]: 장기가능
+            - generic [ref=e42]:
+              - generic [ref=e43]: 18,000원 / 시간
+              - button "매칭 요청" [ref=e44] [cursor=pointer]
+          - article [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]: 김
+              - generic [ref=e48]:
+                - heading "김서연 ★ 4.9" [level=3] [ref=e49]:
+                  - text: 김서연
+                  - generic [ref=e50]: ★ 4.9
+                - generic [ref=e51]: 청소 · 서울 강남 · 리뷰 128
+            - generic [ref=e52]:
+              - generic [ref=e53]: 입주청소
+              - generic [ref=e54]: 친환경세제
+              - generic [ref=e55]: 당일가능
+            - generic [ref=e56]:
+              - generic [ref=e57]: 22,000원 / 시간
+              - button "매칭 요청" [ref=e58] [cursor=pointer]
+          - article [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]: 정
+              - generic [ref=e62]:
+                - heading "정하늘 ★ 4.9" [level=3] [ref=e63]:
+                  - text: 정하늘
+                  - generic [ref=e64]: ★ 4.9
+                - generic [ref=e65]: 반려동물 · 서울 송파 · 리뷰 61
+            - generic [ref=e66]:
+              - generic [ref=e67]: 펫시터
+              - generic [ref=e68]: 산책
+              - generic [ref=e69]: 투약가능
+            - generic [ref=e70]:
+              - generic [ref=e71]: 15,000원 / 시간
+              - button "매칭 요청" [ref=e72] [cursor=pointer]
+          - article [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e75]: 윤
+              - generic [ref=e76]:
+                - heading "윤채원 ★ 4.9" [level=3] [ref=e77]:
+                  - text: 윤채원
+                  - generic [ref=e78]: ★ 4.9
+                - generic [ref=e79]: 돌봄 · 서울 노원 · 리뷰 88
+            - generic [ref=e80]:
+              - generic [ref=e81]: 어르신돌봄
+              - generic [ref=e82]: 요양보호사
+              - generic [ref=e83]: 식사보조
+            - generic [ref=e84]:
+              - generic [ref=e85]: 20,000원 / 시간
+              - button "매칭 요청" [ref=e86] [cursor=pointer]
+          - article [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e89]: 이
+              - generic [ref=e90]:
+                - heading "이준호 ★ 4.8" [level=3] [ref=e91]:
+                  - text: 이준호
+                  - generic [ref=e92]: ★ 4.8
+                - generic [ref=e93]: 이사·운반 · 서울 마포 · 리뷰 96
+            - generic [ref=e94]:
+              - generic [ref=e95]: 1톤트럭
+              - generic [ref=e96]: 포장이사
+              - generic [ref=e97]: 계단운반
+            - generic [ref=e98]:
+              - generic [ref=e99]: 35,000원 / 시간
+              - button "매칭 요청" [ref=e100] [cursor=pointer]
+          - article [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: 오
+              - generic [ref=e104]:
+                - heading "오세훈 ★ 4.8" [level=3] [ref=e105]:
+                  - text: 오세훈
+                  - generic [ref=e106]: ★ 4.8
+                - generic [ref=e107]: 과외 · 경기 수원 · 리뷰 132
+            - generic [ref=e108]:
+              - generic [ref=e109]: 중등영어
+              - generic [ref=e110]: 회화
+              - generic [ref=e111]: 원어민발음
+            - generic [ref=e112]:
+              - generic [ref=e113]: 33,000원 / 시간
+              - button "매칭 요청" [ref=e114] [cursor=pointer]
+          - article [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]: 최
+              - generic [ref=e118]:
+                - heading "최우진 ★ 4.7" [level=3] [ref=e119]:
+                  - text: 최우진
+                  - generic [ref=e120]: ★ 4.7
+                - generic [ref=e121]: 과외 · 서울 서초 · 리뷰 210
+            - generic [ref=e122]:
+              - generic [ref=e123]: 고교수학
+              - generic [ref=e124]: 내신대비
+              - generic [ref=e125]: 비대면
+            - generic [ref=e126]:
+              - generic [ref=e127]: 40,000원 / 시간
+              - button "매칭 요청" [ref=e128] [cursor=pointer]
+          - article [ref=e129]:
+            - generic [ref=e130]:
+              - generic [ref=e131]: 한
+              - generic [ref=e132]:
+                - heading "한지우 ★ 4.6" [level=3] [ref=e133]:
+                  - text: 한지우
+                  - generic [ref=e134]: ★ 4.6
+                - generic [ref=e135]: 청소 · 인천 연수 · 리뷰 44
+            - generic [ref=e136]:
+              - generic [ref=e137]: 사무실청소
+              - generic [ref=e138]: 주기계약
+            - generic [ref=e139]:
+              - generic [ref=e140]: 19,000원 / 시간
+              - button "매칭 요청" [ref=e141] [cursor=pointer]
+      - complementary [ref=e142]:
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - heading "내 매칭 요청" [level=2] [ref=e145]
+            - generic [ref=e146]: "0"
+          - generic [ref=e148]:
+            - text: 아직 요청한 매칭이 없어요.
+            - text: 헬퍼에게 매칭 요청을 보내보세요.

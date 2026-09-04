@@ -1,0 +1,227 @@
+- generic [active] [ref=f9e1]:
+  - banner [ref=f9e2]:
+    - generic [ref=f9e3]:
+      - generic [ref=f9e4]: 마
+      - generic [ref=f9e5]: 마음결
+    - navigation [ref=f9e6]:
+      - link "이용자 앱" [ref=f9e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f9e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f9e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f9e22]
+  - main [ref=f9e27]:
+    - generic [ref=f9e28]:
+      - complementary [ref=f9e29]:
+        - generic [ref=f9e30]:
+          - generic [ref=f9e31]: 관
+          - generic [ref=f9e32]:
+            - generic [ref=f9e33]: 마스터 관리자
+            - generic [ref=f9e34]: 운영팀
+        - navigation [ref=f9e35]:
+          - link "대시보드" [ref=f9e36] [cursor=pointer]:
+            - /url: /admin
+          - link "의사 회원 관리" [ref=f9e42] [cursor=pointer]:
+            - /url: /admin/doctors
+          - link "상담 관리" [ref=f9e47] [cursor=pointer]:
+            - /url: /admin/consults
+          - link "결제 · 정산" [ref=f9e51] [cursor=pointer]:
+            - /url: /admin/payments
+          - link "후기 관리" [ref=f9e55] [cursor=pointer]:
+            - /url: /admin/reviews
+          - link "처방 가능 성분" [ref=f9e60] [cursor=pointer]:
+            - /url: /admin/ingredients
+      - generic [ref=f9e65]:
+        - generic [ref=f9e67]:
+          - heading "결제 · 정산" [level=1] [ref=f9e68]
+          - paragraph [ref=f9e69]: 2026년 8월
+        - generic [ref=f9e70]:
+          - generic [ref=f9e71]:
+            - generic [ref=f9e72]: 결제 총액
+            - paragraph [ref=f9e75]: 500,000원
+            - paragraph [ref=f9e76]: 11건
+          - generic [ref=f9e77]:
+            - generic [ref=f9e78]: 취소 · 환불
+            - paragraph [ref=f9e81]: "-87,000원"
+            - paragraph [ref=f9e82]: 2건
+          - generic [ref=f9e83]:
+            - generic [ref=f9e84]: 연장 결제
+            - paragraph [ref=f9e87]: 2건
+            - paragraph [ref=f9e88]: 상담 중 5분 연장
+          - generic [ref=f9e89]:
+            - generic [ref=f9e90]: 플랫폼 수수료
+            - paragraph [ref=f9e93]: 1,788,870원
+            - paragraph [ref=f9e94]: 거래액 12,773,000원
+        - generic [ref=f9e95]:
+          - generic [ref=f9e96]:
+            - heading "결제 내역" [level=2] [ref=f9e97]
+            - generic [ref=f9e98]:
+              - button "전체" [ref=f9e99]
+              - button "결제" [ref=f9e100]
+              - button "연장 결제" [ref=f9e101]
+              - button "취소" [ref=f9e102]
+              - button "환불" [ref=f9e103]
+          - table [ref=f9e105]:
+            - rowgroup [ref=f9e106]:
+              - row [ref=f9e107]:
+                - columnheader "일시" [ref=f9e108]
+                - columnheader "환자" [ref=f9e109]
+                - columnheader "담당 의사" [ref=f9e110]
+                - columnheader "구분" [ref=f9e111]
+                - columnheader "결제 수단" [ref=f9e112]
+                - columnheader "금액" [ref=f9e113]
+            - rowgroup [ref=f9e114]:
+              - row [ref=f9e115]:
+                - cell "2026-08-31 14:26" [ref=f9e116]
+                - cell "윤가영" [ref=f9e117]
+                - cell "김서윤" [ref=f9e118]
+                - cell "연장 결제" [ref=f9e119]
+                - cell "신한카드 4412" [ref=f9e121]
+                - cell "12,000원" [ref=f9e122]
+              - row [ref=f9e123]:
+                - cell "2026-08-30 09:12" [ref=f9e124]
+                - cell "윤가영" [ref=f9e125]
+                - cell "김서윤" [ref=f9e126]
+                - cell "결제" [ref=f9e127]
+                - cell "신한카드 4412" [ref=f9e129]
+                - cell "38,000원" [ref=f9e130]
+              - row [ref=f9e131]:
+                - cell "2026-08-29 21:40" [ref=f9e132]
+                - cell "조민석" [ref=f9e133]
+                - cell "김서윤" [ref=f9e134]
+                - cell "결제" [ref=f9e135]
+                - cell "현대카드 9037" [ref=f9e137]
+                - cell "66,000원" [ref=f9e138]
+              - row [ref=f9e139]:
+                - cell "2026-08-29 18:05" [ref=f9e140]
+                - cell "한도윤" [ref=f9e141]
+                - cell "김서윤" [ref=f9e142]
+                - cell "결제" [ref=f9e143]
+                - cell "카카오뱅크 2258" [ref=f9e145]
+                - cell "38,000원" [ref=f9e146]
+              - row [ref=f9e147]:
+                - cell "2026-08-28 13:22" [ref=f9e148]
+                - cell "서예린" [ref=f9e149]
+                - cell "김서윤" [ref=f9e150]
+                - cell "결제" [ref=f9e151]
+                - cell "신한카드 4412" [ref=f9e153]
+                - cell "66,000원" [ref=f9e154]
+              - row [ref=f9e155]:
+                - cell "2026-08-27 11:48" [ref=f9e156]
+                - cell "임채원" [ref=f9e157]
+                - cell "이하람" [ref=f9e158]
+                - cell "결제" [ref=f9e159]
+                - cell "국민카드 7761" [ref=f9e161]
+                - cell "72,000원" [ref=f9e162]
+              - row [ref=f9e163]:
+                - cell "2026-08-27 12:31" [ref=f9e164]
+                - cell "임채원" [ref=f9e165]
+                - cell "이하람" [ref=f9e166]
+                - cell "연장 결제" [ref=f9e167]
+                - cell "국민카드 7761" [ref=f9e169]
+                - cell "12,000원" [ref=f9e170]
+              - row [ref=f9e171]:
+                - cell "2026-08-26 16:02" [ref=f9e172]
+                - cell "고은수" [ref=f9e173]
+                - cell "정민아" [ref=f9e174]
+                - cell "결제" [ref=f9e175]
+                - cell "하나카드 3390" [ref=f9e177]
+                - cell "32,000원" [ref=f9e178]
+              - row [ref=f9e179]:
+                - cell "2026-08-26 09:14" [ref=f9e180]
+                - cell "백지훈" [ref=f9e181]
+                - cell "박준호" [ref=f9e182]
+                - cell "취소" [ref=f9e183]
+                - cell "신한카드 1120" [ref=f9e185]
+                - cell "-35,000원" [ref=f9e186]
+              - row [ref=f9e187]:
+                - cell "2026-08-25 20:55" [ref=f9e188]
+                - cell "노아린" [ref=f9e189]
+                - cell "한지수" [ref=f9e190]
+                - cell "결제" [ref=f9e191]
+                - cell "우리카드 5507" [ref=f9e193]
+                - cell "58,000원" [ref=f9e194]
+              - row [ref=f9e195]:
+                - cell "2026-08-25 14:30" [ref=f9e196]
+                - cell "심우재" [ref=f9e197]
+                - cell "최우진" [ref=f9e198]
+                - cell "환불" [ref=f9e199]
+                - cell "카카오뱅크 8842" [ref=f9e201]
+                - cell "-52,000원" [ref=f9e202]
+              - row [ref=f9e203]:
+                - cell "2026-08-24 19:11" [ref=f9e204]
+                - cell "장하늘" [ref=f9e205]
+                - cell "김서윤" [ref=f9e206]
+                - cell "결제" [ref=f9e207]
+                - cell "현대카드 2214" [ref=f9e209]
+                - cell "66,000원" [ref=f9e210]
+              - row [ref=f9e211]:
+                - cell "2026-08-24 10:03" [ref=f9e212]
+                - cell "권민서" [ref=f9e213]
+                - cell "이하람" [ref=f9e214]
+                - cell "결제" [ref=f9e215]
+                - cell "신한카드 6621" [ref=f9e217]
+                - cell "40,000원" [ref=f9e218]
+        - generic [ref=f9e219]:
+          - heading "의사별 정산" [level=2] [ref=f9e221]
+          - table [ref=f9e223]:
+            - rowgroup [ref=f9e224]:
+              - row [ref=f9e225]:
+                - columnheader "의사" [ref=f9e226]
+                - columnheader "의료기관" [ref=f9e227]
+                - columnheader "상담 건수" [ref=f9e228]
+                - columnheader "상담료 합계" [ref=f9e229]
+                - columnheader "수수료" [ref=f9e230]
+                - columnheader "지급액" [ref=f9e231]
+            - rowgroup [ref=f9e232]:
+              - row [ref=f9e233]:
+                - cell "김서윤" [ref=f9e234]
+                - cell "마음결정신건강의학과의원" [ref=f9e235]
+                - cell "62건" [ref=f9e236]
+                - cell "3,164,000원" [ref=f9e237]
+                - cell "474,600원 (15%)" [ref=f9e238]
+                - cell "2,689,400원" [ref=f9e239]
+              - row [ref=f9e240]:
+                - cell "이하람" [ref=f9e241]
+                - cell "서울숲마인드클리닉" [ref=f9e242]
+                - cell "58건" [ref=f9e243]
+                - cell "3,128,000원" [ref=f9e244]
+                - cell "469,200원 (15%)" [ref=f9e245]
+                - cell "2,658,800원" [ref=f9e246]
+              - row [ref=f9e247]:
+                - cell "박준호" [ref=f9e248]
+                - cell "온기정신건강의학과의원" [ref=f9e249]
+                - cell "47건" [ref=f9e250]
+                - cell "2,245,000원" [ref=f9e251]
+                - cell "336,750원 (15%)" [ref=f9e252]
+                - cell "1,908,250원" [ref=f9e253]
+              - row [ref=f9e254]:
+                - cell "한지수" [ref=f9e255]
+                - cell "고요한숲정신건강의학과의원" [ref=f9e256]
+                - cell "39건" [ref=f9e257]
+                - cell "1,846,000원" [ref=f9e258]
+                - cell "221,520원 (12%)" [ref=f9e259]
+                - cell "1,624,480원" [ref=f9e260]
+              - row [ref=f9e261]:
+                - cell "정민아" [ref=f9e262]
+                - cell "밤과낮정신건강의학과의원" [ref=f9e263]
+                - cell "31건" [ref=f9e264]
+                - cell "1,382,000원" [ref=f9e265]
+                - cell "165,840원 (12%)" [ref=f9e266]
+                - cell "1,216,160원" [ref=f9e267]
+              - row [ref=f9e268]:
+                - cell "최우진" [ref=f9e269]
+                - cell "다시봄정신건강의학과" [ref=f9e270]
+                - cell "24건" [ref=f9e271]
+                - cell "1,008,000원" [ref=f9e272]
+                - cell "120,960원 (12%)" [ref=f9e273]
+                - cell "887,040원" [ref=f9e274]
+              - row [ref=f9e275]:
+                - cell "합계" [ref=f9e276]
+                - cell "261건" [ref=f9e277]
+                - cell "12,773,000원" [ref=f9e278]
+                - cell "1,788,870원" [ref=f9e279]
+                - cell "10,984,130원" [ref=f9e280]
+  - button "Open Next.js Dev Tools" [ref=f9e286] [cursor=pointer]
+  - alert [ref=f9e290]

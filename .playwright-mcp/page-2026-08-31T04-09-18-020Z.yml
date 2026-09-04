@@ -1,0 +1,120 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: 마
+      - generic [ref=e5]: 마음결
+    - navigation [ref=e6]:
+      - link "이용자 앱" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: 9:41
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - button "뒤로" [ref=e437]
+          - generic [ref=e440]: 상담 예약
+        - generic [ref=e441]:
+          - heading "진료 유형" [level=2] [ref=e442]
+          - generic [ref=e443]:
+            - button "초진 30분 66,000원 처음 만나는 진료" [ref=e444]:
+              - generic [ref=e445]:
+                - generic [ref=e446]: 초진
+                - generic [ref=e447]: 30분
+              - paragraph [ref=e448]: 66,000원
+              - paragraph [ref=e449]: 처음 만나는 진료
+            - button "재진 15분 38,000원 이전 상담 기록 연결" [ref=e450]:
+              - generic [ref=e451]:
+                - generic [ref=e452]: 재진
+                - generic [ref=e453]: 15분
+              - paragraph [ref=e454]: 38,000원
+              - paragraph [ref=e455]: 이전 상담 기록 연결
+        - generic [ref=e456]:
+          - heading "날짜" [level=2] [ref=e457]
+          - generic [ref=e458]:
+            - button "월 31" [ref=e459]:
+              - generic [ref=e460]: 월
+              - generic [ref=e461]: "31"
+            - button "화 1" [ref=e462]:
+              - generic [ref=e463]: 화
+              - generic [ref=e464]: "1"
+            - button "수 2" [active] [ref=e465]:
+              - generic [ref=e466]: 수
+              - generic [ref=e467]: "2"
+            - button "목 3" [ref=e468]:
+              - generic [ref=e469]: 목
+              - generic [ref=e470]: "3"
+            - button "금 4" [ref=e471]:
+              - generic [ref=e472]: 금
+              - generic [ref=e473]: "4"
+            - button "토 5" [ref=e474]:
+              - generic [ref=e475]: 토
+              - generic [ref=e476]: "5"
+            - button "일 6" [disabled] [ref=e477]:
+              - generic [ref=e478]: 일
+              - generic [ref=e479]: "6"
+            - button "월 7" [ref=e480]:
+              - generic [ref=e481]: 월
+              - generic [ref=e482]: "7"
+            - button "화 8" [ref=e483]:
+              - generic [ref=e484]: 화
+              - generic [ref=e485]: "8"
+            - button "수 9" [ref=e486]:
+              - generic [ref=e487]: 수
+              - generic [ref=e488]: "9"
+            - button "목 10" [ref=e489]:
+              - generic [ref=e490]: 목
+              - generic [ref=e491]: "10"
+            - button "금 11" [ref=e492]:
+              - generic [ref=e493]: 금
+              - generic [ref=e494]: "11"
+            - button "토 12" [ref=e495]:
+              - generic [ref=e496]: 토
+              - generic [ref=e497]: "12"
+            - button "일 13" [disabled] [ref=e498]:
+              - generic [ref=e499]: 일
+              - generic [ref=e500]: "13"
+        - generic [ref=e501]:
+          - heading "시간" [level=2] [ref=e502]
+          - generic [ref=e521]:
+            - button "10:00" [ref=e522]
+            - button "10:30" [ref=e523]
+            - button "11:00" [disabled] [ref=e524]
+            - button "11:30" [disabled] [ref=e525]
+            - button "13:00" [ref=e526]
+            - button "13:30" [ref=e527]
+            - button "14:00" [ref=e528]
+            - button "14:30" [ref=e529]
+            - button "15:00" [ref=e530]
+            - button "15:30" [ref=e531]
+            - button "16:00" [ref=e532]
+            - button "16:30" [ref=e533]
+            - button "17:00" [ref=e534]
+            - button "17:30" [ref=e535]
+            - button "18:00" [disabled] [ref=e536]
+            - button "18:30" [disabled] [ref=e537]
+            - button "19:00" [ref=e538]
+            - button "19:30" [disabled] [ref=e539]
+        - generic [ref=e504]:
+          - heading "예약 요약" [level=2] [ref=e505]
+          - generic [ref=e506]:
+            - generic [ref=e507]:
+              - generic [ref=e508]: 의사
+              - generic [ref=e509]: 김서윤 · 마음결정신건강의학과의원
+            - generic [ref=e510]:
+              - generic [ref=e511]: 유형
+              - generic [ref=e512]: 초진 · 30분
+            - generic [ref=e513]:
+              - generic [ref=e514]: 일시
+              - generic [ref=e515]: 9월 2일 (수) --:--
+            - generic [ref=e517]:
+              - generic [ref=e518]: 상담료
+              - generic [ref=e519]: 66,000원
+        - generic [ref=e520]:
+          - button "날짜와 시간을 선택해 주세요" [disabled]
+  - button "Open Next.js Dev Tools" [ref=e430] [cursor=pointer]
+  - alert [ref=e434]

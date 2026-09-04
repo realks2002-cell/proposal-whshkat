@@ -1,0 +1,81 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e4]:
+    - generic [ref=f7e5]: 9:41
+    - generic [ref=f7e16]:
+      - generic [ref=f7e18]:
+        - banner [ref=f7e19]:
+          - generic [ref=f7e20]:
+            - link [ref=f7e21] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f7e24]:
+              - paragraph [ref=f7e25]: 2화 · 흔들리는 마음
+              - paragraph [ref=f7e26]: 장면 · 흔들리는 순간
+            - button "소리 켜기" [ref=f7e27]
+        - generic [ref=f7e34]:
+          - paragraph [ref=f7e36]:
+            - generic [ref=f7e37]: 창밖의 달이 유난히 낮게 떠 있었다.
+            - generic [ref=f7e38]: 하연은 식은 찻잔을 감싸 쥐고 그 빛을 오래 바라보았다.
+            - text: 잠들지 못한 밤은 이제 셀 수도 없었다.
+          - paragraph [ref=f7e40]:
+            - generic [ref=f7e41]: "\"또 안 주무셨군요.\""
+            - generic [ref=f7e42]: 문가에 기대선 서준의 목소리는 낮고 차분했다.
+            - generic [ref=f7e43]: 그는 언제부터 거기 서 있었을까.
+            - text: 하연은 대답 대신 어깨를 살짝 움츠렸다.
+          - figure "삽화 · 낮게 뜬 달과 마주 앉은 두 사람" [ref=f7e45]
+          - paragraph [ref=f7e52]:
+            - generic [ref=f7e53]: 아침은 언제나처럼 조용히 왔다.
+            - generic [ref=f7e54]: 서준이 끓인 차에서 옅은 풀 냄새가 번졌다.
+            - generic [ref=f7e55]: "\"오늘은 조금 걸을까요.\""
+            - text: 그의 제안에 하연은 처음으로 고개를 끄덕였다.
+          - paragraph [ref=f7e57]:
+            - generic [ref=f7e58] [cursor=pointer]: 정원의 이슬이 발끝을 적셨다.
+            - generic [ref=f7e59]: 삼백 년을 살아도 새벽 공기는 매번 새로웠다.
+            - text: 나란히 걷는 그림자가 길게 겹쳐졌다가, 다시 떨어졌다.
+          - paragraph [ref=f7e61]:
+            - generic [ref=f7e62]: 그때였다.
+            - generic [ref=f7e63]: 담장 너머로 익숙한 기척이 스쳤다.
+            - generic [ref=f7e64]: 하연의 손끝이 차갑게 굳었다.
+            - generic [ref=f7e65]: "\"가문 사람이야.\""
+            - generic [ref=f7e66]: 그녀의 목소리가 떨렸다.
+            - text: 서준의 표정이 순식간에 굳었다.
+          - paragraph [ref=f7e68]:
+            - generic [ref=f7e69]: "\"당신이 여기 있으면 안 돼.\""
+            - generic [ref=f7e70]: 하연이 그의 소매를 붙잡았다.
+            - generic [ref=f7e71]: "\"계약은 끝났어."
+            - generic [ref=f7e72]: 이제 돌아가."
+            - text: 말과 달리 붙잡은 손에는 힘이 들어가 있었다.
+          - figure "삽화 · 담장 너머 번지는 붉은 기척" [ref=f7e74]
+          - paragraph [ref=f7e81]:
+            - generic [ref=f7e82]: "\"싫습니다.\""
+            - generic [ref=f7e83]: 서준은 물러서지 않았다.
+            - generic [ref=f7e84]: "\"삼백 년 동안 당신을 재워준 사람이 나라는 걸, 당신도 알잖아요.\""
+            - text: 그의 눈빛이 흔들리는 하연을 똑바로 붙들었다.
+          - paragraph [ref=f7e86]:
+            - generic [ref=f7e87]: 기척은 그림자처럼 멀어졌다.
+            - generic [ref=f7e88]: 팽팽하던 공기가 천천히 풀리자, 하연은 그제야 숨을 뱉었다.
+            - text: 서준의 손이 조심스럽게 그녀의 등을 감쌌다.
+          - paragraph [ref=f7e90]:
+            - generic [ref=f7e91]: "\"이제 자요.\""
+            - generic [ref=f7e92]: 그가 속삭였다.
+            - generic [ref=f7e93]: "\"오늘 밤은 내가 지킬 테니까.\""
+            - text: 하연은 오랜만에, 정말 오랜만에 눈꺼풀이 무거워지는 걸 느꼈다.
+          - paragraph [ref=f7e95]:
+            - generic [ref=f7e96]: 달이 구름 뒤로 몸을 숨겼다.
+            - generic [ref=f7e97]: 삼백 년 만에 처음으로, 하연은 아무 꿈도 꾸지 않고 깊이 잠들었다.
+            - text: 그 옆을 지키는 온기 하나가, 밤새 자리를 뜨지 않았다.
+        - generic [ref=f7e98]:
+          - paragraph [ref=f7e99]: 이 회차의 끝이에요
+          - link "회차 목록으로" [ref=f7e100] [cursor=pointer]:
+            - /url: /
+      - navigation [ref=f7e101]:
+        - generic [ref=f7e102]:
+          - link "홈" [ref=f7e103] [cursor=pointer]:
+            - /url: /
+          - link "뷰어" [ref=f7e107] [cursor=pointer]:
+            - /url: /viewer/ep-2
+          - link "이용권" [ref=f7e110] [cursor=pointer]:
+            - /url: /payment
+          - link "마이" [ref=f7e113] [cursor=pointer]:
+            - /url: /mypage
+  - button "Open Next.js Dev Tools" [ref=f7e124] [cursor=pointer]
+  - alert [ref=f7e128]

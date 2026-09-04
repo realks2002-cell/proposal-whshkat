@@ -1,0 +1,364 @@
+- generic [ref=f60e1]:
+  - generic [ref=f60e2]:
+    - complementary [ref=f60e3]:
+      - generic [ref=f60e4]:
+        - generic [ref=f60e5]: DS
+        - generic [ref=f60e6]:
+          - generic [ref=f60e7]: 대성기계
+          - generic [ref=f60e8]: 통합 운영 시스템
+      - navigation [ref=f60e9]:
+        - generic [ref=f60e10]:
+          - generic [ref=f60e11]: 운영
+          - list [ref=f60e12]:
+            - listitem [ref=f60e13]:
+              - link "대시보드" [ref=f60e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f60e21]:
+              - link "주문 접수" [ref=f60e22] [cursor=pointer]:
+                - /url: /orders/new
+            - listitem [ref=f60e28]:
+              - link "주문 목록" [ref=f60e29] [cursor=pointer]:
+                - /url: /orders
+            - listitem [ref=f60e34]:
+              - link "출고·발송 7" [ref=f60e35] [cursor=pointer]:
+                - /url: /shipping
+                - generic [ref=f60e41]: 출고·발송
+                - generic [ref=f60e42]: "7"
+        - generic [ref=f60e43]:
+          - generic [ref=f60e44]: 재고 · 마스터
+          - list [ref=f60e45]:
+            - listitem [ref=f60e46]:
+              - link "재고 7" [ref=f60e47] [cursor=pointer]:
+                - /url: /inventory
+                - generic [ref=f60e58]: 재고
+                - generic [ref=f60e59]: "7"
+            - listitem [ref=f60e60]:
+              - link "품목·단가" [ref=f60e61] [cursor=pointer]:
+                - /url: /items
+            - listitem [ref=f60e68]:
+              - link "거래처" [ref=f60e69] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=f60e75]:
+          - generic [ref=f60e76]: 문서 · 분석
+          - list [ref=f60e77]:
+            - listitem [ref=f60e78]:
+              - link "견적서·거래명세서" [ref=f60e79] [cursor=pointer]:
+                - /url: /documents
+            - listitem [ref=f60e84]:
+              - link "집계" [ref=f60e85] [cursor=pointer]:
+                - /url: /reports
+      - button "데이터 초기화" [ref=f60e90]
+    - generic [ref=f60e94]:
+      - banner [ref=f60e95]:
+        - generic [ref=f60e96]: 2026.09.04
+        - generic [ref=f60e99]: 2026년 9월 마감 진행중
+        - generic [ref=f60e100]:
+          - textbox "주문번호 · 거래처 · 품번 검색" [ref=f60e102]
+          - button "알림" [ref=f60e103]
+          - generic [ref=f60e108]:
+            - generic [ref=f60e109]: 김
+            - generic [ref=f60e110]:
+              - generic [ref=f60e111]: 김영수
+              - generic [ref=f60e112]: 영업관리팀
+      - main [ref=f60e113]:
+        - generic [ref=f60e114]:
+          - generic [ref=f60e115]:
+            - generic [ref=f60e116]:
+              - heading "품목 · 단가" [level=1] [ref=f60e117]
+              - generic [ref=f60e118]: 22품목 · 계약단가 16건
+            - button "단가표 다운로드" [ref=f60e120]
+          - generic [ref=f60e124]:
+            - generic [ref=f60e125]:
+              - button "품목 목록 (22)" [ref=f60e126]:
+                - text: 품목 목록
+                - generic [ref=f60e131]: (22)
+              - button "거래처별 단가표 (16)" [active] [ref=f60e132]:
+                - text: 거래처별 단가표
+                - generic [ref=f60e135]: (16)
+            - textbox "품번 · 품명 · 규격 · 제조사" [ref=f60e137]
+            - combobox [ref=f60e138] [cursor=pointer]:
+              - option "전체 분류" [selected]
+              - option "필터"
+              - option "벨트"
+              - option "베어링"
+              - option "노즐"
+              - option "커터날"
+              - option "실링"
+              - option "호스"
+              - option "윤활"
+              - option "전장"
+          - generic [ref=f60e139]:
+            - generic [ref=f60e147]:
+              - heading "거래처별 단가표" [level=2] [ref=f60e515]
+              - generic [ref=f60e149]: 같은 품목도 거래처마다 단가가 다릅니다 · 파란 값은 개별 계약단가
+            - table [ref=f60e152]:
+              - rowgroup [ref=f60e153]:
+                - row [ref=f60e516]:
+                  - columnheader "품번" [ref=f60e155]
+                  - columnheader "품목" [ref=f60e156]
+                  - columnheader "기준단가" [ref=f60e517]
+                  - columnheader "한신정밀공업 A등급" [ref=f60e518]:
+                    - generic [ref=f60e519]: 한신정밀공업
+                    - generic [ref=f60e520]: A등급
+                  - columnheader "대원테크 B등급" [ref=f60e521]:
+                    - generic [ref=f60e522]: 대원테크
+                    - generic [ref=f60e523]: B등급
+                  - columnheader "삼진기공 A등급" [ref=f60e524]:
+                    - generic [ref=f60e525]: 삼진기공
+                    - generic [ref=f60e526]: A등급
+                  - columnheader "유성정공 B등급" [ref=f60e527]:
+                    - generic [ref=f60e528]: 유성정공
+                    - generic [ref=f60e529]: B등급
+                  - columnheader "동일산업기계 C등급" [ref=f60e530]:
+                    - generic [ref=f60e531]: 동일산업기계
+                    - generic [ref=f60e532]: C등급
+                  - columnheader "태광메탈 B등급" [ref=f60e533]:
+                    - generic [ref=f60e534]: 태광메탈
+                    - generic [ref=f60e535]: B등급
+                  - columnheader "신흥특수강 C등급" [ref=f60e536]:
+                    - generic [ref=f60e537]: 신흥특수강
+                    - generic [ref=f60e538]: C등급
+              - rowgroup [ref=f60e167]:
+                - row [ref=f60e539]:
+                  - cell "FL-2100" [ref=f60e169]
+                  - cell "유압 필터 엘리먼트 10μm / 압력라인용" [ref=f60e540]
+                  - cell "38,000" [ref=f60e541]
+                  - cell "31,500" [ref=f60e542]
+                  - cell "35,700" [ref=f60e543]
+                  - cell "30,800" [ref=f60e544]
+                  - cell "35,700" [ref=f60e545]
+                  - cell "38,000" [ref=f60e546]
+                  - cell "35,700" [ref=f60e547]
+                  - cell "38,000" [ref=f60e548]
+                - row [ref=f60e549]:
+                  - cell "FL-2200" [ref=f60e187]
+                  - cell "리턴 필터 엘리먼트 25μm / 리턴라인용" [ref=f60e550]
+                  - cell "29,000" [ref=f60e551]
+                  - cell "24,000" [ref=f60e552]
+                  - cell "27,300" [ref=f60e553]
+                  - cell "25,500" [ref=f60e554]
+                  - cell "27,300" [ref=f60e555]
+                  - cell "29,000" [ref=f60e556]
+                  - cell "27,300" [ref=f60e557]
+                  - cell "29,000" [ref=f60e558]
+                - row [ref=f60e559]:
+                  - cell "FL-2310" [ref=f60e205]
+                  - cell "에어 라인 필터 1/4\" 5μm 오토드레인" [ref=f60e560]
+                  - cell "44,000" [ref=f60e561]
+                  - cell "38,700" [ref=f60e562]
+                  - cell "41,400" [ref=f60e563]
+                  - cell "38,700" [ref=f60e564]
+                  - cell "41,400" [ref=f60e565]
+                  - cell "44,000" [ref=f60e566]
+                  - cell "41,400" [ref=f60e567]
+                  - cell "44,000" [ref=f60e568]
+                - row [ref=f60e569]:
+                  - cell "BT-3050" [ref=f60e219]
+                  - cell "V벨트 A-50 표준형" [ref=f60e570]
+                  - cell "12,000" [ref=f60e571]
+                  - cell "10,600" [ref=f60e572]
+                  - cell "11,300" [ref=f60e573]
+                  - cell "10,600" [ref=f60e574]
+                  - cell "11,300" [ref=f60e575]
+                  - cell "12,000" [ref=f60e576]
+                  - cell "11,300" [ref=f60e577]
+                  - cell "12,000" [ref=f60e578]
+                - row [ref=f60e579]:
+                  - cell "BT-3060" [ref=f60e237]
+                  - cell "타이밍벨트 8M-1200 폭 20mm" [ref=f60e580]
+                  - cell "46,000" [ref=f60e581]
+                  - cell "40,500" [ref=f60e582]
+                  - cell "43,200" [ref=f60e583]
+                  - cell "40,500" [ref=f60e584]
+                  - cell "43,200" [ref=f60e585]
+                  - cell "46,000" [ref=f60e586]
+                  - cell "43,200" [ref=f60e587]
+                  - cell "46,000" [ref=f60e588]
+                - row [ref=f60e589]:
+                  - cell "BR-6204" [ref=f60e251]
+                  - cell "볼베어링 6204ZZ 20×47×14" [ref=f60e590]
+                  - cell "9,800" [ref=f60e591]
+                  - cell "8,600" [ref=f60e592]
+                  - cell "9,200" [ref=f60e593]
+                  - cell "8,600" [ref=f60e594]
+                  - cell "9,200" [ref=f60e595]
+                  - cell "9,800" [ref=f60e596]
+                  - cell "9,200" [ref=f60e597]
+                  - cell "9,800" [ref=f60e598]
+                - row [ref=f60e599]:
+                  - cell "BR-6308" [ref=f60e269]
+                  - cell "볼베어링 6308-2RS 40×90×23" [ref=f60e600]
+                  - cell "27,000" [ref=f60e601]
+                  - cell "23,800" [ref=f60e602]
+                  - cell "25,400" [ref=f60e603]
+                  - cell "23,800" [ref=f60e604]
+                  - cell "25,400" [ref=f60e605]
+                  - cell "27,000" [ref=f60e606]
+                  - cell "25,400" [ref=f60e607]
+                  - cell "27,000" [ref=f60e608]
+                - row [ref=f60e609]:
+                  - cell "BR-3205" [ref=f60e283]
+                  - cell "복열 앵귤러 베어링 3205-2RS 25×52×20.6" [ref=f60e610]
+                  - cell "41,000" [ref=f60e611]
+                  - cell "36,100" [ref=f60e612]
+                  - cell "38,500" [ref=f60e613]
+                  - cell "36,100" [ref=f60e614]
+                  - cell "38,500" [ref=f60e615]
+                  - cell "41,000" [ref=f60e616]
+                  - cell "38,500" [ref=f60e617]
+                  - cell "41,000" [ref=f60e618]
+                - row [ref=f60e619]:
+                  - cell "NZ-1201" [ref=f60e297]
+                  - cell "절삭유 노즐 1/4\" 황동 조절형" [ref=f60e620]
+                  - cell "15,500" [ref=f60e621]
+                  - cell "13,600" [ref=f60e622]
+                  - cell "14,600" [ref=f60e623]
+                  - cell "13,600" [ref=f60e624]
+                  - cell "14,600" [ref=f60e625]
+                  - cell "15,500" [ref=f60e626]
+                  - cell "14,600" [ref=f60e627]
+                  - cell "15,500" [ref=f60e628]
+                - row [ref=f60e629]:
+                  - cell "NZ-1305" [ref=f60e311]
+                  - cell "에어 블로우 노즐 6mm 스테인리스" [ref=f60e630]
+                  - cell "21,000" [ref=f60e631]
+                  - cell "18,500" [ref=f60e632]
+                  - cell "19,700" [ref=f60e633]
+                  - cell "18,500" [ref=f60e634]
+                  - cell "19,700" [ref=f60e635]
+                  - cell "21,000" [ref=f60e636]
+                  - cell "19,700" [ref=f60e637]
+                  - cell "21,000" [ref=f60e638]
+                - row [ref=f60e639]:
+                  - cell "CT-4400" [ref=f60e325]
+                  - cell "초경 커터날 Ø300 T2.4 72T" [ref=f60e640]
+                  - cell "187,000" [ref=f60e641]
+                  - cell "158,000" [ref=f60e642]
+                  - cell "175,800" [ref=f60e643]
+                  - cell "155,000" [ref=f60e644]
+                  - cell "175,800" [ref=f60e645]
+                  - cell "187,000" [ref=f60e646]
+                  - cell "175,800" [ref=f60e647]
+                  - cell "187,000" [ref=f60e648]
+                - row [ref=f60e649]:
+                  - cell "CT-4410" [ref=f60e343]
+                  - cell "HSS 커터날 Ø250 T2.0 60T" [ref=f60e650]
+                  - cell "96,000" [ref=f60e651]
+                  - cell "84,500" [ref=f60e652]
+                  - cell "90,200" [ref=f60e653]
+                  - cell "84,500" [ref=f60e654]
+                  - cell "90,200" [ref=f60e655]
+                  - cell "96,000" [ref=f60e656]
+                  - cell "90,200" [ref=f60e657]
+                  - cell "96,000" [ref=f60e658]
+                - row [ref=f60e659]:
+                  - cell "CT-4520" [ref=f60e357]
+                  - cell "면취 인서트팁 APKT-1604 10P/BOX" [ref=f60e660]
+                  - cell "78,000" [ref=f60e661]
+                  - cell "68,600" [ref=f60e662]
+                  - cell "73,300" [ref=f60e663]
+                  - cell "68,600" [ref=f60e664]
+                  - cell "71,000" [ref=f60e665]
+                  - cell "78,000" [ref=f60e666]
+                  - cell "73,300" [ref=f60e667]
+                  - cell "78,000" [ref=f60e668]
+                - row [ref=f60e669]:
+                  - cell "OS-5010" [ref=f60e375]
+                  - cell "오일씰 TC 35×52×7 NBR" [ref=f60e670]
+                  - cell "4,200" [ref=f60e671]
+                  - cell "3,700" [ref=f60e672]
+                  - cell "3,900" [ref=f60e673]
+                  - cell "3,700" [ref=f60e674]
+                  - cell "3,900" [ref=f60e675]
+                  - cell "4,200" [ref=f60e676]
+                  - cell "3,900" [ref=f60e677]
+                  - cell "4,200" [ref=f60e678]
+                - row [ref=f60e679]:
+                  - cell "OS-5020" [ref=f60e389]
+                  - cell "오일씰 TC 45×65×8 NBR" [ref=f60e680]
+                  - cell "5,600" [ref=f60e681]
+                  - cell "4,900" [ref=f60e682]
+                  - cell "5,300" [ref=f60e683]
+                  - cell "4,900" [ref=f60e684]
+                  - cell "5,300" [ref=f60e685]
+                  - cell "5,600" [ref=f60e686]
+                  - cell "5,300" [ref=f60e687]
+                  - cell "5,600" [ref=f60e688]
+                - row [ref=f60e689]:
+                  - cell "PK-1100" [ref=f60e403]
+                  - cell "실린더 패킹 세트 Ø63 유압실린더용" [ref=f60e690]
+                  - cell "64,000" [ref=f60e691]
+                  - cell "56,300" [ref=f60e692]
+                  - cell "60,200" [ref=f60e693]
+                  - cell "52,000" [ref=f60e694]
+                  - cell "60,200" [ref=f60e695]
+                  - cell "64,000" [ref=f60e696]
+                  - cell "57,600" [ref=f60e697]
+                  - cell "64,000" [ref=f60e698]
+                - row [ref=f60e699]:
+                  - cell "HH-7001" [ref=f60e421]
+                  - cell "유압호스 ASSY 1/2\" 2SN L=2000" [ref=f60e700]
+                  - cell "52,000" [ref=f60e701]
+                  - cell "45,800" [ref=f60e702]
+                  - cell "48,900" [ref=f60e703]
+                  - cell "43,500" [ref=f60e704]
+                  - cell "48,900" [ref=f60e705]
+                  - cell "52,000" [ref=f60e706]
+                  - cell "46,800" [ref=f60e707]
+                  - cell "52,000" [ref=f60e708]
+                - row [ref=f60e709]:
+                  - cell "HH-7010" [ref=f60e439]
+                  - cell "유압호스 ASSY 3/8\" 2SN L=1500" [ref=f60e710]
+                  - cell "41,000" [ref=f60e711]
+                  - cell "36,100" [ref=f60e712]
+                  - cell "38,500" [ref=f60e713]
+                  - cell "36,100" [ref=f60e714]
+                  - cell "38,500" [ref=f60e715]
+                  - cell "41,000" [ref=f60e716]
+                  - cell "38,500" [ref=f60e717]
+                  - cell "41,000" [ref=f60e718]
+                - row [ref=f60e719]:
+                  - cell "GR-8100" [ref=f60e453]
+                  - cell "리튬 그리스 EP2 1kg 카트리지" [ref=f60e720]
+                  - cell "11,000" [ref=f60e721]
+                  - cell "9,700" [ref=f60e722]
+                  - cell "10,300" [ref=f60e723]
+                  - cell "9,700" [ref=f60e724]
+                  - cell "10,300" [ref=f60e725]
+                  - cell "11,000" [ref=f60e726]
+                  - cell "10,300" [ref=f60e727]
+                  - cell "11,000" [ref=f60e728]
+                - row [ref=f60e729]:
+                  - cell "GR-8210" [ref=f60e467]
+                  - cell "유압작동유 ISO VG46 20L" [ref=f60e730]
+                  - cell "68,000" [ref=f60e731]
+                  - cell "59,800" [ref=f60e732]
+                  - cell "63,900" [ref=f60e733]
+                  - cell "59,800" [ref=f60e734]
+                  - cell "63,900" [ref=f60e735]
+                  - cell "68,000" [ref=f60e736]
+                  - cell "61,200" [ref=f60e737]
+                  - cell "68,000" [ref=f60e738]
+                - row [ref=f60e739]:
+                  - cell "SW-2400" [ref=f60e485]
+                  - cell "리미트 스위치 SL-1 롤러레버형" [ref=f60e740]
+                  - cell "18,500" [ref=f60e741]
+                  - cell "16,300" [ref=f60e742]
+                  - cell "17,400" [ref=f60e743]
+                  - cell "16,300" [ref=f60e744]
+                  - cell "17,400" [ref=f60e745]
+                  - cell "18,500" [ref=f60e746]
+                  - cell "17,400" [ref=f60e747]
+                  - cell "18,500" [ref=f60e748]
+                - row [ref=f60e749]:
+                  - cell "CO-9001" [ref=f60e499]
+                  - cell "쿨런트 펌프 0.18kW 3상 220V" [ref=f60e750]
+                  - cell "158,000" [ref=f60e751]
+                  - cell "139,000" [ref=f60e752]
+                  - cell "148,500" [ref=f60e753]
+                  - cell "139,000" [ref=f60e754]
+                  - cell "148,500" [ref=f60e755]
+                  - cell "158,000" [ref=f60e756]
+                  - cell "148,500" [ref=f60e757]
+                  - cell "158,000" [ref=f60e758]
+  - alert [ref=f60e512]

@@ -1,0 +1,69 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e4]:
+    - generic [ref=f4e5]: 9:41
+    - generic [ref=f4e16]:
+      - generic [ref=f4e18]:
+        - generic [ref=f4e19]:
+          - generic [ref=f4e135]:
+            - generic [ref=f4e136]: 🥤
+            - text: 마시고 싶어요
+          - generic [ref=f4e22]:
+            - button "말하기" [ref=f4e23]
+            - button "한 칸 지우기" [ref=f4e28]
+            - button "전체 지우기" [ref=f4e33]
+          - generic [ref=f4e37]:
+            - generic [ref=f4e38]: 자주 쓰는 말
+            - button "💧 물을 마시고 싶어요" [ref=f4e41]:
+              - generic [ref=f4e42]: 💧
+              - text: 물을 마시고 싶어요
+            - button "🚻 화장실에 가고 싶어요" [ref=f4e43]:
+              - generic [ref=f4e44]: 🚻
+              - text: 화장실에 가고 싶어요
+            - button "🤕 배가 아파요" [ref=f4e45]:
+              - generic [ref=f4e46]: 🤕
+              - text: 배가 아파요
+            - button "🏠 집에 가고 싶어요" [ref=f4e47]:
+              - generic [ref=f4e48]: 🏠
+              - text: 집에 가고 싶어요
+        - generic [ref=f4e49]:
+          - button "주제" [ref=f4e105]
+          - generic [ref=f4e51]:
+            - generic [ref=f4e108]: ✋
+            - generic [ref=f4e109]: 하고 싶어요
+          - generic [ref=f4e110]:
+            - button "🍽️ 먹고 싶어요" [ref=f4e111]:
+              - generic [ref=f4e112]: 🍽️
+              - generic [ref=f4e113]: 먹고 싶어요
+            - button "🥤 마시고 싶어요" [active] [ref=f4e114]:
+              - generic [ref=f4e115]: 🥤
+              - generic [ref=f4e116]: 마시고 싶어요
+            - button "🚶 가고 싶어요" [ref=f4e117]:
+              - generic [ref=f4e118]: 🚶
+              - generic [ref=f4e119]: 가고 싶어요
+            - button "😴 자고 싶어요" [ref=f4e120]:
+              - generic [ref=f4e121]: 😴
+              - generic [ref=f4e122]: 자고 싶어요
+            - button "🧸 놀고 싶어요" [ref=f4e123]:
+              - generic [ref=f4e124]: 🧸
+              - generic [ref=f4e125]: 놀고 싶어요
+            - button "👀 보고 싶어요" [ref=f4e126]:
+              - generic [ref=f4e127]: 👀
+              - generic [ref=f4e128]: 보고 싶어요
+            - button "🚻 화장실 가고 싶어요" [ref=f4e129]:
+              - generic [ref=f4e130]: 🚻
+              - generic [ref=f4e131]: 화장실 가고 싶어요
+            - button "🛌 쉬고 싶어요" [ref=f4e132]:
+              - generic [ref=f4e133]: 🛌
+              - generic [ref=f4e134]: 쉬고 싶어요
+      - navigation [ref=f4e76]:
+        - generic [ref=f4e77]:
+          - link "대화" [ref=f4e78] [cursor=pointer]:
+            - /url: /
+          - link "프리셋" [ref=f4e81] [cursor=pointer]:
+            - /url: /presets
+          - link "기록" [ref=f4e84] [cursor=pointer]:
+            - /url: /history
+          - link "설정" [ref=f4e89] [cursor=pointer]:
+            - /url: /settings
+  - button "Open Next.js Dev Tools" [ref=f4e100] [cursor=pointer]
+  - alert [ref=f4e104]

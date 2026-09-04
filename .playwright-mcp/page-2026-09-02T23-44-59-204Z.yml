@@ -1,0 +1,444 @@
+- generic [ref=f12e2]:
+  - complementary [ref=f12e3]:
+    - generic [ref=f12e8]:
+      - generic [ref=f12e9]: CFS Ledger
+      - generic [ref=f12e10]: K-IFRS Consolidated
+    - generic [ref=f12e11]:
+      - generic [ref=f12e12]:
+        - generic [ref=f12e13]: 법인 및 결산기수
+        - generic [ref=f12e14]: FY2026
+      - generic [ref=f12e20]:
+        - text: 연결 총괄
+        - generic [ref=f12e21]: (14)
+      - combobox [ref=f12e22]:
+        - option "2026-01 본결산 (확정)"
+        - option "2026-02 본결산 (확정)"
+        - option "2026-03 본결산 (확정)"
+        - option "2026-04 본결산 (확정)"
+        - option "2026-05 본결산 (확정)"
+        - option "2026-06 본결산 (확정)" [selected]
+    - navigation [ref=f12e23]:
+      - paragraph [ref=f12e24]: 로컬 메인 메뉴
+      - paragraph [ref=f12e25]: 자산 관리
+      - link "대시보드" [ref=f12e26] [cursor=pointer]:
+        - /url: /demo
+      - link "자산 등록·조회" [ref=f12e34] [cursor=pointer]:
+        - /url: /demo/assets
+      - link "엑셀 일괄 업로드" [ref=f12e46] [cursor=pointer]:
+        - /url: /demo/upload
+      - paragraph [ref=f12e51]: 결산
+      - link "월별 마감 2" [ref=f12e52] [cursor=pointer]:
+        - /url: /demo/close
+        - generic [ref=f12e56]: 월별 마감
+        - generic [ref=f12e57]: "2"
+      - link "연결결산 (CFS)" [ref=f12e58] [cursor=pointer]:
+        - /url: /demo/cfs
+      - link "데이터 이관 대사" [ref=f12e64] [cursor=pointer]:
+        - /url: /demo/migration
+      - paragraph [ref=f12e73]: 기준정보
+      - link "회계정책 마스터" [ref=f12e74] [cursor=pointer]:
+        - /url: /demo/policy
+    - generic [ref=f12e77]:
+      - generic [ref=f12e78]:
+        - generic [ref=f12e79]: 언어 / Lang
+        - generic [ref=f12e84]:
+          - button "ko" [ref=f12e85]
+          - button "en" [ref=f12e86]
+          - button "zh" [ref=f12e87]
+      - generic [ref=f12e88]:
+        - generic [ref=f12e89]: K-IFRS Engine v4.8
+        - generic [ref=f12e90]:
+          - text: 통합서버 정상
+          - generic [ref=f12e92]: 12/14
+  - generic [ref=f12e93]:
+    - banner [ref=f12e94]:
+      - generic [ref=f12e95]:
+        - generic [ref=f12e96]: 2026-06 본결산 (확정)
+        - generic [ref=f12e97]: IFRS CFS Mode
+      - generic [ref=f12e98]:
+        - generic [ref=f12e99]:
+          - generic [ref=f12e100]: USD/KRW
+          - generic [ref=f12e101]: 1,386.50
+          - generic [ref=f12e102]: ▲2.40
+        - generic [ref=f12e103]:
+          - generic [ref=f12e104]: CNY/KRW
+          - generic [ref=f12e105]: "194.20"
+          - generic [ref=f12e106]: ▼1.10
+        - generic [ref=f12e107]:
+          - generic [ref=f12e108]: 100JPY/KRW
+          - generic [ref=f12e109]: "942.00"
+          - generic [ref=f12e110]: ―0.00
+      - generic [ref=f12e111]:
+        - button "검색" [ref=f12e112]
+        - button "알림" [ref=f12e116]
+        - generic [ref=f12e121]:
+          - generic [ref=f12e122]:
+            - paragraph [ref=f12e123]:
+              - text: 김재무 팀장
+              - generic [ref=f12e124]: 최고관리자
+            - paragraph [ref=f12e125]: 본사 재무회계팀 (Consolidation)
+          - generic [ref=f12e126]: 김
+    - main [ref=f12e127]:
+      - generic [ref=f12e128]:
+        - generic [ref=f12e129]:
+          - generic [ref=f12e130]:
+            - generic [ref=f12e135]:
+              - paragraph [ref=f12e136]: CFS Consolidation Level
+              - paragraph [ref=f12e137]:
+                - text: 연결 총괄
+                - generic [ref=f12e138]: (14 Entities)
+            - generic [ref=f12e139]:
+              - generic [ref=f12e140]:
+                - text: 결산 기준일
+                - strong [ref=f12e141]: 2026-06
+              - generic [ref=f12e142]: K-IFRS 제1016호 유형자산 기준 엔진 가동 중
+          - generic [ref=f12e144]:
+            - generic [ref=f12e145]:
+              - text: 최종 데이터 집계
+              - strong [ref=f12e149]: 2026-07-03 09:24:11 KST
+            - generic [ref=f12e150]:
+              - button "ERP 즉시 재집계" [ref=f12e151]
+              - button "Consolidation Report" [ref=f12e157]
+        - generic [ref=f12e162]:
+          - generic [ref=f12e164]:
+            - generic [ref=f12e166]:
+              - paragraph [ref=f12e167]: 연결 고정자산 장부가액 (NBV)
+              - paragraph [ref=f12e168]: Net Book Value Total
+            - paragraph [ref=f12e172]: ₩ 2,904.0 억원
+            - generic [ref=f12e173]:
+              - generic [ref=f12e174]: ▲ 4.2% YoY
+              - generic [ref=f12e175]: 14개 법인 총 588건
+          - generic [ref=f12e179]:
+            - generic [ref=f12e181]:
+              - paragraph [ref=f12e182]: 당월 신규 취득·대체 (CAPEX)
+              - paragraph [ref=f12e183]: Additions & Transfers
+            - paragraph [ref=f12e188]: ₩ 72.9 억원
+            - generic [ref=f12e189]: 생산설비 및 무형자산 포함
+          - generic [ref=f12e194]:
+            - generic [ref=f12e196]:
+              - paragraph [ref=f12e197]: 당월 감가상각비
+              - paragraph [ref=f12e198]: Depreciation Charge
+            - paragraph [ref=f12e203]: ₩ 15.0 억원
+            - generic [ref=f12e204]: 정액법 · 월할 균등 배부
+          - generic [ref=f12e209]:
+            - generic [ref=f12e211]:
+              - paragraph [ref=f12e212]: 당월 처분·폐기 (DISPOSALS)
+              - paragraph [ref=f12e213]: Retirements & Impairment
+            - paragraph [ref=f12e219]: ₩ 4.0 억원
+            - generic [ref=f12e220]: 처분손익 손익계산서 반영 완료
+        - generic [ref=f12e224]:
+          - generic [ref=f12e225]:
+            - generic [ref=f12e226]:
+              - generic [ref=f12e234]:
+                - heading "2026-06 법인별 고정자산 마감 매트릭스" [level=2] [ref=f12e235]
+                - paragraph [ref=f12e236]: 14개 해외법인 원장 대사 및 감가상각 마감 전송 현황
+              - generic [ref=f12e237]:
+                - generic [ref=f12e238]: 12/14 마감 (85.7%)
+                - generic [ref=f12e239]:
+                  - button "전체 법인(14)" [pressed] [ref=f12e240]:
+                    - text: 전체 법인
+                    - generic [ref=f12e241]: (14)
+                  - button "이상·지연(2)" [ref=f12e242]:
+                    - text: 이상·지연
+                    - generic [ref=f12e243]: (2)
+                  - button "완료(12)" [ref=f12e244]:
+                    - text: 완료
+                    - generic [ref=f12e245]: (12)
+            - generic [ref=f12e246]:
+              - generic [ref=f12e247]:
+                - generic [ref=f12e248]:
+                  - generic [ref=f12e249]:
+                    - text: 연결 결산 마감 목표일
+                    - strong [ref=f12e250]: 2026-07-05
+                    - text: D-2
+                  - generic [ref=f12e251]: 마감 진척도 85.7%
+                - generic [ref=f12e254]:
+                  - generic [ref=f12e255]:
+                    - text: 마감 완료
+                    - strong [ref=f12e257]: "12"
+                    - text: 개
+                  - generic [ref=f12e258]:
+                    - text: 검토·대사 필요
+                    - strong [ref=f12e260]: "2"
+                    - text: 개
+              - table [ref=f12e262]:
+                - rowgroup [ref=f12e263]:
+                  - row [ref=f12e264]:
+                    - columnheader "법인코드" [ref=f12e265]
+                    - columnheader "법인명 및 관할" [ref=f12e266]
+                    - columnheader "통화" [ref=f12e267]
+                    - columnheader "자산수" [ref=f12e268]
+                    - columnheader "기말장부가액 (원화환산)" [ref=f12e269]
+                    - columnheader "마감상태" [ref=f12e270]
+                    - columnheader "검증 이슈 및 대사 내역" [ref=f12e271]
+                - rowgroup [ref=f12e272]:
+                  - row [ref=f12e273]:
+                    - cell "CZ-03" [ref=f12e274]
+                    - cell "브르노연구법인Czechia" [ref=f12e275]
+                    - cell "CZK" [ref=f12e276]
+                    - cell "48건" [ref=f12e277]
+                    - cell "₩ 200.7억" [ref=f12e278]
+                    - cell "검증 필요" [ref=f12e279]
+                    - cell "내용연수 8년(현지) vs K-IFRS 5년 불일치 · 자산 2건" [ref=f12e283]
+                  - row [ref=f12e284]:
+                    - cell "JP-02" [ref=f12e285]
+                    - cell "오사카지점법인Japan" [ref=f12e286]
+                    - cell "JPY" [ref=f12e287]
+                    - cell "40건" [ref=f12e288]
+                    - cell "₩ 123.6억" [ref=f12e289]
+                    - cell "검증 필요" [ref=f12e290]
+                    - cell "현지 ERP 보조원장 대사 잔액 ₩14,200,000 미결" [ref=f12e294]
+                  - row [ref=f12e295]:
+                    - cell "TW-02" [ref=f12e296]
+                    - cell "대만생산법인Taiwan" [ref=f12e297]
+                    - cell "TWD" [ref=f12e298]
+                    - cell "46건" [ref=f12e299]
+                    - cell "₩ 417.7억" [ref=f12e300]
+                    - cell "마감 완료" [ref=f12e301]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e306]
+                  - row [ref=f12e307]:
+                    - cell "SG-02" [ref=f12e308]
+                    - cell "싱가포르물류법인Singapore" [ref=f12e309]
+                    - cell "SGD" [ref=f12e310]
+                    - cell "47건" [ref=f12e311]
+                    - cell "₩ 377.0억" [ref=f12e312]
+                    - cell "마감 완료" [ref=f12e313]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e318]
+                  - row [ref=f12e319]:
+                    - cell "CZ-01" [ref=f12e320]
+                    - cell "체코법인Czechia" [ref=f12e321]
+                    - cell "CZK" [ref=f12e322]
+                    - cell "37건" [ref=f12e323]
+                    - cell "₩ 295.4억" [ref=f12e324]
+                    - cell "마감 완료" [ref=f12e325]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e330]
+                  - row [ref=f12e331]:
+                    - cell "CN-02" [ref=f12e332]
+                    - cell "심천법인China" [ref=f12e333]
+                    - cell "CNY" [ref=f12e334]
+                    - cell "51건" [ref=f12e335]
+                    - cell "₩ 263.4억" [ref=f12e336]
+                    - cell "마감 완료" [ref=f12e337]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e342]
+                  - row [ref=f12e343]:
+                    - cell "US-02" [ref=f12e344]
+                    - cell "미국판매법인United States" [ref=f12e345]
+                    - cell "USD" [ref=f12e346]
+                    - cell "46건" [ref=f12e347]
+                    - cell "₩ 237.7억" [ref=f12e348]
+                    - cell "마감 완료" [ref=f12e349]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e354]
+                  - row [ref=f12e355]:
+                    - cell "CN-01" [ref=f12e356]
+                    - cell "상해법인China" [ref=f12e357]
+                    - cell "CNY" [ref=f12e358]
+                    - cell "50건" [ref=f12e359]
+                    - cell "₩ 187.7억" [ref=f12e360]
+                    - cell "마감 완료" [ref=f12e361]
+                    - cell "검증 완료 · 롤포워드 등식 일치" [ref=f12e366]
+              - generic [ref=f12e367]:
+                - paragraph [ref=f12e368]: "* 상위 8개 법인만 표시 · 나머지 6개 법인은 전체 마감 승인 완료"
+                - link "14개 전 법인 상세 내역" [ref=f12e369] [cursor=pointer]:
+                  - /url: /demo/close
+          - generic [ref=f12e372]:
+            - generic [ref=f12e379]:
+              - heading "통화별 환산 자산 비중" [level=2] [ref=f12e380]
+              - paragraph [ref=f12e381]: FX Exposure & Translation
+            - generic [ref=f12e382]:
+              - generic [ref=f12e388]:
+                - paragraph [ref=f12e389]: 총 환산 잔액
+                - paragraph [ref=f12e390]: ₩0.29조
+                - paragraph [ref=f12e391]: 6개 결산통화
+              - list [ref=f12e392]:
+                - listitem [ref=f12e393]:
+                  - generic [ref=f12e395]: CZK
+                  - generic [ref=f12e396]: (체코 코루나)
+                  - generic [ref=f12e397]: ₩ 681.9억
+                  - generic [ref=f12e398]: 23%
+                - listitem [ref=f12e399]:
+                  - generic [ref=f12e401]: CNY
+                  - generic [ref=f12e402]: (중국 위안)
+                  - generic [ref=f12e403]: ₩ 610.3억
+                  - generic [ref=f12e404]: 21%
+                - listitem [ref=f12e405]:
+                  - generic [ref=f12e407]: TWD
+                  - generic [ref=f12e408]: (대만 달러)
+                  - generic [ref=f12e409]: ₩ 512.1억
+                  - generic [ref=f12e410]: 18%
+                - listitem [ref=f12e411]:
+                  - generic [ref=f12e413]: SGD
+                  - generic [ref=f12e414]: (싱가포르 달러)
+                  - generic [ref=f12e415]: ₩ 493.7억
+                  - generic [ref=f12e416]: 17%
+                - listitem [ref=f12e417]:
+                  - generic [ref=f12e419]: USD
+                  - generic [ref=f12e420]: (미국 달러)
+                  - generic [ref=f12e421]: ₩ 317.8억
+                  - generic [ref=f12e422]: 11%
+                - listitem [ref=f12e423]:
+                  - generic [ref=f12e425]: JPY
+                  - generic [ref=f12e426]: (일본 엔)
+                  - generic [ref=f12e427]: ₩ 288.2억
+                  - generic [ref=f12e428]: 10%
+              - generic [ref=f12e429]:
+                - generic [ref=f12e430]:
+                  - generic [ref=f12e431]: 당기말 평가환율
+                  - generic [ref=f12e432]: 2026-06-30 확정
+                - generic [ref=f12e433]:
+                  - generic [ref=f12e434]:
+                    - paragraph [ref=f12e435]: USD/KRW
+                    - paragraph [ref=f12e436]: 1,386.50
+                  - generic [ref=f12e437]:
+                    - paragraph [ref=f12e438]: CNY/KRW
+                    - paragraph [ref=f12e439]: "194.20"
+                  - generic [ref=f12e440]:
+                    - paragraph [ref=f12e441]: CZK/KRW
+                    - paragraph [ref=f12e442]: "61.74"
+        - generic [ref=f12e443]:
+          - generic [ref=f12e444]:
+            - generic [ref=f12e445]:
+              - generic [ref=f12e451]:
+                - heading "감사 위험 및 이상 징후 조기감지 센터" [level=2] [ref=f12e452]
+                - paragraph [ref=f12e453]: K-IFRS 회계기준 위반 위험 및 원장 대사 불일치 자동 분석 결과
+              - generic [ref=f12e454]:
+                - generic [ref=f12e455]: 2건 조치 필요
+                - button "진단 규칙 재실행" [ref=f12e457]
+            - generic [ref=f12e463]:
+              - article [ref=f12e464]:
+                - generic [ref=f12e465]:
+                  - paragraph [ref=f12e466]:
+                    - text: 브르노연구법인
+                    - generic [ref=f12e467]: (CZ-03)
+                  - generic [ref=f12e468]: 내용연수 불일치
+                - paragraph [ref=f12e469]:
+                  - text: 현지 세법상 내용연수
+                  - strong [ref=f12e470]: 8년
+                  - text: 과 본사 K-IFRS 통일 기준
+                  - strong [ref=f12e471]: 5년
+                  - text: 이 불일치하는 자산 2건이 감지되었습니다. 감가상각 누계 차액
+                  - strong [ref=f12e472]: ₩266,474,779
+                  - text: 이 발생합니다.
+                - generic [ref=f12e473]:
+                  - paragraph [ref=f12e474]: 식별 자산 CZ-03-MA-0002, CZ-03-MA-0003
+                  - paragraph [ref=f12e475]: 권고 조치 연결조정분개 (감가상각비 가산) 자동 생성
+                - generic [ref=f12e476]:
+                  - link [ref=f12e477] [cursor=pointer]:
+                    - /url: /demo/assets
+                    - button "원장 확인" [ref=f12e478]
+                  - button "조정분개 즉시 생성" [ref=f12e479]
+              - article [ref=f12e480]:
+                - generic [ref=f12e481]:
+                  - paragraph [ref=f12e482]:
+                    - text: 오사카지점법인
+                    - generic [ref=f12e483]: (JP-02)
+                  - generic [ref=f12e484]: ERP 대사 차액
+                - paragraph [ref=f12e485]:
+                  - text: 현지 ERP 고정자산 보조원장과 본사 연결전송 패키지(CFS Pack) 간
+                  - strong [ref=f12e486]: ₩14,200,000
+                  - generic [ref=f12e487]: (JPY 1,507,431 상당)
+                  - text: 미대사가 발생했습니다.
+                - generic [ref=f12e488]:
+                  - paragraph [ref=f12e489]: 원인 추정 기계장치 수선비 자본화 누락 건
+                  - paragraph [ref=f12e490]: 감사 영향 연결 재무제표 왜곡 위험 (수정 후 재마감 필요)
+                - generic [ref=f12e491]:
+                  - link [ref=f12e492] [cursor=pointer]:
+                    - /url: /demo/migration
+                    - button "대사 명세서" [ref=f12e493]
+                  - button "재전송 긴급요청" [ref=f12e494]
+          - generic [ref=f12e495]:
+            - generic [ref=f12e502]:
+              - heading "연결 총괄 빠른 조치 툴바" [level=2] [ref=f12e503]
+              - paragraph [ref=f12e504]: 본결산 완료 및 감사 대응을 위한 원클릭 워크플로
+            - generic [ref=f12e505]:
+              - link "신규 자산 일괄 업로드 K-IFRS 양식 엑셀 일괄 임포트 및 검증" [ref=f12e506] [cursor=pointer]:
+                - /url: /demo/upload
+                - generic [ref=f12e511]:
+                  - generic [ref=f12e512]: 신규 자산 일괄 업로드
+                  - generic [ref=f12e513]: K-IFRS 양식 엑셀 일괄 임포트 및 검증
+              - button "전 법인 마감 독촉 일괄 발송 미마감 2개 법인 대상 D-2 긴급 마감 공문" [ref=f12e516]:
+                - generic [ref=f12e521]:
+                  - generic [ref=f12e522]: 전 법인 마감 독촉 일괄 발송
+                  - generic [ref=f12e523]: 미마감 2개 법인 대상 D-2 긴급 마감 공문
+              - button "감사조서 패키지 다운로드 유형자산 롤포워드 주석 및 감사조서 사전 생성" [ref=f12e526]:
+                - generic [ref=f12e531]:
+                  - generic [ref=f12e532]: 감사조서 패키지 다운로드
+                  - generic [ref=f12e533]: 유형자산 롤포워드 주석 및 감사조서 사전 생성
+              - generic [ref=f12e537]:
+                - generic [ref=f12e538]: 내부회계관리 (SOX/ICFR)
+                - generic [ref=f12e542]:
+                  - generic [ref=f12e543]: 적격 (Passed)
+                  - generic [ref=f12e544]: FY2026-REV03
+        - generic [ref=f12e545]:
+          - generic [ref=f12e546]:
+            - generic [ref=f12e558]:
+              - heading "유·무형자산 롤포워드 요약" [level=2] [ref=f12e559]
+              - paragraph [ref=f12e560]: 기초 + 취득 − 처분 − 상각 + 환율변동효과 = 기말 (원 단위 자동 검산)
+            - link "연결결산 상세" [ref=f12e561] [cursor=pointer]:
+              - /url: /demo/cfs
+          - table [ref=f12e566]:
+            - rowgroup [ref=f12e567]:
+              - row [ref=f12e568]:
+                - columnheader "자산분류" [ref=f12e569]
+                - columnheader "기초" [ref=f12e570]
+                - columnheader "취득" [ref=f12e571]
+                - columnheader "처분" [ref=f12e572]
+                - columnheader "상각" [ref=f12e573]
+                - columnheader "환율변동효과" [ref=f12e574]
+                - columnheader "기말" [ref=f12e575]
+            - rowgroup [ref=f12e576]:
+              - row [ref=f12e577]:
+                - cell "건물·구축물" [ref=f12e578]
+                - cell "241,701,723,753" [ref=f12e579]
+                - cell "4,191,380,916" [ref=f12e580]
+                - cell "–" [ref=f12e581]
+                - cell "(738,238,196)" [ref=f12e582]
+                - cell "43,589,178" [ref=f12e583]
+                - cell "245,198,455,651" [ref=f12e584]
+              - row [ref=f12e585]:
+                - cell "기계장치" [ref=f12e586]
+                - cell "35,856,099,245" [ref=f12e587]
+                - cell "2,554,274,288" [ref=f12e588]
+                - cell "(394,160,138)" [ref=f12e589]
+                - cell "(575,063,814)" [ref=f12e590]
+                - cell "22,158,474" [ref=f12e591]
+                - cell "37,463,308,055" [ref=f12e592]
+              - row [ref=f12e593]:
+                - cell "차량운반구" [ref=f12e594]
+                - cell "1,596,120,407" [ref=f12e595]
+                - cell "39,559,850" [ref=f12e596]
+                - cell "–" [ref=f12e597]
+                - cell "(52,558,164)" [ref=f12e598]
+                - cell "-219,433" [ref=f12e599]
+                - cell "1,582,902,660" [ref=f12e600]
+              - row [ref=f12e601]:
+                - cell "비품·집기" [ref=f12e602]
+                - cell "1,300,813,364" [ref=f12e603]
+                - cell "–" [ref=f12e604]
+                - cell "(5,058,335)" [ref=f12e605]
+                - cell "(35,022,325)" [ref=f12e606]
+                - cell "-629,885" [ref=f12e607]
+                - cell "1,260,102,819" [ref=f12e608]
+              - row [ref=f12e609]:
+                - cell "소프트웨어" [ref=f12e610]
+                - cell "1,720,906,360" [ref=f12e611]
+                - cell "328,412,930" [ref=f12e612]
+                - cell "–" [ref=f12e613]
+                - cell "(60,146,317)" [ref=f12e614]
+                - cell "5,905,431" [ref=f12e615]
+                - cell "1,995,078,404" [ref=f12e616]
+              - row [ref=f12e617]:
+                - cell "산업재산권" [ref=f12e618]
+                - cell "2,752,161,422" [ref=f12e619]
+                - cell "180,160,332" [ref=f12e620]
+                - cell "–" [ref=f12e621]
+                - cell "(38,239,739)" [ref=f12e622]
+                - cell "1,613,180" [ref=f12e623]
+                - cell "2,895,695,195" [ref=f12e624]
+              - row [ref=f12e625]:
+                - cell "합계" [ref=f12e626]
+                - cell "284,927,824,551" [ref=f12e627]
+                - cell "7,293,788,316" [ref=f12e628]
+                - cell "(399,218,473)" [ref=f12e629]
+                - cell "(1,499,268,555)" [ref=f12e630]
+                - cell "72,416,945" [ref=f12e631]
+                - cell "290,395,542,784" [ref=f12e632]

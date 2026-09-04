@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoachHub 데모 — 컴포넌트 미리보기 (Blue)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --primary:#2563EB; --primary-hover:#1D4ED8; --accent:#0EA5E9;
+  --bg:#F8FAFC; --surface:#FFFFFF; --soft:#EFF4FF; --line:#E2E8F5;
+  --muted:#64748B; --ink:#0F172A;
+  --success:#10B981; --warning:#F59E0B; --danger:#EF4444; --ring:#93C5FD;
+  --radius:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:36px 24px 90px;font-size:14px}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--muted);margin-top:6px;margin-bottom:28px}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:22px}
+.sec > h2{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+/* Button (shadcn-style) */
+.btn{font-size:14px;font-weight:500;height:38px;padding:0 16px;border-radius:8px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:all .15s ease}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px var(--ring)}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-secondary{background:var(--soft);color:var(--primary)}
+.btn-outline{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-outline:hover{background:var(--soft);border-color:var(--primary)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--soft)}
+.btn-danger{background:var(--danger);color:#fff}
+.btn-danger:hover{filter:brightness(.93)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-sm{height:32px;padding:0 12px;font-size:13px}
+/* Input */
+.field{margin-bottom:12px}
+.label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.req{color:var(--danger)}
+.input,.textarea,.select{width:100%;font-size:14px;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:inherit}
+.input:focus,.textarea:focus,.select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--ring)}
+.input.err{border-color:var(--danger)}
+.input.err:focus{box-shadow:0 0 0 3px #fecaca}
+.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.errtext{font-size:12px;color:var(--danger);margin-top:5px}
+/* Badge */
+.badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
+.dot{width:6px;height:6px;border-radius:50%}
+.b-primary{background:var(--soft);color:var(--primary)}
+.b-success{background:#ECFDF5;color:#047857}
+.b-warning{background:#FFFBEB;color:#B45309}
+.b-danger{background:#FEF2F2;color:#B91C1C}
+.b-outline{background:transparent;color:var(--muted);border:1px solid var(--line)}
+/* Tabs */
+.tabs{display:inline-flex;background:var(--soft);border-radius:10px;padding:4px;gap:2px}
+.tab{font-size:13px;font-weight:600;padding:7px 16px;border-radius:7px;border:none;background:transparent;color:var(--muted);cursor:pointer}
+.tab.active{background:var(--surface);color:var(--primary);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+/* Alert */
+.alert{display:flex;gap:10px;align-items:flex-start;font-size:13px;padding:11px 14px;border-radius:8px;border:1px solid;margin-bottom:10px}
+.a-success{background:#ECFDF5;border-color:#A7F3D0;color:#065F46}
+.a-warning{background:#FFFBEB;border-color:#FDE68A;color:#92400E}
+.a-danger{background:#FEF2F2;border-color:#FECACA;color:#991B1B}
+.a-info{background:var(--soft);border-color:#BFDBFE;color:#1E40AF}
+/* Progress */
+.progress{height:8px;border-radius:999px;background:var(--soft);overflow:hidden}
+.progress>i{display:block;height:100%;border-radius:999px;background:var(--primary)}
+/* Card */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:16px;font-weight:700}
+/* KPI */
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi .k{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:28px;font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:11px;font-weight:600;margin-top:2px}
+/* Table */
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--soft)}
+tbody tr:hover{background:var(--soft)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+/* chart */
+.chartcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.chartcard .ct{font-size:13px;font-weight:700;margin-bottom:14px}
+.hbar{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:12px}
+.hbar .nm{width:120px;color:var(--muted);text-align:right;flex-shrink:0}
+.hbar .track{flex:1;height:16px;background:var(--soft);border-radius:5px;overflow:hidden}
+.hbar .track>i{display:block;height:100%;background:var(--primary);border-radius:5px}
+.hbar .vv{width:34px;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CoachHub 데모 — 컴포넌트 미리보기</h1>
+  <p class="sub">확정 색 <b style="color:var(--primary)">Blue #2563EB</b> · shadcn 스타일 · Data-Dense Dashboard. 이 컴포넌트 톤으로 데모 3화면(피코치/코치/관리자)을 만듭니다. 승인해 주세요.</p>
+
+  <div class="sec">
+    <h2>버튼 (hover · disabled · 포커스링)</h2>
+    <div class="row">
+      <button class="btn btn-primary">주요 액션</button>
+      <button class="btn btn-secondary">보조</button>
+      <button class="btn btn-outline">아웃라인</button>
+      <button class="btn btn-ghost">고스트</button>
+      <button class="btn btn-danger">삭제</button>
+      <button class="btn btn-primary" disabled>비활성</button>
+      <button class="btn btn-primary btn-sm">작은 버튼</button>
+    </div>
+    <p class="hint">마우스를 올려 hover, Tab으로 포커스링(파란 3px)을 확인하세요.</p>
+  </div>
+
+  <div class="sec">
+    <h2>폼 · 검증 (포커스 · 에러 · 헬퍼)</h2>
+    <div class="grid2">
+      <div>
+        <div class="field">
+          <label class="label">코칭목표 제목 <span class="req">*</span></label>
+          <input class="input" value="구성원과의 소통을 높이고 심리적 안전감을 만든다">
+        </div>
+        <div class="field">
+          <label class="label">방문 시간</label>
+          <select class="select"><option>주 1회</option><option>매일</option><option>격주</option></select>
+          <p class="hint">행동지표의 실행 주기를 선택합니다.</p>
+        </div>
+      </div>
+      <div>
+        <div class="field">
+          <label class="label">회사 이메일 <span class="req">*</span></label>
+          <input class="input err" value="hong@company">
+          <p class="errtext">올바른 회사 이메일 형식이 아닙니다.</p>
+        </div>
+        <div class="field">
+          <label class="label">이번 주 실행한 것</label>
+          <textarea class="textarea" rows="2">회의 시작 시 팀원 의견을 먼저 물어보았습니다.</textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>배지 · 탭 · 진행바</h2>
+    <div class="row">
+      <span class="badge b-primary"><span class="dot" style="background:var(--primary)"></span>진행중</span>
+      <span class="badge b-success"><span class="dot" style="background:var(--success)"></span>작성 완료</span>
+      <span class="badge b-warning"><span class="dot" style="background:var(--warning)"></span>피드백 필요</span>
+      <span class="badge b-danger"><span class="dot" style="background:var(--danger)"></span>마감 임박</span>
+      <span class="badge b-outline">대인 &gt; 의사소통</span>
+    </div>
+    <div class="row">
+      <div class="tabs">
+        <button class="tab active">질문</button><button class="tab">조언</button><button class="tab">격려</button><button class="tab">수정 제안</button>
+      </div>
+    </div>
+    <div style="max-width:360px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:6px"><span>코칭목표 진척도</span><span style="color:var(--primary);font-weight:700">68%</span></div>
+      <div class="progress"><i style="width:68%"></i></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>알림 (성공 · 경고 · 위험 · 정보)</h2>
+    <div class="a-success alert">✓ 주간 체크인이 저장되었습니다.</div>
+    <div class="a-warning alert">⚠ 이번 주 체크인 마감이 하루 남았습니다.</div>
+    <div class="a-danger alert">✕ 코치 배정에 실패했습니다. 다시 시도해 주세요.</div>
+    <div class="a-info alert">ⓘ 새 코치 피드백이 도착했습니다.</div>
+  </div>
+
+  <div class="sec">
+    <h2>KPI 카드 (대시보드)</h2>
+    <div class="grid3">
+      <div class="kpi"><div class="k">전체 참여자</div><div class="v">248</div><div class="d" style="color:var(--success)">▲ 12명</div></div>
+      <div class="kpi" style="background:var(--soft)"><div class="k">이번 주 체크인율</div><div class="v" style="color:var(--primary)">78%</div><div class="d" style="color:var(--success)">▲ 8%p</div></div>
+      <div class="kpi"><div class="k">피드백 필요</div><div class="v" style="color:var(--warning)">4</div><div class="d" style="color:var(--muted)">코치 확인 대기</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>차트 (순수 SVG/CSS · 라이브러리 없음)</h2>
+    <div class="grid2">
+      <div class="chartcard">
+        <div class="ct">많이 설정한 코칭목표 Top 5</div>
+        <div class="hbar"><span class="nm">의사소통 강화</span><span class="track"><i style="width:88%"></i></span><span class="vv">177</span></div>
+        <div class="hbar"><span class="nm">피드백 역량</span><span class="track"><i style="width:62%"></i></span><span class="vv">124</span></div>
+        <div class="hbar"><span class="nm">우선순위 관리</span><span class="track"><i style="width:49%"></i></span><span class="vv">98</span></div>
+        <div class="hbar"><span class="nm">구성원 육성</span><span class="track"><i style="width:38%"></i></span><span class="vv">76</span></div>
+        <div class="hbar"><span class="nm">협업 강화</span><span class="track"><i style="width:30%"></i></span><span class="vv">62</span></div>
+      </div>
+      <div class="chartcard">
+        <div class="ct">역량 분류별 비중 · 주간 추이</div>
+        <div style="display:flex;gap:18px;align-items:center">
+          <svg width="120" height="120" viewBox="0 0 42 42">
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#EFF4FF" stroke-width="7"></circle>
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#2563EB" stroke-width="7" stroke-dasharray="45 55" stroke-dashoffset="25"></circle>
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#0EA5E9" stroke-width="7" stroke-dasharray="25 75" stroke-dashoffset="80"></circle>
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#10B981" stroke-width="7" stroke-dasharray="18 82" stroke-dashoffset="55"></circle>
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#F59E0B" stroke-width="7" stroke-dasharray="12 88" stroke-dashoffset="37"></circle>
+          </svg>
+          <div style="font-size:12px;color:var(--muted);line-height:2">
+            <div><span class="dot" style="background:#2563EB;display:inline-block;margin-right:6px"></span>대인 45%</div>
+            <div><span class="dot" style="background:#0EA5E9;display:inline-block;margin-right:6px"></span>개인 25%</div>
+            <div><span class="dot" style="background:#10B981;display:inline-block;margin-right:6px"></span>사고 18%</div>
+            <div><span class="dot" style="background:#F59E0B;display:inline-block;margin-right:6px"></span>결과 12%</div>
+          </div>
+        </div>
+        <svg width="100%" height="70" viewBox="0 0 300 70" style="margin-top:12px">
+          <polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="0,50 60,42 120,44 180,30 240,22 300,14"></polyline>
+          <polyline fill="none" stroke="#0EA5E9" stroke-width="2" stroke-dasharray="4 3" points="0,58 60,52 120,48 180,40 240,34 300,26"></polyline>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>테이블 (행 hover · 숫자 우측정렬 · 진행바)</h2>
+    <div style="overflow-x:auto">
+    <table>
+      <thead><tr><th>이름</th><th>그룹</th><th class="num">코칭목표</th><th class="num">행동지표</th><th>진행률</th><th>이번 주</th></tr></thead>
+      <tbody>
+        <tr><td>김지연</td><td>영업1팀</td><td class="num">5</td><td class="num">14</td><td><div class="progress" style="width:90px"><i style="width:72%"></i></div></td><td><span class="badge b-success">완료</span></td></tr>
+        <tr><td>이도윤</td><td>마케팅팀</td><td class="num">4</td><td class="num">11</td><td><div class="progress" style="width:90px"><i style="width:58%"></i></div></td><td><span class="badge b-success">완료</span></td></tr>
+        <tr><td>박서준</td><td>HR팀</td><td class="num">3</td><td class="num">9</td><td><div class="progress" style="width:90px"><i style="width:45%"></i></div></td><td><span class="badge b-warning">미완료</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>역할별 시그니처 컴포넌트</h2>
+    <div class="grid3">
+      <div class="card">
+        <div style="font-size:11px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:.06em">피코치 · 모바일</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+          <div><div style="font-size:12px;color:var(--muted)">나의 코칭목표</div><h3 style="margin-top:2px">리더십 역량 강화</h3></div>
+          <svg width="52" height="52" viewBox="0 0 42 42"><circle cx="21" cy="21" r="15.9" fill="none" stroke="#EFF4FF" stroke-width="6"></circle><circle cx="21" cy="21" r="15.9" fill="none" stroke="#2563EB" stroke-width="6" stroke-dasharray="68 32" stroke-dashoffset="25" stroke-linecap="round"></circle><text x="21" y="24" text-anchor="middle" font-size="9" font-weight="700" fill="#0F172A">68%</text></svg>
+        </div>
+        <div style="margin-top:12px"><span class="badge b-success">이번 주 체크인 완료</span></div>
+      </div>
+      <div class="card">
+        <div style="font-size:11px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:.06em">코치</div>
+        <div style="display:flex;align-items:center;gap:10px;margin-top:12px">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--primary);font-weight:700">김</div>
+          <div style="flex:1"><div style="font-weight:600">김지연 피코치</div><div style="font-size:12px;color:var(--muted)">리더십 역량 강화 · 60%</div></div>
+          <span class="badge b-warning">피드백 필요</span>
+        </div>
+        <button class="btn btn-primary btn-sm" style="margin-top:12px;width:100%;justify-content:center">확인하기</button>
+      </div>
+      <div class="card">
+        <div style="font-size:11px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:.06em">관리자 · PC</div>
+        <div style="margin-top:12px;font-size:12px;color:var(--muted)">주요 인사이트</div>
+        <p style="font-size:13px;line-height:1.6;margin-top:6px">의사소통 강화가 전체의 <b style="color:var(--primary)">28%</b>로 가장 많으며, 구성원들의 최우선 개발 영역입니다.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --page: #F4F7F8;
+  --soft: #EDF2F4;
+  --line: #DDE5E8;
+  --ink: #0F1C22;
+  --muted: #5A6B72;
+
+  --primary: #0E7490;
+  --primary-hover: #155E75;
+  --primary-soft: #E6F2F6;
+  --accent: #0F766E;
+
+  --success: #047857;
+  --success-soft: #E7F5EF;
+  --warning: #B45309;
+  --warning-soft: #FDF1E1;
+  --danger: #B91C1C;
+  --danger-soft: #FCEBEB;
+
+  --ring: #0E7490;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-page: var(--page);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ring: var(--ring);
+
+  --font-sans: "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.9375rem;
+  --text-3xl: 2.4375rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  background-color: var(--page);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.press { transition: transform 140ms cubic-bezier(.22,1,.36,1), background-color 140ms ease, border-color 140ms ease, color 140ms ease, box-shadow 140ms ease; }
+.press:active { transform: scale(0.98); }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: rise 220ms cubic-bezier(.22,1,.36,1) both; }
+
+@keyframes sheet-up {
+  from { opacity: 0; transform: translateY(100%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.sheet-up { animation: sheet-up 260ms cubic-bezier(.22,1,.36,1) both; }
+
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+.fade-in { animation: fade-in 180ms ease-out both; }
+
+@keyframes pulse-ring {
+  0%, 100% { opacity: 1 }
+  50% { opacity: .45 }
+}
+.pulse-ring { animation: pulse-ring 1.6s ease-in-out infinite; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::selection { background: color-mix(in srgb, var(--primary) 20%, transparent); }

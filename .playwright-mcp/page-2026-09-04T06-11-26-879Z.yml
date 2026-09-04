@@ -1,0 +1,232 @@
+- generic [active] [ref=f51e1]:
+  - generic [ref=f51e2]:
+    - complementary [ref=f51e3]:
+      - generic [ref=f51e4]:
+        - generic [ref=f51e5]: DS
+        - generic [ref=f51e6]:
+          - generic [ref=f51e7]: 대성기계
+          - generic [ref=f51e8]: 통합 운영 시스템
+      - navigation [ref=f51e9]:
+        - generic [ref=f51e10]:
+          - generic [ref=f51e11]: 운영
+          - list [ref=f51e12]:
+            - listitem [ref=f51e13]:
+              - link "대시보드" [ref=f51e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f51e21]:
+              - link "주문 접수" [ref=f51e22] [cursor=pointer]:
+                - /url: /orders/new
+            - listitem [ref=f51e29]:
+              - link "주문 목록" [ref=f51e30] [cursor=pointer]:
+                - /url: /orders
+            - listitem [ref=f51e36]:
+              - link "출고·발송 7" [ref=f51e37] [cursor=pointer]:
+                - /url: /shipping
+                - generic [ref=f51e43]: 출고·발송
+                - generic [ref=f51e44]: "7"
+        - generic [ref=f51e45]:
+          - generic [ref=f51e46]: 재고 · 마스터
+          - list [ref=f51e47]:
+            - listitem [ref=f51e48]:
+              - link "재고 7" [ref=f51e49] [cursor=pointer]:
+                - /url: /inventory
+                - generic [ref=f51e60]: 재고
+                - generic [ref=f51e61]: "7"
+            - listitem [ref=f51e62]:
+              - link "품목·단가" [ref=f51e63] [cursor=pointer]:
+                - /url: /items
+            - listitem [ref=f51e69]:
+              - link "거래처" [ref=f51e70] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=f51e76]:
+          - generic [ref=f51e77]: 문서 · 분석
+          - list [ref=f51e78]:
+            - listitem [ref=f51e79]:
+              - link "견적서·거래명세서" [ref=f51e80] [cursor=pointer]:
+                - /url: /documents
+            - listitem [ref=f51e85]:
+              - link "집계" [ref=f51e86] [cursor=pointer]:
+                - /url: /reports
+      - button "데이터 초기화" [ref=f51e91]
+    - generic [ref=f51e95]:
+      - banner [ref=f51e96]:
+        - generic [ref=f51e97]: 2026.09.04
+        - generic [ref=f51e100]: 2026년 9월 마감 진행중
+        - generic [ref=f51e101]:
+          - textbox "주문번호 · 거래처 · 품번 검색" [ref=f51e103]
+          - button "알림" [ref=f51e104]
+          - generic [ref=f51e109]:
+            - generic [ref=f51e110]: 김
+            - generic [ref=f51e111]:
+              - generic [ref=f51e112]: 김영수
+              - generic [ref=f51e113]: 영업관리팀
+      - main [ref=f51e114]:
+        - generic [ref=f51e115]:
+          - generic [ref=f51e116]:
+            - generic [ref=f51e117]:
+              - heading "주문 접수" [level=1] [ref=f51e118]
+              - generic [ref=f51e119]: 전화·문자로 받은 주문을 즉시 기록합니다
+            - generic [ref=f51e120]:
+              - button "초기화" [ref=f51e121]
+              - button "주문 저장" [disabled] [ref=f51e125]
+          - generic [ref=f51e130]:
+            - generic [ref=f51e131]:
+              - generic [ref=f51e132]:
+                - heading "접수 정보" [level=2] [ref=f51e141]
+                - generic [ref=f51e143]:
+                  - generic [ref=f51e144]:
+                    - generic [ref=f51e145]: 거래처
+                    - combobox "거래처" [ref=f51e146] [cursor=pointer]:
+                      - option "거래처를 선택하세요"
+                      - option "한신정밀공업 (CU-1024) · A등급" [selected]
+                      - option "대원테크 (CU-1031) · B등급"
+                      - option "삼진기공 (CU-1042) · A등급"
+                      - option "유성정공 (CU-1055) · B등급"
+                      - option "동일산업기계 (CU-1063) · C등급"
+                      - option "태광메탈 (CU-1078) · B등급"
+                      - option "신흥특수강 (CU-1090) · C등급"
+                      - option "창성엔지니어링 (CU-1104) · B등급"
+                      - option "미래정밀 (CU-1117) · C등급"
+                      - option "대륙기계 (CU-1125) · A등급"
+                  - generic [ref=f51e147]:
+                    - generic [ref=f51e148]: 접수일
+                    - textbox "접수일" [ref=f51e149]: 2026-09-04
+                  - generic [ref=f51e150]:
+                    - generic [ref=f51e151]: 접수 경로
+                    - combobox "접수 경로" [ref=f51e152] [cursor=pointer]:
+                      - option "전화" [selected]
+                      - option "문자"
+                      - option "카카오톡"
+                      - option "이메일"
+                      - option "방문"
+              - generic [ref=f51e153]:
+                - generic [ref=f51e154]:
+                  - generic [ref=f51e161]:
+                    - heading "주문 품목" [level=2] [ref=f51e162]
+                    - generic [ref=f51e163]: 거래처 계약단가가 자동 적용됩니다
+                  - button "행 추가" [ref=f51e165]
+                - generic [ref=f51e167]:
+                  - generic [ref=f51e168]:
+                    - generic [ref=f51e172]: 추가된 품목이 없습니다
+                    - generic [ref=f51e173]: 오른쪽 품목 목록에서 담거나 [행 추가]를 누르세요
+                  - generic [ref=f51e174]:
+                    - generic [ref=f51e175]:
+                      - generic [ref=f51e176]: 비고
+                      - textbox "비고" [ref=f51e177]:
+                        - /placeholder: 예) 오후 3시 이전 출고 요청
+                    - generic [ref=f51e178]:
+                      - generic [ref=f51e179]:
+                        - generic [ref=f51e180]: 품목 합계
+                        - generic [ref=f51e181]: ₩0
+                      - generic [ref=f51e182]:
+                        - generic [ref=f51e183]: 할인
+                        - spinbutton [ref=f51e184]: "0"
+                      - generic [ref=f51e185]:
+                        - generic [ref=f51e186]: 공급가액
+                        - generic [ref=f51e187]: ₩0
+                      - generic [ref=f51e188]:
+                        - generic [ref=f51e189]: 부가세 (10%)
+                        - generic [ref=f51e190]: ₩0
+                      - generic [ref=f51e191]:
+                        - generic [ref=f51e192]: 합계 금액
+                        - generic [ref=f51e193]: ₩0
+            - generic [ref=f51e194]:
+              - generic [ref=f51e195]:
+                - heading "거래처 정보" [level=2] [ref=f51e204]
+                - generic [ref=f51e308]:
+                  - generic [ref=f51e309]:
+                    - term [ref=f51e310]: 담당자
+                    - definition [ref=f51e311]: 김성호 과장
+                  - generic [ref=f51e312]:
+                    - term [ref=f51e313]: 연락처
+                    - definition [ref=f51e314]: 031-433-7182
+                  - generic [ref=f51e315]:
+                    - term [ref=f51e316]: 주소
+                    - definition [ref=f51e317]: 경기 시흥시 정왕대로 234 시화공단 3바 512
+                  - generic [ref=f51e318]:
+                    - term [ref=f51e319]: 보유 기계
+                    - definition [ref=f51e320]: DS-450 자동절단기 2대, DS-220 면취기 1대
+                  - generic [ref=f51e321]:
+                    - term [ref=f51e322]: 거래 시작
+                    - definition [ref=f51e323]: 2019-03-11
+                  - generic [ref=f51e324]:
+                    - term [ref=f51e325]: 미수금
+                    - definition [ref=f51e326]: ₩4,180,000
+                  - generic [ref=f51e327]: 월말 마감 세금계산서. 필터류 정기 주문(6주 주기).
+              - generic [ref=f51e212]:
+                - generic [ref=f51e219]:
+                  - heading "품목 담기" [level=2] [ref=f51e220]
+                  - generic [ref=f51e221]: 한신정밀공업 적용 단가
+                - generic [ref=f51e222]:
+                  - textbox "품번·품명·규격 검색" [ref=f51e225]
+                  - list [ref=f51e226]:
+                    - listitem [ref=f51e227]:
+                      - generic [ref=f51e228]:
+                        - generic [ref=f51e229]: 유압 필터 엘리먼트
+                        - generic [ref=f51e230]: FL-2100 · 10μm / 압력라인용
+                      - generic [ref=f51e231]:
+                        - generic [ref=f51e232]: ₩31,500
+                        - generic [ref=f51e233]:
+                          - generic [ref=f51e328]: 계약
+                          - generic [ref=f51e234]: 재고 62
+                      - button "유압 필터 엘리먼트 담기" [ref=f51e235]
+                    - listitem [ref=f51e237]:
+                      - generic [ref=f51e238]:
+                        - generic [ref=f51e239]: 리턴 필터 엘리먼트
+                        - generic [ref=f51e240]: FL-2200 · 25μm / 리턴라인용
+                      - generic [ref=f51e241]:
+                        - generic [ref=f51e242]: ₩24,000
+                        - generic [ref=f51e243]:
+                          - generic [ref=f51e329]: 계약
+                          - generic [ref=f51e244]: 재고 18
+                      - button "리턴 필터 엘리먼트 담기" [ref=f51e245]
+                    - listitem [ref=f51e247]:
+                      - generic [ref=f51e248]:
+                        - generic [ref=f51e249]: 에어 라인 필터
+                        - generic [ref=f51e250]: FL-2310 · 1/4" 5μm 오토드레인
+                      - generic [ref=f51e251]:
+                        - generic [ref=f51e252]: ₩38,700
+                        - generic [ref=f51e253]: 재고 41
+                      - button "에어 라인 필터 담기" [ref=f51e255]
+                    - listitem [ref=f51e257]:
+                      - generic [ref=f51e258]:
+                        - generic [ref=f51e259]: V벨트
+                        - generic [ref=f51e260]: BT-3050 · A-50 표준형
+                      - generic [ref=f51e261]:
+                        - generic [ref=f51e262]: ₩10,600
+                        - generic [ref=f51e263]: 재고 154
+                      - button "V벨트 담기" [ref=f51e265]
+                    - listitem [ref=f51e267]:
+                      - generic [ref=f51e268]:
+                        - generic [ref=f51e269]: 타이밍벨트
+                        - generic [ref=f51e270]: BT-3060 · 8M-1200 폭 20mm
+                      - generic [ref=f51e271]:
+                        - generic [ref=f51e272]: ₩40,500
+                        - generic [ref=f51e273]: 재고 9
+                      - button "타이밍벨트 담기" [ref=f51e275]
+                    - listitem [ref=f51e277]:
+                      - generic [ref=f51e278]:
+                        - generic [ref=f51e279]: 볼베어링
+                        - generic [ref=f51e280]: BR-6204 · 6204ZZ 20×47×14
+                      - generic [ref=f51e281]:
+                        - generic [ref=f51e282]: ₩8,600
+                        - generic [ref=f51e283]: 재고 210
+                      - button "볼베어링 담기" [ref=f51e285]
+                    - listitem [ref=f51e287]:
+                      - generic [ref=f51e288]:
+                        - generic [ref=f51e289]: 볼베어링
+                        - generic [ref=f51e290]: BR-6308 · 6308-2RS 40×90×23
+                      - generic [ref=f51e291]:
+                        - generic [ref=f51e292]: ₩23,800
+                        - generic [ref=f51e293]: 재고 47
+                      - button "볼베어링 담기" [ref=f51e295]
+                    - listitem [ref=f51e297]:
+                      - generic [ref=f51e298]:
+                        - generic [ref=f51e299]: 복열 앵귤러 베어링
+                        - generic [ref=f51e300]: BR-3205 · 3205-2RS 25×52×20.6
+                      - generic [ref=f51e301]:
+                        - generic [ref=f51e302]: ₩36,100
+                        - generic [ref=f51e303]: 재고 22
+                      - button "복열 앵귤러 베어링 담기" [ref=f51e305]
+          - generic [ref=f51e330]: 한신정밀공업 단가표가 적용되었습니다
+  - alert [ref=f51e307]

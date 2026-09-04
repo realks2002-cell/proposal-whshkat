@@ -1,0 +1,452 @@
+- generic [active] [ref=f23e1]:
+  - generic [ref=f23e2]:
+    - complementary [ref=f23e3]:
+      - generic [ref=f23e8]:
+        - generic [ref=f23e9]: Royalty Ledger
+        - generic [ref=f23e10]: Game Publishing
+      - generic [ref=f23e11]:
+        - generic [ref=f23e12]:
+          - generic [ref=f23e13]: 정산 범위 및 분기
+          - generic [ref=f23e14]: FY2026
+        - generic [ref=f23e20]:
+          - text: 전체 채널
+          - generic [ref=f23e21]: (6)
+        - combobox "정산 분기 선택" [ref=f23e22]:
+          - option "2026-Q2 정산" [selected]
+          - option "2026-Q1 정산"
+          - option "2025-Q4 정산"
+      - navigation [ref=f23e23]:
+        - paragraph [ref=f23e24]: 로컬 메인 메뉴
+        - paragraph [ref=f23e25]: 정산 업무
+        - link "대시보드" [ref=f23e26] [cursor=pointer]:
+          - /url: /demo
+        - link "로우 데이터 업로드 3" [ref=f23e34] [cursor=pointer]:
+          - /url: /demo/upload
+          - generic [ref=f23e38]: 로우 데이터 업로드
+          - generic [ref=f23e39]: "3"
+        - link "채널 양식 매핑" [ref=f23e40] [cursor=pointer]:
+          - /url: /demo/mapping
+        - link "이미지 채널 처리" [ref=f23e44] [cursor=pointer]:
+          - /url: /demo/image
+        - link "게임 마스터" [ref=f23e51] [cursor=pointer]:
+          - /url: /demo/games
+        - link "분기 정산 · 보고서" [ref=f23e55] [cursor=pointer]:
+          - /url: /demo/settlement
+        - paragraph [ref=f23e59]: 시스템
+        - link "설정" [ref=f23e60] [cursor=pointer]:
+          - /url: /demo/settings
+      - generic [ref=f23e65]:
+        - paragraph [ref=f23e66]: 한지우 · 정산 담당
+        - paragraph [ref=f23e67]: jw.han@konohana.co.kr
+        - generic [ref=f23e68]:
+          - generic [ref=f23e69]: Royalty Engine v3.2
+          - generic [ref=f23e70]:
+            - text: 수집
+            - generic [ref=f23e72]: 3/6
+    - generic [ref=f23e73]:
+      - banner [ref=f23e74]:
+        - generic [ref=f23e75]:
+          - generic [ref=f23e76]: 2026-Q2 정산
+          - generic [ref=f23e77]: 작성중
+          - generic [ref=f23e78]: 2026.04.01 – 2026.06.30
+        - generic [ref=f23e79]:
+          - generic [ref=f23e80]:
+            - generic [ref=f23e81]: USD/KRW
+            - generic [ref=f23e82]: 1,382.50
+            - generic [ref=f23e83]: ▲2.40
+          - generic [ref=f23e84]:
+            - generic [ref=f23e85]: 100JPY/KRW
+            - generic [ref=f23e86]: "912.40"
+            - generic [ref=f23e87]: ▼1.10
+          - generic [ref=f23e88]:
+            - generic [ref=f23e89]: EUR/KRW
+            - generic [ref=f23e90]: 1,498.20
+            - generic [ref=f23e91]: ―0.00
+        - generic [ref=f23e92]:
+          - button "검색" [ref=f23e93]
+          - button "알림" [ref=f23e97]
+          - button "초기화" [ref=f23e101]
+          - generic [ref=f23e106]:
+            - generic [ref=f23e107]:
+              - paragraph [ref=f23e108]:
+                - text: 한지우 팀장
+                - generic [ref=f23e109]: 정산 관리자
+              - paragraph [ref=f23e110]: 콘솔게임 유통사업부
+            - generic [ref=f23e111]: 한
+      - main [ref=f23e112]:
+        - generic [ref=f23e114]:
+          - generic [ref=f23e115]:
+            - generic [ref=f23e116]:
+              - generic [ref=f23e123]:
+                - paragraph [ref=f23e124]: Royalty Settlement Scope
+                - paragraph [ref=f23e125]:
+                  - text: 2026년 2분기 정산
+                  - generic [ref=f23e126]: (6채널 · 24종 · 개발사 9)
+              - generic [ref=f23e127]:
+                - generic [ref=f23e128]:
+                  - text: 정산 기간
+                  - strong [ref=f23e129]: 2026.04.01 – 2026.06.30
+                - generic [ref=f23e130]: 분기 고시환율 자동 적용 중
+            - generic [ref=f23e132]:
+              - generic [ref=f23e133]:
+                - text: 최종 집계
+                - strong [ref=f23e137]: 2026-07-09 14:15 KST
+                - generic [ref=f23e138]:
+                  - text: 환율 출처
+                  - strong [ref=f23e139]: 입금일 매매기준율 · 2026-07-15 고시
+              - generic [ref=f23e140]:
+                - button "채널 재수집" [ref=f23e141]
+                - link [ref=f23e147] [cursor=pointer]:
+                  - /url: /demo/settlement
+                  - button "정산 보고서 발행" [ref=f23e148]
+          - generic [ref=f23e152]:
+            - generic [ref=f23e154]:
+              - generic [ref=f23e156]:
+                - paragraph [ref=f23e157]: 채널 통합 총매출
+                - paragraph [ref=f23e158]: Gross Revenue (KRW)
+              - paragraph [ref=f23e165]: ₩74.4억
+              - paragraph [ref=f23e166]: 7,439,875,326원
+              - generic [ref=f23e167]:
+                - generic [ref=f23e168]: ▲ 8.4% QoQ
+                - generic [ref=f23e169]: 179,499개 판매
+            - generic [ref=f23e173]:
+              - generic [ref=f23e175]:
+                - paragraph [ref=f23e176]: 플랫폼 수수료 차감 순매출
+                - paragraph [ref=f23e177]: Net Revenue after Platform Fee
+              - paragraph [ref=f23e182]: ₩52.1억
+              - paragraph [ref=f23e183]: 5,207,912,728원
+              - generic [ref=f23e184]: 플랫폼 수수료 ₩22.3억 차감 후
+            - generic [ref=f23e189]:
+              - generic [ref=f23e191]:
+                - paragraph [ref=f23e192]: 산정 로열티 합계
+                - paragraph [ref=f23e193]: Royalty Payable
+              - paragraph [ref=f23e198]: ₩12.3억
+              - paragraph [ref=f23e199]: 1,226,001,163원
+              - generic [ref=f23e200]: 평균 유효 요율 23.5%
+            - generic [ref=f23e205]:
+              - generic [ref=f23e207]:
+                - paragraph [ref=f23e208]: 미수집 · 검토 필요 채널
+                - paragraph [ref=f23e209]: Pending Channels
+              - paragraph [ref=f23e213]: 3건
+              - paragraph [ref=f23e214]: 전체 6개 채널 중
+              - generic [ref=f23e215]: XBX · EPC · DMM
+          - generic [ref=f23e219]:
+            - generic [ref=f23e220]:
+              - generic [ref=f23e221]:
+                - generic [ref=f23e228]:
+                  - heading "2026-Q2 채널별 정산서 수집 매트릭스" [level=2] [ref=f23e229]
+                  - paragraph [ref=f23e230]: 채널 원본 통화를 분기 고시환율로 원화 환산 · 수수료 차감 전 총매출 기준
+                - generic [ref=f23e231]:
+                  - generic [ref=f23e232]: 3/6 수집 (50.0%)
+                  - generic [ref=f23e233]:
+                    - button "전체 (6)" [pressed] [ref=f23e234]:
+                      - text: 전체
+                      - generic [ref=f23e235]: (6)
+                    - button "이슈 (3)" [ref=f23e236]:
+                      - text: 이슈
+                      - generic [ref=f23e237]: (3)
+                    - button "완료 (3)" [ref=f23e238]:
+                      - text: 완료
+                      - generic [ref=f23e239]: (3)
+              - generic [ref=f23e240]:
+                - generic [ref=f23e241]:
+                  - generic [ref=f23e242]:
+                    - generic [ref=f23e243]:
+                      - text: 정산 마감 목표일
+                      - strong [ref=f23e244]: 2026-07-15
+                      - text: D-6
+                    - generic [ref=f23e245]: 수집 진척도 50.0%
+                  - generic [ref=f23e248]:
+                    - generic [ref=f23e249]:
+                      - text: 수집 완료
+                      - strong [ref=f23e251]: "3"
+                      - text: 개
+                    - generic [ref=f23e252]:
+                      - text: 미수집·검토
+                      - strong [ref=f23e254]: "3"
+                      - text: 개
+                - table [ref=f23e256]:
+                  - rowgroup [ref=f23e257]:
+                    - row [ref=f23e258]:
+                      - columnheader "채널" [ref=f23e259]
+                      - columnheader "통화 / 양식" [ref=f23e260]
+                      - columnheader "수집 행수" [ref=f23e261]
+                      - columnheader "원화 환산 총매출" [ref=f23e262]
+                      - columnheader "수집 상태" [ref=f23e263]
+                      - columnheader "처리 내역 및 이슈" [ref=f23e264]
+                  - rowgroup [ref=f23e265]:
+                    - row [ref=f23e266]:
+                      - cell "Nintendo eShop" [ref=f23e267]
+                      - cell "JPY / XLSX" [ref=f23e271]:
+                        - text: JPY
+                        - generic [ref=f23e272]: / XLSX
+                      - cell "14행" [ref=f23e273]
+                      - cell "₩2,765,296,564" [ref=f23e274]
+                      - cell "수집 완료" [ref=f23e275]
+                      - cell "2026-07-08 10:24 · 한지우 · NIN_2026Q2_sales.xlsx" [ref=f23e280]
+                    - row [ref=f23e281]:
+                      - cell "PlayStation Store" [ref=f23e282]
+                      - cell "USD / CSV" [ref=f23e286]:
+                        - text: USD
+                        - generic [ref=f23e287]: / CSV
+                      - cell "12행" [ref=f23e288]
+                      - cell "₩1,188,981,701" [ref=f23e289]
+                      - cell "수집 완료" [ref=f23e290]
+                      - cell "2026-07-08 11:02 · 한지우 · PSN_2026Q2_netproceeds.csv" [ref=f23e295]
+                    - row [ref=f23e296]:
+                      - cell "Steam" [ref=f23e297]
+                      - cell "USD / CSV" [ref=f23e301]:
+                        - text: USD
+                        - generic [ref=f23e302]: / CSV
+                      - cell "16행" [ref=f23e303]
+                      - cell "₩3,225,756,545" [ref=f23e304]
+                      - cell "수집 완료" [ref=f23e305]
+                      - cell "2026-07-09 09:41 · 서민경 · STM_2026Q2_revenue.csv" [ref=f23e310]
+                    - row [ref=f23e311]:
+                      - cell "Xbox Store" [ref=f23e312]
+                      - cell "USD / XLSX" [ref=f23e316]:
+                        - text: USD
+                        - generic [ref=f23e317]: / XLSX
+                      - cell "6행" [ref=f23e318]
+                      - cell "₩259,840,516" [ref=f23e319]
+                      - cell "검토 필요" [ref=f23e320]
+                      - cell "필수 항목 누락 6행 — 보완 입력 필요" [ref=f23e324]
+                    - row [ref=f23e325]:
+                      - cell "Epic Games Store" [ref=f23e326]
+                      - cell "EUR / CSV" [ref=f23e330]:
+                        - text: EUR
+                        - generic [ref=f23e331]: / CSV
+                      - cell "–" [ref=f23e332]
+                      - cell "–" [ref=f23e333]
+                      - cell "미수집" [ref=f23e334]
+                      - cell "정산서 파일 미수신" [ref=f23e345]
+                    - row [ref=f23e346]:
+                      - cell "DMM GAMES" [ref=f23e347]
+                      - cell "JPY / 이미지 정산서 (PNG)" [ref=f23e351]:
+                        - text: JPY
+                        - generic [ref=f23e352]: / 이미지 정산서 (PNG)
+                      - cell "–" [ref=f23e353]
+                      - cell "–" [ref=f23e354]
+                      - cell "미수집" [ref=f23e355]
+                      - cell "이미지 정산서 — OCR 처리 대기" [ref=f23e366]
+                - generic [ref=f23e367]:
+                  - paragraph [ref=f23e368]: "* 채널 원본 통화 기준 금액을 분기 고시환율로 환산해 합산합니다"
+                  - link "로우 데이터 업로드" [ref=f23e369] [cursor=pointer]:
+                    - /url: /demo/upload
+            - generic [ref=f23e372]:
+              - generic [ref=f23e379]:
+                - heading "채널별 매출 비중" [level=2] [ref=f23e380]
+                - paragraph [ref=f23e381]: Channel Revenue Mix
+              - generic [ref=f23e382]:
+                - generic [ref=f23e388]:
+                  - paragraph [ref=f23e389]: 채널 총매출
+                  - paragraph [ref=f23e390]: ₩74.4억
+                  - paragraph [ref=f23e391]: 4개 채널
+                - list [ref=f23e392]:
+                  - listitem [ref=f23e393]:
+                    - generic [ref=f23e395]: Nintendo eShop
+                    - generic [ref=f23e396]: ₩2,765,296,564
+                    - generic [ref=f23e397]: 37%
+                  - listitem [ref=f23e398]:
+                    - generic [ref=f23e400]: PlayStation Store
+                    - generic [ref=f23e401]: ₩1,188,981,701
+                    - generic [ref=f23e402]: 16%
+                  - listitem [ref=f23e403]:
+                    - generic [ref=f23e405]: Steam
+                    - generic [ref=f23e406]: ₩3,225,756,545
+                    - generic [ref=f23e407]: 43%
+                  - listitem [ref=f23e408]:
+                    - generic [ref=f23e410]: Xbox Store
+                    - generic [ref=f23e411]: ₩259,840,516
+                    - generic [ref=f23e412]: 3%
+                - generic [ref=f23e413]:
+                  - generic [ref=f23e414]:
+                    - generic [ref=f23e415]: 분기 적용 환율
+                    - generic [ref=f23e416]: 2026-Q2 고시
+                  - generic [ref=f23e417]:
+                    - generic [ref=f23e418]:
+                      - paragraph [ref=f23e419]: USD/KRW
+                      - paragraph [ref=f23e420]: 1,382.50
+                    - generic [ref=f23e421]:
+                      - paragraph [ref=f23e422]: 100JPY/KRW
+                      - paragraph [ref=f23e423]: "912.40"
+                    - generic [ref=f23e424]:
+                      - paragraph [ref=f23e425]: EUR/KRW
+                      - paragraph [ref=f23e426]: 1,498.20
+          - generic [ref=f23e427]:
+            - generic [ref=f23e428]:
+              - generic [ref=f23e429]:
+                - generic [ref=f23e435]:
+                  - heading "수집 이상 징후 및 검증 알림" [level=2] [ref=f23e436]
+                  - paragraph [ref=f23e437]: 채널 양식 변경 · 필수 항목 누락 · 이미지 정산서 판독 결과 자동 점검
+                - generic [ref=f23e438]:
+                  - generic [ref=f23e439]: 2건 조치 필요
+                  - button "검증 재실행" [ref=f23e441]
+              - generic [ref=f23e447]:
+                - article [ref=f23e448]:
+                  - generic [ref=f23e449]:
+                    - paragraph [ref=f23e450]:
+                      - text: Xbox Store
+                      - generic [ref=f23e451]: (XBX)
+                    - generic [ref=f23e452]: 필수항목 누락
+                  - paragraph [ref=f23e453]:
+                    - text: 업로드된 6행 중
+                    - strong [ref=f23e454]: 6행
+                    - text: 에서 필수 항목이 비어 있습니다. 해당 행은 집계에서 제외되므로 보완 입력 후 재검증이 필요합니다.
+                  - generic [ref=f23e455]:
+                    - paragraph [ref=f23e456]: 수신 계정 partner-center@konohana.co.kr
+                    - paragraph [ref=f23e457]: 권고 조치 누락 행 보완 입력 후 재검증
+                  - generic [ref=f23e458]:
+                    - link [ref=f23e459] [cursor=pointer]:
+                      - /url: /demo/mapping
+                      - button "매핑 규칙 확인" [ref=f23e460]
+                    - link [ref=f23e461] [cursor=pointer]:
+                      - /url: /demo/upload
+                      - button "업로드 처리" [ref=f23e462]
+                - article [ref=f23e466]:
+                  - generic [ref=f23e467]:
+                    - paragraph [ref=f23e468]:
+                      - text: Epic Games Store
+                      - generic [ref=f23e469]: (EPC)
+                    - generic [ref=f23e470]: 정산서 미수신
+                  - paragraph [ref=f23e471]: Epic Games Store 정산서가 아직 수신되지 않았습니다. 미수집 상태로 정산을 확정하면 매출이 누락됩니다.
+                  - generic [ref=f23e472]:
+                    - paragraph [ref=f23e473]: 수신 계정 devportal@konohana.co.kr
+                    - paragraph [ref=f23e474]: 권고 조치 채널 담당자에게 정산서 재요청
+                  - generic [ref=f23e475]:
+                    - link [ref=f23e476] [cursor=pointer]:
+                      - /url: /demo/mapping
+                      - button "매핑 규칙 확인" [ref=f23e477]
+                    - link [ref=f23e478] [cursor=pointer]:
+                      - /url: /demo/upload
+                      - button "업로드 처리" [ref=f23e479]
+            - generic [ref=f23e483]:
+              - generic [ref=f23e490]:
+                - heading "정산 총괄 빠른 조치" [level=2] [ref=f23e491]
+                - paragraph [ref=f23e492]: 분기 마감 및 개발사 보고서 발행 워크플로
+              - generic [ref=f23e493]:
+                - link "채널 로우 데이터 업로드 엑셀·CSV 자동 파싱 및 매핑 검증" [ref=f23e494] [cursor=pointer]:
+                  - /url: /demo/upload
+                  - generic [ref=f23e499]:
+                    - generic [ref=f23e500]: 채널 로우 데이터 업로드
+                    - generic [ref=f23e501]: 엑셀·CSV 자동 파싱 및 매핑 검증
+                - link "이미지 정산서 판독 DMM GAMES 이미지 정산서 항목 추출" [ref=f23e504] [cursor=pointer]:
+                  - /url: /demo/image
+                  - generic [ref=f23e511]:
+                    - generic [ref=f23e512]: 이미지 정산서 판독
+                    - generic [ref=f23e513]: DMM GAMES 이미지 정산서 항목 추출
+                - link "개발사 보고서 일괄 발행 양식별 자동 생성 · 9개 개발사 발송" [ref=f23e516] [cursor=pointer]:
+                  - /url: /demo/settlement
+                  - generic [ref=f23e521]:
+                    - generic [ref=f23e522]: 개발사 보고서 일괄 발행
+                    - generic [ref=f23e523]: 양식별 자동 생성 · 9개 개발사 발송
+                - generic [ref=f23e527]:
+                  - generic [ref=f23e528]: 분기 정산 확정 상태
+                  - generic [ref=f23e532]:
+                    - generic [ref=f23e533]: 작성중
+                    - generic [ref=f23e534]: 2026-Q2
+          - generic [ref=f23e535]:
+            - generic [ref=f23e536]:
+              - generic [ref=f23e542]:
+                - heading "게임별 로열티 산정 결과 TOP 10" [level=2] [ref=f23e543]
+                - paragraph [ref=f23e544]: 순매출 × 계약 조건(비율·수량·단계·선급금 차감) = 로열티 산정액
+              - link "정산 상세" [ref=f23e545] [cursor=pointer]:
+                - /url: /demo/settlement
+            - table [ref=f23e550]:
+              - rowgroup [ref=f23e551]:
+                - row [ref=f23e552]:
+                  - columnheader "게임" [ref=f23e553]
+                  - columnheader "개발사" [ref=f23e554]
+                  - columnheader "정산 조건" [ref=f23e555]
+                  - columnheader "판매수량" [ref=f23e556]
+                  - columnheader "순매출 (KRW)" [ref=f23e557]
+                  - columnheader "유효요율" [ref=f23e558]
+                  - columnheader "로열티 산정액" [ref=f23e559]
+              - rowgroup [ref=f23e560]:
+                - row [ref=f23e561]:
+                  - cell "갑주기병 아이언로어" [ref=f23e562]
+                  - cell "스튜디오 문라이트" [ref=f23e563]
+                  - cell "26%" [ref=f23e564]
+                  - cell "19,526" [ref=f23e565]
+                  - cell "₩562,040,022" [ref=f23e566]
+                  - cell "26.0%" [ref=f23e567]
+                  - cell "₩146,130,406" [ref=f23e568]
+                - row [ref=f23e569]:
+                  - cell "팬텀 기어 리볼트" [ref=f23e570]
+                  - cell "Redwood Pixel Labs" [ref=f23e571]
+                  - cell "30%" [ref=f23e572]
+                  - cell "15,624" [ref=f23e573]
+                  - cell "₩469,689,111" [ref=f23e574]
+                  - cell "30.0%" [ref=f23e575]
+                  - cell "₩140,906,733" [ref=f23e576]
+                - row [ref=f23e577]:
+                  - cell "하늘섬 표류기" [ref=f23e578]
+                  - cell "픽셀하르츠 스튜디오" [ref=f23e579]
+                  - cell "32%" [ref=f23e580]
+                  - cell "14,225" [ref=f23e581]
+                  - cell "₩402,905,362" [ref=f23e582]
+                  - cell "32.0%" [ref=f23e583]
+                  - cell "₩128,929,716" [ref=f23e584]
+                - row [ref=f23e585]:
+                  - cell "성검전기 이터널 블레이드" [ref=f23e586]
+                  - cell "スタジオ蒼空 (아오조라)" [ref=f23e587]
+                  - cell "20% · 25% · 30%" [ref=f23e588]
+                  - cell "14,773" [ref=f23e589]
+                  - cell "₩418,873,349" [ref=f23e590]
+                  - cell "27.6%" [ref=f23e591]
+                  - cell "₩115,662,005" [ref=f23e592]
+                - row [ref=f23e593]:
+                  - cell "마법소녀 루미나 스타라이트" [ref=f23e594]
+                  - cell "コガネワークス (코가네)" [ref=f23e595]
+                  - cell "28.0%" [ref=f23e596]
+                  - cell "12,731" [ref=f23e597]
+                  - cell "₩380,495,904" [ref=f23e598]
+                  - cell "28.0%" [ref=f23e599]
+                  - cell "₩106,538,853" [ref=f23e600]
+                - row [ref=f23e601]:
+                  - cell "눈꽃의 성 세레니아" [ref=f23e602]
+                  - cell "夢の木ソフト (유메노키)" [ref=f23e603]
+                  - cell "25%" [ref=f23e604]
+                  - cell "9,030" [ref=f23e605]
+                  - cell "₩264,325,009" [ref=f23e606]
+                  - cell "25.0%" [ref=f23e607]
+                  - cell "₩66,081,252" [ref=f23e608]
+                - row [ref=f23e609]:
+                  - cell "그림자 검사 카게츠" [ref=f23e610]
+                  - cell "スタジオ蒼空 (아오조라)" [ref=f23e611]
+                  - cell "32% (선급 차감)" [ref=f23e612]
+                  - cell "10,586" [ref=f23e613]
+                  - cell "₩297,769,514" [ref=f23e614]
+                  - cell "18.9%" [ref=f23e615]
+                  - cell "₩56,286,244" [ref=f23e616]
+                - row [ref=f23e617]:
+                  - cell "사이버 닌자 젠키" [ref=f23e618]
+                  - cell "Northgate Interactive" [ref=f23e619]
+                  - cell "20% · 25% · 30%" [ref=f23e620]
+                  - cell "7,085" [ref=f23e621]
+                  - cell "₩196,977,616" [ref=f23e622]
+                  - cell "24.9%" [ref=f23e623]
+                  - cell "₩49,093,285" [ref=f23e624]
+                - row [ref=f23e625]:
+                  - cell "크림슨 로터스 사가" [ref=f23e626]
+                  - cell "コガネワークス (코가네)" [ref=f23e627]
+                  - cell "20% · 25% · 30%" [ref=f23e628]
+                  - cell "5,835" [ref=f23e629]
+                  - cell "₩175,259,227" [ref=f23e630]
+                  - cell "24.3%" [ref=f23e631]
+                  - cell "₩42,577,768" [ref=f23e632]
+                - row [ref=f23e633]:
+                  - cell "코즈믹 다이버 오디세이" [ref=f23e634]
+                  - cell "Redwood Pixel Labs" [ref=f23e635]
+                  - cell "27%" [ref=f23e636]
+                  - cell "5,529" [ref=f23e637]
+                  - cell "₩155,201,871" [ref=f23e638]
+                  - cell "27.0%" [ref=f23e639]
+                  - cell "₩41,904,505" [ref=f23e640]
+                - row [ref=f23e641]:
+                  - cell "합계 (전체 24종)" [ref=f23e642]
+                  - cell "179,499" [ref=f23e643]
+                  - cell "₩5,207,912,728" [ref=f23e644]
+                  - cell "23.5%" [ref=f23e645]
+                  - cell "₩1,226,001,163" [ref=f23e646]
+  - button "Open Next.js Dev Tools" [ref=f23e652] [cursor=pointer]

@@ -5,6 +5,8 @@ import {
   BadgeCheck, RefreshCw, ShieldCheck, Lightbulb, TrendingDown,
   Send, ClipboardList, Activity, Palette, ClipboardCheck,
   LayoutDashboard, FileBarChart, CalendarClock, ShieldAlert,
+  UserCheck, Gauge, Filter, Inbox,
+  Gift, Calculator, Smartphone,
 } from "lucide-react";
 import { BackgroundPaths } from "@/components/background-paths";
 import { GridPattern } from "@/components/grid-pattern";
@@ -63,6 +65,34 @@ const FLOW = [
   { step: "⑤", k: "재무 · 정산", v: "매입/매출·선지급/미지급 집계", icon: Wallet, color: "green" as const },
 ];
 
+const TRUST = [
+  {
+    icon: UserCheck, color: "blue" as const, tag: "Human-in-the-loop",
+    t: "AI는 초안만, 확정은 사람이",
+    d: "AI가 읽은 값을 바로 저장하지 않습니다. 금액·선적번호처럼 돈·식별자가 걸린 필드는 담당자가 클릭 한 번으로 승인해야 확정됩니다.",
+  },
+  {
+    icon: Gauge, color: "green" as const, tag: "Confidence & Evidence",
+    t: "확신도 표시 + 근거 하이라이트",
+    d: "추출값마다 확신도(예: 96%)를 붙이고, 낮은 값은 빨갛게 띄웁니다. 원본 서류에서 읽은 위치를 하이라이트해 3초 만에 대조할 수 있습니다.",
+  },
+  {
+    icon: Filter, color: "purple" as const, tag: "Rules First",
+    t: "규칙 먼저, AI는 애매할 때만",
+    d: "파일명·양식 패턴으로 확실한 것은 규칙이 처리하고(틀릴 일이 없음), 규칙으로 안 잡히는 것만 AI가 담당하는 하이브리드로 전체 정확도를 높입니다.",
+  },
+  {
+    icon: RefreshCw, color: "blue" as const, tag: "Learning Loop",
+    t: "교정 루프 — 쓸수록 정확해짐",
+    d: "담당자가 고친 내용을 학습 데이터로 축적해, 우리 거래처의 서류 양식에 맞게 정확도가 계속 올라갑니다.",
+  },
+  {
+    icon: Inbox, color: "green" as const, tag: "Safe Fallback",
+    t: "저확신·미매칭은 격리",
+    d: "선적번호를 못 찾거나 확신이 낮은 서류는 자동 확정하지 않고 별도 검토함에 모아 담당자가 수동 연결합니다. 조용히 틀리는 일이 없습니다.",
+  },
+];
+
 const STACK = [
   { icon: Layers, k: "프론트엔드", v: "Next.js (React) + 어드민 UI" },
   { icon: Server, k: "백엔드 · 워커", v: "Node.js (NestJS) + 비동기 작업 큐" },
@@ -94,6 +124,34 @@ const STAGE_BARS = [
   { k: "개발", v: 64 },
   { k: "QA", v: 22 },
   { k: "배포", v: 0 },
+];
+
+const BONUS = [
+  {
+    icon: Languages, color: "blue" as const,
+    t: "다국어 회신 초안 자동 작성",
+    d: "메일 분석에서 한 걸음 더 — 영·중·일 회신 초안까지 거래처 톤에 맞춰 자동 생성. 담당자는 검토·수정만 하면 됩니다.",
+  },
+  {
+    icon: Calculator, color: "green" as const,
+    t: "도착원가(랜디드 코스트) 간이 계산",
+    d: "제품가 + 운임 + 보험 + 관세를 합쳐 실제 도착원가와 마진을 즉시 확인. 견적 낼 때 “이 가격이면 얼마 남는지”가 바로 보입니다.",
+  },
+  {
+    icon: Bell, color: "purple" as const,
+    t: "선적 지연·ETA 변동 자동 알림",
+    d: "선적 ETA가 바뀌면 캘린더에 자동 반영하고 알려 드립니다. 담당자가 일일이 확인하지 않아도 놓치지 않습니다.",
+  },
+  {
+    icon: FileBarChart, color: "blue" as const,
+    t: "자연어 경영 요약 리포트",
+    d: "“이번 달 일본 거래처 매출·미수 요약해줘”처럼 물어보면 표·요약을 자동 생성. 자연어 검색을 리포트까지 확장합니다.",
+  },
+  {
+    icon: Smartphone, color: "green" as const,
+    t: "납기·선적·미수 푸시 알림",
+    d: "납기 임박·선적 도착·미수 발생 시 브라우저/모바일로 즉시 알림. 시스템을 안 켜 두어도 중요한 이벤트를 놓치지 않습니다.",
+  },
 ];
 
 const SCOPE_IN = [
@@ -231,6 +289,32 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* AI 신뢰 구조 */}
+      <Section id="trust" eyebrow="AI Reliability" title="AI가 틀려도 안전한 구조로 만듭니다" muted border effect={<GridPattern width={36} height={36} squares={[[3, 2], [8, 1], [12, 4], [5, 5]]} className="opacity-60 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />}>
+        <p className="text-base text-muted mb-6 max-w-3xl leading-relaxed">AI는 100%가 아닙니다. 그래서 <b className="text-ink">AI 정확도를 시스템의 단일 실패점으로 두지 않도록</b> 설계합니다. 무역 서류·금액은 돈이 걸린 데이터라 더욱 그렇습니다.</p>
+        <div className="mb-10 rounded-[5px] border border-primary/25 bg-primary/[0.06] p-5 max-w-3xl">
+          <p className="flex items-start gap-2.5 text-base leading-relaxed text-ink">
+            <ShieldCheck className="h-5 w-5 shrink-0 mt-0.5 text-primary" />
+            <span>핵심은 <b>“AI가 완벽하다”</b>가 아니라 <b className="gradient-text font-semibold">“AI가 틀려도 사람이 3초 만에 잡는다”</b>입니다. AI는 반복 타이핑을 대신해 담당자 업무를 크게 줄이고, 최종 확정은 사람이 합니다.</span>
+          </p>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {TRUST.map((f) => (
+            <GlowCard key={f.t} customSize glowColor={f.color} className="w-full">
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="grid h-10 w-10 place-items-center rounded-[5px] bg-accent/15 text-accent"><f.icon className="h-5 w-5" /></span>
+                  <p className="text-[12px] font-semibold uppercase tracking-wider text-accent">{f.tag}</p>
+                </div>
+                <h3 className="mt-4 text-[18px] font-bold">{f.t}</h3>
+                <p className="mt-2 text-base text-muted leading-relaxed">{f.d}</p>
+              </div>
+            </GlowCard>
+          ))}
+        </div>
+        <p className="mt-6 text-sm text-muted max-w-3xl">* 동일한 교정 루프 방식으로 AI 문서 인식(OCR) 시스템을 구축·운영한 경험이 있어, 이 신뢰 구조는 실증된 방식입니다.</p>
+      </Section>
+
       {/* 기술 스택 + 시안 */}
       <Section id="stack" eyebrow="Stack & Design" title="기술 스택 & 화면 예시" muted border effect={<GridPattern width={36} height={36} squares={[[4, 1], [10, 3], [1, 4], [13, 2]]} className="opacity-60 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />}>
         <p className="text-base text-muted mb-8 max-w-3xl">공고에서 열어 두신 범위 안에서 <b className="text-ink">AI 연동과 대량 메일 비동기 처리</b>에 가장 효율적인 조합으로 골랐습니다. 화면과 서버를 같은 언어 계열로 묶어 개발 속도를 높이고, 무거운 메일·AI 작업은 본 서버와 분리된 워커로 처리합니다.</p>
@@ -331,6 +415,29 @@ export default function Home() {
         <p className="mt-4 rounded-[5px] bg-soft p-3 text-sm text-muted leading-relaxed max-w-3xl">
           산출물: <b className="text-ink">요구사항 정의서 · 화면 설계서 · ERD · 디자인 원본 · 원본 소스코드 일체 · 관리자 사용 매뉴얼 · 서버 배포·인프라 설정 문서</b>.
         </p>
+      </Section>
+
+      {/* 역제안 · 무상 추가 */}
+      <Section id="bonus" eyebrow="Bonus · 역제안" title="요청하지 않으셨지만, 무상으로 얹어 드립니다" muted border effect={<GridPattern width={36} height={36} squares={[[3, 1], [9, 3], [13, 2], [6, 4]]} className="opacity-60 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />}>
+        <div className="mb-10 flex items-start gap-3 rounded-[5px] border border-accent/30 bg-accent/[0.07] p-5 max-w-3xl">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[5px] bg-accent/15 text-accent"><Gift className="h-5 w-5" /></span>
+          <p className="text-base leading-relaxed text-ink">무역 업무를 오래 다루다 보면 <b>고객이 미처 말씀하지 않아도 “이건 있으면 편하다”</b> 싶은 기능들이 보입니다. 아래는 개발자 관점에서 먼저 제안하는 편의 기능으로, <b className="gradient-text font-semibold">본 견적 범위 안에서 무상으로 추가</b>해 드립니다.</p>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {BONUS.map((f) => (
+            <GlowCard key={f.t} customSize glowColor={f.color} className="w-full">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="grid h-10 w-10 place-items-center rounded-[5px] bg-accent/15 text-accent"><f.icon className="h-5 w-5" /></span>
+                  <span className="rounded-full border border-accent/40 bg-accent/10 px-2.5 py-1 text-[11px] font-bold text-accent">무상 추가</span>
+                </div>
+                <h3 className="mt-4 text-[18px] font-bold">{f.t}</h3>
+                <p className="mt-2 text-base text-muted leading-relaxed">{f.d}</p>
+              </div>
+            </GlowCard>
+          ))}
+        </div>
+        <p className="mt-6 text-sm text-muted max-w-3xl">* 위 기능들은 기획 확정 단계에서 우선순위를 함께 정해 반영합니다. 코어 ERP·AI 자동화의 완성도를 해치지 않는 선에서, 실제로 도움이 되는 순서대로 얹어 드립니다.</p>
       </Section>
 
       {/* 견적 */}

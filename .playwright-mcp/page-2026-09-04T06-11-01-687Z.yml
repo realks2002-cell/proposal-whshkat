@@ -1,0 +1,62 @@
+- generic [ref=f49e2]:
+  - complementary [ref=f49e3]:
+    - generic [ref=f49e4]:
+      - generic [ref=f49e5]: DS
+      - generic [ref=f49e6]:
+        - generic [ref=f49e7]: 대성기계
+        - generic [ref=f49e8]: 통합 운영 시스템
+    - navigation [ref=f49e9]:
+      - generic [ref=f49e10]:
+        - generic [ref=f49e11]: 운영
+        - list [ref=f49e12]:
+          - listitem [ref=f49e13]:
+            - link "대시보드" [ref=f49e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f49e22]:
+            - link "주문 접수" [ref=f49e23] [cursor=pointer]:
+              - /url: /orders/new
+          - listitem [ref=f49e29]:
+            - link "주문 목록" [ref=f49e30] [cursor=pointer]:
+              - /url: /orders
+          - listitem [ref=f49e35]:
+            - link "출고·발송 7" [ref=f49e36] [cursor=pointer]:
+              - /url: /shipping
+              - generic [ref=f49e42]: 출고·발송
+              - generic [ref=f49e43]: "7"
+      - generic [ref=f49e44]:
+        - generic [ref=f49e45]: 재고 · 마스터
+        - list [ref=f49e46]:
+          - listitem [ref=f49e47]:
+            - link "재고 7" [ref=f49e48] [cursor=pointer]:
+              - /url: /inventory
+              - generic [ref=f49e59]: 재고
+              - generic [ref=f49e60]: "7"
+          - listitem [ref=f49e61]:
+            - link "품목·단가" [ref=f49e62] [cursor=pointer]:
+              - /url: /items
+          - listitem [ref=f49e68]:
+            - link "거래처" [ref=f49e69] [cursor=pointer]:
+              - /url: /customers
+      - generic [ref=f49e75]:
+        - generic [ref=f49e76]: 문서 · 분석
+        - list [ref=f49e77]:
+          - listitem [ref=f49e78]:
+            - link "견적서·거래명세서" [ref=f49e79] [cursor=pointer]:
+              - /url: /documents
+          - listitem [ref=f49e84]:
+            - link "집계" [ref=f49e85] [cursor=pointer]:
+              - /url: /reports
+    - button "데이터 초기화" [ref=f49e90]
+  - generic [ref=f49e94]:
+    - banner [ref=f49e95]:
+      - generic [ref=f49e96]: 2026.09.04
+      - generic [ref=f49e99]: 2026년 9월 마감 진행중
+      - generic [ref=f49e100]:
+        - textbox "주문번호 · 거래처 · 품번 검색" [ref=f49e102]
+        - button "알림" [ref=f49e103]
+        - generic [ref=f49e108]:
+          - generic [ref=f49e109]: 김
+          - generic [ref=f49e110]:
+            - generic [ref=f49e111]: 김영수
+            - generic [ref=f49e112]: 영업관리팀
+    - main [ref=f49e113]

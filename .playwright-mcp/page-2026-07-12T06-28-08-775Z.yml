@@ -1,0 +1,109 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - banner [ref=f10e3]:
+      - generic [ref=f10e4]:
+        - generic [ref=f10e5]:
+          - img [ref=f10e7]
+          - generic [ref=f10e10]:
+            - paragraph [ref=f10e11]: CoachHub
+            - paragraph [ref=f10e12]: B2B 코칭 관리 · 데모
+          - generic [ref=f10e13]: DEMO
+        - generic [ref=f10e14]:
+          - generic [ref=f10e15]:
+            - button "피코치" [active] [ref=f10e16]:
+              - img [ref=f10e17]
+              - generic [ref=f10e20]: 피코치
+            - button "코치" [ref=f10e21]:
+              - img [ref=f10e22]
+              - generic [ref=f10e34]: 코치
+            - button "관리자" [ref=f10e35]:
+              - img [ref=f10e36]
+              - generic [ref=f10e41]: 관리자
+          - button "초기화" [ref=f10e42]:
+            - img [ref=f10e43]
+            - generic [ref=f10e46]: 초기화
+    - generic [ref=f10e48]:
+      - img [ref=f10e49]
+      - paragraph [ref=f10e51]: 로그인·DB 없이 동작하는 샘플 데이터 데모입니다. 입력한 내용은 이 브라우저(localStorage)에만 저장되며, 상단 역할을 바꿔 체크인 → 피드백 → 대시보드 집계가 실시간으로 연동되는 과정을 확인할 수 있습니다.
+    - main [ref=f10e52]:
+      - generic [ref=f10e1051]:
+        - generic [ref=f10e1053]:
+          - generic [ref=f10e1054]:
+            - paragraph [ref=f10e1055]: (주)하우컴퍼니 · 영업1팀
+            - heading "김지연님, 오늘도 한 걸음 🌱" [level=2] [ref=f10e1056]
+          - generic [ref=f10e1057]:
+            - generic [ref=f10e1058]:
+              - heading "나의 코칭목표" [level=3] [ref=f10e1059]
+              - button "전체 보기" [ref=f10e1060]
+            - generic [ref=f10e1061]:
+              - generic [ref=f10e1062]:
+                - img [ref=f10e1063]
+                - generic [ref=f10e1066]:
+                  - generic [ref=f10e1067]: 60%
+                  - generic [ref=f10e1068]: 전체 진척도
+              - generic [ref=f10e1069]:
+                - paragraph [ref=f10e1070]: 구성원과의 소통을 높이고 심리적 안전감을 만든다
+                - generic [ref=f10e1072]: 대인 · 의사소통
+                - paragraph [ref=f10e1073]: 시작 5점 → 기대 8점 · 목표 2개
+          - generic [ref=f10e1074]:
+            - heading "이번 주 체크인" [level=3] [ref=f10e1076]
+            - generic [ref=f10e1078]:
+              - img [ref=f10e1080]
+              - generic [ref=f10e1083]:
+                - generic [ref=f10e1085]: 작성 완료
+                - paragraph [ref=f10e1087]: 2024.05.20 ~ 2024.05.26 · 진척도 60%
+          - generic [ref=f10e1088]:
+            - generic [ref=f10e1089]:
+              - heading "핵심 행동지표" [level=3] [ref=f10e1090]
+              - generic [ref=f10e1091]: 6개
+            - generic [ref=f10e1092]:
+              - generic [ref=f10e1093]:
+                - generic [ref=f10e1094]: "1"
+                - paragraph [ref=f10e1096]: 회의 시작 시 팀원 의견을 먼저 묻는다
+                - generic [ref=f10e1097]: 주 1회
+              - generic [ref=f10e1098]:
+                - generic [ref=f10e1099]: "2"
+                - paragraph [ref=f10e1101]: 구성원이 말할 때 중간에 끊지 않고 끝까지 듣는다
+                - generic [ref=f10e1102]: 매일
+              - generic [ref=f10e1103]:
+                - generic [ref=f10e1104]: "3"
+                - paragraph [ref=f10e1106]: 주 1회 팀원에게 구체적으로 칭찬한다
+                - generic [ref=f10e1107]: 주 1회
+          - generic [ref=f10e1108]:
+            - heading "최근 코치 피드백" [level=3] [ref=f10e1110]
+            - generic [ref=f10e1111]:
+              - generic [ref=f10e1112]:
+                - generic [ref=f10e1113]:
+                  - generic [ref=f10e1114]:
+                    - generic [ref=f10e1115]: 질문
+                    - generic [ref=f10e1116]: 김서연 코치
+                  - generic [ref=f10e1117]: 2024.05.24
+                - paragraph [ref=f10e1118]: 준비한 질문을 실제로 사용한 점이 훌륭합니다. 다음에는 침묵이 길어질 때 "가장 걱정되는 부분은 무엇인가요?"처럼 감정을 여는 질문을 더해보세요.
+              - generic [ref=f10e1119]:
+                - generic [ref=f10e1120]:
+                  - generic [ref=f10e1121]:
+                    - generic [ref=f10e1122]: 질문
+                    - generic [ref=f10e1123]: 김서연 코치
+                  - generic [ref=f10e1124]: 2024.05.18
+                - paragraph [ref=f10e1125]: 팀원들이 의견을 말하지 않았을 때, 어떤 질문을 던져볼 수 있을까요? 다음 회의에서는 '다른 관점이 있을까요?'라는 질문을 먼저 사용해보세요.
+                - paragraph [ref=f10e1126]:
+                  - img [ref=f10e1127]
+                  - text: "다음 세션: 의견을 이끌어내는 질문 방법"
+        - navigation [ref=f10e1130]:
+          - generic [ref=f10e1131]:
+            - button "홈" [ref=f10e1132]:
+              - img [ref=f10e1133]
+              - text: 홈
+            - button "목표/지표" [ref=f10e1136]:
+              - img [ref=f10e1137]
+              - text: 목표/지표
+            - button "체크인" [ref=f10e1141]:
+              - img [ref=f10e1142]
+              - text: 체크인
+            - button "알림" [ref=f10e1146]:
+              - img [ref=f10e1147]
+              - text: 알림
+            - button "마이" [ref=f10e1150]:
+              - img [ref=f10e1151]
+              - text: 마이
+  - alert [ref=f10e156]

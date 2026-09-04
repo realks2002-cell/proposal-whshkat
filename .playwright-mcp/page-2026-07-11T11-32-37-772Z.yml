@@ -1,0 +1,154 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: GA
+        - generic [ref=e6]:
+          - generic [ref=e7]: 정산센터
+          - generic [ref=e8]: GA Commission Ops
+      - generic [ref=e9]: 정산
+      - button "운영 대시보드" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: 운영 대시보드
+      - button "정산 대사" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - text: 정산 대사
+      - button "설계사 수수료" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 설계사 수수료
+      - generic [ref=e27]: 기준정보
+      - button "원수사 관리" [ref=e28]:
+        - img [ref=e29]
+        - text: 원수사 관리
+      - button "시책 관리" [ref=e31]:
+        - img [ref=e32]
+        - text: 시책 관리
+      - generic [ref=e34]: ● DEMO — 로그인·DB 없이 동작하는 샘플. 상단 기간·데이터는 시연용입니다.
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 정산 / 운영 대시보드
+        - generic [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: 2026년 7월 마감
+        - generic [ref=e41]: 관
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - heading "운영 대시보드" [level=1] [ref=e46]
+            - paragraph [ref=e47]: 이번 달 원수사 정산·대사 현황을 한눈에 봅니다.
+          - button "정산 대사 바로가기" [ref=e48] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - img [ref=e52]
+              - text: 이달 정산 예정액
+            - generic [ref=e54]: 2.42억
+            - generic [ref=e55]:
+              - generic [ref=e56]: ▲ 8.3%
+              - text: 전월 대비
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - img [ref=e59]
+              - text: 미마감 원수사
+            - generic [ref=e61]: 5개사
+            - generic [ref=e62]: 전체 7개사 · 마감 2
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - img [ref=e65]
+              - text: 대사 완료율
+            - generic [ref=e67]: 43%
+            - generic [ref=e68]: 대사완료 이상 기준
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - img [ref=e71]
+              - text: 이달 접수 건
+            - generic [ref=e73]: 1,284건
+            - generic [ref=e74]: 7개 원수사 합계
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e78]:
+              - heading "월별 정산 지급액" [level=2] [ref=e79]
+              - generic [ref=e80]: 최근 6개월 · 단위 억원
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - generic [ref=e85]: "41.2"
+                - generic [ref=e86]: 2월
+              - generic [ref=e87]:
+                - generic [ref=e90]: "44.8"
+                - generic [ref=e91]: 3월
+              - generic [ref=e92]:
+                - generic [ref=e95]: "43.1"
+                - generic [ref=e96]: 4월
+              - generic [ref=e97]:
+                - generic [ref=e100]: "49.6"
+                - generic [ref=e101]: 5월
+              - generic [ref=e102]:
+                - generic [ref=e105]: "52.3"
+                - generic [ref=e106]: 6월
+              - generic [ref=e107]:
+                - generic [ref=e110]: "60.9"
+                - generic [ref=e111]: 7월
+          - generic [ref=e112]:
+            - generic [ref=e114]:
+              - heading "원수사별 정산 현황" [level=2] [ref=e115]
+              - generic [ref=e116]: 대사 상태는 정산 대사 화면과 실시간 연동
+            - table [ref=e117]:
+              - rowgroup [ref=e118]:
+                - row "원수사 접수 차이 정산예정액 상태" [ref=e119]:
+                  - columnheader "원수사" [ref=e120]
+                  - columnheader "접수" [ref=e121]
+                  - columnheader "차이" [ref=e122]
+                  - columnheader "정산예정액" [ref=e123]
+                  - columnheader "상태" [ref=e124]
+              - rowgroup [ref=e125]:
+                - row "삼성생명 312 3 58.4M 미착수" [ref=e126]:
+                  - cell "삼성생명" [ref=e127]
+                  - cell "312" [ref=e128]
+                  - cell "3" [ref=e129]
+                  - cell "58.4M" [ref=e130]
+                  - cell "미착수" [ref=e131]:
+                    - generic [ref=e132]: 미착수
+                - row "한화생명 268 - 47.1M 마감완료" [ref=e134]:
+                  - cell "한화생명" [ref=e135]
+                  - cell "268" [ref=e136]
+                  - cell "-" [ref=e137]
+                  - cell "47.1M" [ref=e138]
+                  - cell "마감완료" [ref=e139]:
+                    - generic [ref=e140]: 마감완료
+                - row "교보생명 141 - 22.8M 마감완료" [ref=e142]:
+                  - cell "교보생명" [ref=e143]
+                  - cell "141" [ref=e144]
+                  - cell "-" [ref=e145]
+                  - cell "22.8M" [ref=e146]
+                  - cell "마감완료" [ref=e147]:
+                    - generic [ref=e148]: 마감완료
+                - row "메리츠화재 224 5 39.6M 대사중" [ref=e150]:
+                  - cell "메리츠화재" [ref=e151]
+                  - cell "224" [ref=e152]
+                  - cell "5" [ref=e153]
+                  - cell "39.6M" [ref=e154]
+                  - cell "대사중" [ref=e155]:
+                    - generic [ref=e156]: 대사중
+                - row "DB손해보험 186 3 31.2M 대사중" [ref=e158]:
+                  - cell "DB손해보험" [ref=e159]
+                  - cell "186" [ref=e160]
+                  - cell "3" [ref=e161]
+                  - cell "31.2M" [ref=e162]
+                  - cell "대사중" [ref=e163]:
+                    - generic [ref=e164]: 대사중
+                - row "KB손해보험 98 2 16.9M 미착수" [ref=e166]:
+                  - cell "KB손해보험" [ref=e167]
+                  - cell "98" [ref=e168]
+                  - cell "2" [ref=e169]
+                  - cell "16.9M" [ref=e170]
+                  - cell "미착수" [ref=e171]:
+                    - generic [ref=e172]: 미착수
+                - row "현대해상 55 1 9.4M 미착수" [ref=e174]:
+                  - cell "현대해상" [ref=e175]
+                  - cell "55" [ref=e176]
+                  - cell "1" [ref=e177]
+                  - cell "9.4M" [ref=e178]
+                  - cell "미착수" [ref=e179]:
+                    - generic [ref=e180]: 미착수
+  - generic:
+    - img

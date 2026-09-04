@@ -1,0 +1,72 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: Somae
+        - generic [ref=f1e10]:
+          - generic [ref=f1e11]:
+            - button "사용자 앱" [ref=f1e12]
+            - button "관리자 백오피스" [ref=f1e16]
+          - button "초기화" [ref=f1e20]
+    - generic [ref=f1e2915]:
+      - complementary [ref=f1e2916]:
+        - navigation [ref=f1e2917]:
+          - button "통계 대시보드" [ref=f1e2918]
+          - button "회원 관리" [ref=f1e2925]
+          - button "게시물 관리" [ref=f1e2932]
+          - button "신고 처리 3" [ref=f1e2937]:
+            - generic [ref=f1e2940]: 신고 처리
+            - generic [ref=f1e2941]: "3"
+          - button "상품 · 결제" [ref=f1e2942]
+          - button "푸시 · 공지" [active] [ref=f1e2946]
+      - main [ref=f1e2951]:
+        - generic [ref=f1e3101]:
+          - generic [ref=f1e3102]:
+            - heading "푸시 · 공지 발송" [level=1] [ref=f1e3103]
+            - paragraph [ref=f1e3104]: 대상을 선택하고 메시지를 발송합니다
+          - generic [ref=f1e3105]:
+            - generic [ref=f1e3106]:
+              - heading "새 발송" [level=2] [ref=f1e3108]
+              - generic [ref=f1e3109]:
+                - generic [ref=f1e3110]:
+                  - generic [ref=f1e3111]: 발송 대상
+                  - combobox [ref=f1e3112]:
+                    - option "전체 회원" [selected]
+                    - option "최근 7일 미접속"
+                    - option "이용권 보유 회원"
+                    - option "신규 가입 회원"
+                - generic [ref=f1e3113]:
+                  - generic [ref=f1e3114]: 제목
+                  - textbox "푸시 알림 제목" [ref=f1e3115]
+                - generic [ref=f1e3116]:
+                  - generic [ref=f1e3117]: 내용
+                  - textbox "알림 본문을 입력하세요" [ref=f1e3118]
+                - generic [ref=f1e3125]:
+                  - generic [ref=f1e3126]: 푸시 알림 제목
+                  - generic [ref=f1e3127]: 알림 본문 미리보기
+                - button "발송하기" [disabled] [ref=f1e3128]
+            - generic [ref=f1e3132]:
+              - heading "발송 이력" [level=2] [ref=f1e3134]
+              - table [ref=f1e3136]:
+                - rowgroup [ref=f1e3137]:
+                  - row [ref=f1e3138]:
+                    - columnheader "발송 시각" [ref=f1e3139]
+                    - columnheader "대상" [ref=f1e3140]
+                    - columnheader "제목" [ref=f1e3141]
+                    - columnheader "내용" [ref=f1e3142]
+                    - columnheader "발송 수" [ref=f1e3143]
+                - rowgroup [ref=f1e3144]:
+                  - row [ref=f1e3145]:
+                    - cell "2026-08-30 18:00" [ref=f1e3146]
+                    - cell "전체 회원" [ref=f1e3147]
+                    - cell "9월 하트 충전 프로모션" [ref=f1e3149]
+                    - cell "9월 한 달간 하트 30개 상품 구매 시 5개를 더 드립니다." [ref=f1e3150]
+                    - cell "8,412" [ref=f1e3151]
+                  - row [ref=f1e3152]:
+                    - cell "2026-08-27 11:00" [ref=f1e3153]
+                    - cell "최근 7일 미접속" [ref=f1e3154]
+                    - cell "새로운 프로필이 도착했어요" [ref=f1e3156]
+                    - cell "회원님 조건에 맞는 프로필 12명이 새로 등록됐습니다." [ref=f1e3157]
+                    - cell "1,934" [ref=f1e3158]
+  - button "Open Next.js Dev Tools" [ref=f1e345] [cursor=pointer]
+  - alert [ref=f1e276]

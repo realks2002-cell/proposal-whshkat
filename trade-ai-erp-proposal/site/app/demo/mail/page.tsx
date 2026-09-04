@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   Sparkles, Languages, FileText, AlertOctagon, BellRing, Mail, CheckCheck, Clock,
+  Gauge, UserCheck, TriangleAlert,
 } from "lucide-react";
 import { useDemo, customerName } from "@/lib/demo/store";
 import {
@@ -126,6 +127,7 @@ export default function MailPage() {
               <div className="flex items-center justify-between border-b border-[#326891]/20 bg-[#326891]/5 px-4 py-2.5">
                 <span className="flex items-center gap-1.5 text-[13px] font-semibold text-[#326891]"><Sparkles className="h-4 w-4" /> AI 분석</span>
                 <div className="flex items-center gap-1.5">
+                  <ConfBadge c={mailConf(sel)} />
                   <StatusPill tone={CAT_TONE[sel.aiCategory]}>{CAT_LABEL[sel.aiCategory]}</StatusPill>
                   <StatusPill tone={URGENCY[sel.aiUrgency].tone}>{URGENCY[sel.aiUrgency].label}</StatusPill>
                 </div>
@@ -134,22 +136,41 @@ export default function MailPage() {
                 <Block icon={<FileText className="h-3.5 w-3.5" />} title="요약">{sel.aiSummaryKo}</Block>
                 <Block icon={<Languages className="h-3.5 w-3.5" />} title="한국어 번역">{sel.aiTranslationKo}</Block>
 
-                {sel.parsedItems && (
+                {sel.parsedItems && (() => {
+                  const rows = sel.parsedItems.map((it) => ({ it, c: confOf(it.name) }));
+                  const hasLow = rows.some((r) => r.c < 80);
+                  return (
                   <div className="rounded-[2px] border border-[#E2E2E2] bg-[#F7F7F5]/50 p-3">
-                    <div className="mb-1.5 flex items-center gap-1.5 text-[12px] font-semibold text-[#121212]"><Sparkles className="h-3 w-3 text-[#326891]" /> 추출된 견적 품목</div>
+                    <div className="mb-1.5 flex items-center justify-between gap-1.5">
+                      <span className="flex items-center gap-1.5 text-[12px] font-semibold text-[#121212]"><Sparkles className="h-3 w-3 text-[#326891]" /> 추출된 견적 품목</span>
+                      <span className="text-[10px] text-[#9CA3AF]">항목별 확신도 표시 · 원본 대조용</span>
+                    </div>
                     <table className="w-full text-[12px]">
                       <tbody>
-                        {sel.parsedItems.map((it, i) => (
-                          <tr key={i} className="border-b border-[#E2E2E2]/50 last:border-0">
+                        {rows.map(({ it, c }, i) => (
+                          <tr key={i} className={`border-b border-[#E2E2E2]/50 last:border-0 ${c < 80 ? "bg-red-50/70" : ""}`}>
                             <td className="py-1">{it.name}</td>
                             <td className="py-1 text-right tabular-nums text-[#6B7280]">{it.qty}{it.unit}</td>
                             <td className="py-1 text-right tabular-nums">{fmtMoney(it.unitPrice, "JPY")}</td>
+                            <td className="py-1 pl-2 text-right"><ConfBadge c={c} /></td>
                           </tr>
                         ))}
                       </tbody>
                     </table>
+                    {hasLow && (
+                      <p className="mt-2 flex items-start gap-1.5 rounded-[2px] bg-red-50 px-2 py-1.5 text-[11px] leading-snug text-red-700">
+                        <TriangleAlert className="h-3 w-3 shrink-0 mt-0.5" /> 확신도 80% 미만 항목(빨간 행)은 원본과 대조 후 확정하세요. 저확신 건은 자동 확정되지 않습니다.
+                      </p>
+                    )}
                   </div>
-                )}
+                  );
+                })()}
+
+                {/* Human-in-the-loop 안내 */}
+                <div className="flex items-start gap-2 rounded-[2px] border border-[#326891]/25 bg-[#326891]/5 px-3 py-2 text-[11px] leading-snug text-[#326891]">
+                  <UserCheck className="h-3.5 w-3.5 shrink-0 mt-0.5" />
+                  <span>AI가 만든 <b>초안</b>입니다. 금액·수량 등 핵심 값은 담당자가 확인·승인해야 확정됩니다 — AI가 틀려도 사람이 잡는 구조입니다.</span>
+                </div>
 
                 {/* 액션 */}
                 <div className="flex flex-wrap items-center gap-2 border-t border-[#E2E2E2] pt-3">
@@ -176,6 +197,30 @@ export default function MailPage() {
         </div>
       )}
     </div>
+  );
+}
+
+// 데모용 확신도 — 문자열에서 안정적으로 유도(랜덤 아님). 실제는 모델의 로짓/스코어를 사용.
+function confOf(s: string) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return 72 + (h % 26); // 72~97
+}
+function confStyle(c: number) {
+  if (c >= 90) return "border-emerald-200 bg-emerald-50 text-emerald-700";
+  if (c >= 80) return "border-amber-200 bg-amber-50 text-amber-700";
+  return "border-red-200 bg-red-50 text-red-700";
+}
+function mailConf(m: MailType) {
+  if (m.parsedItems?.length) return Math.round(m.parsedItems.reduce((s, it) => s + confOf(it.name), 0) / m.parsedItems.length);
+  return confOf(m.subject + m.aiSummaryKo);
+}
+
+function ConfBadge({ c }: { c: number }) {
+  return (
+    <span className={`inline-flex items-center gap-1 rounded-[2px] border px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${confStyle(c)}`}>
+      <Gauge className="h-2.5 w-2.5" /> {c}%
+    </span>
   );
 }
 

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>산업안전 점검 ERP 제안서 — 컬러 팔레트</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#FFFFFF; --soft:#F4F2FF; --line:#E8E5F3;
+    --ink:#1A1726; --muted:#6A6680;
+    --primary:#1D4ED8; --primary-hover:#1E40AF; --accent:#0F766E;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#FAFAFC;color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,ui-sans-serif,system-ui,sans-serif;line-height:1.6}
+  .wrap{max-width:1100px;margin:0 auto;padding:56px 24px 80px}
+  h1{font-size:39px;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+  .sub{color:var(--muted);font-size:16px;margin:0 0 48px}
+  h2{font-size:25px;font-weight:700;letter-spacing:-.01em;margin:56px 0 6px}
+  .note{color:var(--muted);font-size:14px;margin:0 0 20px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .chip{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff}
+  .sw{height:104px;display:flex;align-items:flex-end;justify-content:flex-end;padding:8px}
+  .sw span{font-size:11px;font-weight:600;background:rgba(255,255,255,.85);
+    color:#1A1726;border-radius:4px;padding:2px 6px}
+  .meta{padding:12px 14px}
+  .role{font-size:14px;font-weight:700;margin:0}
+  .hex{font-size:12px;color:var(--muted);margin:2px 0 0;font-variant-numeric:tabular-nums}
+  .tok{font-size:11px;color:var(--muted);margin:6px 0 0;font-family:ui-monospace,monospace}
+  .ratio{display:inline-block;margin-top:6px;font-size:11px;font-weight:600;
+    border-radius:4px;padding:1px 6px;background:#ECFDF5;color:#047857}
+  .ratio.warn{background:#FFFBEB;color:#B45309}
+  .band{height:88px;border-radius:5px;border:1px solid var(--line)}
+  .prev{border:1px solid var(--line);border-radius:5px;background:#fff;padding:24px;display:flex;
+    flex-wrap:wrap;gap:12px;align-items:center}
+  .btn{border:0;border-radius:5px;padding:11px 20px;font-size:16px;font-weight:600;
+    font-family:inherit;color:#fff;background:var(--primary);cursor:pointer}
+  .btn:hover{background:var(--primary-hover)}
+  .btn.out{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn.dis{background:#E5E7EB;color:#9CA3AF;cursor:not-allowed}
+  .badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;
+    padding:4px 12px;font-size:12px;font-weight:600}
+  .inp{border:1px solid var(--line);border-radius:5px;padding:10px 12px;font-size:16px;
+    font-family:inherit;color:var(--ink);outline:none;min-width:220px}
+  .inp:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(29,78,216,.22)}
+  pre{background:#1A1726;color:#EDEBF5;border-radius:5px;padding:20px 24px;overflow-x:auto;
+    font-size:13px;line-height:1.7;font-family:ui-monospace,SFMono-Regular,monospace}
+  .gt{background:linear-gradient(100deg,#1D4ED8 0%,#14B8A6 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    font-size:31px;font-weight:900;letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>산업안전 점검 ERP 제안서 — 컬러 팔레트</h1>
+<p class="sub">proposal-hub / safety-inspection-3d91c7 · 실제 <code>globals.css</code> 토큰 기준</p>
+
+<h2>브랜드</h2>
+<p class="note">주요 액션·강조에 쓰는 색. Primary는 CTA 버튼·타임라인 점·아이콘, Accent는 eyebrow·보조 강조에 사용합니다.</p>
+<div class="grid">
+  <div class="chip"><div class="sw" style="background:#1D4ED8"><span>#1D4ED8</span></div>
+    <div class="meta"><p class="role">Primary</p><p class="hex">#1D4ED8</p><p class="tok">--primary</p>
+    <span class="ratio">흰 글자 7.0:1 AA</span></div></div>
+  <div class="chip"><div class="sw" style="background:#1E40AF"><span>#1E40AF</span></div>
+    <div class="meta"><p class="role">Primary Hover</p><p class="hex">#1E40AF</p><p class="tok">--primary-hover</p>
+    <span class="ratio">흰 글자 8.6:1 AAA</span></div></div>
+  <div class="chip"><div class="sw" style="background:#0F766E"><span>#0F766E</span></div>
+    <div class="meta"><p class="role">Accent</p><p class="hex">#0F766E</p><p class="tok">--accent</p>
+    <span class="ratio">흰 글자 4.8:1 AA</span></div></div>
+  <div class="chip"><div class="sw" style="background:#14B8A6"><span>#14B8A6</span></div>
+    <div class="meta"><p class="role">Gradient 끝점</p><p class="hex">#14B8A6</p><p class="tok">.gradient-text</p>
+    <span class="ratio warn">텍스트 단독 사용 금지</span></div></div>
+</div>
+
+<h2>중립</h2>
+<p class="note">배경·표면·보더·텍스트. 보랏빛이 살짝 도는 계열로 통일되어 있습니다(순수 회색 아님).</p>
+<div class="grid">
+  <div class="chip"><div class="sw" style="background:#FFFFFF;border-bottom:1px solid #E8E5F3"><span>#FFFFFF</span></div>
+    <div class="meta"><p class="role">Background</p><p class="hex">#FFFFFF</p><p class="tok">--bg</p></div></div>
+  <div class="chip"><div class="sw" style="background:#FFFFFF;border-bottom:1px solid #E8E5F3"><span>#FFFFFF</span></div>
+    <div class="meta"><p class="role">Surface (카드)</p><p class="hex">#FFFFFF</p><p class="tok">--surface</p></div></div>
+  <div class="chip"><div class="sw" style="background:#F4F2FF"><span>#F4F2FF</span></div>
+    <div class="meta"><p class="role">Soft (약한 배경)</p><p class="hex">#F4F2FF</p><p class="tok">--soft</p></div></div>
+  <div class="chip"><div class="sw" style="background:#E8E5F3"><span>#E8E5F3</span></div>
+    <div class="meta"><p class="role">Line (보더·구분선)</p><p class="hex">#E8E5F3</p><p class="tok">--line</p></div></div>
+  <div class="chip"><div class="sw" style="background:#6A6680"><span style="background:rgba(255,255,255,.9)">#6A6680</span></div>
+    <div class="meta"><p class="role">Muted (보조 텍스트)</p><p class="hex">#6A6680</p><p class="tok">--muted</p>
+    <span class="ratio">흰 배경 5.6:1 AA</span></div></div>
+  <div class="chip"><div class="sw" style="background:#4A4658"><span style="background:rgba(255,255,255,.9)">#4A4658</span></div>
+    <div class="meta"><p class="role">히어로 문구 1줄</p><p class="hex">#4A4658</p><p class="tok">직접 지정</p>
+    <span class="ratio">흰 배경 8.4:1 AAA</span></div></div>
+  <div class="chip"><div class="sw" style="background:#1A1726"><span style="background:rgba(255,255,255,.9)">#1A1726</span></div>
+    <div class="meta"><p class="role">Ink (본문)</p><p class="hex">#1A1726</p><p class="tok">--ink</p>
+    <span class="ratio">흰 배경 16.4:1 AAA</span></div></div>
+</div>
+
+<h2>기능색</h2>
+<p class="note">데모 화면(관리자 웹)에서 상태 표시에 쓰는 색. 의미가 고정되어 있습니다.</p>
+<div class="grid">
+  <div class="chip"><div class="sw" style="background:#047857"><span>#047857</span></div>
+    <div class="meta"><p class="role">성공 · 적합 · 승인완료</p><p class="hex">#047857 / bg #ECFDF5</p><p class="tok">emerald</p></div></div>
+  <div class="chip"><div class="sw" style="background:#B45309"><span>#B45309</span></div>
+    <div class="meta"><p class="role">경고 · 승인대기</p><p class="hex">#B45309 / bg #FFFBEB</p><p class="tok">amber</p></div></div>
+  <div class="chip"><div class="sw" style="background:#B91C1C"><span>#B91C1C</span></div>
+    <div class="meta"><p class="role">위험 · 부적합 · 반려</p><p class="hex">#B91C1C / bg #FEF2F2</p><p class="tok">red</p></div></div>
+  <div class="chip"><div class="sw" style="background:#d43e76"><span>#d43e76</span></div>
+    <div class="meta"><p class="role">차트 3번째 계열</p><p class="hex">#d43e76</p><p class="tok">진행 리포트 도넛</p></div></div>
+</div>
+
+<h2>포커스 링</h2>
+<p class="note">키보드 접근성용. Primary를 22% 투명도로 3px 링.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
+  <div class="chip"><div class="sw" style="background:#fff;border-bottom:1px solid #E8E5F3;align-items:center;justify-content:center">
+    <span style="box-shadow:0 0 0 3px rgba(29,78,216,.22);border:1px solid #1D4ED8;border-radius:5px;padding:8px 16px;background:#fff">포커스 상태</span></div>
+    <div class="meta"><p class="role">Focus Ring</p><p class="hex">rgba(29, 78, 216, 0.22)</p><p class="tok">--primary 22%</p></div></div>
+</div>
+
+<h2>그라데이션</h2>
+<p class="note">히어로 제목 2줄, 견적 총 금액, 히어로 문구에 사용. 진행 리포트 원형 테두리는 Primary→Accent를 씁니다.</p>
+<div style="display:grid;gap:16px;grid-template-columns:1fr 1fr">
+  <div><div class="band" style="background:linear-gradient(100deg,#1D4ED8 0%,#14B8A6 100%)"></div>
+    <p class="tok" style="margin-top:8px">.gradient-text — #1D4ED8 → #14B8A6 (100deg)</p></div>
+  <div><div class="band" style="background:linear-gradient(135deg,#1D4ED8,#0F766E)"></div>
+    <p class="tok" style="margin-top:8px">리포트 원형 테두리 — #1D4ED8 → #0F766E (135deg)</p></div>
+</div>
+<p style="margin-top:24px" class="gt">저희와 함께라면 가능합니다!!!</p>
+
+<h2>조합 미리보기</h2>
+<div class="prev">
+  <button class="btn">동작 데모 보기</button>
+  <button class="btn out">견적 보기</button>
+  <button class="btn dis">비활성</button>
+  <input class="inp" placeholder="클릭해서 포커스 링 확인">
+  <span class="badge" style="background:#ECFDF5;color:#047857">승인완료</span>
+  <span class="badge" style="background:#FFFBEB;color:#B45309">승인대기</span>
+  <span class="badge" style="background:#FEF2F2;color:#B91C1C">부적합 1건</span>
+  <span class="badge" style="background:#F4F2FF;color:#1A1726">예정</span>
+  <span class="badge" style="background:rgba(29,78,216,.12);color:#1D4ED8">현장 확인됨</span>
+</div>
+
+<h2>globals.css 토큰</h2>
+<pre>:root {
+  /* 중립 */
+  --bg:            #FFFFFF;   /* 페이지 배경 */
+  --surface:       #FFFFFF;   /* 카드 표면 */
+  --soft:          #F4F2FF;   /* 약한 배경 */
+  --line:          #E8E5F3;   /* 보더 · 구분선 */
+  --muted:         #6A6680;   /* 보조 텍스트 */
+  --ink:           #1A1726;   /* 본문 텍스트 */
+
+  /* 브랜드 */
+  --primary:       #1D4ED8;
+  --primary-hover: #1E40AF;
+  --accent:        #0F766E;
+}
+
+/* 기능색 (데모 화면 · Tailwind 팔레트 사용) */
+성공 emerald-700 #047857 / bg emerald-50 #ECFDF5
+경고 amber-700   #B45309 / bg amber-50   #FFFBEB
+위험 red-700     #B91C1C / bg red-50     #FEF2F2
+
+/* 포커스 링 */
+box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.22);
+
+/* 그라데이션 */
+.gradient-text { background: linear-gradient(100deg, #1D4ED8 0%, #14B8A6 100%); }</pre>
+
+<h2>참고 — 데모 화면은 별도 팔레트</h2>
+<p class="note">
+  <code>/demo</code> 관리자 화면은 <b>관리자 웹 디자인 시스템</b> 토큰을 씁니다.
+  제안서 페이지와 의도적으로 분리되어 있습니다.
+</p>
+<div class="grid">
+  <div class="chip"><div class="sw" style="background:#447D9B"><span>#447D9B</span></div>
+    <div class="meta"><p class="role">Admin Primary</p><p class="hex">#447D9B</p></div></div>
+  <div class="chip"><div class="sw" style="background:#273F4F"><span>#273F4F</span></div>
+    <div class="meta"><p class="role">Admin Dark</p><p class="hex">#273F4F</p></div></div>
+  <div class="chip"><div class="sw" style="background:#D7D7D7"><span>#D7D7D7</span></div>
+    <div class="meta"><p class="role">Admin Border</p><p class="hex">#D7D7D7</p></div></div>
+  <div class="chip"><div class="sw" style="background:#FE7743"><span>#FE7743</span></div>
+    <div class="meta"><p class="role">Admin Accent</p><p class="hex">#FE7743</p></div></div>
+  <div class="chip"><div class="sw" style="background:#F5F5F5"><span>#F5F5F5</span></div>
+    <div class="meta"><p class="role">Admin Body BG</p><p class="hex">#F5F5F5</p></div></div>
+  <div class="chip"><div class="sw" style="background:#091413"><span style="background:rgba(255,255,255,.9)">#091413</span></div>
+    <div class="meta"><p class="role">Admin Text</p><p class="hex">#091413</p></div></div>
+</div>
+
+</div>
+</body>
+</html>

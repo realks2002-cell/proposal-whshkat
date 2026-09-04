@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --page: #F5F5F8;
+  --soft: #F0F0F6;
+  --line: #E6E6EE;
+  --ink: #17151F;
+  --muted: #6B6878;
+  --primary: #4F46E5;
+  --primary-hover: #4338CA;
+  --primary-soft: #EEF0FF;
+  /* 핏 점수 시맨틱 (good/mid/low) */
+  --good: #059669;
+  --mid: #D97706;
+  --low: #E11D48;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-page: var(--page);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-good: var(--good);
+  --color-mid: var(--mid);
+  --color-low: var(--low);
+
+  --font-sans: "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.9375rem;
+  --text-3xl: 2.4375rem;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-color: #E4E4EC;
+}
+
+/* 위젯 바텀시트 슬라이드업 */
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.sheet-up { animation: sheet-up 300ms cubic-bezier(0.22, 1, 0.36, 1); }
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fade-in { animation: fade-in 200ms ease; }
+
+/* 결과 게이지 채우기 */
+@keyframes score-grow { from { width: 0; } }
+.score-grow { animation: score-grow 700ms cubic-bezier(0.22, 1, 0.36, 1); }
+
+/* 분석 중 스피너 */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin 800ms linear infinite; }
+
+.card-press { transition: transform 120ms ease, box-shadow 120ms ease; }
+.card-press:active { transform: scale(0.97); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sheet-up, .fade-in, .score-grow, .spin, .card-press, * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::selection { background: color-mix(in srgb, var(--primary) 22%, transparent); }

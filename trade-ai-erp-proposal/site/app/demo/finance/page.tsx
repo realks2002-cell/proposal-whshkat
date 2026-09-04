@@ -89,7 +89,7 @@ export default function FinancePage() {
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
         <Card>
           <div className="border-b border-[#E2E2E2] px-4 py-3"><h2 className="text-sm font-semibold tracking-tight">미지급 발주</h2></div>
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead><tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>발주번호</Th><Th>제조사</Th><Th>상태</Th><Th className="text-right">금액(KRW)</Th></tr></thead>
             <tbody>
               {state.orders.filter((o) => o.status !== "done").map((o) => (
@@ -147,8 +147,8 @@ function Legend({ color, label, value }: { color: string; label: string; value: 
   );
 }
 function Th({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <th className={`px-3 py-2 text-left font-semibold ${className}`}>{children}</th>;
+  return <th className={`px-4 py-2.5 text-left font-semibold ${className}`}>{children}</th>;
 }
 function Td({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <td className={`px-3 py-2.5 ${className}`}>{children}</td>;
+  return <td className={`px-4 py-3 ${className}`}>{children}</td>;
 }

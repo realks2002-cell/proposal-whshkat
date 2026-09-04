@@ -1,0 +1,85 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e4]:
+    - generic [ref=f4e5]: 9:41
+    - generic [ref=f4e16]:
+      - generic [ref=f4e18]:
+        - banner [ref=f4e19]:
+          - generic [ref=f4e20]: MONO LABEL
+        - generic [ref=f4e24]: 👔
+        - generic [ref=f4e27]:
+          - paragraph [ref=f4e28]: MONO LABEL · 셔츠
+          - heading "오버핏 코튼 셔츠" [level=1] [ref=f4e29]
+          - paragraph [ref=f4e30]: 39,000원
+          - generic [ref=f4e31]:
+            - generic [ref=f4e32]:
+              - generic [ref=f4e33]: 사이즈
+              - generic [ref=f4e123]: 위젯 추천 M 선택됨
+            - generic [ref=f4e34]:
+              - button "S" [ref=f4e35]
+              - button "M" [ref=f4e36]
+              - button "L" [ref=f4e37]
+              - button "XL" [ref=f4e38]
+          - button "내 사이즈 찾기 · 핏 추천 키·몸무게만 입력하면 딱 맞는 사이즈를 알려드려요" [ref=f4e39]:
+            - generic [ref=f4e44]:
+              - generic [ref=f4e45]: 내 사이즈 찾기 · 핏 추천
+              - generic [ref=f4e46]: 키·몸무게만 입력하면 딱 맞는 사이즈를 알려드려요
+          - paragraph [ref=f4e49]:
+            - text: 쇼핑몰 상품페이지에
+            - code [ref=f4e50]: script
+            - text: 한 줄로 임베드되는 위젯입니다
+          - button "구매하기" [ref=f4e51]
+      - navigation [ref=f4e52]:
+        - generic [ref=f4e53]:
+          - link "스토어" [ref=f4e54] [cursor=pointer]:
+            - /url: /
+          - link "내 옷장" [ref=f4e59] [cursor=pointer]:
+            - /url: /closet
+          - link "어드민" [ref=f4e62] [cursor=pointer]:
+            - /url: /admin
+  - button "Open Next.js Dev Tools" [ref=f4e72] [cursor=pointer]
+  - alert [ref=f4e76]
+  - generic [ref=f4e79]:
+    - generic [ref=f4e80]:
+      - generic [ref=f4e81]: 핏 추천 위젯
+      - button "닫기" [ref=f4e86]
+    - generic [ref=f4e124]:
+      - generic [ref=f4e125]:
+        - paragraph [ref=f4e126]: 추천 사이즈
+        - paragraph [ref=f4e127]: M
+        - generic [ref=f4e129]:
+          - generic [ref=f4e130]: 핏 점수
+          - generic [ref=f4e131]: 90점
+      - generic [ref=f4e134]:
+        - paragraph [ref=f4e135]: 왜 이 사이즈일까요?
+        - list [ref=f4e136]:
+          - listitem [ref=f4e137]:
+            - generic [ref=f4e138]: 가슴 여유
+            - generic [ref=f4e139]: +19.2cm
+          - listitem [ref=f4e140]:
+            - generic [ref=f4e141]: 어깨 여유
+            - generic [ref=f4e142]: +3cm
+          - listitem [ref=f4e143]:
+            - generic [ref=f4e144]: 총장 차이
+            - generic [ref=f4e145]: "-1.2cm"
+          - listitem [ref=f4e146]: 선호 핏 적당하게 기준 적정 핏이에요.
+      - generic [ref=f4e147]:
+        - paragraph [ref=f4e148]: 사이즈별 핏 점수
+        - generic [ref=f4e149]:
+          - generic [ref=f4e150]:
+            - generic [ref=f4e151]: S
+            - generic [ref=f4e154]: "66"
+            - generic [ref=f4e155]: 적정
+          - generic [ref=f4e156]:
+            - generic [ref=f4e157]: M
+            - generic [ref=f4e160]: "90"
+            - generic [ref=f4e161]: 적정
+          - generic [ref=f4e162]:
+            - generic [ref=f4e163]: L
+            - generic [ref=f4e166]: "55"
+            - generic [ref=f4e167]: 적정
+          - generic [ref=f4e168]:
+            - generic [ref=f4e169]: XL
+            - generic [ref=f4e172]: "16"
+            - generic [ref=f4e173]: 루즈
+      - button "내 옷장에 담기" [ref=f4e174]
+      - button "다시 입력하기" [ref=f4e177]

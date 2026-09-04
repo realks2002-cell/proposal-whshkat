@@ -1,0 +1,113 @@
+- generic [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - banner [ref=f6e3]:
+      - generic [ref=f6e4]:
+        - generic [ref=f6e5]:
+          - img [ref=f6e7]
+          - generic [ref=f6e10]:
+            - paragraph [ref=f6e11]: 동네링크
+            - paragraph [ref=f6e12]: 위치기반 제휴매장 중개 · 데모
+          - generic [ref=f6e13]: DEMO
+        - generic [ref=f6e14]:
+          - generic [ref=f6e15]:
+            - button "사용자" [ref=f6e16]:
+              - img [ref=f6e17]
+              - text: 사용자
+            - button "관리자" [active] [ref=f6e20]:
+              - img [ref=f6e21]
+              - text: 관리자
+          - button "초기화" [ref=f6e24]:
+            - img [ref=f6e25]
+            - generic [ref=f6e28]: 초기화
+    - main [ref=f6e29]:
+      - generic [ref=f6e392]:
+        - generic [ref=f6e393]:
+          - heading "관리자 콘솔 (CMS)" [level=2] [ref=f6e394]
+          - paragraph [ref=f6e395]: 매장을 등록하면 사용자 앱의 지도·리스트에 실시간으로 반영됩니다.
+        - generic [ref=f6e396]:
+          - generic [ref=f6e397]:
+            - generic [ref=f6e398]:
+              - img [ref=f6e399]
+              - text: 등록 매장
+            - paragraph [ref=f6e403]: "9"
+          - generic [ref=f6e404]:
+            - generic [ref=f6e405]:
+              - img [ref=f6e406]
+              - text: 총 예약
+            - paragraph [ref=f6e410]: "3"
+          - generic [ref=f6e411]:
+            - generic [ref=f6e412]:
+              - img [ref=f6e413]
+              - text: 승인 대기
+            - paragraph [ref=f6e416]: "2"
+        - generic [ref=f6e417]:
+          - button "매장 등록" [ref=f6e418]:
+            - img [ref=f6e419]
+            - text: 매장 등록
+          - button "매장·예약 관리 2" [ref=f6e421]:
+            - img [ref=f6e422]
+            - text: 매장·예약 관리
+            - generic [ref=f6e425]: "2"
+        - generic [ref=f6e426]:
+          - generic [ref=f6e427]:
+            - generic [ref=f6e428]:
+              - paragraph [ref=f6e429]:
+                - img [ref=f6e430]
+                - text: 관리자 → 사용자 실시간 반영 데모
+              - paragraph [ref=f6e432]: 여기서 등록한 매장은 상단 ‘사용자’ 뷰의 주변 탐색 지도·리스트에 즉시 나타납니다. (같은 localStorage 공유)
+            - generic [ref=f6e433]:
+              - generic [ref=f6e434]:
+                - generic [ref=f6e435]: 매장명
+                - textbox "매장명" [ref=f6e436]:
+                  - /placeholder: "예: 라온 베이커리"
+              - generic [ref=f6e437]:
+                - generic [ref=f6e438]: 카테고리
+                - combobox "카테고리" [ref=f6e439]:
+                  - option "뷰티"
+                  - option "헬스"
+                  - option "공방"
+                  - option "스터디카페"
+                  - option "반려동물"
+                  - option "카페" [selected]
+            - generic [ref=f6e440]:
+              - generic [ref=f6e441]:
+                - text: 주소
+                - generic [ref=f6e442]: (자동 변환에 사용)
+              - generic [ref=f6e443]:
+                - 'textbox "주소 (자동 변환에 사용) 좌표 자동 변환 힌트: ‘역삼 / 선릉 / 삼성 / 논현 / 서초 / 교대 / 양재’ 등이 포함되면 해당 위치로 변환됩니다." [ref=f6e444]':
+                  - /placeholder: "예: 서울 강남구 역삼로 123"
+                - button "좌표 자동 변환" [ref=f6e445]:
+                  - img [ref=f6e446]
+                  - text: 좌표 자동 변환
+              - paragraph [ref=f6e448]: "힌트: ‘역삼 / 선릉 / 삼성 / 논현 / 서초 / 교대 / 양재’ 등이 포함되면 해당 위치로 변환됩니다."
+            - generic [ref=f6e449]:
+              - generic [ref=f6e450]:
+                - generic [ref=f6e451]: 전화번호
+                - textbox "전화번호" [ref=f6e452]:
+                  - /placeholder: 02-000-0000
+              - generic [ref=f6e453]:
+                - generic [ref=f6e454]: 영업시간
+                - textbox "영업시간" [ref=f6e455]:
+                  - /placeholder: 10:00 - 22:00
+                  - text: 10:00 - 22:00
+            - generic [ref=f6e456]:
+              - generic [ref=f6e457]:
+                - text: 매장 설명
+                - generic [ref=f6e458]: (선택)
+              - textbox "매장 설명 (선택)" [ref=f6e459]:
+                - /placeholder: 매장 소개, 대표 서비스, 이벤트 등
+            - button "매장 등록" [disabled] [ref=f6e460]:
+              - img [ref=f6e461]
+              - text: 매장 등록
+            - paragraph [ref=f6e465]: 등록하려면 먼저 ‘좌표 자동 변환’으로 위치를 지정하세요.
+          - generic [ref=f6e466]:
+            - generic [ref=f6e468]:
+              - img [ref=f6e469]
+              - text: 위치 미리보기
+            - generic [ref=f6e474]:
+              - img [ref=f6e475]
+              - paragraph [ref=f6e477]: 주소를 좌표로 변환하면 여기에 표시됩니다
+              - paragraph [ref=f6e478]: 변환 후 지도의 핀을 드래그해 정확한 위치로 미세 조정할 수 있습니다.
+  - button "Open Next.js Dev Tools" [ref=f6e353] [cursor=pointer]:
+    - img [ref=f6e354]
+  - alert [ref=f6e357]

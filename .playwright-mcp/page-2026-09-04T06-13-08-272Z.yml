@@ -1,0 +1,168 @@
+- generic [active] [ref=f57e1]:
+  - generic [ref=f57e2]:
+    - complementary [ref=f57e3]:
+      - generic [ref=f57e4]:
+        - generic [ref=f57e5]: DS
+        - generic [ref=f57e6]:
+          - generic [ref=f57e7]: 대성기계
+          - generic [ref=f57e8]: 통합 운영 시스템
+      - navigation [ref=f57e9]:
+        - generic [ref=f57e10]:
+          - generic [ref=f57e11]: 운영
+          - list [ref=f57e12]:
+            - listitem [ref=f57e13]:
+              - link "대시보드" [ref=f57e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f57e21]:
+              - link "주문 접수" [ref=f57e22] [cursor=pointer]:
+                - /url: /orders/new
+            - listitem [ref=f57e28]:
+              - link "주문 목록" [ref=f57e29] [cursor=pointer]:
+                - /url: /orders
+            - listitem [ref=f57e34]:
+              - link "출고·발송 7" [ref=f57e35] [cursor=pointer]:
+                - /url: /shipping
+                - generic [ref=f57e41]: 출고·발송
+                - generic [ref=f57e42]: "7"
+        - generic [ref=f57e43]:
+          - generic [ref=f57e44]: 재고 · 마스터
+          - list [ref=f57e45]:
+            - listitem [ref=f57e46]:
+              - link "재고 7" [ref=f57e47] [cursor=pointer]:
+                - /url: /inventory
+                - generic [ref=f57e58]: 재고
+                - generic [ref=f57e59]: "7"
+            - listitem [ref=f57e60]:
+              - link "품목·단가" [ref=f57e61] [cursor=pointer]:
+                - /url: /items
+            - listitem [ref=f57e67]:
+              - link "거래처" [ref=f57e68] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=f57e74]:
+          - generic [ref=f57e75]: 문서 · 분석
+          - list [ref=f57e76]:
+            - listitem [ref=f57e77]:
+              - link "견적서·거래명세서" [ref=f57e78] [cursor=pointer]:
+                - /url: /documents
+            - listitem [ref=f57e84]:
+              - link "집계" [ref=f57e85] [cursor=pointer]:
+                - /url: /reports
+      - button "데이터 초기화" [ref=f57e90]
+    - generic [ref=f57e94]:
+      - banner [ref=f57e95]:
+        - generic [ref=f57e96]: 2026.09.04
+        - generic [ref=f57e99]: 2026년 9월 마감 진행중
+        - generic [ref=f57e100]:
+          - textbox "주문번호 · 거래처 · 품번 검색" [ref=f57e102]
+          - button "알림" [ref=f57e103]
+          - generic [ref=f57e108]:
+            - generic [ref=f57e109]: 김
+            - generic [ref=f57e110]:
+              - generic [ref=f57e111]: 김영수
+              - generic [ref=f57e112]: 영업관리팀
+      - main [ref=f57e113]:
+        - generic [ref=f57e114]:
+          - generic [ref=f57e115]:
+            - generic [ref=f57e116]:
+              - heading "견적서 · 거래명세서" [level=1] [ref=f57e117]
+              - generic [ref=f57e118]: 5건 발행
+            - button "주문에서 문서 발행" [ref=f57e120]
+          - generic [ref=f57e126]:
+            - generic [ref=f57e127]:
+              - button "전체 (5)" [ref=f57e128]:
+                - text: 전체
+                - generic [ref=f57e129]: (5)
+              - button "견적서 (3)" [ref=f57e130]:
+                - text: 견적서
+                - generic [ref=f57e131]: (3)
+              - button "거래명세서 (2)" [ref=f57e132]:
+                - text: 거래명세서
+                - generic [ref=f57e133]: (2)
+            - textbox "문서번호 · 거래처 · 품목" [ref=f57e135]
+          - generic [ref=f57e136]:
+            - heading "문서 목록" [level=2] [ref=f57e144]
+            - table [ref=f57e147]:
+              - rowgroup [ref=f57e148]:
+                - row [ref=f57e149]:
+                  - columnheader "문서번호" [ref=f57e150]
+                  - columnheader "구분" [ref=f57e151]
+                  - columnheader "발행일" [ref=f57e152]
+                  - columnheader "유효기간" [ref=f57e153]
+                  - columnheader "거래처" [ref=f57e154]
+                  - columnheader "품목" [ref=f57e155]
+                  - columnheader "공급가액" [ref=f57e156]
+                  - columnheader "부가세" [ref=f57e157]
+                  - columnheader "합계" [ref=f57e158]
+                  - columnheader [ref=f57e159]
+              - rowgroup [ref=f57e160]:
+                - row [ref=f57e161] [cursor=pointer]:
+                  - cell "QT-2026-0142" [ref=f57e162]
+                  - cell "견적서" [ref=f57e163]
+                  - cell "2026-09-02" [ref=f57e165]
+                  - cell "2026-10-02" [ref=f57e166]
+                  - cell "삼진기공" [ref=f57e167]
+                  - cell "초경 커터날 외 2" [ref=f57e168]:
+                    - text: 초경 커터날
+                    - generic [ref=f57e169]: 외 2
+                  - cell "1,017,000" [ref=f57e170]
+                  - cell "101,700" [ref=f57e171]
+                  - cell "1,118,700" [ref=f57e172]
+                  - cell [ref=f57e173]:
+                    - button "미리보기" [ref=f57e174]
+                - row [ref=f57e175] [cursor=pointer]:
+                  - cell "QT-2026-0141" [ref=f57e176]
+                  - cell "견적서" [ref=f57e177]
+                  - cell "2026-08-31" [ref=f57e179]
+                  - cell "2026-09-30" [ref=f57e180]
+                  - cell "대륙기계" [ref=f57e181]
+                  - cell "유압 필터 엘리먼트 외 2" [ref=f57e182]:
+                    - text: 유압 필터 엘리먼트
+                    - generic [ref=f57e183]: 외 2
+                  - cell "1,211,000" [ref=f57e184]
+                  - cell "121,100" [ref=f57e185]
+                  - cell "1,332,100" [ref=f57e186]
+                  - cell [ref=f57e187]:
+                    - button "미리보기" [ref=f57e188]
+                - row [ref=f57e189] [cursor=pointer]:
+                  - cell "TX-2026-0338" [ref=f57e190]
+                  - cell "거래명세서" [ref=f57e191]
+                  - cell "2026-08-31" [ref=f57e193]
+                  - cell "—" [ref=f57e194]
+                  - cell "한신정밀공업" [ref=f57e195]
+                  - cell "유압 필터 엘리먼트 외 2" [ref=f57e196]:
+                    - text: 유압 필터 엘리먼트
+                    - generic [ref=f57e197]: 외 2
+                  - cell "667,000" [ref=f57e198]
+                  - cell "66,700" [ref=f57e199]
+                  - cell "733,700" [ref=f57e200]
+                  - cell [ref=f57e201]:
+                    - button "미리보기" [ref=f57e202]
+                - row [ref=f57e203] [cursor=pointer]:
+                  - cell "TX-2026-0337" [ref=f57e204]
+                  - cell "거래명세서" [ref=f57e205]
+                  - cell "2026-08-29" [ref=f57e207]
+                  - cell "—" [ref=f57e208]
+                  - cell "태광메탈" [ref=f57e209]
+                  - cell "실린더 패킹 세트 외 1" [ref=f57e210]:
+                    - text: 실린더 패킹 세트
+                    - generic [ref=f57e211]: 외 1
+                  - cell "587,600" [ref=f57e212]
+                  - cell "58,760" [ref=f57e213]
+                  - cell "646,360" [ref=f57e214]
+                  - cell [ref=f57e215]:
+                    - button "미리보기" [ref=f57e216]
+                - row [ref=f57e217] [cursor=pointer]:
+                  - cell "QT-2026-0139" [ref=f57e218]
+                  - cell "견적서" [ref=f57e219]
+                  - cell "2026-08-25" [ref=f57e221]
+                  - cell "2026-09-24" [ref=f57e222]
+                  - cell "창성엔지니어링" [ref=f57e223]
+                  - cell "볼베어링 외 1" [ref=f57e224]:
+                    - text: 볼베어링
+                    - generic [ref=f57e225]: 외 1
+                  - cell "596,000" [ref=f57e226]
+                  - cell "59,600" [ref=f57e227]
+                  - cell "655,600" [ref=f57e228]
+                  - cell [ref=f57e229]:
+                    - button "미리보기" [ref=f57e230]
+  - alert [ref=f57e231]

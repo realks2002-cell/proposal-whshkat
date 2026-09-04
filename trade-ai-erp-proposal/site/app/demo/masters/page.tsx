@@ -50,10 +50,10 @@ export default function MastersPage() {
 }
 
 function Th({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <th className={`px-3 py-2 text-left font-semibold ${className}`}>{children}</th>;
+  return <th className={`px-4 py-2.5 text-left font-semibold ${className}`}>{children}</th>;
 }
 function Td({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <td className={`px-3 py-2.5 ${className}`}>{children}</td>;
+  return <td className={`px-4 py-3 ${className}`}>{children}</td>;
 }
 function DelBtn({ onClick }: { onClick: () => void }) {
   return <button onClick={onClick} className="rounded-[2px] p-1.5 text-[#9CA3AF] hover:bg-red-50 hover:text-red-600"><Trash2 className="h-3.5 w-3.5" /></button>;
@@ -104,7 +104,7 @@ function ProjectsTab() {
 
       <Card>
         <div className="overflow-x-auto">
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead><tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>선번코드</Th><Th>프로젝트명</Th><Th>고객사</Th><Th>제조사</Th><Th>인코텀즈</Th><Th>통화</Th><Th>상태</Th><Th /></tr></thead>
             <tbody>
               {state.projects.map((p) => (
@@ -181,7 +181,7 @@ function CustomersTab() {
       <div className="flex justify-end"><Btn size="sm" onClick={() => setOpen(true)}><Plus className="h-3.5 w-3.5" /> 고객사 등록</Btn></div>
       <Card>
         <div className="overflow-x-auto">
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead><tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>고객사명</Th><Th>국가</Th><Th>언어</Th><Th>담당자</Th><Th>이메일</Th><Th /></tr></thead>
             <tbody>
               {state.customers.map((c) => (
@@ -240,7 +240,7 @@ function ManufacturersTab() {
     <div className="space-y-3">
       <div className="flex justify-end"><Btn size="sm" onClick={() => setOpen(true)}><Plus className="h-3.5 w-3.5" /> 제조사 등록</Btn></div>
       <Card>
-        <table className="w-full text-xs whitespace-nowrap">
+        <table className="w-full text-[13px] whitespace-nowrap">
           <thead><tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>제조사명</Th><Th>국가</Th><Th>주력 품목</Th><Th /></tr></thead>
           <tbody>
             {state.manufacturers.map((m) => (
@@ -290,7 +290,7 @@ function UsersTab() {
     <div className="space-y-5">
       <Card>
         <div className="border-b border-[#E2E2E2] px-4 py-2.5"><h2 className="text-sm font-semibold tracking-tight">사용자 계정</h2></div>
-        <table className="w-full text-xs whitespace-nowrap">
+        <table className="w-full text-[13px] whitespace-nowrap">
           <thead><tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>이름</Th><Th>이메일</Th><Th>역할</Th><Th>상태</Th><Th /></tr></thead>
           <tbody>
             {state.users.map((u) => (
@@ -308,7 +308,7 @@ function UsersTab() {
       <Card>
         <div className="border-b border-[#E2E2E2] px-4 py-2.5"><h2 className="text-sm font-semibold tracking-tight">역할별 권한 매트릭스</h2></div>
         <div className="overflow-x-auto">
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead>
               <tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]"><Th>역할</Th>{PERMISSIONS.map((p) => <Th key={p} className="text-center">{p}</Th>)}</tr>
             </thead>

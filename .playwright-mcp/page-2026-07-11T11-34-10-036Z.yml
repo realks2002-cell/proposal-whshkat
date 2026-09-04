@@ -1,0 +1,199 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: GA
+        - generic [ref=e6]:
+          - generic [ref=e7]: 정산센터
+          - generic [ref=e8]: GA Commission Ops
+      - generic [ref=e9]: 정산
+      - button "운영 대시보드" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: 운영 대시보드
+      - button "정산 대사" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - text: 정산 대사
+      - button "설계사 수수료" [active] [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - text: 설계사 수수료
+      - generic [ref=e27]: 기준정보
+      - button "원수사 관리" [ref=e28]:
+        - img [ref=e29]
+        - text: 원수사 관리
+      - button "시책 관리" [ref=e31]:
+        - img [ref=e32]
+        - text: 시책 관리
+      - generic [ref=e34]: ● DEMO — 로그인·DB 없이 동작하는 샘플. 상단 기간·데이터는 시연용입니다.
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 정산 / 설계사 수수료 조회
+        - generic [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: 2026년 7월 마감
+        - generic [ref=e41]: 관
+      - generic [ref=e424]:
+        - generic [ref=e425]:
+          - generic [ref=e426]:
+            - heading "설계사 수수료 조회" [level=1] [ref=e427]
+            - paragraph [ref=e428]: 설계사별 수수료·환수·실지급액과 지급상태를 조회합니다.
+          - button "엑셀 내보내기" [ref=e429] [cursor=pointer]:
+            - img [ref=e430]
+            - text: 엑셀 내보내기
+        - generic [ref=e433]:
+          - generic [ref=e434]:
+            - generic [ref=e435]:
+              - generic [ref=e436]: 설계사
+              - textbox "이름 검색" [ref=e437]
+            - generic [ref=e438]:
+              - generic [ref=e439]: 원수사
+              - combobox [ref=e440]:
+                - option "전체" [selected]
+                - option "삼성생명"
+                - option "한화생명"
+                - option "교보생명"
+                - option "메리츠화재"
+                - option "DB손해보험"
+                - option "KB손해보험"
+                - option "현대해상"
+            - generic [ref=e441]:
+              - generic [ref=e442]: 지급상태
+              - combobox [ref=e443]:
+                - option "전체" [selected]
+                - option "지급완료"
+                - option "지급대기"
+                - option "보류"
+            - generic [ref=e445]: 10건
+          - table [ref=e447]:
+            - rowgroup [ref=e448]:
+              - row "설계사 지점 원수사 상품 건수 수수료 환수 실지급액 상태" [ref=e449]:
+                - columnheader "설계사" [ref=e450]
+                - columnheader "지점" [ref=e451]
+                - columnheader "원수사" [ref=e452]
+                - columnheader "상품" [ref=e453]
+                - columnheader "건수" [ref=e454]
+                - columnheader "수수료" [ref=e455]
+                - columnheader "환수" [ref=e456]
+                - columnheader "실지급액" [ref=e457]
+                - columnheader "상태" [ref=e458]
+            - rowgroup [ref=e459]:
+              - row "김도현 강남1지점 삼성생명 종신보험 12 3,840,000 - 3,840,000 지급완료" [ref=e460]:
+                - cell "김도현" [ref=e461]
+                - cell "강남1지점" [ref=e462]
+                - cell "삼성생명" [ref=e463]
+                - cell "종신보험" [ref=e464]
+                - cell "12" [ref=e465]
+                - cell "3,840,000" [ref=e466]
+                - cell "-" [ref=e467]
+                - cell "3,840,000" [ref=e468]
+                - cell "지급완료" [ref=e469]:
+                  - generic [ref=e470]: 지급완료
+              - row "이수민 강남1지점 한화생명 암보험 8 2,120,000 -130,000 1,990,000 지급완료" [ref=e471]:
+                - cell "이수민" [ref=e472]
+                - cell "강남1지점" [ref=e473]
+                - cell "한화생명" [ref=e474]
+                - cell "암보험" [ref=e475]
+                - cell "8" [ref=e476]
+                - cell "2,120,000" [ref=e477]
+                - cell "-130,000" [ref=e478]
+                - cell "1,990,000" [ref=e479]
+                - cell "지급완료" [ref=e480]:
+                  - generic [ref=e481]: 지급완료
+              - row "박정우 서초지점 삼성생명 변액연금 5 4,860,000 - 4,860,000 지급대기" [ref=e482]:
+                - cell "박정우" [ref=e483]
+                - cell "서초지점" [ref=e484]
+                - cell "삼성생명" [ref=e485]
+                - cell "변액연금" [ref=e486]
+                - cell "5" [ref=e487]
+                - cell "4,860,000" [ref=e488]
+                - cell "-" [ref=e489]
+                - cell "4,860,000" [ref=e490]
+                - cell "지급대기" [ref=e491]:
+                  - generic [ref=e492]: 지급대기
+              - row "최유나 서초지점 메리츠화재 어린이보험 15 1,980,000 - 1,980,000 지급완료" [ref=e493]:
+                - cell "최유나" [ref=e494]
+                - cell "서초지점" [ref=e495]
+                - cell "메리츠화재" [ref=e496]
+                - cell "어린이보험" [ref=e497]
+                - cell "15" [ref=e498]
+                - cell "1,980,000" [ref=e499]
+                - cell "-" [ref=e500]
+                - cell "1,980,000" [ref=e501]
+                - cell "지급완료" [ref=e502]:
+                  - generic [ref=e503]: 지급완료
+              - row "정민석 분당지점 DB손해보험 운전자보험 21 2,310,000 -88,000 2,222,000 지급대기" [ref=e504]:
+                - cell "정민석" [ref=e505]
+                - cell "분당지점" [ref=e506]
+                - cell "DB손해보험" [ref=e507]
+                - cell "운전자보험" [ref=e508]
+                - cell "21" [ref=e509]
+                - cell "2,310,000" [ref=e510]
+                - cell "-88,000" [ref=e511]
+                - cell "2,222,000" [ref=e512]
+                - cell "지급대기" [ref=e513]:
+                  - generic [ref=e514]: 지급대기
+              - row "한서영 분당지점 교보생명 연금저축 6 1,210,000 - 1,210,000 보류" [ref=e515]:
+                - cell "한서영" [ref=e516]
+                - cell "분당지점" [ref=e517]
+                - cell "교보생명" [ref=e518]
+                - cell "연금저축" [ref=e519]
+                - cell "6" [ref=e520]
+                - cell "1,210,000" [ref=e521]
+                - cell "-" [ref=e522]
+                - cell "1,210,000" [ref=e523]
+                - cell "보류" [ref=e524]:
+                  - generic [ref=e525]: 보류
+              - row "오지훈 강남2지점 KB손해보험 실손보험 18 1,530,000 -45,000 1,485,000 지급완료" [ref=e526]:
+                - cell "오지훈" [ref=e527]
+                - cell "강남2지점" [ref=e528]
+                - cell "KB손해보험" [ref=e529]
+                - cell "실손보험" [ref=e530]
+                - cell "18" [ref=e531]
+                - cell "1,530,000" [ref=e532]
+                - cell "-45,000" [ref=e533]
+                - cell "1,485,000" [ref=e534]
+                - cell "지급완료" [ref=e535]:
+                  - generic [ref=e536]: 지급완료
+              - row "윤가은 강남2지점 현대해상 종합보험 9 2,700,000 - 2,700,000 지급대기" [ref=e537]:
+                - cell "윤가은" [ref=e538]
+                - cell "강남2지점" [ref=e539]
+                - cell "현대해상" [ref=e540]
+                - cell "종합보험" [ref=e541]
+                - cell "9" [ref=e542]
+                - cell "2,700,000" [ref=e543]
+                - cell "-" [ref=e544]
+                - cell "2,700,000" [ref=e545]
+                - cell "지급대기" [ref=e546]:
+                  - generic [ref=e547]: 지급대기
+              - row "김도현 강남1지점 메리츠화재 건강보험 7 1,890,000 - 1,890,000 지급완료" [ref=e548]:
+                - cell "김도현" [ref=e549]
+                - cell "강남1지점" [ref=e550]
+                - cell "메리츠화재" [ref=e551]
+                - cell "건강보험" [ref=e552]
+                - cell "7" [ref=e553]
+                - cell "1,890,000" [ref=e554]
+                - cell "-" [ref=e555]
+                - cell "1,890,000" [ref=e556]
+                - cell "지급완료" [ref=e557]:
+                  - generic [ref=e558]: 지급완료
+              - row "이수민 강남1지점 삼성생명 어린이보험 11 1,760,000 - 1,760,000 보류" [ref=e559]:
+                - cell "이수민" [ref=e560]
+                - cell "강남1지점" [ref=e561]
+                - cell "삼성생명" [ref=e562]
+                - cell "어린이보험" [ref=e563]
+                - cell "11" [ref=e564]
+                - cell "1,760,000" [ref=e565]
+                - cell "-" [ref=e566]
+                - cell "1,760,000" [ref=e567]
+                - cell "보류" [ref=e568]:
+                  - generic [ref=e569]: 보류
+            - rowgroup [ref=e570]:
+              - row "합계 (10명) 112 24,200,000 -263,000 23,937,000" [ref=e571]:
+                - cell "합계 (10명)" [ref=e572]
+                - cell "112" [ref=e573]
+                - cell "24,200,000" [ref=e574]
+                - cell "-263,000" [ref=e575]
+                - cell "23,937,000" [ref=e576]
+                - cell [ref=e577]
+  - generic:
+    - img
+    - generic: 대사 완료 · 차이 2건, 미매칭 1건 검출

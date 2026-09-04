@@ -1,0 +1,62 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e4]:
+    - generic [ref=f7e5]: 9:41
+    - generic [ref=f7e16]:
+      - generic [ref=f7e18]:
+        - banner [ref=f7e19]:
+          - generic [ref=f7e20]:
+            - heading "브랜드 어드민" [level=1] [ref=f7e21]
+            - generic [ref=f7e24]: 읽기전용
+          - paragraph [ref=f7e28]: MONO LABEL · 위젯 사용 지표 집계
+        - generic [ref=f7e29]:
+          - generic [ref=f7e30]:
+            - generic [ref=f7e31]: 추천 요청수 (7일)
+            - paragraph [ref=f7e36]: 1,285
+            - paragraph [ref=f7e37]: 위젯 노출→분석
+          - generic [ref=f7e38]:
+            - generic [ref=f7e39]: 구매 전환율
+            - paragraph [ref=f7e45]: 18.6%
+            - paragraph [ref=f7e46]: 추천→구매 클릭
+          - generic [ref=f7e47]:
+            - generic [ref=f7e48]: 평균 핏 점수
+            - paragraph [ref=f7e53]: 87점
+            - paragraph [ref=f7e54]: 추천 결과 평균
+          - generic [ref=f7e55]:
+            - generic [ref=f7e56]: 반품률 변화
+            - paragraph [ref=f7e64]: "-31%"
+            - paragraph [ref=f7e65]: 도입 전 대비
+        - generic [ref=f7e67]:
+          - paragraph [ref=f7e68]: 최근 7일 추천 요청
+          - generic [ref=f7e69]:
+            - generic [ref=f7e70]: 1일
+            - generic [ref=f7e74]: 2일
+            - generic [ref=f7e78]: 3일
+            - generic [ref=f7e82]: 4일
+            - generic [ref=f7e86]: 5일
+            - generic [ref=f7e90]: 6일
+            - generic [ref=f7e94]: 7일
+        - generic [ref=f7e99]:
+          - paragraph [ref=f7e100]: 추천 사이즈 분포
+          - generic [ref=f7e101]:
+            - generic [ref=f7e102]:
+              - generic [ref=f7e103]: S
+              - generic [ref=f7e106]: 18%
+            - generic [ref=f7e107]:
+              - generic [ref=f7e108]: M
+              - generic [ref=f7e111]: 41%
+            - generic [ref=f7e112]:
+              - generic [ref=f7e113]: L
+              - generic [ref=f7e116]: 29%
+            - generic [ref=f7e117]:
+              - generic [ref=f7e118]: XL
+              - generic [ref=f7e121]: 12%
+      - navigation [ref=f7e122]:
+        - generic [ref=f7e123]:
+          - link "스토어" [ref=f7e124] [cursor=pointer]:
+            - /url: /
+          - link "내 옷장" [ref=f7e129] [cursor=pointer]:
+            - /url: /closet
+          - link "어드민" [ref=f7e132] [cursor=pointer]:
+            - /url: /admin
+  - button "Open Next.js Dev Tools" [ref=f7e142] [cursor=pointer]
+  - alert [ref=f7e146]

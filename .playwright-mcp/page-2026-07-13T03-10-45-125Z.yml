@@ -1,0 +1,38 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e5]:
+      - banner [ref=f1e6]:
+        - generic [ref=f1e7]:
+          - link [ref=f1e8] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f1e11]:
+            - paragraph [ref=f1e12]: 2화 · 흔들리는 마음
+            - paragraph [ref=f1e13]: 장면 · 고요한 밤
+          - button "소리 켜기" [ref=f1e14]
+      - generic [ref=f1e20]:
+        - paragraph [ref=f1e22]:
+          - generic [ref=f1e23]: 창밖의 달이 유난히 낮게 떠 있었다.
+          - generic [ref=f1e24]: 하연은 식은 찻잔을 감싸 쥐고 그 빛을 오래 바라보았다.
+          - text: 잠들지 못한 밤은 이제 셀 수도 없었다.
+        - paragraph [ref=f1e26]:
+          - generic [ref=f1e27]: "\"또 안 주무셨군요.\""
+          - generic [ref=f1e28]: 문가에 기대선 서준의 목소리는 낮고 차분했다.
+          - generic [ref=f1e29]: 그는 언제부터 거기 서 있었을까.
+          - text: 하연은 대답 대신 어깨를 살짝 움츠렸다.
+        - figure "삽화 · 낮게 뜬 달과 마주 앉은 두 사람" [ref=f1e31]
+      - generic [ref=f1e38]:
+        - paragraph [ref=f1e43]: 여기부터는 유료 회차예요
+        - paragraph [ref=f1e44]: 전편 이용권으로 남은 9개 장면을 이어서 감상하세요.
+        - link "결제하고 이어보기" [ref=f1e45] [cursor=pointer]:
+          - /url: /payment
+    - navigation [ref=f1e48]:
+      - generic [ref=f1e49]:
+        - link "홈" [ref=f1e50] [cursor=pointer]:
+          - /url: /
+        - link "뷰어" [ref=f1e54] [cursor=pointer]:
+          - /url: /viewer/ep-2
+        - link "이용권" [ref=f1e57] [cursor=pointer]:
+          - /url: /payment
+        - link "마이" [ref=f1e60] [cursor=pointer]:
+          - /url: /mypage
+  - button "Open Next.js Dev Tools" [ref=f1e69] [cursor=pointer]

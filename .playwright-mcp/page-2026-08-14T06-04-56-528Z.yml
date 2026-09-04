@@ -1,0 +1,194 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "모 모심" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: 모
+        - generic [ref=e6]: 모심
+      - link "1588-0119" [ref=e8] [cursor=pointer]:
+        - /url: tel:1588-0119
+  - main [ref=e12]:
+    - heading "가까운 장례식장의 빈소 현황을 확인하세요" [level=1] [ref=e14]: 가까운 장례식장의빈소 현황을 확인하세요
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - combobox "시/도 선택" [ref=e17]:
+          - option "서울특별시" [selected]
+          - option "경기도"
+          - option "인천광역시"
+          - option "부산광역시"
+          - option "대전광역시"
+          - option "대구광역시"
+        - combobox "시/군/구 선택" [ref=e18]:
+          - option "전체 지역" [selected]
+          - option "강남구"
+          - option "서초구"
+          - option "송파구"
+          - option "마포구"
+          - option "노원구"
+          - option "은평구"
+      - generic [ref=e19]:
+        - button "오늘 14" [ref=e20]:
+          - generic [ref=e21]: 오늘
+          - generic [ref=e22]: "14"
+        - button "토 15" [ref=e23]:
+          - generic [ref=e24]: 토
+          - generic [ref=e25]: "15"
+        - button "일 16" [ref=e26]:
+          - generic [ref=e27]: 일
+          - generic [ref=e28]: "16"
+        - button "월 17" [ref=e29]:
+          - generic [ref=e30]: 월
+          - generic [ref=e31]: "17"
+        - button "화 18" [ref=e32]:
+          - generic [ref=e33]: 화
+          - generic [ref=e34]: "18"
+        - button "수 19" [ref=e35]:
+          - generic [ref=e36]: 수
+          - generic [ref=e37]: "19"
+        - button "목 20" [ref=e38]:
+          - generic [ref=e39]: 목
+          - generic [ref=e40]: "20"
+      - generic [ref=e41] [cursor=pointer]:
+        - checkbox "예약 가능한 빈소가 있는 곳만" [ref=e42]
+        - text: 예약 가능한 빈소가 있는 곳만
+    - paragraph [ref=e44]: 6곳 · 8월 14일 기준
+    - generic [ref=e45]:
+      - link "청담추모관 장례식장 서울특별시 강남구 삼성로 512 빈소 2실 가능 24시간 상담 발인버스 보유 주차 무료 빈소 4실 주차 180대 화장시설 22분 1일 사용료 64만원~ 빈소 현황 보기" [ref=e46] [cursor=pointer]:
+        - /url: /halls/h-cheongdam
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - heading "청담추모관 장례식장" [level=3] [ref=e50]
+              - paragraph [ref=e51]:
+                - generic [ref=e55]: 서울특별시 강남구 삼성로 512
+            - generic [ref=e56]: 빈소 2실 가능
+          - generic [ref=e57]:
+            - generic [ref=e58]: 24시간 상담
+            - generic [ref=e59]: 발인버스 보유
+            - generic [ref=e60]: 주차 무료
+          - generic [ref=e61]:
+            - generic [ref=e62]:
+              - generic [ref=e63]: 빈소 4실
+              - generic [ref=e69]: 주차 180대
+              - generic [ref=e74]: 화장시설 22분
+            - generic [ref=e75]:
+              - generic [ref=e76]: 1일 사용료
+              - generic [ref=e77]: 64만원~
+          - generic [ref=e78]: 빈소 현황 보기
+      - link "서초 하늘품 장례문화원 서울특별시 서초구 반포대로 222 빈소 2실 가능 빈소 6실 지하 주차 리무진 상시 빈소 3실 주차 140대 화장시설 28분 1일 사용료 78만원~ 빈소 현황 보기" [ref=e81] [cursor=pointer]:
+        - /url: /halls/h-seocho
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - heading "서초 하늘품 장례문화원" [level=3] [ref=e85]
+              - paragraph [ref=e86]:
+                - generic [ref=e90]: 서울특별시 서초구 반포대로 222
+            - generic [ref=e91]: 빈소 2실 가능
+          - generic [ref=e92]:
+            - generic [ref=e93]: 빈소 6실
+            - generic [ref=e94]: 지하 주차
+            - generic [ref=e95]: 리무진 상시
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: 빈소 3실
+              - generic [ref=e104]: 주차 140대
+              - generic [ref=e109]: 화장시설 28분
+            - generic [ref=e110]:
+              - generic [ref=e111]: 1일 사용료
+              - generic [ref=e112]: 78만원~
+          - generic [ref=e113]: 빈소 현황 보기
+      - link "송파 은하수 장례식장 서울특별시 송파구 올림픽로 300 빈소 2실 가능 빈소 8실 역세권 무료 셔틀 빈소 5실 주차 220대 화장시설 35분 1일 사용료 58만원~ 빈소 현황 보기" [ref=e116] [cursor=pointer]:
+        - /url: /halls/h-songpa
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - heading "송파 은하수 장례식장" [level=3] [ref=e120]
+              - paragraph [ref=e121]:
+                - generic [ref=e125]: 서울특별시 송파구 올림픽로 300
+            - generic [ref=e126]: 빈소 2실 가능
+          - generic [ref=e127]:
+            - generic [ref=e128]: 빈소 8실
+            - generic [ref=e129]: 역세권
+            - generic [ref=e130]: 무료 셔틀
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: 빈소 5실
+              - generic [ref=e139]: 주차 220대
+              - generic [ref=e144]: 화장시설 35분
+            - generic [ref=e145]:
+              - generic [ref=e146]: 1일 사용료
+              - generic [ref=e147]: 58만원~
+          - generic [ref=e148]: 빈소 현황 보기
+      - link "노원 참사랑 장례문화원 서울특별시 노원구 동일로 1300 빈소 2실 가능 24시간 상담 발인버스 보유 빈소 3실 주차 110대 화장시설 40분 1일 사용료 52만원~ 빈소 현황 보기" [ref=e151] [cursor=pointer]:
+        - /url: /halls/h-nowon
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - heading "노원 참사랑 장례문화원" [level=3] [ref=e155]
+              - paragraph [ref=e156]:
+                - generic [ref=e160]: 서울특별시 노원구 동일로 1300
+            - generic [ref=e161]: 빈소 2실 가능
+          - generic [ref=e162]:
+            - generic [ref=e163]: 24시간 상담
+            - generic [ref=e164]: 발인버스 보유
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - generic [ref=e167]: 빈소 3실
+              - generic [ref=e173]: 주차 110대
+              - generic [ref=e178]: 화장시설 40분
+            - generic [ref=e179]:
+              - generic [ref=e180]: 1일 사용료
+              - generic [ref=e181]: 52만원~
+          - generic [ref=e182]: 빈소 현황 보기
+      - link "은평 소망 장례식장 서울특별시 은평구 통일로 1050 빈소 2실 가능 주차 무료 합리적 비용 빈소 2실 주차 75대 화장시설 26분 1일 사용료 59만원~ 빈소 현황 보기" [ref=e185] [cursor=pointer]:
+        - /url: /halls/h-eunpyeong
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - heading "은평 소망 장례식장" [level=3] [ref=e189]
+              - paragraph [ref=e190]:
+                - generic [ref=e194]: 서울특별시 은평구 통일로 1050
+            - generic [ref=e195]: 빈소 2실 가능
+          - generic [ref=e196]:
+            - generic [ref=e197]: 주차 무료
+            - generic [ref=e198]: 합리적 비용
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: 빈소 2실
+              - generic [ref=e207]: 주차 75대
+              - generic [ref=e212]: 화장시설 26분
+            - generic [ref=e213]:
+              - generic [ref=e214]: 1일 사용료
+              - generic [ref=e215]: 59만원~
+          - generic [ref=e216]: 빈소 현황 보기
+      - link "마포 온누리 장례식장 서울특별시 마포구 월드컵로 190 모두 사용 중 소규모 가족장 주차 무료 빈소 3실 주차 90대 화장시설 30분 1일 사용료 38만원~ 빈소 현황 보기" [ref=e219] [cursor=pointer]:
+        - /url: /halls/h-mapo
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - generic [ref=e222]:
+              - heading "마포 온누리 장례식장" [level=3] [ref=e223]
+              - paragraph [ref=e224]:
+                - generic [ref=e228]: 서울특별시 마포구 월드컵로 190
+            - generic [ref=e229]: 모두 사용 중
+          - generic [ref=e230]:
+            - generic [ref=e231]: 소규모 가족장
+            - generic [ref=e232]: 주차 무료
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - generic [ref=e235]: 빈소 3실
+              - generic [ref=e241]: 주차 90대
+              - generic [ref=e246]: 화장시설 30분
+            - generic [ref=e247]:
+              - generic [ref=e248]: 1일 사용료
+              - generic [ref=e249]: 38만원~
+          - generic [ref=e250]: 빈소 현황 보기
+  - navigation [ref=e253]:
+    - generic [ref=e254]:
+      - link "빈소 찾기" [ref=e255] [cursor=pointer]:
+        - /url: /
+      - link "용품 견적" [ref=e259] [cursor=pointer]:
+        - /url: /estimate
+      - link "부고장" [ref=e262] [cursor=pointer]:
+        - /url: /obituary
+      - link "내 예약" [ref=e266] [cursor=pointer]:
+        - /url: /bookings

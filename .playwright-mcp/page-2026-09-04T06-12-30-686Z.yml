@@ -1,0 +1,434 @@
+- generic [active] [ref=f54e1]:
+  - generic [ref=f54e2]:
+    - complementary [ref=f54e3]:
+      - generic [ref=f54e4]:
+        - generic [ref=f54e5]: DS
+        - generic [ref=f54e6]:
+          - generic [ref=f54e7]: 대성기계
+          - generic [ref=f54e8]: 통합 운영 시스템
+      - navigation [ref=f54e9]:
+        - generic [ref=f54e10]:
+          - generic [ref=f54e11]: 운영
+          - list [ref=f54e12]:
+            - listitem [ref=f54e13]:
+              - link "대시보드" [ref=f54e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f54e21]:
+              - link "주문 접수" [ref=f54e22] [cursor=pointer]:
+                - /url: /orders/new
+            - listitem [ref=f54e28]:
+              - link "주문 목록" [ref=f54e29] [cursor=pointer]:
+                - /url: /orders
+            - listitem [ref=f54e35]:
+              - link "출고·발송 8" [ref=f54e36] [cursor=pointer]:
+                - /url: /shipping
+                - generic [ref=f54e42]: 출고·발송
+                - generic [ref=f54e43]: "8"
+        - generic [ref=f54e44]:
+          - generic [ref=f54e45]: 재고 · 마스터
+          - list [ref=f54e46]:
+            - listitem [ref=f54e47]:
+              - link "재고 7" [ref=f54e48] [cursor=pointer]:
+                - /url: /inventory
+                - generic [ref=f54e59]: 재고
+                - generic [ref=f54e60]: "7"
+            - listitem [ref=f54e61]:
+              - link "품목·단가" [ref=f54e62] [cursor=pointer]:
+                - /url: /items
+            - listitem [ref=f54e68]:
+              - link "거래처" [ref=f54e69] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=f54e75]:
+          - generic [ref=f54e76]: 문서 · 분석
+          - list [ref=f54e77]:
+            - listitem [ref=f54e78]:
+              - link "견적서·거래명세서" [ref=f54e79] [cursor=pointer]:
+                - /url: /documents
+            - listitem [ref=f54e84]:
+              - link "집계" [ref=f54e85] [cursor=pointer]:
+                - /url: /reports
+      - button "데이터 초기화" [ref=f54e90]
+    - generic [ref=f54e94]:
+      - banner [ref=f54e95]:
+        - generic [ref=f54e96]: 2026.09.04
+        - generic [ref=f54e99]: 2026년 9월 마감 진행중
+        - generic [ref=f54e100]:
+          - textbox "주문번호 · 거래처 · 품번 검색" [ref=f54e102]
+          - button "알림" [ref=f54e103]
+          - generic [ref=f54e108]:
+            - generic [ref=f54e109]: 김
+            - generic [ref=f54e110]:
+              - generic [ref=f54e111]: 김영수
+              - generic [ref=f54e112]: 영업관리팀
+      - main [ref=f54e113]:
+        - generic [ref=f54e114]:
+          - generic [ref=f54e115]:
+            - generic [ref=f54e116]:
+              - heading "주문 목록" [level=1] [ref=f54e117]
+              - generic [ref=f54e118]: 23건 · 합계 ₩10,536,570
+            - generic [ref=f54e119]:
+              - button "엑셀 다운로드" [ref=f54e120]
+              - link [ref=f54e124] [cursor=pointer]:
+                - /url: /orders/new
+                - button "주문 접수" [ref=f54e125]
+          - generic [ref=f54e129]:
+            - generic [ref=f54e130]:
+              - button "최근 7일" [ref=f54e131]
+              - button "최근 30일" [ref=f54e132]
+              - button "최근 90일" [ref=f54e133]
+              - button "이번 달" [ref=f54e134]
+              - button "전체" [ref=f54e135]
+            - textbox "시작일" [ref=f54e136]
+            - generic [ref=f54e137]: ~
+            - textbox "종료일" [ref=f54e138]
+            - combobox [ref=f54e139] [cursor=pointer]:
+              - option "전체 거래처" [selected]
+              - option "한신정밀공업"
+              - option "대원테크"
+              - option "삼진기공"
+              - option "유성정공"
+              - option "동일산업기계"
+              - option "태광메탈"
+              - option "신흥특수강"
+              - option "창성엔지니어링"
+              - option "미래정밀"
+              - option "대륙기계"
+            - combobox [ref=f54e140] [cursor=pointer]:
+              - option "전체 상태" [selected]
+              - option "접수"
+              - option "출고대기"
+              - option "출고완료"
+            - textbox "주문번호 · 거래처 · 품목 · 접수자" [ref=f54e142]
+          - generic [ref=f54e143]:
+            - generic [ref=f54e150]:
+              - heading "주문 내역" [level=2] [ref=f54e151]
+              - generic [ref=f54e152]: 2026-08-05 ~ 2026-09-04
+            - table [ref=f54e155]:
+              - rowgroup [ref=f54e156]:
+                - row [ref=f54e157]:
+                  - columnheader "주문번호" [ref=f54e158]
+                  - columnheader "주문일" [ref=f54e159]
+                  - columnheader "거래처" [ref=f54e160]
+                  - columnheader "접수" [ref=f54e161]
+                  - columnheader "접수자" [ref=f54e162]
+                  - columnheader "품목" [ref=f54e163]
+                  - columnheader "수량" [ref=f54e164]
+                  - columnheader "공급가액" [ref=f54e165]
+                  - columnheader "합계" [ref=f54e166]
+                  - columnheader "상태" [ref=f54e167]
+                  - columnheader "송장" [ref=f54e168]
+              - rowgroup [ref=f54e169]:
+                - row [ref=f54e170] [cursor=pointer]:
+                  - cell "SO-202609-056" [ref=f54e171]
+                  - cell "2026-09-04" [ref=f54e172]
+                  - cell "한신정밀공업" [ref=f54e173]
+                  - cell "전화" [ref=f54e174]
+                  - cell "김영수" [ref=f54e175]
+                  - cell "유압 필터 엘리먼트 외 1" [ref=f54e176]:
+                    - text: 유압 필터 엘리먼트
+                    - generic [ref=f54e177]: 외 1
+                  - cell "2" [ref=f54e178]
+                  - cell "55,500" [ref=f54e179]
+                  - cell "61,050" [ref=f54e180]
+                  - cell "접수" [ref=f54e181]
+                  - cell "—" [ref=f54e183]
+                - row [ref=f54e184] [cursor=pointer]:
+                  - cell "SO-202609-050" [ref=f54e185]
+                  - cell "2026-09-04" [ref=f54e186]
+                  - cell "삼진기공" [ref=f54e187]
+                  - cell "전화" [ref=f54e188]
+                  - cell "김영수" [ref=f54e189]
+                  - cell "에어 블로우 노즐" [ref=f54e190]
+                  - cell "8" [ref=f54e191]
+                  - cell "148,000" [ref=f54e192]
+                  - cell "162,800" [ref=f54e193]
+                  - cell "출고대기" [ref=f54e194]
+                  - cell "—" [ref=f54e196]
+                - row [ref=f54e197] [cursor=pointer]:
+                  - cell "SO-202609-054" [ref=f54e198]
+                  - cell "2026-09-03" [ref=f54e199]
+                  - cell "대륙기계" [ref=f54e200]
+                  - cell "카카오톡" [ref=f54e201]
+                  - cell "이준호" [ref=f54e202]
+                  - cell "실린더 패킹 세트 외 2" [ref=f54e203]:
+                    - text: 실린더 패킹 세트
+                    - generic [ref=f54e204]: 외 2
+                  - cell "27" [ref=f54e205]
+                  - cell "740,500" [ref=f54e206]
+                  - cell "814,550" [ref=f54e207]
+                  - cell "출고완료" [ref=f54e208]
+                  - cell "672340928715" [ref=f54e210]
+                - row [ref=f54e211] [cursor=pointer]:
+                  - cell "SO-202609-053" [ref=f54e212]
+                  - cell "2026-09-02" [ref=f54e213]
+                  - cell "동일산업기계" [ref=f54e214]
+                  - cell "카카오톡" [ref=f54e215]
+                  - cell "이준호" [ref=f54e216]
+                  - cell "V벨트" [ref=f54e217]
+                  - cell "6" [ref=f54e218]
+                  - cell "72,000" [ref=f54e219]
+                  - cell "79,200" [ref=f54e220]
+                  - cell "출고대기" [ref=f54e221]
+                  - cell "—" [ref=f54e223]
+                - row [ref=f54e224] [cursor=pointer]:
+                  - cell "SO-202609-051" [ref=f54e225]
+                  - cell "2026-09-02" [ref=f54e226]
+                  - cell "한신정밀공업" [ref=f54e227]
+                  - cell "이메일" [ref=f54e228]
+                  - cell "박서연" [ref=f54e229]
+                  - cell "볼베어링 외 2" [ref=f54e230]:
+                    - text: 볼베어링
+                    - generic [ref=f54e231]: 외 2
+                  - cell "27" [ref=f54e232]
+                  - cell "785,900" [ref=f54e233]
+                  - cell "864,490" [ref=f54e234]
+                  - cell "출고대기" [ref=f54e235]
+                  - cell "—" [ref=f54e237]
+                - row [ref=f54e238] [cursor=pointer]:
+                  - cell "SO-202609-055" [ref=f54e239]
+                  - cell "2026-09-01" [ref=f54e240]
+                  - cell "미래정밀" [ref=f54e241]
+                  - cell "방문" [ref=f54e242]
+                  - cell "김영수" [ref=f54e243]
+                  - cell "오일씰 외 2" [ref=f54e244]:
+                    - text: 오일씰
+                    - generic [ref=f54e245]: 외 2
+                  - cell "19" [ref=f54e246]
+                  - cell "547,400" [ref=f54e247]
+                  - cell "602,140" [ref=f54e248]
+                  - cell "출고대기" [ref=f54e249]
+                  - cell "—" [ref=f54e251]
+                - row [ref=f54e252] [cursor=pointer]:
+                  - cell "SO-202609-052" [ref=f54e253]
+                  - cell "2026-09-01" [ref=f54e254]
+                  - cell "대륙기계" [ref=f54e255]
+                  - cell "전화" [ref=f54e256]
+                  - cell "김영수" [ref=f54e257]
+                  - cell "유압호스 ASSY" [ref=f54e258]
+                  - cell "4" [ref=f54e259]
+                  - cell "170,200" [ref=f54e260]
+                  - cell "187,220" [ref=f54e261]
+                  - cell "접수" [ref=f54e262]
+                  - cell "—" [ref=f54e264]
+                - row [ref=f54e265] [cursor=pointer]:
+                  - cell "SO-202609-049" [ref=f54e266]
+                  - cell "2026-09-01" [ref=f54e267]
+                  - cell "대륙기계" [ref=f54e268]
+                  - cell "전화" [ref=f54e269]
+                  - cell "김영수" [ref=f54e270]
+                  - cell "실린더 패킹 세트" [ref=f54e271]
+                  - cell "6" [ref=f54e272]
+                  - cell "337,800" [ref=f54e273]
+                  - cell "371,580" [ref=f54e274]
+                  - cell "접수" [ref=f54e275]
+                  - cell "—" [ref=f54e277]
+                - row [ref=f54e278] [cursor=pointer]:
+                  - cell "SO-202608-032" [ref=f54e279]
+                  - cell "2026-08-29" [ref=f54e280]
+                  - cell "창성엔지니어링" [ref=f54e281]
+                  - cell "문자" [ref=f54e282]
+                  - cell "이준호" [ref=f54e283]
+                  - cell "타이밍벨트 외 2" [ref=f54e284]:
+                    - text: 타이밍벨트
+                    - generic [ref=f54e285]: 외 2
+                  - cell "23" [ref=f54e286]
+                  - cell "1,004,000" [ref=f54e287]
+                  - cell "1,104,400" [ref=f54e288]
+                  - cell "출고완료" [ref=f54e289]
+                  - cell "628962903818" [ref=f54e291]
+                - row [ref=f54e292] [cursor=pointer]:
+                  - cell "SO-202608-046" [ref=f54e293]
+                  - cell "2026-08-28" [ref=f54e294]
+                  - cell "대원테크" [ref=f54e295]
+                  - cell "문자" [ref=f54e296]
+                  - cell "이준호" [ref=f54e297]
+                  - cell "면취 인서트팁 외 2" [ref=f54e298]:
+                    - text: 면취 인서트팁
+                    - generic [ref=f54e299]: 외 2
+                  - cell "9" [ref=f54e300]
+                  - cell "644,700" [ref=f54e301]
+                  - cell "709,170" [ref=f54e302]
+                  - cell "출고완료" [ref=f54e303]
+                  - cell "661858665826" [ref=f54e305]
+                - row [ref=f54e306] [cursor=pointer]:
+                  - cell "SO-202608-043" [ref=f54e307]
+                  - cell "2026-08-28" [ref=f54e308]
+                  - cell "창성엔지니어링" [ref=f54e309]
+                  - cell "이메일" [ref=f54e310]
+                  - cell "이준호" [ref=f54e311]
+                  - cell "오일씰" [ref=f54e312]
+                  - cell "13" [ref=f54e313]
+                  - cell "39,900" [ref=f54e314]
+                  - cell "43,890" [ref=f54e315]
+                  - cell "출고완료" [ref=f54e316]
+                  - cell "615511939418" [ref=f54e318]
+                - row [ref=f54e319] [cursor=pointer]:
+                  - cell "SO-202608-041" [ref=f54e320]
+                  - cell "2026-08-28" [ref=f54e321]
+                  - cell "한신정밀공업" [ref=f54e322]
+                  - cell "전화" [ref=f54e323]
+                  - cell "박서연" [ref=f54e324]
+                  - cell "초경 커터날 외 1" [ref=f54e325]:
+                    - text: 초경 커터날
+                    - generic [ref=f54e326]: 외 1
+                  - cell "15" [ref=f54e327]
+                  - cell "1,093,400" [ref=f54e328]
+                  - cell "1,202,740" [ref=f54e329]
+                  - cell "출고완료" [ref=f54e330]
+                  - cell "699048735945" [ref=f54e332]
+                - row [ref=f54e333] [cursor=pointer]:
+                  - cell "SO-202608-044" [ref=f54e334]
+                  - cell "2026-08-24" [ref=f54e335]
+                  - cell "동일산업기계" [ref=f54e336]
+                  - cell "방문" [ref=f54e337]
+                  - cell "박서연" [ref=f54e338]
+                  - cell "HSS 커터날 외 2" [ref=f54e339]:
+                    - text: HSS 커터날
+                    - generic [ref=f54e340]: 외 2
+                  - cell "21" [ref=f54e341]
+                  - cell "349,600" [ref=f54e342]
+                  - cell "384,560" [ref=f54e343]
+                  - cell "출고완료" [ref=f54e344]
+                  - cell "603939302009" [ref=f54e346]
+                - row [ref=f54e347] [cursor=pointer]:
+                  - cell "SO-202608-033" [ref=f54e348]
+                  - cell "2026-08-19" [ref=f54e349]
+                  - cell "동일산업기계" [ref=f54e350]
+                  - cell "문자" [ref=f54e351]
+                  - cell "이준호" [ref=f54e352]
+                  - cell "절삭유 노즐" [ref=f54e353]
+                  - cell "12" [ref=f54e354]
+                  - cell "186,000" [ref=f54e355]
+                  - cell "204,600" [ref=f54e356]
+                  - cell "출고완료" [ref=f54e357]
+                  - cell "662163004278" [ref=f54e359]
+                - row [ref=f54e360] [cursor=pointer]:
+                  - cell "SO-202608-035" [ref=f54e361]
+                  - cell "2026-08-18" [ref=f54e362]
+                  - cell "태광메탈" [ref=f54e363]
+                  - cell "카카오톡" [ref=f54e364]
+                  - cell "박서연" [ref=f54e365]
+                  - cell "유압 필터 엘리먼트" [ref=f54e366]
+                  - cell "4" [ref=f54e367]
+                  - cell "142,800" [ref=f54e368]
+                  - cell "157,080" [ref=f54e369]
+                  - cell "출고완료" [ref=f54e370]
+                  - cell "641601800894" [ref=f54e372]
+                - row [ref=f54e373] [cursor=pointer]:
+                  - cell "SO-202608-042" [ref=f54e374]
+                  - cell "2026-08-17" [ref=f54e375]
+                  - cell "태광메탈" [ref=f54e376]
+                  - cell "이메일" [ref=f54e377]
+                  - cell "이준호" [ref=f54e378]
+                  - cell "볼베어링 외 2" [ref=f54e379]:
+                    - text: 볼베어링
+                    - generic [ref=f54e380]: 외 2
+                  - cell "19" [ref=f54e381]
+                  - cell "829,200" [ref=f54e382]
+                  - cell "912,120" [ref=f54e383]
+                  - cell "출고완료" [ref=f54e384]
+                  - cell "687460067355" [ref=f54e386]
+                - row [ref=f54e387] [cursor=pointer]:
+                  - cell "SO-202608-034" [ref=f54e388]
+                  - cell "2026-08-15" [ref=f54e389]
+                  - cell "대원테크" [ref=f54e390]
+                  - cell "방문" [ref=f54e391]
+                  - cell "이준호" [ref=f54e392]
+                  - cell "유압작동유" [ref=f54e393]
+                  - cell "13" [ref=f54e394]
+                  - cell "830,700" [ref=f54e395]
+                  - cell "913,770" [ref=f54e396]
+                  - cell "출고완료" [ref=f54e397]
+                  - cell "602054649824" [ref=f54e399]
+                - row [ref=f54e400] [cursor=pointer]:
+                  - cell "SO-202608-045" [ref=f54e401]
+                  - cell "2026-08-13" [ref=f54e402]
+                  - cell "신흥특수강" [ref=f54e403]
+                  - cell "이메일" [ref=f54e404]
+                  - cell "박서연" [ref=f54e405]
+                  - cell "초경 커터날 외 1" [ref=f54e406]:
+                    - text: 초경 커터날
+                    - generic [ref=f54e407]: 외 1
+                  - cell "8" [ref=f54e408]
+                  - cell "602,000" [ref=f54e409]
+                  - cell "662,200" [ref=f54e410]
+                  - cell "출고완료" [ref=f54e411]
+                  - cell "617816039733" [ref=f54e413]
+                - row [ref=f54e414] [cursor=pointer]:
+                  - cell "SO-202608-040" [ref=f54e415]
+                  - cell "2026-08-12" [ref=f54e416]
+                  - cell "태광메탈" [ref=f54e417]
+                  - cell "문자" [ref=f54e418]
+                  - cell "김영수" [ref=f54e419]
+                  - cell "리튬 그리스" [ref=f54e420]
+                  - cell "12" [ref=f54e421]
+                  - cell "123,600" [ref=f54e422]
+                  - cell "135,960" [ref=f54e423]
+                  - cell "출고완료" [ref=f54e424]
+                  - cell "696736544369" [ref=f54e426]
+                - row [ref=f54e427] [cursor=pointer]:
+                  - cell "SO-202608-048" [ref=f54e428]
+                  - cell "2026-08-09" [ref=f54e429]
+                  - cell "동일산업기계" [ref=f54e430]
+                  - cell "이메일" [ref=f54e431]
+                  - cell "박서연" [ref=f54e432]
+                  - cell "V벨트" [ref=f54e433]
+                  - cell "6" [ref=f54e434]
+                  - cell "72,000" [ref=f54e435]
+                  - cell "79,200" [ref=f54e436]
+                  - cell "출고완료" [ref=f54e437]
+                  - cell "665879112970" [ref=f54e439]
+                - row [ref=f54e440] [cursor=pointer]:
+                  - cell "SO-202608-038" [ref=f54e441]
+                  - cell "2026-08-07" [ref=f54e442]
+                  - cell "신흥특수강" [ref=f54e443]
+                  - cell "방문" [ref=f54e444]
+                  - cell "박서연" [ref=f54e445]
+                  - cell "볼베어링 외 1" [ref=f54e446]:
+                    - text: 볼베어링
+                    - generic [ref=f54e447]: 외 1
+                  - cell "14" [ref=f54e448]
+                  - cell "86,800" [ref=f54e449]
+                  - cell "95,480" [ref=f54e450]
+                  - cell "출고완료" [ref=f54e451]
+                  - cell "612039308086" [ref=f54e453]
+                - row [ref=f54e454] [cursor=pointer]:
+                  - cell "SO-202608-037" [ref=f54e455]
+                  - cell "2026-08-06" [ref=f54e456]
+                  - cell "한신정밀공업" [ref=f54e457]
+                  - cell "방문" [ref=f54e458]
+                  - cell "박서연" [ref=f54e459]
+                  - cell "HSS 커터날" [ref=f54e460]
+                  - cell "2" [ref=f54e461]
+                  - cell "169,000" [ref=f54e462]
+                  - cell "185,900" [ref=f54e463]
+                  - cell "출고완료" [ref=f54e464]
+                  - cell "670123043772" [ref=f54e466]
+                - row [ref=f54e467] [cursor=pointer]:
+                  - cell "SO-202608-036" [ref=f54e468]
+                  - cell "2026-08-06" [ref=f54e469]
+                  - cell "삼진기공" [ref=f54e470]
+                  - cell "카카오톡" [ref=f54e471]
+                  - cell "김영수" [ref=f54e472]
+                  - cell "유압 필터 엘리먼트 외 1" [ref=f54e473]:
+                    - text: 유압 필터 엘리먼트
+                    - generic [ref=f54e474]: 외 1
+                  - cell "16" [ref=f54e475]
+                  - cell "547,700" [ref=f54e476]
+                  - cell "602,470" [ref=f54e477]
+                  - cell "출고완료" [ref=f54e478]
+                  - cell "636210478702" [ref=f54e480]
+              - rowgroup [ref=f54e481]:
+                - row [ref=f54e482]:
+                  - cell "합계" [ref=f54e483]
+                  - cell [ref=f54e484]
+                  - cell [ref=f54e485]
+                  - cell [ref=f54e486]
+                  - cell [ref=f54e487]
+                  - cell [ref=f54e488]
+                  - cell "286" [ref=f54e489]
+                  - cell "9,578,700" [ref=f54e490]
+                  - cell "10,536,570" [ref=f54e491]
+                  - cell [ref=f54e492]
+                  - cell [ref=f54e493]
+  - alert [ref=f54e494]

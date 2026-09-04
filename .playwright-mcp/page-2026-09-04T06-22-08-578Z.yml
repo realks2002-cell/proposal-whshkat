@@ -1,0 +1,312 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - complementary [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - generic [ref=f4e5]: CR
+        - generic [ref=f4e6]:
+          - generic [ref=f4e7]: 카로드 모빌리티
+          - generic [ref=f4e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f4e9]:
+        - generic [ref=f4e10]:
+          - generic [ref=f4e11]: 영업
+          - list [ref=f4e12]:
+            - listitem [ref=f4e13]:
+              - link "대시보드" [ref=f4e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f4e21]:
+              - link "고객DB" [ref=f4e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f4e30]:
+              - link "DB 배분 6" [ref=f4e31] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f4e38]: DB 배분
+                - generic [ref=f4e39]: "6"
+            - listitem [ref=f4e40]:
+              - link "상담 관리 34" [ref=f4e41] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f4e46]: 상담 관리
+                - generic [ref=f4e47]: "34"
+            - listitem [ref=f4e48]:
+              - link "오픈DB 8" [ref=f4e49] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f4e53]: 오픈DB
+                - generic [ref=f4e54]: "8"
+            - listitem [ref=f4e55]:
+              - link "계약·출고" [ref=f4e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f4e62]:
+          - generic [ref=f4e63]: 분석 · 설정
+          - list [ref=f4e64]:
+            - listitem [ref=f4e65]:
+              - link "통계" [ref=f4e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f4e70]:
+              - link "시스템 관리" [ref=f4e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f4e75]
+    - generic [ref=f4e79]:
+      - banner [ref=f4e80]:
+        - generic [ref=f4e81]: 2026.09.04
+        - generic [ref=f4e84]: 오늘 재통화 34건
+        - generic [ref=f4e85]: 오픈DB 8건
+        - generic [ref=f4e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f4e88]
+          - button "알림" [ref=f4e89]
+          - generic [ref=f4e94]:
+            - generic [ref=f4e95]: 박
+            - combobox "사용자 전환" [ref=f4e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f4e97]: 오픈DB 3/5
+      - main [ref=f4e98]:
+        - generic [ref=f4e99]:
+          - generic [ref=f4e100]:
+            - heading "황준서 고객" [level=1] [ref=f4e101]
+            - generic [ref=f4e102]: L-2609-53 · 010-9056-7865 · 볼보 XC60 B5
+          - generic [ref=f4e103]:
+            - button [ref=f4e104]:
+              - link "목록" [ref=f4e105] [cursor=pointer]:
+                - /url: /leads
+            - button "견적 발송" [ref=f4e108]
+            - button "전화 걸기" [ref=f4e112]
+        - generic [ref=f4e115]:
+          - generic [ref=f4e116]:
+            - generic [ref=f4e124]:
+              - heading "고객 현재 정보" [level=2] [ref=f4e125]
+              - generic [ref=f4e126]: 담당자 변경과 무관하게 유지되는 기준 정보
+            - generic [ref=f4e127]:
+              - generic [ref=f4e128]:
+                - generic [ref=f4e129]:
+                  - generic [ref=f4e130]: 상태
+                  - generic [ref=f4e131]: 계약완료
+                - generic [ref=f4e133]:
+                  - generic [ref=f4e134]: 현재 담당자
+                  - generic [ref=f4e135]: 강민혁 2팀
+                - generic [ref=f4e137]:
+                  - generic [ref=f4e138]: 최초 담당자
+                  - generic [ref=f4e139]: 이지훈
+                - generic [ref=f4e140]:
+                  - generic [ref=f4e141]: 경유 담당자
+                  - generic [ref=f4e142]: 3명
+                - generic [ref=f4e143]:
+                  - generic [ref=f4e144]: 연락처
+                  - generic [ref=f4e145]: 010-9056-7865
+                - generic [ref=f4e146]:
+                  - generic [ref=f4e147]: 문의 차량
+                  - generic [ref=f4e148]: 볼보 XC60 B5
+                - generic [ref=f4e149]:
+                  - generic [ref=f4e150]: 유입 매체
+                  - generic [ref=f4e151]: Naver
+                - generic [ref=f4e152]:
+                  - generic [ref=f4e153]: 캠페인
+                  - generic [ref=f4e154]: 네이버_법인차량_GFA
+                - generic [ref=f4e155]:
+                  - generic [ref=f4e156]: 등록일
+                  - generic [ref=f4e157]: 2026-09-01
+                - generic [ref=f4e158]:
+                  - generic [ref=f4e159]: 부재 차수
+                  - generic [ref=f4e160]: "-"
+                - generic [ref=f4e161]:
+                  - generic [ref=f4e162]: 오픈 전환
+                  - generic [ref=f4e163]: 2회 (3차부재)
+                - generic [ref=f4e164]:
+                  - generic [ref=f4e165]: 재통화 예약
+                  - generic [ref=f4e166]: "-"
+              - generic [ref=f4e167]: 고객 메모초기비용 0원 상품만 관심
+              - generic [ref=f4e168]:
+                - generic [ref=f4e169]: 고객 여정
+                - generic [ref=f4e170]:
+                  - generic [ref=f4e172]:
+                    - generic [ref=f4e173]: 최초 유입광고
+                    - generic [ref=f4e174]: Naver · 네이버_법인차량_GFA
+                  - generic [ref=f4e175]:
+                    - generic [ref=f4e176]: →
+                    - generic [ref=f4e177]:
+                      - generic [ref=f4e178]: 최초 담당자
+                      - generic [ref=f4e179]: 이지훈
+                  - generic [ref=f4e180]:
+                    - generic [ref=f4e181]: →
+                    - generic [ref=f4e182]:
+                      - generic [ref=f4e183]: 1차 오픈DB
+                      - generic [ref=f4e184]: 3차부재
+                  - generic [ref=f4e185]:
+                    - generic [ref=f4e186]: →
+                    - generic [ref=f4e187]:
+                      - generic [ref=f4e188]: 오픈DB 획득 1회차
+                      - generic [ref=f4e189]: 최민서
+                  - generic [ref=f4e190]:
+                    - generic [ref=f4e191]: →
+                    - generic [ref=f4e192]:
+                      - generic [ref=f4e193]: 2차 오픈DB
+                      - generic [ref=f4e194]: 3차부재
+                  - generic [ref=f4e195]:
+                    - generic [ref=f4e196]: →
+                    - generic [ref=f4e197]:
+                      - generic [ref=f4e198]: 오픈DB 획득 2회차
+                      - generic [ref=f4e199]: 강민혁
+                  - generic [ref=f4e200]:
+                    - generic [ref=f4e201]: →
+                    - generic [ref=f4e202]:
+                      - generic [ref=f4e203]: 최종 계약자
+                      - generic [ref=f4e204]: 강민혁
+          - generic [ref=f4e205]:
+            - generic [ref=f4e206]:
+              - generic [ref=f4e212]:
+                - heading "상담 기록 추가" [level=2] [ref=f4e213]
+                - generic [ref=f4e214]: 통화 결과를 남기면 이력에 그대로 누적됩니다
+              - generic [ref=f4e216]:
+                - generic [ref=f4e217]:
+                  - button "통화성공" [ref=f4e218]
+                  - button "1차부재" [ref=f4e219]
+                  - button "2차부재" [ref=f4e220]
+                  - button "3차부재" [ref=f4e221]
+                  - button "상담중" [ref=f4e222]
+                  - button "진행의사없음" [ref=f4e223]
+                - textbox "상담 내용 (선택)" [ref=f4e224]
+                - generic [ref=f4e225]:
+                  - textbox [ref=f4e226]
+                  - generic [ref=f4e227]: 재통화 예약 (오늘)
+                  - button "기록 저장" [ref=f4e228]
+            - generic [ref=f4e229]:
+              - generic [ref=f4e236]:
+                - heading "계약 정보" [level=2] [ref=f4e237]
+                - generic [ref=f4e238]: 2026-09-07 체결
+              - generic [ref=f4e240]:
+                - generic [ref=f4e241]:
+                  - generic [ref=f4e242]: 상품
+                  - generic [ref=f4e243]: 장기렌트
+                - generic [ref=f4e244]:
+                  - generic [ref=f4e245]: 차량
+                  - generic [ref=f4e246]: 볼보 XC60 B5
+                - generic [ref=f4e247]:
+                  - generic [ref=f4e248]: 기간
+                  - generic [ref=f4e249]: 60개월
+                - generic [ref=f4e251]:
+                  - generic [ref=f4e252]: 월 납입금
+                  - generic [ref=f4e253]: ₩1,160,000
+                - generic [ref=f4e254]:
+                  - generic [ref=f4e255]: 선수금
+                  - generic [ref=f4e256]: ₩2,800,000
+                - generic [ref=f4e257]:
+                  - generic [ref=f4e258]: 중개수수료
+                  - generic [ref=f4e259]: ₩2,060,000
+                - generic [ref=f4e260]:
+                  - generic [ref=f4e261]: 계약 담당자
+                  - generic [ref=f4e262]: 강민혁
+                - generic [ref=f4e263]:
+                  - generic [ref=f4e264]: 출고 상태
+                  - generic [ref=f4e265]: 출고대기
+        - generic [ref=f4e267]:
+          - generic [ref=f4e275]:
+            - heading "담당자 · 상담 이력 타임라인" [level=2] [ref=f4e276]
+            - generic [ref=f4e277]: 총 16건 · 담당자 3명 경유 · 덮어쓰기 없이 전건 보존
+          - list [ref=f4e279]:
+            - listitem [ref=f4e280]:
+              - generic [ref=f4e285]:
+                - generic [ref=f4e286]: 2026-09-01 09:21
+                - generic [ref=f4e287]: 유입
+              - generic [ref=f4e288]: Naver · 네이버_법인차량_GFA 광고 문의 접수 (볼보 XC60 B5)
+            - listitem [ref=f4e289]:
+              - generic [ref=f4e294]:
+                - generic [ref=f4e295]: 2026-09-01 10:06
+                - generic [ref=f4e296]: 배정
+                - generic [ref=f4e297]: 이지훈
+              - generic [ref=f4e298]: 팀장 수동배정 — 최초 담당자 지정
+            - listitem [ref=f4e299]:
+              - generic [ref=f4e305]:
+                - generic [ref=f4e306]: 2026-09-01 10:54
+                - generic [ref=f4e307]: 통화
+                - generic [ref=f4e308]: 이지훈
+                - generic [ref=f4e309]: · 1차부재
+              - generic [ref=f4e310]: 발신 — 무응답 (1차 부재)
+            - listitem [ref=f4e311]:
+              - generic [ref=f4e317]:
+                - generic [ref=f4e318]: 2026-09-01 16:09
+                - generic [ref=f4e319]: 통화
+                - generic [ref=f4e320]: 이지훈
+                - generic [ref=f4e321]: · 2차부재
+              - generic [ref=f4e322]: 발신 — 무응답 (2차 부재)
+            - listitem [ref=f4e323]:
+              - generic [ref=f4e329]:
+                - generic [ref=f4e330]: 2026-09-02 11:20
+                - generic [ref=f4e331]: 통화
+                - generic [ref=f4e332]: 이지훈
+                - generic [ref=f4e333]: · 3차부재
+              - generic [ref=f4e334]: 발신 — 무응답 (3차 부재)
+            - listitem [ref=f4e335]:
+              - generic [ref=f4e340]:
+                - generic [ref=f4e341]: 2026-09-03 09:19
+                - generic [ref=f4e342]: 오픈
+              - generic [ref=f4e343]: 3차부재 조건 충족 — 오픈DB 전환 (1회차)
+            - listitem [ref=f4e344]:
+              - generic [ref=f4e349]:
+                - generic [ref=f4e350]: 2026-09-03 12:30
+                - generic [ref=f4e351]: 획득
+                - generic [ref=f4e352]: 최민서
+              - generic [ref=f4e353]: 오픈DB 가져가기 — 담당자 재배정 (1회차 획득)
+            - listitem [ref=f4e354]:
+              - generic [ref=f4e360]:
+                - generic [ref=f4e361]: 2026-09-03 14:32
+                - generic [ref=f4e362]: 통화
+                - generic [ref=f4e363]: 최민서
+                - generic [ref=f4e364]: · 1차부재
+              - generic [ref=f4e365]: 발신 — 무응답 (1차 부재)
+            - listitem [ref=f4e366]:
+              - generic [ref=f4e372]:
+                - generic [ref=f4e373]: 2026-09-03 18:22
+                - generic [ref=f4e374]: 통화
+                - generic [ref=f4e375]: 최민서
+                - generic [ref=f4e376]: · 2차부재
+              - generic [ref=f4e377]: 발신 — 무응답 (2차 부재)
+            - listitem [ref=f4e378]:
+              - generic [ref=f4e384]:
+                - generic [ref=f4e385]: 2026-09-04 12:04
+                - generic [ref=f4e386]: 통화
+                - generic [ref=f4e387]: 최민서
+                - generic [ref=f4e388]: · 3차부재
+              - generic [ref=f4e389]: 발신 — 무응답 (3차 부재)
+            - listitem [ref=f4e390]:
+              - generic [ref=f4e395]:
+                - generic [ref=f4e396]: 2026-09-05 09:22
+                - generic [ref=f4e397]: 오픈
+              - generic [ref=f4e398]: 3차부재 조건 충족 — 오픈DB 전환 (2회차)
+            - listitem [ref=f4e399]:
+              - generic [ref=f4e404]:
+                - generic [ref=f4e405]: 2026-09-05 11:50
+                - generic [ref=f4e406]: 획득
+                - generic [ref=f4e407]: 강민혁
+              - generic [ref=f4e408]: 오픈DB 가져가기 — 담당자 재배정 (2회차 획득)
+            - listitem [ref=f4e409]:
+              - generic [ref=f4e415]:
+                - generic [ref=f4e416]: 2026-09-05 15:29
+                - generic [ref=f4e417]: 통화
+                - generic [ref=f4e418]: 강민혁
+                - generic [ref=f4e419]: · 통화성공
+              - generic [ref=f4e420]: 발신 — 통화 성공, 상담 진행
+            - listitem [ref=f4e421]:
+              - generic [ref=f4e425]:
+                - generic [ref=f4e426]: 2026-09-05 16:06
+                - generic [ref=f4e427]: 상담
+                - generic [ref=f4e428]: 강민혁
+              - generic [ref=f4e429]: 주행거리 약정·인수 조건 확인
+            - listitem [ref=f4e430]:
+              - generic [ref=f4e435]:
+                - generic [ref=f4e436]: 2026-09-06 09:44
+                - generic [ref=f4e437]: 견적
+                - generic [ref=f4e438]: 강민혁
+              - generic [ref=f4e439]: 볼보 XC60 B5 견적서 발송 — 48개월 3개 안 비교
+            - listitem [ref=f4e440]:
+              - generic [ref=f4e445]:
+                - generic [ref=f4e446]: 2026-09-07 13:20
+                - generic [ref=f4e447]: 계약
+                - generic [ref=f4e448]: 강민혁
+              - generic [ref=f4e449]: 장기렌트 60개월 계약 체결 — 월 1,160,000원
+  - button "Open Next.js Dev Tools" [ref=f4e455] [cursor=pointer]
+  - alert [ref=f4e459]

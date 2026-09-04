@@ -1,0 +1,164 @@
+- generic [ref=f11e2]:
+  - heading "CoachHub 데모 — 컴포넌트 미리보기" [level=1] [ref=f11e3]
+  - paragraph [ref=f11e4]: "확정 색 Blue #2563EB · shadcn 스타일 · Data-Dense Dashboard. 이 컴포넌트 톤으로 데모 3화면(피코치/코치/관리자)을 만듭니다. 승인해 주세요."
+  - generic [ref=f11e5]:
+    - heading "버튼 (hover · disabled · 포커스링)" [level=2] [ref=f11e6]
+    - generic [ref=f11e7]:
+      - button "주요 액션" [ref=f11e8] [cursor=pointer]
+      - button "보조" [ref=f11e9] [cursor=pointer]
+      - button "아웃라인" [ref=f11e10] [cursor=pointer]
+      - button "고스트" [ref=f11e11] [cursor=pointer]
+      - button "삭제" [ref=f11e12] [cursor=pointer]
+      - button "비활성" [disabled] [ref=f11e13]
+      - button "작은 버튼" [ref=f11e14] [cursor=pointer]
+    - paragraph [ref=f11e15]: 마우스를 올려 hover, Tab으로 포커스링(파란 3px)을 확인하세요.
+  - generic [ref=f11e16]:
+    - heading "폼 · 검증 (포커스 · 에러 · 헬퍼)" [level=2] [ref=f11e17]
+    - generic [ref=f11e18]:
+      - generic [ref=f11e19]:
+        - generic [ref=f11e20]:
+          - generic [ref=f11e21]: 코칭목표 제목 *
+          - textbox [ref=f11e22]: 구성원과의 소통을 높이고 심리적 안전감을 만든다
+        - generic [ref=f11e23]:
+          - generic [ref=f11e24]: 방문 시간
+          - combobox [ref=f11e25]:
+            - option "주 1회" [selected]
+            - option "매일"
+            - option "격주"
+          - paragraph [ref=f11e26]: 행동지표의 실행 주기를 선택합니다.
+      - generic [ref=f11e27]:
+        - generic [ref=f11e28]:
+          - generic [ref=f11e29]: 회사 이메일 *
+          - textbox [ref=f11e30]: hong@company
+          - paragraph [ref=f11e31]: 올바른 회사 이메일 형식이 아닙니다.
+        - generic [ref=f11e32]:
+          - generic [ref=f11e33]: 이번 주 실행한 것
+          - textbox [ref=f11e34]: 회의 시작 시 팀원 의견을 먼저 물어보았습니다.
+  - generic [ref=f11e35]:
+    - heading "배지 · 탭 · 진행바" [level=2] [ref=f11e36]
+    - generic [ref=f11e37]:
+      - generic [ref=f11e38]: 진행중
+      - generic [ref=f11e40]: 작성 완료
+      - generic [ref=f11e42]: 피드백 필요
+      - generic [ref=f11e44]: 마감 임박
+      - generic [ref=f11e46]: 대인 > 의사소통
+    - generic [ref=f11e48]:
+      - button "질문" [ref=f11e49] [cursor=pointer]
+      - button "조언" [ref=f11e50] [cursor=pointer]
+      - button "격려" [ref=f11e51] [cursor=pointer]
+      - button "수정 제안" [ref=f11e52] [cursor=pointer]
+    - generic [ref=f11e54]:
+      - generic [ref=f11e55]: 코칭목표 진척도
+      - generic [ref=f11e56]: 68%
+  - generic [ref=f11e59]:
+    - heading "알림 (성공 · 경고 · 위험 · 정보)" [level=2] [ref=f11e60]
+    - generic [ref=f11e61]: ✓ 주간 체크인이 저장되었습니다.
+    - generic [ref=f11e62]: ⚠ 이번 주 체크인 마감이 하루 남았습니다.
+    - generic [ref=f11e63]: ✕ 코치 배정에 실패했습니다. 다시 시도해 주세요.
+    - generic [ref=f11e64]: ⓘ 새 코치 피드백이 도착했습니다.
+  - generic [ref=f11e65]:
+    - heading "KPI 카드 (대시보드)" [level=2] [ref=f11e66]
+    - generic [ref=f11e67]:
+      - generic [ref=f11e68]:
+        - generic [ref=f11e69]: 전체 참여자
+        - generic [ref=f11e70]: "248"
+        - generic [ref=f11e71]: ▲ 12명
+      - generic [ref=f11e72]:
+        - generic [ref=f11e73]: 이번 주 체크인율
+        - generic [ref=f11e74]: 78%
+        - generic [ref=f11e75]: ▲ 8%p
+      - generic [ref=f11e76]:
+        - generic [ref=f11e77]: 피드백 필요
+        - generic [ref=f11e78]: "4"
+        - generic [ref=f11e79]: 코치 확인 대기
+  - generic [ref=f11e80]:
+    - heading "차트 (순수 SVG/CSS · 라이브러리 없음)" [level=2] [ref=f11e81]
+    - generic [ref=f11e82]:
+      - generic [ref=f11e83]:
+        - generic [ref=f11e84]: 많이 설정한 코칭목표 Top 5
+        - generic [ref=f11e85]:
+          - generic [ref=f11e86]: 의사소통 강화
+          - generic [ref=f11e89]: "177"
+        - generic [ref=f11e90]:
+          - generic [ref=f11e91]: 피드백 역량
+          - generic [ref=f11e94]: "124"
+        - generic [ref=f11e95]:
+          - generic [ref=f11e96]: 우선순위 관리
+          - generic [ref=f11e99]: "98"
+        - generic [ref=f11e100]:
+          - generic [ref=f11e101]: 구성원 육성
+          - generic [ref=f11e104]: "76"
+        - generic [ref=f11e105]:
+          - generic [ref=f11e106]: 협업 강화
+          - generic [ref=f11e109]: "62"
+      - generic [ref=f11e110]:
+        - generic [ref=f11e111]: 역량 분류별 비중 · 주간 추이
+        - generic [ref=f11e112]:
+          - img [ref=f11e113]
+          - generic [ref=f11e119]:
+            - generic [ref=f11e120]: 대인 45%
+            - generic [ref=f11e122]: 개인 25%
+            - generic [ref=f11e124]: 사고 18%
+            - generic [ref=f11e126]: 결과 12%
+        - img [ref=f11e128]
+  - generic [ref=f11e131]:
+    - heading "테이블 (행 hover · 숫자 우측정렬 · 진행바)" [level=2] [ref=f11e132]
+    - table [ref=f11e134]:
+      - rowgroup [ref=f11e135]:
+        - row "이름 그룹 코칭목표 행동지표 진행률 이번 주" [ref=f11e136]:
+          - columnheader "이름" [ref=f11e137]
+          - columnheader "그룹" [ref=f11e138]
+          - columnheader "코칭목표" [ref=f11e139]
+          - columnheader "행동지표" [ref=f11e140]
+          - columnheader "진행률" [ref=f11e141]
+          - columnheader "이번 주" [ref=f11e142]
+      - rowgroup [ref=f11e143]:
+        - row "김지연 영업1팀 5 14 완료" [ref=f11e144]:
+          - cell "김지연" [ref=f11e145]
+          - cell "영업1팀" [ref=f11e146]
+          - cell "5" [ref=f11e147]
+          - cell "14" [ref=f11e148]
+          - cell [ref=f11e149]
+          - cell "완료" [ref=f11e152]:
+            - generic [ref=f11e153]: 완료
+        - row "이도윤 마케팅팀 4 11 완료" [ref=f11e154]:
+          - cell "이도윤" [ref=f11e155]
+          - cell "마케팅팀" [ref=f11e156]
+          - cell "4" [ref=f11e157]
+          - cell "11" [ref=f11e158]
+          - cell [ref=f11e159]
+          - cell "완료" [ref=f11e162]:
+            - generic [ref=f11e163]: 완료
+        - row "박서준 HR팀 3 9 미완료" [ref=f11e164]:
+          - cell "박서준" [ref=f11e165]
+          - cell "HR팀" [ref=f11e166]
+          - cell "3" [ref=f11e167]
+          - cell "9" [ref=f11e168]
+          - cell [ref=f11e169]
+          - cell "미완료" [ref=f11e172]:
+            - generic [ref=f11e173]: 미완료
+  - generic [ref=f11e174]:
+    - heading "역할별 시그니처 컴포넌트" [level=2] [ref=f11e175]
+    - generic [ref=f11e176]:
+      - generic [ref=f11e177]:
+        - generic [ref=f11e178]: 피코치 · 모바일
+        - generic [ref=f11e179]:
+          - generic [ref=f11e180]:
+            - generic [ref=f11e181]: 나의 코칭목표
+            - heading "리더십 역량 강화" [level=3] [ref=f11e182]
+          - img [ref=f11e183]:
+            - generic [ref=f11e186]: 68%
+        - generic [ref=f11e188]: 이번 주 체크인 완료
+      - generic [ref=f11e189]:
+        - generic [ref=f11e190]: 코치
+        - generic [ref=f11e191]:
+          - generic [ref=f11e192]: 김
+          - generic [ref=f11e193]:
+            - generic [ref=f11e194]: 김지연 피코치
+            - generic [ref=f11e195]: 리더십 역량 강화 · 60%
+          - generic [ref=f11e196]: 피드백 필요
+        - button "확인하기" [ref=f11e197] [cursor=pointer]
+      - generic [ref=f11e198]:
+        - generic [ref=f11e199]: 관리자 · PC
+        - generic [ref=f11e200]: 주요 인사이트
+        - paragraph [ref=f11e201]: 의사소통 강화가 전체의 28%로 가장 많으며, 구성원들의 최우선 개발 영역입니다.

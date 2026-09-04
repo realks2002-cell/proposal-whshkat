@@ -1,0 +1,50 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: 마
+      - generic [ref=e5]: 마음결
+    - navigation [ref=e6]:
+      - link "이용자 앱" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: 9:41
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - button "뒤로" [ref=e545]
+          - generic [ref=e548]: 사전 문진
+        - generic [ref=e554]:
+          - heading "요즘 겪고 있는 것" [level=2] [ref=e555]
+          - paragraph [ref=e556]: 해당하는 것을 모두 선택해 주세요
+          - generic [ref=e557]:
+            - button "잠들기 어렵거나 자주 깬다" [ref=e558]
+            - button "이유 없이 가슴이 답답하다" [ref=e559]
+            - button "집중이 잘 안 된다" [ref=e560]
+            - button "식욕이 줄었거나 늘었다" [ref=e561]
+            - button "사람 만나는 게 부담스럽다" [ref=e562]
+            - button "쉽게 짜증이 난다" [ref=e563]
+            - button "무기력해서 아무것도 하기 싫다" [ref=e564]
+            - button "갑자기 심장이 빨리 뛴다" [ref=e565]
+        - generic [ref=e566]:
+          - heading "복용 중인 약" [level=2] [ref=e567]
+          - generic [ref=e568]:
+            - button [ref=e569]
+            - button "에스시탈로프람 10mg" [ref=e572]
+            - button "설트랄린 50mg" [ref=e574]
+            - button "트라조돈 25mg" [ref=e576]
+            - button "멜라토닌 서방정 2mg" [ref=e578]
+            - button "직접 입력" [ref=e580]
+        - generic [ref=e582]:
+          - heading "상담받고 싶은 내용" [level=2] [ref=e583]
+          - paragraph [ref=e584]: 적어주신 내용은 상담 전에 의사에게 전달됩니다
+          - textbox "언제부터, 어떤 상황에서 힘든지 편하게 적어주세요." [ref=e585]
+          - paragraph [ref=e586]: 0자
+        - generic [ref=e587]:
+          - button "결제하기" [disabled]
+  - button "Open Next.js Dev Tools" [ref=e430] [cursor=pointer]
+  - alert [ref=e434]

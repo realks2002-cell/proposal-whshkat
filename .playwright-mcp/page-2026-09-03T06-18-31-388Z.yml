@@ -1,0 +1,150 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e2]:
+    - complementary [ref=f35e3]:
+      - generic [ref=f35e4]:
+        - generic [ref=f35e11]:
+          - paragraph [ref=f35e12]: DUST MONITOR
+          - paragraph [ref=f35e13]: ROAD PM SENSING
+        - generic [ref=f35e14]:
+          - paragraph [ref=f35e15]: Device
+          - generic [ref=f35e16]:
+            - combobox "장치 선택" [ref=f35e17]:
+              - option "RD-001 · 강남대로" [selected]
+              - option "RD-002 · 올림픽대로"
+              - option "RD-003 · 세종대로"
+              - option "RD-004 · 본사 성능시험실"
+            - generic: ▼
+          - generic [ref=f35e18]:
+            - generic [ref=f35e19]: 정상
+            - generic [ref=f35e21]: 주기 10초
+        - navigation [ref=f35e22]:
+          - paragraph [ref=f35e23]: Monitoring
+          - list [ref=f35e24]:
+            - listitem [ref=f35e25]:
+              - link "실시간 모니터링" [ref=f35e26] [cursor=pointer]:
+                - /url: /demo
+            - listitem [ref=f35e30]:
+              - link "장치 목록" [ref=f35e31] [cursor=pointer]:
+                - /url: /demo/devices
+            - listitem [ref=f35e36]:
+              - link "로우 데이터" [ref=f35e37] [cursor=pointer]:
+                - /url: /demo/data
+            - listitem [ref=f35e41]:
+              - link "결측·재전송" [ref=f35e42] [cursor=pointer]:
+                - /url: /demo/gaps
+            - listitem [ref=f35e49]:
+              - link "장치 설정" [ref=f35e50] [cursor=pointer]:
+                - /url: /demo/settings
+        - generic [ref=f35e55]:
+          - paragraph [ref=f35e56]: Ingest Engine
+          - generic [ref=f35e57]:
+            - generic [ref=f35e58]:
+              - generic [ref=f35e59]: 가동 중
+              - generic [ref=f35e61]: MQTT
+            - generic [ref=f35e68]:
+              - generic [ref=f35e69]:
+                - term [ref=f35e70]: 오늘 적재
+                - definition [ref=f35e71]: 428,311행
+              - generic [ref=f35e72]:
+                - term [ref=f35e73]: 큐 지연
+                - definition [ref=f35e74]: 0.4s
+    - generic [ref=f35e75]:
+      - banner [ref=f35e76]:
+        - generic [ref=f35e77]:
+          - generic [ref=f35e78]: RD-001 · 강남대로
+          - generic [ref=f35e79]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+        - generic [ref=f35e80]:
+          - generic [ref=f35e81]: PM1.0 · PM2.5 · PM10 · 온도 · 습도
+          - generic [ref=f35e82]: 15:18:31
+      - main [ref=f35e83]:
+        - generic [ref=f35e84]:
+          - generic [ref=f35e85]:
+            - generic [ref=f35e86]:
+              - heading "결측·재전송 현황" [level=1] [ref=f35e87]
+              - generic [ref=f35e88]: RD-001 · 강남대로 · 오늘 00:00 ~ 현재
+            - generic [ref=f35e89]:
+              - generic [ref=f35e90]: 미전송 72건
+              - button "재전송 실행" [ref=f35e91]
+          - generic [ref=f35e97]:
+            - generic [ref=f35e99]:
+              - generic [ref=f35e101]:
+                - paragraph [ref=f35e102]: 오늘 끊김 횟수
+                - paragraph [ref=f35e103]: Disconnections
+              - generic [ref=f35e104]:
+                - generic [ref=f35e105]: "2"
+                - generic [ref=f35e106]: 회
+              - generic [ref=f35e107]: 누적 12분 단절
+            - generic [ref=f35e111]:
+              - generic [ref=f35e113]:
+                - paragraph [ref=f35e114]: 수집 가동률
+                - paragraph [ref=f35e115]: Uptime Today
+              - generic [ref=f35e116]:
+                - generic [ref=f35e117]: "98.69"
+                - generic [ref=f35e118]: "%"
+              - generic [ref=f35e119]: 정상 수집 15시간 6분
+            - generic [ref=f35e123]:
+              - generic [ref=f35e125]:
+                - paragraph [ref=f35e126]: 재전송 복구
+                - paragraph [ref=f35e127]: Recovered Records
+              - generic [ref=f35e132]:
+                - generic [ref=f35e133]: "0"
+                - generic [ref=f35e134]: 건
+              - generic [ref=f35e135]: 장치 버퍼에서 서버로 재적재 완료
+            - generic [ref=f35e139]:
+              - generic [ref=f35e141]:
+                - paragraph [ref=f35e142]: 미전송 대기
+                - paragraph [ref=f35e143]: Pending Queue
+              - generic [ref=f35e149]:
+                - generic [ref=f35e150]: "72"
+                - generic [ref=f35e151]: 건
+              - generic [ref=f35e152]: 장치 내 보관 중 · 재전송 대기
+          - generic [ref=f35e155]:
+            - heading "24시간 수집 타임라인" [level=2] [ref=f35e163]
+            - generic [ref=f35e164]:
+              - generic [ref=f35e165]:
+                - generic "00:13–00:20 · 42건 미전송" [ref=f35e167]
+                - generic "06:11–06:16 · 30건 미전송" [ref=f35e168]
+              - generic [ref=f35e170]:
+                - generic [ref=f35e171]: "00"
+                - generic [ref=f35e172]: "03"
+                - generic [ref=f35e173]: "06"
+                - generic [ref=f35e174]: "09"
+                - generic [ref=f35e175]: "12"
+                - generic [ref=f35e176]: "15"
+                - generic [ref=f35e177]: "18"
+                - generic [ref=f35e178]: "21"
+                - generic [ref=f35e179]: "24"
+              - generic [ref=f35e180]:
+                - generic [ref=f35e181]: 정상 수집
+                - generic [ref=f35e183]: 통신 단절 (미전송)
+                - generic [ref=f35e185]: 재전송으로 복구
+          - generic [ref=f35e187]:
+            - generic [ref=f35e194]:
+              - heading "끊김 구간 목록" [level=2] [ref=f35e195]
+              - paragraph [ref=f35e196]: 측정 주기 10초 기준 환산
+            - table [ref=f35e199]:
+              - rowgroup [ref=f35e200]:
+                - row [ref=f35e201]:
+                  - columnheader "끊김 시작" [ref=f35e202]
+                  - columnheader "복구 시각" [ref=f35e203]
+                  - columnheader "끊긴 시간" [ref=f35e204]
+                  - columnheader "구간 측정 건수" [ref=f35e205]
+                  - columnheader "재전송" [ref=f35e206]
+                  - columnheader "비고" [ref=f35e207]
+              - rowgroup [ref=f35e208]:
+                - row [ref=f35e209]:
+                  - cell "00:13" [ref=f35e210]
+                  - cell "00:20" [ref=f35e211]
+                  - cell "7분" [ref=f35e212]
+                  - cell "42" [ref=f35e213]
+                  - cell "대기" [ref=f35e214]
+                  - cell "장치 내 보관 중" [ref=f35e216]
+                - row [ref=f35e217]:
+                  - cell "06:11" [ref=f35e218]
+                  - cell "06:16" [ref=f35e219]
+                  - cell "5분" [ref=f35e220]
+                  - cell "30" [ref=f35e221]
+                  - cell "대기" [ref=f35e222]
+                  - cell "장치 내 보관 중" [ref=f35e224]
+  - button "Open Next.js Dev Tools" [ref=f35e230] [cursor=pointer]
+  - alert [ref=f35e234]

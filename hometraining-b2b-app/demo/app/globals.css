@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface2: var(--c-surface2);
+  --color-line: var(--c-line);
+  --color-muted: var(--c-muted);
+  --color-ink: var(--c-ink);
+  --color-accent: var(--c-accent);
+  --color-accenthover: var(--c-accent-hover);
+  --color-accentfg: var(--c-accent-fg);
+  --color-accentsoft: var(--c-accent-soft);
+  --color-ok: var(--c-ok);
+  --color-warn: var(--c-warn);
+  --color-danger: var(--c-danger);
+  --color-ring: var(--c-ring);
+  --radius-token: var(--c-radius);
+}
+
+:root {
+  --c-radius: 12px;
+  --c-ok: #30a46c;
+  --c-warn: #ffc53d;
+  --c-danger: #e5484d;
+  --c-bezel: #0b0c0a;
+}
+
+.scope-app {
+  --c-bg: #111210;
+  --c-surface: #1a1c19;
+  --c-surface2: #232620;
+  --c-line: #333730;
+  --c-muted: #a2a89f;
+  --c-ink: #eceded;
+  --c-accent: #bdee63;
+  --c-accent-hover: #d4ff70;
+  --c-accent-fg: #16210a;
+  --c-accent-soft: #29371d;
+  --c-ok: #46c78c;
+  --c-warn: #ffca4a;
+  --c-danger: #ff6369;
+  --c-ring: #bdee63;
+  background-color: var(--c-bg);
+  color: var(--c-ink);
+}
+
+.scope-admin {
+  --c-bg: #f5f7f4;
+  --c-surface: #ffffff;
+  --c-surface2: #f0f2ef;
+  --c-line: #dcdfd9;
+  --c-muted: #60655f;
+  --c-ink: #1d211c;
+  --c-accent: #7fae2b;
+  --c-accent-hover: #6f9c22;
+  --c-accent-fg: #ffffff;
+  --c-accent-soft: #eaf6d4;
+  --c-ok: #2b9a66;
+  --c-warn: #ab6400;
+  --c-danger: #ce2c31;
+  --c-ring: #7fae2b;
+  background-color: var(--c-bg);
+  color: var(--c-ink);
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  background: #0b0c0a;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: 2px;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pulseRing {
+  0% { transform: scale(1); opacity: .55; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+.anim-fade-up { animation: fadeUp 200ms cubic-bezier(.22,1,.36,1) both; }
+.anim-ring { animation: pulseRing 1200ms ease-out infinite; }
+.anim-shake { animation: shake 200ms ease-in-out 2; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

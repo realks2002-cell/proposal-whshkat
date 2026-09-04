@@ -1,0 +1,254 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - complementary [ref=f8e3]:
+      - generic [ref=f8e4]:
+        - generic [ref=f8e5]: CR
+        - generic [ref=f8e6]:
+          - generic [ref=f8e7]: 카로드 모빌리티
+          - generic [ref=f8e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f8e9]:
+        - generic [ref=f8e10]:
+          - generic [ref=f8e11]: 영업
+          - list [ref=f8e12]:
+            - listitem [ref=f8e13]:
+              - link "대시보드" [ref=f8e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f8e21]:
+              - link "고객DB" [ref=f8e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f8e29]:
+              - link "DB 배분 6" [ref=f8e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f8e37]: DB 배분
+                - generic [ref=f8e38]: "6"
+            - listitem [ref=f8e39]:
+              - link "상담 관리 34" [ref=f8e40] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f8e45]: 상담 관리
+                - generic [ref=f8e46]: "34"
+            - listitem [ref=f8e47]:
+              - link "오픈DB 8" [ref=f8e48] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f8e52]: 오픈DB
+                - generic [ref=f8e53]: "8"
+            - listitem [ref=f8e54]:
+              - link "계약·출고" [ref=f8e55] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f8e61]:
+          - generic [ref=f8e62]: 분석 · 설정
+          - list [ref=f8e63]:
+            - listitem [ref=f8e64]:
+              - link "통계" [ref=f8e65] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f8e70]:
+              - link "시스템 관리" [ref=f8e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f8e75]
+    - generic [ref=f8e79]:
+      - banner [ref=f8e80]:
+        - generic [ref=f8e81]: 2026.09.04
+        - generic [ref=f8e84]: 오늘 재통화 34건
+        - generic [ref=f8e85]: 오픈DB 8건
+        - generic [ref=f8e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f8e88]
+          - button "알림" [ref=f8e89]
+          - generic [ref=f8e94]:
+            - generic [ref=f8e95]: 박
+            - combobox "사용자 전환" [ref=f8e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f8e97]: 오픈DB 3/5
+      - main [ref=f8e98]:
+        - generic [ref=f8e99]:
+          - generic [ref=f8e100]:
+            - heading "통계" [level=1] [ref=f8e101]
+            - generic [ref=f8e102]: 모든 숫자는 클릭하면 그 숫자를 만든 고객 목록이 열립니다
+          - button "CSV 내보내기" [ref=f8e104]
+        - generic [ref=f8e108]:
+          - button "광고매체 통계 (7)" [ref=f8e109]:
+            - text: 광고매체 통계
+            - generic [ref=f8e113]: (7)
+          - button "직원별 통계 (8)" [ref=f8e114]:
+            - text: 직원별 통계
+            - generic [ref=f8e120]: (8)
+          - button "오픈DB 통계 (8)" [active] [ref=f8e121]:
+            - text: 오픈DB 통계
+            - generic [ref=f8e125]: (8)
+        - generic [ref=f8e390]:
+          - generic [ref=f8e391]:
+            - generic [ref=f8e392]:
+              - generic [ref=f8e393]: 오픈 발생 건수
+              - button "25건" [ref=f8e395]
+            - generic [ref=f8e396]:
+              - generic [ref=f8e397]: 재획득 완료
+              - button "17건" [ref=f8e399]
+            - generic [ref=f8e400]:
+              - generic [ref=f8e401]: 오픈 후 견적
+              - button "13건" [ref=f8e403]
+            - generic [ref=f8e404]:
+              - generic [ref=f8e405]: 오픈 후 계약
+              - button "13건" [ref=f8e407]
+          - generic [ref=f8e408]:
+            - generic [ref=f8e409]:
+              - generic [ref=f8e416]:
+                - heading "사유별 발생" [level=2] [ref=f8e417]
+                - generic [ref=f8e418]: 오픈 전환을 유발한 조건
+              - generic [ref=f8e419]:
+                - generic [ref=f8e420]:
+                  - generic [ref=f8e422]:
+                    - generic [ref=f8e423]: 3차부재
+                    - button "22건" [ref=f8e424]
+                  - generic [ref=f8e428]:
+                    - generic [ref=f8e429]: 7일 무접촉
+                    - button "3건" [ref=f8e430]
+                - generic [ref=f8e433]:
+                  - generic [ref=f8e434]:
+                    - generic [ref=f8e435]: 재상담 진입
+                    - generic [ref=f8e436]: 17건
+                  - generic [ref=f8e437]:
+                    - generic [ref=f8e438]: 오픈DB 계약률
+                    - generic [ref=f8e439]: 76.5%
+                  - generic [ref=f8e440]:
+                    - generic [ref=f8e441]: 등록일→계약 평균
+                    - generic [ref=f8e442]: 5.2일
+            - generic [ref=f8e443]:
+              - generic [ref=f8e450]:
+                - heading "몇 번째 재배정에서 계약됐나" [level=2] [ref=f8e451]
+                - generic [ref=f8e452]: 오픈DB 계약 건의 오픈 회차 분포
+              - generic [ref=f8e453]:
+                - generic [ref=f8e454]:
+                  - generic [ref=f8e456]:
+                    - generic [ref=f8e457]: 1회차 오픈 후 계약
+                    - button "8건" [ref=f8e458]
+                  - generic [ref=f8e462]:
+                    - generic [ref=f8e463]: 2회차 오픈 후 계약
+                    - button "5건" [ref=f8e464]
+                - generic [ref=f8e467]:
+                  - text: 오픈DB 계약 13건 중
+                  - generic [ref=f8e468]: 8건은 1회차, 5건은 2회차
+                  - text: 재배정에서 성사
+          - generic [ref=f8e469]:
+            - generic [ref=f8e478]:
+              - heading "직원별 오픈DB 성과" [level=2] [ref=f8e479]
+              - generic [ref=f8e480]: 획득 수 대비 재상담·견적·계약 전환
+            - table [ref=f8e482]:
+              - rowgroup [ref=f8e483]:
+                - row [ref=f8e484]:
+                  - columnheader "담당자" [ref=f8e485]
+                  - columnheader "팀" [ref=f8e486]
+                  - columnheader "획득수" [ref=f8e487]
+                  - columnheader "재상담" [ref=f8e488]
+                  - columnheader "견적" [ref=f8e489]
+                  - columnheader "계약" [ref=f8e490]
+                  - columnheader "오픈DB 계약률" [ref=f8e491]
+                  - columnheader "획득 비중" [ref=f8e492]
+              - rowgroup [ref=f8e493]:
+                - row [ref=f8e494]:
+                  - cell "이지훈" [ref=f8e495]
+                  - cell "1팀" [ref=f8e496]
+                  - cell [ref=f8e497]:
+                    - button "4" [ref=f8e498] [cursor=pointer]
+                  - cell [ref=f8e499]:
+                    - button "3" [ref=f8e500] [cursor=pointer]
+                  - cell [ref=f8e501]:
+                    - button "3" [ref=f8e502] [cursor=pointer]
+                  - cell [ref=f8e503]:
+                    - button "3" [ref=f8e504] [cursor=pointer]
+                  - cell "75.0%" [ref=f8e505]
+                  - cell [ref=f8e506]
+                - row [ref=f8e509]:
+                  - cell "최민서" [ref=f8e510]
+                  - cell "1팀" [ref=f8e511]
+                  - cell [ref=f8e512]:
+                    - button "4" [ref=f8e513] [cursor=pointer]
+                  - cell [ref=f8e514]:
+                    - button "3" [ref=f8e515] [cursor=pointer]
+                  - cell [ref=f8e516]:
+                    - button "1" [ref=f8e517] [cursor=pointer]
+                  - cell [ref=f8e518]:
+                    - button "1" [ref=f8e519] [cursor=pointer]
+                  - cell "25.0%" [ref=f8e520]
+                  - cell [ref=f8e521]
+                - row [ref=f8e524]:
+                  - cell "정유진" [ref=f8e525]
+                  - cell "2팀" [ref=f8e526]
+                  - cell [ref=f8e527]:
+                    - button "4" [ref=f8e528] [cursor=pointer]
+                  - cell [ref=f8e529]:
+                    - button "4" [ref=f8e530] [cursor=pointer]
+                  - cell [ref=f8e531]:
+                    - button "3" [ref=f8e532] [cursor=pointer]
+                  - cell [ref=f8e533]:
+                    - button "3" [ref=f8e534] [cursor=pointer]
+                  - cell "75.0%" [ref=f8e535]
+                  - cell [ref=f8e536]
+                - row [ref=f8e539]:
+                  - cell "강민혁" [ref=f8e540]
+                  - cell "2팀" [ref=f8e541]
+                  - cell [ref=f8e542]:
+                    - button "4" [ref=f8e543] [cursor=pointer]
+                  - cell [ref=f8e544]:
+                    - button "3" [ref=f8e545] [cursor=pointer]
+                  - cell [ref=f8e546]:
+                    - button "3" [ref=f8e547] [cursor=pointer]
+                  - cell [ref=f8e548]:
+                    - button "3" [ref=f8e549] [cursor=pointer]
+                  - cell "75.0%" [ref=f8e550]
+                  - cell [ref=f8e551]
+                - row [ref=f8e554]:
+                  - cell "김도현" [ref=f8e555]
+                  - cell "1팀" [ref=f8e556]
+                  - cell [ref=f8e557]:
+                    - button "2" [ref=f8e558] [cursor=pointer]
+                  - cell [ref=f8e559]:
+                    - button "1" [ref=f8e560] [cursor=pointer]
+                  - cell [ref=f8e561]:
+                    - button "1" [ref=f8e562] [cursor=pointer]
+                  - cell [ref=f8e563]:
+                    - button "1" [ref=f8e564] [cursor=pointer]
+                  - cell "50.0%" [ref=f8e565]
+                  - cell [ref=f8e566]
+                - row [ref=f8e569]:
+                  - cell "박서준" [ref=f8e570]
+                  - cell "1팀" [ref=f8e571]
+                  - cell [ref=f8e572]:
+                    - button "2" [ref=f8e573] [cursor=pointer]
+                  - cell [ref=f8e574]:
+                    - button "1" [ref=f8e575] [cursor=pointer]
+                  - cell [ref=f8e576]:
+                    - button "1" [ref=f8e577] [cursor=pointer]
+                  - cell [ref=f8e578]:
+                    - button "1" [ref=f8e579] [cursor=pointer]
+                  - cell "50.0%" [ref=f8e580]
+                  - cell [ref=f8e581]
+                - row [ref=f8e584]:
+                  - cell "윤채원" [ref=f8e585]
+                  - cell "2팀" [ref=f8e586]
+                  - cell [ref=f8e587]:
+                    - button "2" [ref=f8e588] [cursor=pointer]
+                  - cell [ref=f8e589]:
+                    - button "2" [ref=f8e590] [cursor=pointer]
+                  - cell [ref=f8e591]:
+                    - button "1" [ref=f8e592] [cursor=pointer]
+                  - cell [ref=f8e593]:
+                    - button "1" [ref=f8e594] [cursor=pointer]
+                  - cell "50.0%" [ref=f8e595]
+                  - cell [ref=f8e596]
+                - row [ref=f8e599]:
+                  - cell "임태호" [ref=f8e600]
+                  - cell "2팀" [ref=f8e601]
+                  - cell "0" [ref=f8e602]
+                  - cell "0" [ref=f8e603]
+                  - cell "0" [ref=f8e604]
+                  - cell "0" [ref=f8e605]
+                  - cell "0.0%" [ref=f8e606]
+                  - cell [ref=f8e607]
+  - button "Open Next.js Dev Tools" [ref=f8e323] [cursor=pointer]
+  - alert [ref=f8e327]

@@ -1,0 +1,432 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - banner [ref=f12e3]:
+      - generic [ref=f12e4]:
+        - generic [ref=f12e5]:
+          - img [ref=f12e7]
+          - generic [ref=f12e10]:
+            - paragraph [ref=f12e11]: CoachHub
+            - paragraph [ref=f12e12]: B2B 코칭 관리 · 데모
+          - generic [ref=f12e13]: DEMO
+        - generic [ref=f12e14]:
+          - generic [ref=f12e15]:
+            - button "피코치" [ref=f12e16]:
+              - img [ref=f12e17]
+              - generic [ref=f12e20]: 피코치
+            - button "코치" [ref=f12e21]:
+              - img [ref=f12e22]
+              - generic [ref=f12e34]: 코치
+            - button "관리자" [active] [ref=f12e35]:
+              - img [ref=f12e36]
+              - generic [ref=f12e41]: 관리자
+          - button "초기화" [ref=f12e42]:
+            - img [ref=f12e43]
+            - generic [ref=f12e46]: 초기화
+    - generic [ref=f12e48]:
+      - img [ref=f12e49]
+      - paragraph [ref=f12e51]: 로그인·DB 없이 동작하는 샘플 데이터 데모입니다. 입력한 내용은 이 브라우저(localStorage)에만 저장되며, 상단 역할을 바꿔 체크인 → 피드백 → 대시보드 집계가 실시간으로 연동되는 과정을 확인할 수 있습니다.
+    - main [ref=f12e52]:
+      - generic [ref=f12e247]:
+        - complementary [ref=f12e248]:
+          - navigation [ref=f12e249]:
+            - button "대시보드" [ref=f12e250]:
+              - img [ref=f12e251]
+              - text: 대시보드
+            - button "프로젝트" [ref=f12e256]:
+              - img [ref=f12e257]
+              - text: 프로젝트
+            - button "코칭목표 분석" [ref=f12e259]:
+              - img [ref=f12e260]
+              - text: 코칭목표 분석
+            - button "행동지표 분석" [ref=f12e262]:
+              - img [ref=f12e263]
+              - text: 행동지표 분석
+            - button "체크인 현황" [ref=f12e266]:
+              - img [ref=f12e267]
+              - text: 체크인 현황
+            - button "리포트" [ref=f12e271]:
+              - img [ref=f12e272]
+              - text: 리포트
+        - generic [ref=f12e275]:
+          - generic [ref=f12e276]:
+            - heading "대시보드" [level=2] [ref=f12e277]
+            - paragraph [ref=f12e278]: 전체 코칭 프로젝트 현황 · 데이터는 역할 화면의 입력과 실시간 연동됩니다.
+          - generic [ref=f12e279]:
+            - generic [ref=f12e280]:
+              - generic [ref=f12e281]:
+                - img [ref=f12e283]
+                - generic [ref=f12e288]:
+                  - img [ref=f12e289]
+                  - text: +2명
+              - paragraph [ref=f12e291]: 전체 참여자
+              - paragraph [ref=f12e292]: 8명
+              - paragraph [ref=f12e293]: 지난주 대비
+            - generic [ref=f12e294]:
+              - generic [ref=f12e295]:
+                - img [ref=f12e297]
+                - generic [ref=f12e301]:
+                  - img [ref=f12e302]
+                  - text: +3개
+              - paragraph [ref=f12e304]: 코칭목표 수
+              - paragraph [ref=f12e305]: 9개
+              - paragraph [ref=f12e306]: 지난주 대비
+            - generic [ref=f12e307]:
+              - generic [ref=f12e308]:
+                - img [ref=f12e310]
+                - generic [ref=f12e313]:
+                  - img [ref=f12e314]
+                  - text: +7개
+              - paragraph [ref=f12e316]: 행동지표 수
+              - paragraph [ref=f12e317]: 23개
+              - paragraph [ref=f12e318]: 지난주 대비
+            - generic [ref=f12e319]:
+              - generic [ref=f12e320]:
+                - img [ref=f12e322]
+                - generic [ref=f12e325]:
+                  - img [ref=f12e326]
+                  - text: +5%p
+              - paragraph [ref=f12e328]: 평균 진행률
+              - paragraph [ref=f12e329]: 56%
+              - paragraph [ref=f12e330]: 지난주 대비
+            - generic [ref=f12e331]:
+              - generic [ref=f12e332]:
+                - img [ref=f12e334]
+                - generic [ref=f12e337]:
+                  - img [ref=f12e338]
+                  - text: +8%p
+              - paragraph [ref=f12e340]: 이번 주 체크인율
+              - paragraph [ref=f12e341]: 50%
+              - paragraph [ref=f12e342]: 지난주 대비
+          - generic [ref=f12e344]:
+            - generic [ref=f12e345]:
+              - generic [ref=f12e346]: 프로젝트
+              - combobox [ref=f12e347]:
+                - option "전체 프로젝트" [selected]
+                - option "리더십 성장 프로젝트"
+                - option "성과 향상 프로젝트"
+            - generic [ref=f12e348]:
+              - generic [ref=f12e349]: 그룹
+              - combobox [ref=f12e350]:
+                - option "전체 그룹" [selected]
+                - option "영업1팀"
+                - option "마케팅팀"
+            - generic [ref=f12e351]:
+              - generic [ref=f12e352]: 기간
+              - generic [ref=f12e353]:
+                - img [ref=f12e354]
+                - text: 2024-05-20 ~ 2024-05-26
+            - generic [ref=f12e357]:
+              - generic [ref=f12e358]: 역량분류
+              - combobox [ref=f12e359]:
+                - option "전체" [selected]
+                - option "대인"
+                - option "개인"
+                - option "사고"
+                - option "결과"
+          - generic [ref=f12e360]:
+            - generic [ref=f12e361]:
+              - generic [ref=f12e362]:
+                - generic [ref=f12e363]:
+                  - generic [ref=f12e364]:
+                    - heading "많이 설정한 코칭목표 (역량별)" [level=3] [ref=f12e365]
+                    - generic [ref=f12e366]: "단위: 개"
+                  - generic [ref=f12e367]:
+                    - generic [ref=f12e368]:
+                      - generic [ref=f12e369]: 의사소통
+                      - generic [ref=f12e372]:
+                        - text: "3"
+                        - generic [ref=f12e373]: 개 (33%)
+                    - generic [ref=f12e374]:
+                      - generic [ref=f12e375]: 목표달성
+                      - generic [ref=f12e378]:
+                        - text: "1"
+                        - generic [ref=f12e379]: 개 (11%)
+                    - generic [ref=f12e380]:
+                      - generic [ref=f12e381]: 자기관리
+                      - generic [ref=f12e384]:
+                        - text: "1"
+                        - generic [ref=f12e385]: 개 (11%)
+                    - generic [ref=f12e386]:
+                      - generic [ref=f12e387]: 협업
+                      - generic [ref=f12e390]:
+                        - text: "1"
+                        - generic [ref=f12e391]: 개 (11%)
+                    - generic [ref=f12e392]:
+                      - generic [ref=f12e393]: 문제해결
+                      - generic [ref=f12e396]:
+                        - text: "1"
+                        - generic [ref=f12e397]: 개 (11%)
+                    - generic [ref=f12e398]:
+                      - generic [ref=f12e399]: 창의적 사고
+                      - generic [ref=f12e402]:
+                        - text: "1"
+                        - generic [ref=f12e403]: 개 (11%)
+                    - generic [ref=f12e404]:
+                      - generic [ref=f12e405]: 성과창출
+                      - generic [ref=f12e408]:
+                        - text: "1"
+                        - generic [ref=f12e409]: 개 (11%)
+                - generic [ref=f12e410]:
+                  - generic [ref=f12e411]:
+                    - heading "많이 작성한 행동지표 (역량별)" [level=3] [ref=f12e412]
+                    - generic [ref=f12e413]: "단위: 개"
+                  - generic [ref=f12e414]:
+                    - generic [ref=f12e415]:
+                      - generic [ref=f12e416]: 의사소통
+                      - generic [ref=f12e419]:
+                        - text: "9"
+                        - generic [ref=f12e420]: 개 (39%)
+                    - generic [ref=f12e421]:
+                      - generic [ref=f12e422]: 목표달성
+                      - generic [ref=f12e425]:
+                        - text: "3"
+                        - generic [ref=f12e426]: 개 (13%)
+                    - generic [ref=f12e427]:
+                      - generic [ref=f12e428]: 문제해결
+                      - generic [ref=f12e431]:
+                        - text: "3"
+                        - generic [ref=f12e432]: 개 (13%)
+                    - generic [ref=f12e433]:
+                      - generic [ref=f12e434]: 자기관리
+                      - generic [ref=f12e437]:
+                        - text: "2"
+                        - generic [ref=f12e438]: 개 (9%)
+                    - generic [ref=f12e439]:
+                      - generic [ref=f12e440]: 협업
+                      - generic [ref=f12e443]:
+                        - text: "2"
+                        - generic [ref=f12e444]: 개 (9%)
+                    - generic [ref=f12e445]:
+                      - generic [ref=f12e446]: 창의적 사고
+                      - generic [ref=f12e449]:
+                        - text: "2"
+                        - generic [ref=f12e450]: 개 (9%)
+                    - generic [ref=f12e451]:
+                      - generic [ref=f12e452]: 성과창출
+                      - generic [ref=f12e455]:
+                        - text: "2"
+                        - generic [ref=f12e456]: 개 (9%)
+              - generic [ref=f12e457]:
+                - generic [ref=f12e458]:
+                  - heading "역량 분류별 비중" [level=3] [ref=f12e460]
+                  - generic [ref=f12e461]:
+                    - generic [ref=f12e462]:
+                      - img [ref=f12e463]
+                      - generic [ref=f12e469]:
+                        - generic [ref=f12e470]: 전체
+                        - generic [ref=f12e471]: 13건
+                    - generic [ref=f12e472]:
+                      - generic [ref=f12e473]:
+                        - generic [ref=f12e475]: 대인
+                        - generic [ref=f12e476]: 38%
+                        - generic [ref=f12e477]: (5)
+                      - generic [ref=f12e478]:
+                        - generic [ref=f12e480]: 개인
+                        - generic [ref=f12e481]: 23%
+                        - generic [ref=f12e482]: (3)
+                      - generic [ref=f12e483]:
+                        - generic [ref=f12e485]: 사고
+                        - generic [ref=f12e486]: 15%
+                        - generic [ref=f12e487]: (2)
+                      - generic [ref=f12e488]:
+                        - generic [ref=f12e490]: 결과
+                        - generic [ref=f12e491]: 23%
+                        - generic [ref=f12e492]: (3)
+                - generic [ref=f12e493]:
+                  - heading "주간 체크인 및 실행 추이" [level=3] [ref=f12e495]
+                  - generic [ref=f12e496]:
+                    - generic [ref=f12e497]:
+                      - generic [ref=f12e498]: 체크인율(%)
+                      - generic [ref=f12e500]: 평균 진행률(%)
+                    - img [ref=f12e502]:
+                      - generic [ref=f12e504]: "0"
+                      - generic [ref=f12e506]: "25"
+                      - generic [ref=f12e508]: "50"
+                      - generic [ref=f12e510]: "75"
+                      - generic [ref=f12e512]: "100"
+                      - generic [ref=f12e513]: 4/21~4/27
+                      - generic [ref=f12e514]: 4/28~5/4
+                      - generic [ref=f12e515]: 5/5~5/11
+                      - generic [ref=f12e516]: 5/12~5/18
+                      - generic [ref=f12e517]: 5/19~5/25
+                      - generic [ref=f12e518]: 5/20~5/26
+                      - generic [ref=f12e519]:
+                        - generic [ref=f12e523]: "45"
+                        - generic [ref=f12e526]: "52"
+                        - generic [ref=f12e529]: "58"
+                        - generic [ref=f12e532]: "64"
+                        - generic [ref=f12e535]: "68"
+                        - generic [ref=f12e538]: "50"
+                      - generic [ref=f12e539]:
+                        - generic [ref=f12e543]: "42"
+                        - generic [ref=f12e546]: "45"
+                        - generic [ref=f12e549]: "48"
+                        - generic [ref=f12e552]: "53"
+                        - generic [ref=f12e555]: "57"
+                        - generic [ref=f12e558]: "56"
+              - generic [ref=f12e559]:
+                - generic [ref=f12e560]:
+                  - heading "참여자별 목표 입력 현황총 8명" [level=3] [ref=f12e561]:
+                    - text: 참여자별 목표 입력 현황
+                    - generic [ref=f12e562]: 총 8명
+                  - button "엑셀 다운로드" [ref=f12e563]:
+                    - img [ref=f12e564]
+                    - text: 엑셀 다운로드
+                - table [ref=f12e568]:
+                  - rowgroup [ref=f12e569]:
+                    - row "이름 그룹 코칭목표 행동지표 진행률 이번주 체크인 최근 체크인 프로젝트" [ref=f12e570]:
+                      - columnheader "이름" [ref=f12e571]
+                      - columnheader "그룹" [ref=f12e572]
+                      - columnheader "코칭목표" [ref=f12e573]
+                      - columnheader "행동지표" [ref=f12e574]
+                      - columnheader "진행률" [ref=f12e575]
+                      - columnheader "이번주 체크인" [ref=f12e576]
+                      - columnheader "최근 체크인" [ref=f12e577]
+                      - columnheader "프로젝트" [ref=f12e578]
+                  - rowgroup [ref=f12e579]:
+                    - row "김 김지연 영업1팀 2 6 53% 미완료 2024.05.17 리더십 성장 프로젝트" [ref=f12e580]:
+                      - cell "김 김지연" [ref=f12e581]:
+                        - generic [ref=f12e582]:
+                          - generic [ref=f12e583]: 김
+                          - generic [ref=f12e584]: 김지연
+                      - cell "영업1팀" [ref=f12e585]
+                      - cell "2" [ref=f12e586]
+                      - cell "6" [ref=f12e587]
+                      - cell "53%" [ref=f12e588]:
+                        - generic [ref=f12e592]: 53%
+                      - cell "미완료" [ref=f12e593]
+                      - cell "2024.05.17" [ref=f12e594]
+                      - cell "리더십 성장 프로젝트" [ref=f12e595]
+                    - row "이 이도윤 마케팅팀 1 2 58% 완료 2024.05.24 리더십 성장 프로젝트" [ref=f12e596]:
+                      - cell "이 이도윤" [ref=f12e597]:
+                        - generic [ref=f12e598]:
+                          - generic [ref=f12e599]: 이
+                          - generic [ref=f12e600]: 이도윤
+                      - cell "마케팅팀" [ref=f12e601]
+                      - cell "1" [ref=f12e602]
+                      - cell "2" [ref=f12e603]
+                      - cell "58%" [ref=f12e604]:
+                        - generic [ref=f12e608]: 58%
+                      - cell "완료" [ref=f12e609]
+                      - cell "2024.05.24" [ref=f12e610]
+                      - cell "리더십 성장 프로젝트" [ref=f12e611]
+                    - row "박 박서준 HR팀 1 2 70% 완료 2024.05.23 리더십 성장 프로젝트" [ref=f12e612]:
+                      - cell "박 박서준" [ref=f12e613]:
+                        - generic [ref=f12e614]:
+                          - generic [ref=f12e615]: 박
+                          - generic [ref=f12e616]: 박서준
+                      - cell "HR팀" [ref=f12e617]
+                      - cell "1" [ref=f12e618]
+                      - cell "2" [ref=f12e619]
+                      - cell "70%" [ref=f12e620]:
+                        - generic [ref=f12e624]: 70%
+                      - cell "완료" [ref=f12e625]
+                      - cell "2024.05.23" [ref=f12e626]
+                      - cell "리더십 성장 프로젝트" [ref=f12e627]
+                    - row "최 최유리 경영지원팀 1 2 52% 미완료 2024.05.16 성과 향상 프로젝트" [ref=f12e628]:
+                      - cell "최 최유리" [ref=f12e629]:
+                        - generic [ref=f12e630]:
+                          - generic [ref=f12e631]: 최
+                          - generic [ref=f12e632]: 최유리
+                      - cell "경영지원팀" [ref=f12e633]
+                      - cell "1" [ref=f12e634]
+                      - cell "2" [ref=f12e635]
+                      - cell "52%" [ref=f12e636]:
+                        - generic [ref=f12e640]: 52%
+                      - cell "미완료" [ref=f12e641]
+                      - cell "2024.05.16" [ref=f12e642]
+                      - cell "성과 향상 프로젝트" [ref=f12e643]
+                    - row "정 정민호 개발팀 1 3 40% 완료 2024.05.24 성과 향상 프로젝트" [ref=f12e644]:
+                      - cell "정 정민호" [ref=f12e645]:
+                        - generic [ref=f12e646]:
+                          - generic [ref=f12e647]: 정
+                          - generic [ref=f12e648]: 정민호
+                      - cell "개발팀" [ref=f12e649]
+                      - cell "1" [ref=f12e650]
+                      - cell "3" [ref=f12e651]
+                      - cell "40%" [ref=f12e652]:
+                        - generic [ref=f12e656]: 40%
+                      - cell "완료" [ref=f12e657]
+                      - cell "2024.05.24" [ref=f12e658]
+                      - cell "성과 향상 프로젝트" [ref=f12e659]
+                    - row "한 한지우 디자인팀 1 2 66% 완료 2024.05.22 성과 향상 프로젝트" [ref=f12e660]:
+                      - cell "한 한지우" [ref=f12e661]:
+                        - generic [ref=f12e662]:
+                          - generic [ref=f12e663]: 한
+                          - generic [ref=f12e664]: 한지우
+                      - cell "디자인팀" [ref=f12e665]
+                      - cell "1" [ref=f12e666]
+                      - cell "2" [ref=f12e667]
+                      - cell "66%" [ref=f12e668]:
+                        - generic [ref=f12e672]: 66%
+                      - cell "완료" [ref=f12e673]
+                      - cell "2024.05.22" [ref=f12e674]
+                      - cell "성과 향상 프로젝트" [ref=f12e675]
+                    - row "오 오세훈 영업2팀 1 2 48% 미완료 - 리더십 성장 프로젝트" [ref=f12e676]:
+                      - cell "오 오세훈" [ref=f12e677]:
+                        - generic [ref=f12e678]:
+                          - generic [ref=f12e679]: 오
+                          - generic [ref=f12e680]: 오세훈
+                      - cell "영업2팀" [ref=f12e681]
+                      - cell "1" [ref=f12e682]
+                      - cell "2" [ref=f12e683]
+                      - cell "48%" [ref=f12e684]:
+                        - generic [ref=f12e688]: 48%
+                      - cell "미완료" [ref=f12e689]
+                      - cell "-" [ref=f12e690]
+                      - cell "리더십 성장 프로젝트" [ref=f12e691]
+                    - row "윤 윤아름 재무팀 1 4 68% 미완료 - 성과 향상 프로젝트" [ref=f12e692]:
+                      - cell "윤 윤아름" [ref=f12e693]:
+                        - generic [ref=f12e694]:
+                          - generic [ref=f12e695]: 윤
+                          - generic [ref=f12e696]: 윤아름
+                      - cell "재무팀" [ref=f12e697]
+                      - cell "1" [ref=f12e698]
+                      - cell "4" [ref=f12e699]
+                      - cell "68%" [ref=f12e700]:
+                        - generic [ref=f12e704]: 68%
+                      - cell "미완료" [ref=f12e705]
+                      - cell "-" [ref=f12e706]
+                      - cell "성과 향상 프로젝트" [ref=f12e707]
+            - complementary [ref=f12e708]:
+              - generic [ref=f12e709]:
+                - generic [ref=f12e710]:
+                  - img [ref=f12e711]
+                  - heading "주요 인사이트" [level=3] [ref=f12e713]
+                - list [ref=f12e714]:
+                  - listitem [ref=f12e715]:
+                    - generic [ref=f12e717]:
+                      - text: 대인 역량 목표가 전체의
+                      - generic [ref=f12e718]: 38%
+                      - text: 로 가장 많아, 해당 역량 개발 니즈가 큽니다.
+                  - listitem [ref=f12e719]:
+                    - generic [ref=f12e721]:
+                      - text: 이번 주 체크인율은
+                      - generic [ref=f12e722]: 50%
+                      - text: (4/8명)이며, 평균 진행률은
+                      - generic [ref=f12e723]: 56%
+                      - text: 입니다.
+                  - listitem [ref=f12e724]:
+                    - generic [ref=f12e726]:
+                      - text: 코치 피드백 완료율은
+                      - generic [ref=f12e727]: 50%
+                      - text: 로, 미완료 체크인에 대한 피드백이 필요합니다.
+                  - listitem [ref=f12e728]:
+                    - generic [ref=f12e730]: 체크인율과 진행률이 지속적으로 상승 추세를 보이고 있습니다.
+              - generic [ref=f12e731]:
+                - generic [ref=f12e732]:
+                  - img [ref=f12e733]
+                  - heading "추천 활용" [level=3] [ref=f12e735]
+                - list [ref=f12e736]:
+                  - listitem [ref=f12e737]:
+                    - generic [ref=f12e739]: 대인 역량 강화 프로그램을 우선 기획해 보세요.
+                  - listitem [ref=f12e740]:
+                    - generic [ref=f12e742]: 피드백·경청 관련 실습형 워크숍을 추천합니다.
+                  - listitem [ref=f12e743]:
+                    - generic [ref=f12e745]: 우수 사례를 공유하여 실행 확산을 유도하세요.
+              - generic [ref=f12e746]:
+                - img [ref=f12e747]
+                - text: 피코치의 체크인, 코치의 피드백, 목표 위저드 입력이 이 대시보드 수치에 즉시 반영됩니다. 상단 역할을 전환해 확인해 보세요.
+  - button "Open Next.js Dev Tools" [ref=f12e161] [cursor=pointer]:
+    - img [ref=f12e162]
+  - alert [ref=f12e165]

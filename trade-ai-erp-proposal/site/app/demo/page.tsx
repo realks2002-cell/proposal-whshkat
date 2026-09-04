@@ -128,7 +128,7 @@ export default function DashboardPage() {
           <Link href="/demo/shipments" className="flex items-center gap-1 text-[12px] font-medium text-[#326891] hover:underline">전체 보기 <ArrowRight className="h-3 w-3" /></Link>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-xs whitespace-nowrap">
+          <table className="w-full text-[13px] whitespace-nowrap">
             <thead>
               <tr className="border-b-2 border-[#121212] text-[11px] font-bold text-[#121212]">
                 <Th>선적번호</Th><Th>프로젝트</Th><Th>선명</Th><Th>구간</Th><Th>ETD</Th><Th>ETA</Th><Th>상태</Th>
@@ -155,10 +155,10 @@ export default function DashboardPage() {
 }
 
 function Th({ children }: { children: React.ReactNode }) {
-  return <th className="px-3 py-2 text-left font-semibold">{children}</th>;
+  return <th className="px-4 py-2.5 text-left font-semibold">{children}</th>;
 }
 function Td({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return <td className={`px-3 py-2.5 ${className}`}>{children}</td>;
+  return <td className={`px-4 py-3 ${className}`}>{children}</td>;
 }
 
 function shiftMonth({ y, m }: { y: number; m: number }, delta: number) {

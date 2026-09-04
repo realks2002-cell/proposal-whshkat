@@ -1,0 +1,618 @@
+- generic [active] [ref=f63e1]:
+  - main [ref=f63e2]:
+    - complementary [ref=f63e3]:
+      - generic [ref=f63e4]: 거래처·주문 관리
+      - navigation [ref=f63e11]:
+        - paragraph [ref=f63e12]: 제안 목차
+        - list [ref=f63e13]:
+          - listitem [ref=f63e14]:
+            - link "개요" [ref=f63e15] [cursor=pointer]:
+              - /url: "#hero"
+          - listitem [ref=f63e21]:
+            - link "현재 상황" [ref=f63e22] [cursor=pointer]:
+              - /url: "#problem"
+          - listitem [ref=f63e25]:
+            - link "해결 구조" [ref=f63e26] [cursor=pointer]:
+              - /url: "#flow"
+          - listitem [ref=f63e29]:
+            - link "핵심 기능" [ref=f63e30] [cursor=pointer]:
+              - /url: "#features"
+          - listitem [ref=f63e41]:
+            - link "기술 스택" [ref=f63e42] [cursor=pointer]:
+              - /url: "#stack"
+          - listitem [ref=f63e47]:
+            - link "작업 범위" [ref=f63e48] [cursor=pointer]:
+              - /url: "#scope"
+          - listitem [ref=f63e52]:
+            - link "개발 일정" [ref=f63e53] [cursor=pointer]:
+              - /url: "#timeline"
+          - listitem [ref=f63e58]:
+            - link "관리·보고" [ref=f63e59] [cursor=pointer]:
+              - /url: "#report"
+          - listitem [ref=f63e63]:
+            - link "요구사항 정의" [ref=f63e64] [cursor=pointer]:
+              - /url: "#discovery"
+          - listitem [ref=f63e68]:
+            - link "협업·확인" [ref=f63e69] [cursor=pointer]:
+              - /url: "#collaboration"
+          - listitem [ref=f63e72]:
+            - link "견적" [ref=f63e73] [cursor=pointer]:
+              - /url: "#estimate"
+          - listitem [ref=f63e76]:
+            - link "유사 프로젝트" [ref=f63e77] [cursor=pointer]:
+              - /url: "#portfolio"
+          - listitem [ref=f63e81]:
+            - link "유지보수" [ref=f63e82] [cursor=pointer]:
+              - /url: "#maintenance"
+      - link "견적 보기" [ref=f63e87] [cursor=pointer]:
+        - /url: "#estimate"
+    - generic [ref=f63e91]:
+      - paragraph [ref=f63e92]: Wishket Proposal · 기계 제조사 맞춤형 관리 프로그램
+      - heading "엑셀과 흩어진 기록을 · 하나의 업무 시스템으로" [level=1] [ref=f63e93]: 엑셀과 흩어진 기록을 ·하나의 업무 시스템으로
+      - paragraph [ref=f63e94]: 이 프로젝트의 핵심은 "전화·문자로 흩어져 있던 소모품 주문과 얼마예요에 갇힌 데이터를, 거래처부터 견적서까지 하나로 이어지는 관리 프로그램으로 옮기는 것"으로 이해했습니다. 진짜 관건은 화면의 화려함이 아니라, 지금까지 미리 정해두지 못한 요구사항을 미팅과 실제 업무를 통해 정확히 듣고, 진행 중 추가되는 요구까지 흔들림 없이 반영하는 것입니다.
+      - generic [ref=f63e95]:
+        - generic [ref=f63e96]:
+          - paragraph [ref=f63e97]: 총 기간
+          - paragraph [ref=f63e98]: 70일
+        - generic [ref=f63e99]:
+          - paragraph [ref=f63e100]: 견적
+          - paragraph [ref=f63e101]: 2,200만원
+        - generic [ref=f63e102]:
+          - paragraph [ref=f63e103]: 스택
+          - paragraph [ref=f63e104]: 웹 기반 프로그램
+        - generic [ref=f63e105]:
+          - paragraph [ref=f63e106]: 핵심
+          - paragraph [ref=f63e107]: 요구사항 정의력
+      - paragraph [ref=f63e109]:
+        - generic [ref=f63e110]:
+          - generic [ref=f63e111]: 정
+          - generic [ref=f63e112]: 밀
+          - generic [ref=f63e113]: 한
+          - generic [ref=f63e114]: 기
+          - generic [ref=f63e115]: 획
+          - generic [ref=f63e116]: 이
+          - generic [ref=f63e117]: 없
+          - generic [ref=f63e118]: 어
+          - generic [ref=f63e119]: 도
+          - generic [ref=f63e120]: ","
+          - generic [ref=f63e121]: 개
+          - generic [ref=f63e122]: 발
+          - generic [ref=f63e123]: 관
+          - generic [ref=f63e124]: 련
+          - generic [ref=f63e125]: 지
+          - generic [ref=f63e126]: 식
+          - generic [ref=f63e127]: 이
+          - generic [ref=f63e128]: 없
+          - generic [ref=f63e129]: 어
+          - generic [ref=f63e130]: 도
+          - generic [ref=f63e131]: .
+          - generic [ref=f63e132]: .
+          - generic [ref=f63e133]: .
+        - generic [ref=f63e134]:
+          - generic [ref=f63e135]: 저
+          - generic [ref=f63e136]: 희
+          - generic [ref=f63e137]: 와
+          - generic [ref=f63e138]: 함
+          - generic [ref=f63e139]: 께
+          - generic [ref=f63e140]: 라
+          - generic [ref=f63e141]: 면
+          - generic [ref=f63e142]: 가
+          - generic [ref=f63e143]: 능
+          - generic [ref=f63e144]: 합
+          - generic [ref=f63e145]: 니
+          - generic [ref=f63e146]: 다
+          - generic [ref=f63e147]: "!"
+          - generic [ref=f63e148]: "!"
+          - generic [ref=f63e149]: "!"
+    - generic [ref=f63e151]:
+      - generic [ref=f63e152]:
+        - paragraph [ref=f63e153]: Current Situation
+        - heading "지금 이런 상황이실 겁니다" [level=2] [ref=f63e154]
+      - paragraph [ref=f63e155]: "'얼마예요'로 견적서 · 거래명세서는 만들고 계시지만, 그 이후가 채워지지 않고 있습니다. 공고를 보고 정리한 현재 상황입니다."
+      - generic [ref=f63e156]:
+        - generic [ref=f63e158]:
+          - heading "전화·문자 주문이 기록으로 안 남습니다" [level=3] [ref=f63e164]
+          - paragraph [ref=f63e165]: 소모품 주문을 전화·문자로 받다 보니, 누가 언제 무엇을 주문했는지 담당자 머릿속과 메시지함에만 남습니다. 담당자가 자리를 비우면 확인할 방법이 없습니다.
+        - generic [ref=f63e167]:
+          - heading "얼마예요에서 데이터를 못 꺼냅니다" [level=3] [ref=f63e174]
+          - paragraph [ref=f63e175]: 견적서·거래명세서는 만들 수 있지만, 쌓인 데이터를 엑셀로 내려받을 수 없어 정리·분석·백업이 전부 막혀 있습니다.
+        - generic [ref=f63e177]:
+          - heading "검색이 안 됩니다" [level=3] [ref=f63e184]
+          - paragraph [ref=f63e185]: "\"지난달 그 거래처에 뭘 보냈더라\" 같은 질문에 답하려면 문자함과 메모를 뒤져야 합니다. 거래처·품목·기간으로 찾는 검색 자체가 없습니다."
+        - generic [ref=f63e187]:
+          - heading "재고와 출고가 따로 놉니다" [level=3] [ref=f63e195]
+          - paragraph [ref=f63e196]: 출고를 처리해도 재고 수량이 자동으로 줄지 않아, 실제 재고와 장부상 재고가 계속 어긋납니다.
+    - generic [ref=f63e198]:
+      - generic [ref=f63e199]:
+        - paragraph [ref=f63e200]: Solution Structure
+        - heading "거래처부터 집계까지, 하나의 흐름" [level=2] [ref=f63e201]
+      - paragraph [ref=f63e202]: 지금 따로 놀고 있는 거래처 · 품목 · 주문 · 재고 · 견적서를 한 흐름으로 잇습니다. 각 단계가 다음 단계로 정확히 이어지도록 설계하는 것이 이 시스템의 뼈대입니다.
+      - generic [ref=f63e203]:
+        - generic [ref=f63e205]:
+          - generic [ref=f63e206]: ①
+          - heading "거래처 관리" [level=3] [ref=f63e214]
+          - paragraph [ref=f63e215]: 거래처 정보 등록·조회
+        - generic [ref=f63e217]:
+          - generic [ref=f63e218]: ②
+          - heading "품목·단가" [level=3] [ref=f63e225]
+          - paragraph [ref=f63e226]: 품목·거래처별 단가 등록
+        - generic [ref=f63e228]:
+          - generic [ref=f63e229]: ③
+          - heading "주문 접수" [level=3] [ref=f63e235]
+          - paragraph [ref=f63e236]: 전화·문자 주문을 화면에 기록
+        - generic [ref=f63e238]:
+          - generic [ref=f63e239]: ④
+          - heading "출고·발송" [level=3] [ref=f63e252]
+          - paragraph [ref=f63e253]: 출고 처리 및 발송 내역 기록
+        - generic [ref=f63e255]:
+          - generic [ref=f63e256]: ⑤
+          - heading "재고" [level=3] [ref=f63e263]
+          - paragraph [ref=f63e264]: 출고 연동 자동 차감
+        - generic [ref=f63e266]:
+          - generic [ref=f63e267]: ⑥
+          - heading "견적서·명세서" [level=3] [ref=f63e273]
+          - paragraph [ref=f63e274]: 발행 · PDF · 이메일·문자 발송
+        - generic [ref=f63e276]:
+          - generic [ref=f63e277]: ⑦
+          - heading "집계·조회" [level=3] [ref=f63e282]
+          - paragraph [ref=f63e283]: 기간·거래처·품목별 통계·검색
+    - generic [ref=f63e285]:
+      - generic [ref=f63e286]:
+        - paragraph [ref=f63e287]: Core Features
+        - heading "핵심 기능 구현 방안" [level=2] [ref=f63e288]
+      - paragraph [ref=f63e289]: 핵심 기능을 6개 모듈로 나누어, 지금 흩어진 업무를 끊기지 않는 하나의 데이터 흐름으로 연결합니다.
+      - generic [ref=f63e290]:
+        - generic [ref=f63e292]:
+          - generic [ref=f63e298]:
+            - paragraph [ref=f63e299]: 01 · 주문 접수
+            - heading "전화·문자 주문을 화면에 바로 기록" [level=3] [ref=f63e300]
+          - list [ref=f63e301]:
+            - listitem [ref=f63e302]: 거래처 · 품목 · 수량 · 요청일을 한 화면에서 입력
+            - listitem [ref=f63e305]: 접수 즉시 이력으로 남아 언제든 다시 검색 가능
+            - listitem [ref=f63e308]: 담당자가 바뀌어도 주문 내역이 남아 인수인계 걱정 없음
+            - listitem [ref=f63e311]: 누락·중복 주문을 접수 단계에서 방지
+        - generic [ref=f63e315]:
+          - generic [ref=f63e323]:
+            - paragraph [ref=f63e324]: 02 · 거래처별 단가
+            - heading "거래처별 단가 자동 적용" [level=3] [ref=f63e325]
+          - list [ref=f63e326]:
+            - listitem [ref=f63e327]: 거래처마다 다른 소모품 단가를 미리 등록
+            - listitem [ref=f63e330]: 주문 접수 시 해당 거래처 단가가 자동으로 반영
+            - listitem [ref=f63e333]: 특별단가 · 할인율은 거래처별로 개별 설정
+            - listitem [ref=f63e336]: 담당자가 매번 단가를 확인하지 않아도 됨
+        - generic [ref=f63e340]:
+          - generic [ref=f63e353]:
+            - paragraph [ref=f63e354]: 03 · 재고 자동 차감
+            - heading "출고 시 재고 자동 차감" [level=3] [ref=f63e355]
+          - list [ref=f63e356]:
+            - listitem [ref=f63e357]: 출고 처리를 하면 해당 품목 재고가 자동으로 줄어듦
+            - listitem [ref=f63e360]: 재고 부족 품목은 화면에서 바로 확인
+            - listitem [ref=f63e363]: 발송 내역과 재고 수량이 항상 일치
+            - listitem [ref=f63e366]: 수기로 재고를 맞춰보는 작업이 사라짐
+        - generic [ref=f63e370]:
+          - generic [ref=f63e376]:
+            - paragraph [ref=f63e377]: 04 · 견적서 · 명세서
+            - heading "견적서·거래명세서 발행 및 발송" [level=3] [ref=f63e378]
+          - list [ref=f63e379]:
+            - listitem [ref=f63e380]: 프로그램에서 바로 견적서 · 거래명세서 생성
+            - listitem [ref=f63e383]: PDF로 다운로드하거나 이메일 · 문자로 즉시 발송
+            - listitem [ref=f63e386]: 지금 쓰시는 양식과 항목 구성을 그대로 유지
+            - listitem [ref=f63e389]: 발행 이력이 거래처 · 주문과 자동으로 연결
+        - generic [ref=f63e393]:
+          - generic [ref=f63e398]:
+            - paragraph [ref=f63e399]: 05 · 집계 · 엑셀
+            - heading "기간·거래처·품목별 집계와 엑셀 다운로드" [level=3] [ref=f63e400]
+          - list [ref=f63e401]:
+            - listitem [ref=f63e402]: 원하는 기간 · 거래처 · 품목 기준으로 집계 조회
+            - listitem [ref=f63e405]: 화면에서 바로 엑셀로 다운로드 (얼마예요에서 막혀 있던 기능)
+            - listitem [ref=f63e408]: 거래처명 · 품목명 · 기간으로 자유롭게 검색
+            - listitem [ref=f63e411]: 월말 정산 · 세무 자료 준비 시간을 크게 단축
+        - generic [ref=f63e415]:
+          - generic [ref=f63e421]:
+            - paragraph [ref=f63e422]: 06 · 발송 내역 추적
+            - heading "발송 내역 추적" [level=3] [ref=f63e423]
+          - list [ref=f63e424]:
+            - listitem [ref=f63e425]: 언제 · 어느 거래처에 · 무엇을 · 얼마나 보냈는지 이력 조회
+            - listitem [ref=f63e428]: 거래처별 발송 이력을 한 화면에서 확인
+            - listitem [ref=f63e431]: 재발송 · 재확인 요청이 와도 바로 대응
+            - listitem [ref=f63e434]: 출고 · 견적서 · 명세서 이력과 하나로 연결
+    - generic [ref=f63e438]:
+      - generic [ref=f63e439]:
+        - paragraph [ref=f63e440]: Why Web
+        - heading "웹 프로그램으로 만드는 이유" [level=2] [ref=f63e441]
+      - paragraph [ref=f63e442]: 사내에 전산 담당자가 없어도 부담 없이 쓰실 수 있도록, 별도 설치가 필요 없는 웹 프로그램으로 만듭니다.
+      - generic [ref=f63e443]:
+        - generic [ref=f63e444]:
+          - heading "설치가 필요 없습니다" [level=3] [ref=f63e449]
+          - paragraph [ref=f63e450]: 인터넷이 되는 사무실 어느 PC에서든 브라우저 주소창에 접속만 하면 바로 사용할 수 있습니다.
+        - generic [ref=f63e451]:
+          - heading "여러 PC에서 동시에 씁니다" [level=3] [ref=f63e458]
+          - paragraph [ref=f63e459]: 사무실 여러 자리에서 같은 시각에 접속해 같은 데이터를 함께 볼 수 있습니다.
+        - generic [ref=f63e460]:
+          - heading "수정 사항이 즉시 반영됩니다" [level=3] [ref=f63e465]
+          - paragraph [ref=f63e466]: 프로그램을 새로 설치하거나 파일을 주고받을 필요 없이, 업데이트가 접속하는 즉시 모든 PC에 반영됩니다.
+        - generic [ref=f63e467]:
+          - heading "자동으로 백업됩니다" [level=3] [ref=f63e472]
+          - paragraph [ref=f63e473]: 데이터가 클라우드 서버에 저장되어 PC 고장 · 분실과 무관하게 안전하게 보관됩니다.
+      - paragraph [ref=f63e474]: 다만 인터넷 연결이 필요합니다. 정전이나 인터넷 장애가 생기면 그 시간 동안은 접속이 어려울 수 있다는 점은 미리 말씀드립니다.
+      - generic [ref=f63e482]:
+        - generic [ref=f63e489]:
+          - paragraph [ref=f63e490]: 화면 (프론트엔드)
+          - paragraph [ref=f63e491]: 웹 브라우저에서 바로 쓰는 화면
+        - generic [ref=f63e497]:
+          - paragraph [ref=f63e498]: 데이터 저장 (서버 · DB)
+          - paragraph [ref=f63e499]: 클라우드 서버에 자동 저장 · 백업
+        - generic [ref=f63e505]:
+          - paragraph [ref=f63e506]: 엑셀 연동
+          - paragraph [ref=f63e507]: 조회 결과를 클릭 한 번에 엑셀로 다운로드
+        - generic [ref=f63e513]:
+          - paragraph [ref=f63e514]: 발행 · 발송
+          - paragraph [ref=f63e515]: 견적서 · 거래명세서 PDF 발급, 이메일 · 문자 발송
+      - generic [ref=f63e518]:
+        - generic [ref=f63e519]: order.company.app
+        - generic [ref=f63e525]:
+          - complementary [ref=f63e526]:
+            - generic [ref=f63e527]: 대시보드
+            - generic [ref=f63e528]: 거래처 관리
+            - generic [ref=f63e529]: 품목·단가
+            - generic [ref=f63e530]: 주문 접수
+            - generic [ref=f63e531]: 출고·발송
+            - generic [ref=f63e532]: 재고
+            - generic [ref=f63e533]: 견적서·명세서
+          - generic [ref=f63e534]:
+            - paragraph [ref=f63e535]: 주문 접수
+            - generic [ref=f63e536]:
+              - generic [ref=f63e537]:
+                - paragraph [ref=f63e538]: 오늘 접수
+                - paragraph [ref=f63e539]: 7건
+              - generic [ref=f63e540]:
+                - paragraph [ref=f63e541]: 발송 대기
+                - paragraph [ref=f63e542]: 3건
+              - generic [ref=f63e543]:
+                - paragraph [ref=f63e544]: 재고 부족 품목
+                - paragraph [ref=f63e545]: 2건
+              - generic [ref=f63e546]:
+                - paragraph [ref=f63e547]: 이번 달 견적
+                - paragraph [ref=f63e548]: 41건
+            - generic [ref=f63e549]:
+              - generic [ref=f63e550]:
+                - generic [ref=f63e551]: 거래처
+                - generic [ref=f63e552]: 품목
+                - generic [ref=f63e553]: 수량
+                - generic [ref=f63e554]: 상태
+              - generic [ref=f63e555]:
+                - generic [ref=f63e556]: 대성기계공업
+                - generic [ref=f63e557]: 베어링 세트 외 2
+                - generic [ref=f63e558]: "12"
+                - generic [ref=f63e559]: 출고완료
+              - generic [ref=f63e560]:
+                - generic [ref=f63e561]: 한일정밀
+                - generic [ref=f63e562]: 필터 카트리지
+                - generic [ref=f63e563]: "8"
+                - generic [ref=f63e564]: 출고대기
+              - generic [ref=f63e565]:
+                - generic [ref=f63e566]: 신영테크
+                - generic [ref=f63e567]: 구동벨트 A형
+                - generic [ref=f63e568]: "20"
+                - generic [ref=f63e569]: 접수
+              - generic [ref=f63e570]:
+                - generic [ref=f63e571]: 삼진기공
+                - generic [ref=f63e572]: 오일씰 외 1
+                - generic [ref=f63e573]: "15"
+                - generic [ref=f63e574]: 출고완료
+        - generic: 화면 예시 — 실제 화면은 기획 확정 단계에서 함께 정합니다
+      - paragraph [ref=f63e578]: "* 주요 화면 예시입니다. 세부 화면과 디자인은 기획 확정 단계에서 함께 정합니다."
+    - generic [ref=f63e580]:
+      - generic [ref=f63e581]:
+        - paragraph [ref=f63e582]: Scope
+        - heading "1차에 넣을 것 / 뒤로 미룰 것" [level=2] [ref=f63e583]
+      - generic [ref=f63e584]:
+        - paragraph [ref=f63e585]: 1차 포함 범위
+        - list [ref=f63e588]:
+          - listitem [ref=f63e589]: 거래처 관리 (등록 · 수정 · 검색)
+          - listitem [ref=f63e592]: 품목 · 단가 관리 (거래처별 단가 포함)
+          - listitem [ref=f63e595]: 주문 접수 (전화 · 문자 주문 기록)
+          - listitem [ref=f63e598]: 발송 · 출고 관리
+          - listitem [ref=f63e601]: 재고 관리 (출고 연동 자동 차감)
+          - listitem [ref=f63e604]: 견적서 · 거래명세서 발행 + PDF · 이메일 · 문자 발송
+          - listitem [ref=f63e607]: 기간 · 거래처 · 품목별 집계 · 조회 · 검색
+          - listitem [ref=f63e610]: 출력 · 엑셀 다운로드
+          - listitem [ref=f63e613]: 얼마예요 기존 데이터(거래처 · 품목 · 단가) 이전
+          - listitem [ref=f63e616]: 1년 무상 유지보수
+      - generic [ref=f63e619]:
+        - paragraph [ref=f63e620]: 뒤로 미루는 것과 그 이유
+        - generic [ref=f63e621]:
+          - generic [ref=f63e622]:
+            - heading "과거 문서 전량 스캔·이전" [level=3] [ref=f63e623]
+            - paragraph [ref=f63e624]: 지금 있는 문서를 전부 옮기는 대신, 실제 업무에서 자주 찾는 최근 데이터부터 우선 이전합니다. 나머지는 필요할 때 그때그때 추가하는 편이 시간 대비 효율적입니다.
+          - generic [ref=f63e625]:
+            - heading "문자 자동 발송 (주문 알림 등)" [level=3] [ref=f63e626]
+            - paragraph [ref=f63e627]: 얼마간 프로그램을 직접 써보시면서 어떤 알림이 정말 필요한지 확인한 뒤에 붙이는 것이 낭비가 없습니다.
+          - generic [ref=f63e628]:
+            - heading "세밀한 사용자 권한 관리" [level=3] [ref=f63e629]
+            - paragraph [ref=f63e630]: 지금은 소수 인원이 함께 쓰시는 구조라, 실제 조직이 어떻게 운영되는지 지켜본 뒤 필요한 만큼만 설계하는 것이 맞습니다.
+          - generic [ref=f63e631]:
+            - heading "회계 프로그램 연동" [level=3] [ref=f63e632]
+            - paragraph [ref=f63e633]: 현재 쓰고 계신 회계 처리 방식과 프로그램을 먼저 확인한 뒤 연동 여부를 정하는 것이 안전합니다.
+      - paragraph [ref=f63e634]: "산출물: 화면 설계서 · 디자인 시안 · 데이터 스키마 · 원본 소스코드 일체 · 운영 매뉴얼."
+    - generic [ref=f63e636]:
+      - generic [ref=f63e637]:
+        - paragraph [ref=f63e638]: Timeline
+        - heading "개발 일정 & 마일스톤 (70일)" [level=2] [ref=f63e639]
+      - paragraph [ref=f63e640]: 희망 일정에 맞춘 6단계. 업무 청취와 요구사항 확정을 가장 앞단(W1)에 못박아 후반 재작업을 막습니다. 각 단계 종료 시 동작하는 결과를 직접 보여드리고 검수합니다.
+      - generic [ref=f63e641]:
+        - generic [ref=f63e642]:
+          - generic [ref=f63e644]:
+            - generic [ref=f63e645]: W1 · Day 1–7
+            - generic [ref=f63e646]: 업무 청취 · 요구사항 확정 · 화면 설계 · 디자인 시안
+          - paragraph [ref=f63e647]: 실제 업무 순서를 따라가며 요구사항을 정리하고, 기능 · 화면 목록 문서와 디자인 시안을 확정합니다.
+        - generic [ref=f63e648]:
+          - generic [ref=f63e650]:
+            - generic [ref=f63e651]: W2–3 · Day 8–21
+            - generic [ref=f63e652]: 거래처 · 품목단가 · 주문 접수 개발
+          - paragraph [ref=f63e653]: 거래처 관리, 품목·단가(거래처별 단가 포함), 주문 접수 화면을 개발합니다.
+        - generic [ref=f63e654]:
+          - generic [ref=f63e656]:
+            - generic [ref=f63e657]: W4–5 · Day 22–35
+            - generic [ref=f63e658]: 출고 · 재고관리(자동 차감) 개발
+          - paragraph [ref=f63e659]: 발송·출고 처리와 연동한 재고 자동 차감 로직을 개발합니다.
+        - generic [ref=f63e660]:
+          - generic [ref=f63e662]:
+            - generic [ref=f63e663]: W6–7 · Day 36–49
+            - generic [ref=f63e664]: 견적서 · 명세서 발행/발송 + 집계 · 엑셀 다운로드 개발
+          - paragraph [ref=f63e665]: PDF 발행, 이메일·문자 발송, 기간·거래처·품목별 집계·검색·엑셀 다운로드를 개발합니다.
+        - generic [ref=f63e666]:
+          - generic [ref=f63e668]:
+            - generic [ref=f63e669]: W8 · Day 50–56
+            - generic [ref=f63e670]: 얼마예요 데이터 이전 + 통합 QA
+          - paragraph [ref=f63e671]: 기존 거래처·품목·단가 데이터를 이전하고 전체 기능을 통합 점검합니다.
+        - generic [ref=f63e672]:
+          - generic [ref=f63e674]:
+            - generic [ref=f63e675]: W9–10 · Day 57–70
+            - generic [ref=f63e676]: UAT · 최종 검수 · 배포 · 교육 · 핸드오버
+          - paragraph [ref=f63e677]: 실제 데이터로 직접 사용해 보시며 피드백을 반영하고, 최종 검수 후 배포·운영 교육·인계를 진행합니다.
+      - paragraph [ref=f63e678]: 진행 중 추가되는 요구사항은 아래 "요구사항을 함께 정해 가는 방법"의 교환 원칙에 따라 반영하며, 순수 범위 증가분에 한해 일정을 재협의합니다.
+    - generic [ref=f63e683]:
+      - generic [ref=f63e684]:
+        - paragraph [ref=f63e685]: Management & Reporting
+        - heading "이렇게 관리하고, 이렇게 보고합니다" [level=2] [ref=f63e686]
+      - generic [ref=f63e687]:
+        - generic [ref=f63e688]:
+          - paragraph [ref=f63e689]: 계약 후가 더 중요합니다. 진행 상황을 실데이터로 투명하게 보여드리고, 매주 정기 보고로 "지금 어디까지 됐는지"를 항상 확인하실 수 있게 합니다.
+          - generic [ref=f63e690]:
+            - generic [ref=f63e691]:
+              - heading "실시간 진행 대시보드" [level=3] [ref=f63e698]
+              - paragraph [ref=f63e699]: 진척률·일정·이슈를 언제든 열어 보실 수 있는 보드를 상시 제공합니다.
+            - generic [ref=f63e700]:
+              - heading "실데이터 기반 보고" [level=3] [ref=f63e705]
+              - paragraph [ref=f63e706]: 임의 수치가 아니라 실제 커밋·완료 항목·체크 결과로 진척을 보고합니다.
+            - generic [ref=f63e707]:
+              - heading "주간 정기 보고" [level=3] [ref=f63e713]
+              - paragraph [ref=f63e714]: 매주 정해진 요일에 (완료/계획/진행률/이슈)를 정리해 보내드립니다.
+            - generic [ref=f63e715]:
+              - heading "품질·리스크 가시화" [level=3] [ref=f63e719]
+              - paragraph [ref=f63e720]: 지연·리스크를 숨기지 않고 조기에 공유해 함께 대응합니다.
+        - generic [ref=f63e721]:
+          - generic [ref=f63e722]:
+            - generic [ref=f63e723]: 62%
+            - paragraph [ref=f63e728]: 전체 진척률
+            - paragraph [ref=f63e729]: 62% 완료
+          - generic [ref=f63e730]:
+            - paragraph [ref=f63e734]: 작업 상태
+            - paragraph [ref=f63e735]: 완료 50 · 진행 28 · 대기 22
+          - generic [ref=f63e736]:
+            - paragraph [ref=f63e746]: 주별 진행
+            - paragraph [ref=f63e747]: W1 → W10 누적
+          - generic [ref=f63e748]:
+            - generic [ref=f63e751]:
+              - generic [ref=f63e752]: 기획·설계
+              - generic [ref=f63e756]: 디자인
+              - generic [ref=f63e760]: 개발
+              - generic [ref=f63e764]: QA
+              - generic [ref=f63e768]: 배포
+            - paragraph [ref=f63e771]: 단계별 완료율
+            - paragraph [ref=f63e772]: 기획 → 배포
+      - paragraph [ref=f63e773]: "* 위 수치는 실제 제공되는 진행 리포트의 예시 화면이며, 특정 고객 데이터가 아닙니다."
+    - generic [ref=f63e775]:
+      - generic [ref=f63e776]:
+        - paragraph [ref=f63e777]: How We Define Requirements
+        - heading "요구사항을 함께 정해 가는 방법" [level=2] [ref=f63e778]
+      - paragraph [ref=f63e779]: "\"미팅에서 설명하는 업무 내용과 진행 중 추가되는 요구를 충분히 이해하고 반영해 주는 파트너인지\"가 가장 중요하다고 말씀하셨습니다. 그래서 요구사항을 한 번에 다 받아 적고 끝내지 않고, 아래 방식으로 함께 정해 나갑니다."
+      - generic [ref=f63e780]:
+        - generic [ref=f63e782]:
+          - generic [ref=f63e783]: "01"
+          - heading "하루 업무 순서를 그대로 따라가며 듣습니다" [level=3] [ref=f63e789]
+          - paragraph [ref=f63e790]: 미팅에서 전화를 받는 순간부터 출고까지, 실제 업무가 어떤 순서로 흘러가는지 그대로 따라가며 정리합니다.
+        - generic [ref=f63e792]:
+          - generic [ref=f63e793]: "02"
+          - heading "지금 쓰시는 엑셀·견적서 실물을 화면 설계 재료로 씁니다" [level=3] [ref=f63e799]
+          - paragraph [ref=f63e800]: 새로 상상해서 화면을 그리지 않고, 실제 쓰시는 엑셀·양식 그대로를 기준으로 화면을 설계합니다.
+        - generic [ref=f63e802]:
+          - generic [ref=f63e803]: "03"
+          - heading "1주 안에 기능·화면 목록을 문서로 확정합니다" [level=3] [ref=f63e810]
+          - paragraph [ref=f63e811]: 미팅에서 말로 오간 요구사항을 문서로 정리해 다시 확인받은 뒤 개발에 들어갑니다.
+        - generic [ref=f63e813]:
+          - generic [ref=f63e814]: "04"
+          - heading "추가 요구는 \"같은 규모 기능과 교환\" 하면 비용이 없습니다" [level=3] [ref=f63e820]
+          - paragraph [ref=f63e821]: 진행 중 새로 필요한 기능이 생기면, 비슷한 규모의 다른 기능과 맞바꾸는 경우 추가 비용 없이 반영합니다. 범위가 순수하게 늘어나는 경우에만 별도로 협의합니다.
+        - generic [ref=f63e823]:
+          - generic [ref=f63e824]: "05"
+          - heading "2주마다 실제로 동작하는 화면으로 확인하실 수 있습니다" [level=3] [ref=f63e830]
+          - paragraph [ref=f63e831]: 문서나 말이 아니라 직접 클릭해보시는 화면으로 "이게 맞다 / 아니다"를 그때그때 판단하실 수 있게 합니다.
+    - generic [ref=f63e833]:
+      - generic [ref=f63e834]:
+        - paragraph [ref=f63e835]: Collaboration
+        - heading "이렇게 소통하고, 단계마다 확인합니다" [level=2] [ref=f63e836]
+      - paragraph [ref=f63e837]: 프로젝트 진행 중 아래 방식으로 소통하며, 막연한 진행이 아니라 단계마다 결과물을 직접 보여드리고 확인받은 뒤 다음으로 넘어갑니다.
+      - generic [ref=f63e838]:
+        - generic [ref=f63e844]:
+          - paragraph [ref=f63e845]: 실시간 소통
+          - paragraph [ref=f63e846]: 카카오톡 · 전화
+        - generic [ref=f63e852]:
+          - paragraph [ref=f63e853]: 진행 상황 공유
+          - paragraph [ref=f63e854]: Notion
+        - generic [ref=f63e862]:
+          - paragraph [ref=f63e863]: 정기 미팅
+          - paragraph [ref=f63e864]: Google Meet (주 1회 + 수시)
+        - generic [ref=f63e869]:
+          - paragraph [ref=f63e870]: 오프라인
+          - paragraph [ref=f63e871]: 필요 시 대면 진행
+      - generic [ref=f63e872]:
+        - heading "단계별 고객 확인 프로세스" [level=3] [ref=f63e873]
+        - paragraph [ref=f63e874]: 매 단계마다 동작하는 결과물을 직접 보여드리고, 고객의 확인을 받은 뒤 다음 단계로 넘어갑니다.
+      - generic [ref=f63e875]:
+        - generic [ref=f63e877]:
+          - generic [ref=f63e878]: 1단계
+          - heading "킥오프 · 요구사항 확정" [level=3] [ref=f63e884]
+          - generic [ref=f63e885]:
+            - paragraph [ref=f63e886]:
+              - generic [ref=f63e887]: 산출물
+              - generic [ref=f63e888]: 요구사항 정의서, 전체 일정표(마일스톤)
+            - paragraph [ref=f63e889]:
+              - generic [ref=f63e890]: 고객 확인
+              - generic [ref=f63e891]: 만들 범위와 일정을 함께 검토하고 합의합니다.
+        - generic [ref=f63e893]:
+          - generic [ref=f63e894]: 2단계
+          - heading "디자인 시안 확정" [level=3] [ref=f63e903]
+          - generic [ref=f63e904]:
+            - paragraph [ref=f63e905]:
+              - generic [ref=f63e906]: 산출물
+              - generic [ref=f63e907]: 주요 화면 시안
+            - paragraph [ref=f63e908]:
+              - generic [ref=f63e909]: 고객 확인
+              - generic [ref=f63e910]: 시안을 보시고 색·레이아웃·흐름을 확정한 뒤 개발에 들어갑니다.
+        - generic [ref=f63e912]:
+          - generic [ref=f63e913]: 3단계
+          - heading "1차(핵심) 기능 개발" [level=3] [ref=f63e926]
+          - generic [ref=f63e927]:
+            - paragraph [ref=f63e928]:
+              - generic [ref=f63e929]: 산출물
+              - generic [ref=f63e930]: 1차 핵심 기능이 동작하는 테스트 주소(스테이징)
+            - paragraph [ref=f63e931]:
+              - generic [ref=f63e932]: 고객 확인
+              - generic [ref=f63e933]: 화상 미팅으로 데모를 시연하고, 직접 만져 보신 뒤 피드백을 반영합니다.
+        - generic [ref=f63e935]:
+          - generic [ref=f63e936]: 4단계
+          - heading "2차 기능 · 연동 개발" [level=3] [ref=f63e941]
+          - generic [ref=f63e942]:
+            - paragraph [ref=f63e943]:
+              - generic [ref=f63e944]: 산출물
+              - generic [ref=f63e945]: 2차 기능 · 외부 연동이 붙은 테스트 버전
+            - paragraph [ref=f63e946]:
+              - generic [ref=f63e947]: 고객 확인
+              - generic [ref=f63e948]: 같은 방식으로 데모·피드백을 한 번 더 거칩니다.
+        - generic [ref=f63e950]:
+          - generic [ref=f63e951]: 5단계
+          - heading "통합 점검 · 사용자 테스트(UAT)" [level=3] [ref=f63e958]
+          - generic [ref=f63e959]:
+            - paragraph [ref=f63e960]:
+              - generic [ref=f63e961]: 산출물
+              - generic [ref=f63e962]: 전체 기능이 연결된 최종 점검 버전
+            - paragraph [ref=f63e963]:
+              - generic [ref=f63e964]: 고객 확인
+              - generic [ref=f63e965]: 실제 데이터로 직접 사용해 보시고, 발견된 항목을 함께 정리합니다.
+        - generic [ref=f63e967]:
+          - generic [ref=f63e968]: 6단계
+          - heading "최종 검수 · 납품" [level=3] [ref=f63e974]
+          - generic [ref=f63e975]:
+            - paragraph [ref=f63e976]:
+              - generic [ref=f63e977]: 산출물
+              - generic [ref=f63e978]: 운영 환경 배포본, 사용 안내
+            - paragraph [ref=f63e979]:
+              - generic [ref=f63e980]: 고객 확인
+              - generic [ref=f63e981]: 인수 기준에 따라 최종 확인 후 인계해 드립니다.
+      - paragraph [ref=f63e982]: "* 진행 중에는 매주 정해진 요일에 (이번 주 완료 / 다음 주 계획 / 진행률 / 이슈)를 정리해 보내드리고, Notion 진행 보드를 상시 열어 드립니다."
+    - generic [ref=f63e984]:
+      - generic [ref=f63e985]:
+        - paragraph [ref=f63e986]: Estimate
+        - heading "견적" [level=2] [ref=f63e987]
+      - generic [ref=f63e988]:
+        - generic [ref=f63e989]:
+          - generic [ref=f63e990]:
+            - paragraph [ref=f63e991]: 업무 청취 · 요구사항 확정 · 화면 설계 · 디자인 시안 (W1)
+            - paragraph [ref=f63e992]: 실제 업무 순서 청취 · 기능·화면 목록 문서화 · 시안
+          - generic [ref=f63e993]: 2,000,000원
+        - generic [ref=f63e994]:
+          - generic [ref=f63e995]:
+            - paragraph [ref=f63e996]: 거래처 · 품목단가 · 주문 접수 개발
+            - paragraph [ref=f63e997]: 거래처 관리, 거래처별 단가, 주문 접수
+          - generic [ref=f63e998]: 5,500,000원
+        - generic [ref=f63e999]:
+          - generic [ref=f63e1000]:
+            - paragraph [ref=f63e1001]: 출고 · 재고관리(자동 차감) 개발
+            - paragraph [ref=f63e1002]: 발송·출고 처리, 재고 자동 차감
+          - generic [ref=f63e1003]: 4,000,000원
+        - generic [ref=f63e1004]:
+          - generic [ref=f63e1005]:
+            - paragraph [ref=f63e1006]: 견적서 · 명세서 발행/발송 + 집계 · 엑셀 다운로드
+            - paragraph [ref=f63e1007]: PDF 발행, 이메일·문자 발송, 집계·검색·엑셀
+          - generic [ref=f63e1008]: 5,500,000원
+        - generic [ref=f63e1009]:
+          - generic [ref=f63e1010]:
+            - paragraph [ref=f63e1011]: 얼마예요 데이터 이전 + 통합 QA
+            - paragraph [ref=f63e1012]: 거래처·품목·단가 데이터 이전, 통합 점검
+          - generic [ref=f63e1013]: 2,500,000원
+        - generic [ref=f63e1014]:
+          - generic [ref=f63e1015]:
+            - paragraph [ref=f63e1016]: UAT · 최종 검수 · 배포 · 교육 · 핸드오버
+            - paragraph [ref=f63e1017]: 사용자 테스트, 배포, 운영 교육, 인계
+          - generic [ref=f63e1018]: 2,500,000원
+        - generic [ref=f63e1019]:
+          - generic [ref=f63e1020]: 총 금액
+          - generic [ref=f63e1021]: 22,000,000원
+      - paragraph [ref=f63e1022]: 위 견적은 "1차에 넣을 것"으로 정리한 범위 기준이며, 순수 범위 증가가 발생하는 추가 요구는 별도 협의합니다.
+    - generic [ref=f63e1027]:
+      - generic [ref=f63e1028]:
+        - paragraph [ref=f63e1029]: Similar Work
+        - heading "유사 프로젝트" [level=2] [ref=f63e1030]
+      - paragraph [ref=f63e1031]: 이번 과업의 뼈대인 "거래처 → 품목·단가 → 주문 → 재고 → 정산" 흐름을 실제로 구축해 본 경험을 말씀드립니다.
+      - generic [ref=f63e1032]:
+        - generic [ref=f63e1034]:
+          - heading "Us-mil · 미 정부조달 입찰정보 수집 · 분석 B2B SaaS" [level=3] [ref=f63e1039]
+          - paragraph [ref=f63e1040]: 외부에서 들어온 대량 데이터를 쌓고, 기간 · 분류 · 금액 등 여러 조건으로 검색해 월별 추이와 분포를 집계하며, 조회 결과를 엑셀로 내려받는 시스템입니다. 이번 과업의 "거래처별 · 품목별 집계, 기간별 조회 · 검색, 엑셀 다운로드"와 같은 성격의 작업입니다.
+        - generic [ref=f63e1042]:
+          - heading "예성 · 건설 노무 · 현장관리 종합 플랫폼" [level=3] [ref=f63e1046]
+          - paragraph [ref=f63e1047]: 발주 건을 등록해 상태를 단계별로 추적하고 발주서를 자동 생성하며, 계약서를 템플릿으로 만들어 전자서명 후 PDF로 발행하고 대량 엑셀 파일을 자동 생성 · 일괄 다운로드하도록 구축했습니다. 주문 상태관리와 견적서 · 거래명세서 발행에 직접 대응합니다.
+        - generic [ref=f63e1049]:
+          - heading "행복안심동행 · 돌봄 O2O 매칭 · 결제 플랫폼" [level=3] [ref=f63e1055]
+          - paragraph [ref=f63e1056]: 대상에 따라 다른 단가를 적용하는 동적 가격 관리와 20개가 넘는 관리자 화면, 문자 자동발송을 구축했습니다. 이번 과업의 "거래처별로 다른 단가"와 "문자 발송" 요구에 대응합니다.
+    - generic [ref=f63e1058]:
+      - generic [ref=f63e1059]:
+        - paragraph [ref=f63e1060]: After Service
+        - heading "납품 후 유지보수 약속" [level=2] [ref=f63e1061]
+      - paragraph [ref=f63e1062]: 납품으로 끝나지 않습니다. 아래 내용을 계약서에 명시하고 이행합니다.
+      - generic [ref=f63e1063]:
+        - generic [ref=f63e1065]:
+          - paragraph [ref=f63e1071]: 품질 보증
+          - heading "납품 후 무한책임 무상 수정" [level=3] [ref=f63e1072]
+          - paragraph [ref=f63e1073]: 납품 후 발생하는 품질 이슈에 대해서는 별도 비용 없이 무한책임을 지고 수정해 드립니다. (계약서에 보증)
+        - generic [ref=f63e1075]:
+          - paragraph [ref=f63e1083]: 무료 업그레이드
+          - heading "기능 개선 및 추가 요청 무상 지원" [level=3] [ref=f63e1084]
+          - paragraph [ref=f63e1085]: 간단한 기능 개선 및 추가 요청은 무상으로 지원해 드립니다.
+        - generic [ref=f63e1087]:
+          - paragraph [ref=f63e1093]: 서버 호스팅 1년 무료
+          - heading "서버 호스팅 비용 1년 무료" [level=3] [ref=f63e1094]
+          - paragraph [ref=f63e1095]: 당사 사용 서버 사용시, 서버 호스팅 비용을 1년간 저희가 부담합니다.
+        - generic [ref=f63e1097]:
+          - paragraph [ref=f63e1103]: 유지관리 1년 무료
+          - heading "유지관리 비용 1년 무료" [level=3] [ref=f63e1104]
+          - paragraph [ref=f63e1105]: 서버 점검, 보안 패치 등 운영 유지관리를 1년간 무료로 제공합니다.
+        - generic [ref=f63e1107]:
+          - paragraph [ref=f63e1112]: 역제안 무료 추가
+          - heading "개발자만 아는 유용하고 편리한 기능을 고객에게 역제안하여 무료 추가" [level=3] [ref=f63e1113]
+          - paragraph [ref=f63e1114]: 고객이 미처 생각하지 못한 유용한 기능을 개발자 관점에서 먼저 제안하고 무료로 추가합니다.
+        - generic [ref=f63e1116]:
+          - paragraph [ref=f63e1122]: 고도화 30% 할인
+          - heading "향후 고도화 필요시 가격대비 30% 낮은 비용으로 개발" [level=3] [ref=f63e1123]
+          - paragraph [ref=f63e1124]: 기능 고도화가 필요할 때 시장 가격 대비 30% 낮은 비용으로 개발합니다.
+    - generic [ref=f63e1126]:
+      - paragraph [ref=f63e1127]: Let's Start
+      - heading "70일 뒤, 전화·문자로 흩어지던 주문이 하나의 화면에서 관리됩니다" [level=2] [ref=f63e1128]: 70일 뒤, 전화·문자로 흩어지던 주문이하나의 화면에서 관리됩니다
+      - paragraph [ref=f63e1129]: 정해지지 않은 요구사항은 미팅에서 함께 정하고, 진행 중 추가되는 요구도 원칙을 갖고 반영해 드립니다. 궁금하신 점은 언제든 편하게 문의해 주세요.
+      - link "견적 다시 보기" [ref=f63e1130] [cursor=pointer]:
+        - /url: "#estimate"
+    - generic [ref=f63e1134]:
+      - paragraph [ref=f63e1135]: 거래처 · 품목 · 주문 · 재고 · 견적서 통합 관리 프로그램 · 신규 구축 제안서
+      - paragraph [ref=f63e1136]: 본 문서는 제안용이며, 세부 사항은 협의 후 확정됩니다.
+  - alert [ref=f63e1137]

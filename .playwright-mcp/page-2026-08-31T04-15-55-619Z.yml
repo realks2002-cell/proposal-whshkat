@@ -1,0 +1,180 @@
+- generic [active] [ref=f11e1]:
+  - banner [ref=f11e2]:
+    - generic [ref=f11e3]:
+      - generic [ref=f11e4]: 마
+      - generic [ref=f11e5]: 마음결
+    - navigation [ref=f11e6]:
+      - link "이용자 앱" [ref=f11e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f11e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f11e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f11e22]
+  - main [ref=f11e27]:
+    - generic [ref=f11e28]:
+      - complementary [ref=f11e29]:
+        - generic [ref=f11e30]:
+          - generic [ref=f11e31]: 관
+          - generic [ref=f11e32]:
+            - generic [ref=f11e33]: 마스터 관리자
+            - generic [ref=f11e34]: 운영팀
+        - navigation [ref=f11e35]:
+          - link "대시보드" [ref=f11e36] [cursor=pointer]:
+            - /url: /admin
+          - link "의사 회원 관리" [ref=f11e42] [cursor=pointer]:
+            - /url: /admin/doctors
+          - link "상담 관리" [ref=f11e47] [cursor=pointer]:
+            - /url: /admin/consults
+          - link "결제 · 정산" [ref=f11e51] [cursor=pointer]:
+            - /url: /admin/payments
+          - link "후기 관리" [ref=f11e55] [cursor=pointer]:
+            - /url: /admin/reviews
+          - link "처방 가능 성분" [ref=f11e60] [cursor=pointer]:
+            - /url: /admin/ingredients
+      - generic [ref=f11e65]:
+        - generic [ref=f11e67]:
+          - heading "후기 관리" [level=1] [ref=f11e68]
+          - paragraph [ref=f11e69]: 등록 후기 11건
+        - generic [ref=f11e70]:
+          - generic [ref=f11e71]:
+            - generic [ref=f11e72]: 전체 후기
+            - paragraph [ref=f11e75]: 11건
+          - generic [ref=f11e76]:
+            - generic [ref=f11e77]: 노출 중
+            - paragraph [ref=f11e80]: 10건
+          - generic [ref=f11e81]:
+            - generic [ref=f11e82]: 비노출
+            - paragraph [ref=f11e85]: 1건
+          - generic [ref=f11e86]:
+            - generic [ref=f11e87]: 평균 평점
+            - paragraph [ref=f11e90]: "4.55"
+        - generic [ref=f11e91]:
+          - button "전체" [ref=f11e92]
+          - button "노출" [ref=f11e93]
+          - button "비노출" [ref=f11e94]
+          - button "낮은 평점" [ref=f11e95]
+        - list [ref=f11e97]:
+          - listitem [ref=f11e98]:
+            - generic [ref=f11e99]:
+              - generic [ref=f11e100]:
+                - generic [ref=f11e112]: "5.0"
+                - generic [ref=f11e113]: 이**
+                - generic [ref=f11e114]: 김서윤
+                - generic [ref=f11e115]: 8월 24일 (월)
+              - generic [ref=f11e116]: 5분 만에 끝나는 진료만 받다가 30분을 온전히 이야기한 건 처음이었어요. 약 이야기보다 요즘 잠을 몇 시에 자는지부터 물어보셔서 오히려 마음이 놓였습니다.
+            - generic [ref=f11e117]:
+              - generic [ref=f11e118]: 노출
+              - switch "이** 후기 노출" [checked] [ref=f11e122]
+          - listitem [ref=f11e124]:
+            - generic [ref=f11e125]:
+              - generic [ref=f11e126]:
+                - generic [ref=f11e138]: "5.0"
+                - generic [ref=f11e139]: 정**
+                - generic [ref=f11e140]: 김서윤
+                - generic [ref=f11e141]: 8월 19일 (수)
+              - generic [ref=f11e142]: 휴직 이야기를 꺼냈을 때 판단하지 않고 들어주셨습니다. 다음 상담까지 뭘 해보면 좋을지 두 가지만 정해주신 게 도움이 됐어요.
+            - generic [ref=f11e143]:
+              - generic [ref=f11e144]: 노출
+              - switch "정** 후기 노출" [checked] [ref=f11e148]
+          - listitem [ref=f11e150]:
+            - generic [ref=f11e151]:
+              - generic [ref=f11e152]:
+                - generic [ref=f11e164]: "4.0"
+                - generic [ref=f11e165]: 김**
+                - generic [ref=f11e166]: 김서윤
+                - generic [ref=f11e167]: 8월 11일 (화)
+              - generic [ref=f11e168]: 예약 시간이 정확했고 통화 품질도 좋았습니다. 다만 제가 말이 길어져서 시간이 부족했는데 연장 기능을 몰라서 못 썼네요.
+            - generic [ref=f11e169]:
+              - generic [ref=f11e170]: 노출
+              - switch "김** 후기 노출" [checked] [ref=f11e174]
+          - listitem [ref=f11e176]:
+            - generic [ref=f11e177]:
+              - generic [ref=f11e178]:
+                - generic [ref=f11e190]: "5.0"
+                - generic [ref=f11e191]: 박**
+                - generic [ref=f11e192]: 박준호
+                - generic [ref=f11e193]: 8월 22일 (토)
+              - generic [ref=f11e194]: 지하철에서 공황이 오는 상황을 시간대별로 다 적어보게 하셨어요. 제 발작에 패턴이 있다는 걸 처음 알았습니다.
+            - generic [ref=f11e195]:
+              - generic [ref=f11e196]: 노출
+              - switch "박** 후기 노출" [checked] [ref=f11e200]
+          - listitem [ref=f11e202]:
+            - generic [ref=f11e203]:
+              - generic [ref=f11e204]:
+                - generic [ref=f11e216]: "4.0"
+                - generic [ref=f11e217]: 윤**
+                - generic [ref=f11e218]: 박준호
+                - generic [ref=f11e219]: 8월 15일 (토)
+              - generic [ref=f11e220]: 재진 15분이 짧을까 걱정했는데 지난 상담 내용을 이미 보고 계셔서 바로 본론으로 들어갈 수 있었습니다.
+            - generic [ref=f11e221]:
+              - generic [ref=f11e222]: 노출
+              - switch "윤** 후기 노출" [checked] [ref=f11e226]
+          - listitem [ref=f11e228]:
+            - generic [ref=f11e229]:
+              - generic [ref=f11e230]:
+                - generic [ref=f11e242]: "5.0"
+                - generic [ref=f11e243]: 서**
+                - generic [ref=f11e244]: 이하람
+                - generic [ref=f11e245]: 8월 26일 (수)
+              - generic [ref=f11e246]: 성인 ADHD 검사 결과를 항목마다 짚어가며 설명해 주셨습니다. 약을 시작할지 말지도 제 선택으로 남겨주셨어요.
+            - generic [ref=f11e247]:
+              - generic [ref=f11e248]: 노출
+              - switch "서** 후기 노출" [checked] [ref=f11e252]
+          - listitem [ref=f11e254]:
+            - generic [ref=f11e255]:
+              - generic [ref=f11e256]:
+                - generic [ref=f11e268]: "5.0"
+                - generic [ref=f11e269]: 강**
+                - generic [ref=f11e270]: 이하람
+                - generic [ref=f11e271]: 8월 8일 (토)
+              - generic [ref=f11e272]: 아이 진료로 시작했다가 제 상담까지 받게 됐습니다. 아이 말을 끊지 않고 끝까지 들어주시는 게 인상적이었어요.
+            - generic [ref=f11e273]:
+              - generic [ref=f11e274]: 노출
+              - switch "강** 후기 노출" [checked] [ref=f11e278]
+          - listitem [ref=f11e280]:
+            - generic [ref=f11e281]:
+              - generic [ref=f11e282]:
+                - generic [ref=f11e294]: "4.0"
+                - generic [ref=f11e295]: 오**
+                - generic [ref=f11e296]: 정민아
+                - generic [ref=f11e297]: 8월 20일 (목)
+              - generic [ref=f11e298]: 수면제를 3년 먹었는데 줄이는 일정을 표로 만들어 주셨습니다. 무작정 끊으라고 안 하셔서 좋았어요.
+            - generic [ref=f11e299]:
+              - generic [ref=f11e300]: 노출
+              - switch "오** 후기 노출" [checked] [ref=f11e304]
+          - listitem [ref=f11e306]:
+            - generic [ref=f11e307]:
+              - generic [ref=f11e308]:
+                - generic [ref=f11e320]: "5.0"
+                - generic [ref=f11e321]: 문**
+                - generic [ref=f11e322]: 최우진
+                - generic [ref=f11e323]: 8월 18일 (화)
+              - generic [ref=f11e324]: 말이 잘 안 나와서 한참 멈췄는데 기다려 주셨습니다. 사전 문진에 적었던 내용을 이미 읽고 계셔서 처음부터 설명 안 해도 됐어요.
+            - generic [ref=f11e325]:
+              - generic [ref=f11e326]: 노출
+              - switch "문** 후기 노출" [checked] [ref=f11e330]
+          - listitem [ref=f11e332]:
+            - generic [ref=f11e333]:
+              - generic [ref=f11e334]:
+                - generic [ref=f11e346]: "5.0"
+                - generic [ref=f11e347]: 배**
+                - generic [ref=f11e348]: 한지수
+                - generic [ref=f11e349]: 8월 25일 (화)
+              - generic [ref=f11e350]: 약 부작용으로 손이 떨린다고 하니 바로 용량을 조정해 주셨어요. 재진 간격도 제 상태에 맞춰 잡아주십니다.
+            - generic [ref=f11e351]:
+              - generic [ref=f11e352]: 노출
+              - switch "배** 후기 노출" [checked] [ref=f11e356]
+          - listitem [ref=f11e358]:
+            - generic [ref=f11e359]:
+              - generic [ref=f11e360]:
+                - generic [ref=f11e372]: "3.0"
+                - generic [ref=f11e373]: 신**
+                - generic [ref=f11e374]: 한지수
+                - generic [ref=f11e375]: 8월 5일 (수)
+                - generic [ref=f11e376]: 비노출
+              - generic [ref=f11e382]: 상담 자체는 만족스러웠지만 예약 시간보다 4분 늦게 연결됐습니다.
+            - generic [ref=f11e383]:
+              - generic [ref=f11e384]: 비노출
+              - switch "신** 후기 노출" [ref=f11e390]
+  - button "Open Next.js Dev Tools" [ref=f11e397] [cursor=pointer]

@@ -1,0 +1,60 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: 마
+      - generic [ref=e5]: 마음결
+    - navigation [ref=e6]:
+      - link "이용자 앱" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: 9:41
+      - generic [ref=e590]:
+        - generic [ref=e591]:
+          - button "뒤로" [ref=e592]
+          - generic [ref=e595]: 결제
+        - generic [ref=e602]:
+          - paragraph [ref=e603]: 김서윤 · 마음결정신건강의학과의원
+          - generic [ref=e604]:
+            - generic [ref=e605]:
+              - generic [ref=e606]: 유형
+              - generic [ref=e607]: 초진 · 30분
+            - generic [ref=e608]:
+              - generic [ref=e609]: 일시
+              - generic [ref=e610]: 9월 2일 (수) 14:00
+            - generic [ref=e611]:
+              - generic [ref=e612]: 문진
+              - generic [ref=e613]: 증상 1개 · 복용 중인 약 없음
+        - generic [ref=e614]:
+          - heading "결제 수단" [level=2] [ref=e615]
+          - generic [ref=e616]:
+            - button "신한카드 체크 **** **** **** 4412" [ref=e617]:
+              - generic [ref=e620]:
+                - generic [ref=e621]: 신한카드 체크
+                - generic [ref=e622]: "**** **** **** 4412"
+            - button "현대카드 신용 **** **** **** 9037" [ref=e625]:
+              - generic [ref=e628]:
+                - generic [ref=e629]: 현대카드 신용
+                - generic [ref=e630]: "**** **** **** 9037"
+            - button "카카오뱅크 체크 **** **** **** 2258" [ref=e632]:
+              - generic [ref=e635]:
+                - generic [ref=e636]: 카카오뱅크 체크
+                - generic [ref=e637]: "**** **** **** 2258"
+        - generic [ref=e640]:
+          - generic [ref=e641]:
+            - generic [ref=e642]: 상담료 (초진 30분)
+            - generic [ref=e643]: 66,000원
+          - generic [ref=e644]:
+            - generic [ref=e645]: 플랫폼 이용료
+            - generic [ref=e646]: 0원
+          - generic [ref=e648]:
+            - generic [ref=e649]: 총 결제 금액
+            - generic [ref=e650]: 66,000원
+        - button "66,000원 결제하기" [ref=e652]
+  - button "Open Next.js Dev Tools" [ref=e430] [cursor=pointer]
+  - alert [ref=e434]

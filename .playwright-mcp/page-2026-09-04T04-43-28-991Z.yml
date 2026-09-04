@@ -1,0 +1,55 @@
+- generic [active] [ref=f48e1]:
+  - generic [ref=f48e2]:
+    - complementary [ref=f48e3]:
+      - generic [ref=f48e10]:
+        - generic [ref=f48e11]: DUST MONITOR
+        - generic [ref=f48e12]: Road PM Sensing
+      - navigation [ref=f48e13]:
+        - link "실시간 현황" [ref=f48e14] [cursor=pointer]:
+          - /url: /
+        - link "측정 이력" [ref=f48e17] [cursor=pointer]:
+          - /url: /data
+    - main [ref=f48e21]:
+      - generic [ref=f48e22]:
+        - generic [ref=f48e23]:
+          - heading "측정 이력" [level=1] [ref=f48e25]
+          - button "CSV 다운로드" [disabled] [ref=f48e27]
+        - generic [ref=f48e31]:
+          - heading "조회 조건" [level=2] [ref=f48e37]
+          - generic [ref=f48e39]:
+            - generic [ref=f48e40]:
+              - generic [ref=f48e41]: 장치
+              - combobox "장치" [ref=f48e42]
+            - generic [ref=f48e43]:
+              - generic [ref=f48e44]: 시작
+              - textbox "시작" [ref=f48e45]: 2026-09-03
+            - generic [ref=f48e46]:
+              - generic [ref=f48e47]: 종료
+              - textbox "종료" [ref=f48e48]: 2026-09-04
+            - generic [ref=f48e49]:
+              - generic [ref=f48e50]: 집계 단위
+              - generic [ref=f48e51]:
+                - button "원본" [ref=f48e52]
+                - button "1분" [ref=f48e53]
+                - button "10분" [ref=f48e54]
+                - button "1시간" [ref=f48e55]
+        - generic [ref=f48e56]:
+          - generic [ref=f48e57]:
+            - generic [ref=f48e61]:
+              - heading "원본 측정값" [level=2] [ref=f48e62]
+              - paragraph [ref=f48e63]: 총 0건
+            - generic [ref=f48e64]: 조회 중
+          - table [ref=f48e68]:
+            - rowgroup [ref=f48e69]:
+              - row [ref=f48e70]:
+                - columnheader "측정 시각" [ref=f48e71]
+                - columnheader "PM1.0" [ref=f48e72]
+                - columnheader "PM2.5" [ref=f48e73]
+                - columnheader "PM10" [ref=f48e74]
+                - columnheader "온도" [ref=f48e75]
+                - columnheader "습도" [ref=f48e76]
+                - columnheader "0.3㎛↑" [ref=f48e77]
+                - columnheader "0.5㎛↑" [ref=f48e78]
+            - rowgroup
+  - button "Open Next.js Dev Tools" [ref=f48e84] [cursor=pointer]
+  - alert [ref=f48e88]

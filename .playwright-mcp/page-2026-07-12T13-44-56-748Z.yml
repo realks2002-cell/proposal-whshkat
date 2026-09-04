@@ -1,0 +1,112 @@
+- generic [ref=f15e1]:
+  - generic [ref=f15e2]:
+    - banner [ref=f15e3]:
+      - generic [ref=f15e4]:
+        - generic [ref=f15e5]:
+          - img [ref=f15e7]
+          - generic [ref=f15e10]:
+            - paragraph [ref=f15e11]: CoachHub
+            - paragraph [ref=f15e12]: B2B 코칭 관리 · 데모
+          - generic [ref=f15e13]: DEMO
+        - generic [ref=f15e14]:
+          - generic [ref=f15e15]:
+            - button "피코치" [active] [ref=f15e16]:
+              - img [ref=f15e17]
+              - generic [ref=f15e20]: 피코치
+            - button "코치" [ref=f15e21]:
+              - img [ref=f15e22]
+              - generic [ref=f15e34]: 코치
+            - button "관리자" [ref=f15e35]:
+              - img [ref=f15e36]
+              - generic [ref=f15e41]: 관리자
+          - button "초기화" [ref=f15e42]:
+            - img [ref=f15e43]
+            - generic [ref=f15e46]: 초기화
+    - generic [ref=f15e48]:
+      - img [ref=f15e49]
+      - paragraph [ref=f15e51]: 로그인·DB 없이 동작하는 샘플 데이터 데모입니다. 입력한 내용은 이 브라우저(localStorage)에만 저장되며, 상단 역할을 바꿔 체크인 → 피드백 → 대시보드 집계가 실시간으로 연동되는 과정을 확인할 수 있습니다.
+    - main [ref=f15e52]:
+      - generic [ref=f15e690]:
+        - generic [ref=f15e691]:
+          - generic [ref=f15e692]: 9:41
+          - generic [ref=f15e693]:
+            - img [ref=f15e694]
+            - img [ref=f15e699]
+            - img [ref=f15e701]
+        - generic [ref=f15e706]:
+          - generic [ref=f15e708]:
+            - generic [ref=f15e709]:
+              - paragraph [ref=f15e710]: (주)하우컴퍼니 · 영업1팀
+              - heading "김지연님, 오늘도 한 걸음 🌱" [level=2] [ref=f15e711]
+            - generic [ref=f15e712]:
+              - generic [ref=f15e713]:
+                - heading "나의 코칭목표" [level=3] [ref=f15e714]
+                - button "전체 보기" [ref=f15e715]
+              - generic [ref=f15e716]:
+                - generic [ref=f15e717]:
+                  - img [ref=f15e718]
+                  - generic [ref=f15e721]:
+                    - generic [ref=f15e722]: 60%
+                    - generic [ref=f15e723]: 전체 진척도
+                - generic [ref=f15e724]:
+                  - paragraph [ref=f15e725]: 구성원과의 소통을 높이고 심리적 안전감을 만든다
+                  - generic [ref=f15e727]: 대인 · 의사소통
+                  - paragraph [ref=f15e728]: 시작 5점 → 기대 8점 · 목표 2개
+            - generic [ref=f15e729]:
+              - heading "이번 주 체크인" [level=3] [ref=f15e731]
+              - generic [ref=f15e732]:
+                - generic [ref=f15e733]:
+                  - img [ref=f15e735]
+                  - generic [ref=f15e744]:
+                    - generic [ref=f15e746]: 미작성
+                    - paragraph [ref=f15e748]: 2024.05.20 ~ 2024.05.26 · 마감 5/26 (일)
+                - button "작성하기" [ref=f15e749]
+            - generic [ref=f15e750]:
+              - generic [ref=f15e751]:
+                - heading "핵심 행동지표" [level=3] [ref=f15e752]
+                - generic [ref=f15e753]: 6개
+              - generic [ref=f15e754]:
+                - generic [ref=f15e755]:
+                  - generic [ref=f15e756]: "1"
+                  - paragraph [ref=f15e758]: 회의 시작 시 팀원 의견을 먼저 묻는다
+                  - generic [ref=f15e759]: 주 1회
+                - generic [ref=f15e760]:
+                  - generic [ref=f15e761]: "2"
+                  - paragraph [ref=f15e763]: 구성원이 말할 때 중간에 끊지 않고 끝까지 듣는다
+                  - generic [ref=f15e764]: 매일
+                - generic [ref=f15e765]:
+                  - generic [ref=f15e766]: "3"
+                  - paragraph [ref=f15e768]: 주 1회 팀원에게 구체적으로 칭찬한다
+                  - generic [ref=f15e769]: 주 1회
+            - generic [ref=f15e770]:
+              - heading "최근 코치 피드백" [level=3] [ref=f15e772]
+              - generic [ref=f15e774]:
+                - generic [ref=f15e775]:
+                  - generic [ref=f15e776]:
+                    - generic [ref=f15e777]: 질문
+                    - generic [ref=f15e778]: 김서연 코치
+                  - generic [ref=f15e779]: 2024.05.18
+                - paragraph [ref=f15e780]: 팀원들이 의견을 말하지 않았을 때, 어떤 질문을 던져볼 수 있을까요? 다음 회의에서는 '다른 관점이 있을까요?'라는 질문을 먼저 사용해보세요.
+                - paragraph [ref=f15e781]:
+                  - img [ref=f15e782]
+                  - text: "다음 세션: 의견을 이끌어내는 질문 방법"
+          - navigation [ref=f15e785]:
+            - generic [ref=f15e786]:
+              - button "홈" [ref=f15e787]:
+                - img [ref=f15e788]
+                - text: 홈
+              - button "목표/지표" [ref=f15e791]:
+                - img [ref=f15e792]
+                - text: 목표/지표
+              - button "체크인" [ref=f15e796]:
+                - img [ref=f15e797]
+                - text: 체크인
+              - button "알림" [ref=f15e801]:
+                - img [ref=f15e802]
+                - text: 알림
+              - button "마이" [ref=f15e805]:
+                - img [ref=f15e806]
+                - text: 마이
+  - button "Open Next.js Dev Tools" [ref=f15e180] [cursor=pointer]:
+    - img [ref=f15e181]
+  - alert [ref=f15e686]

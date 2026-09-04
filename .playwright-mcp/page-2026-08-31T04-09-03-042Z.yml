@@ -1,0 +1,75 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: 마
+      - generic [ref=e5]: 마음결
+    - navigation [ref=e6]:
+      - link "이용자 앱" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: 9:41
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - button "뒤로" [ref=e313]
+          - generic [ref=e316]: 의사 상세
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - generic [ref=e319]: 김
+            - generic [ref=e320]:
+              - heading "김서윤" [level=1] [ref=e321]
+              - paragraph [ref=e322]: 마음결정신건강의학과의원
+              - generic [ref=e323]:
+                - generic [ref=e335]: "4.9"
+                - generic [ref=e336]: 후기 217
+          - generic [ref=e337]:
+            - generic [ref=e338]: 우울
+            - generic [ref=e339]: 번아웃
+            - generic [ref=e340]: 불면
+          - paragraph [ref=e341]: 약을 늘리기 전에 생활 리듬부터 함께 정리합니다. 처음 오시는 분께는 30분을 온전히 씁니다.
+        - generic [ref=e342]:
+          - heading "상담료" [level=2] [ref=e343]
+          - generic [ref=e344]:
+            - generic [ref=e345]:
+              - paragraph [ref=e346]: 초진 · 30분
+              - paragraph [ref=e347]: 66,000원
+            - generic [ref=e348]:
+              - paragraph [ref=e349]: 재진 · 15분
+              - paragraph [ref=e350]: 38,000원
+        - generic [ref=e351]:
+          - heading "상담 가능 시간" [level=2] [ref=e352]
+          - paragraph [ref=e353]: 평일 10:00 - 20:00 / 토 10:00 - 14:00
+          - paragraph [ref=e357]: 서울 마포 · 마음결정신건강의학과의원
+        - generic [ref=e361]:
+          - heading "약력" [level=2] [ref=e362]
+          - list [ref=e363]:
+            - listitem [ref=e364]: 연세대학교 의과대학 졸업
+            - listitem [ref=e366]: 세브란스병원 정신건강의학과 전문의
+            - listitem [ref=e368]: 대한우울조울병학회 정회원
+            - listitem [ref=e370]: 現 마음결정신건강의학과의원 원장
+        - generic [ref=e372]:
+          - heading "후기 3" [level=2] [ref=e373]
+          - list [ref=e374]:
+            - listitem [ref=e375]:
+              - generic [ref=e376]:
+                - generic [ref=e388]: 이**
+                - generic [ref=e389]: 8월 24일 (월)
+              - paragraph [ref=e390]: 5분 만에 끝나는 진료만 받다가 30분을 온전히 이야기한 건 처음이었어요. 약 이야기보다 요즘 잠을 몇 시에 자는지부터 물어보셔서 오히려 마음이 놓였습니다.
+            - listitem [ref=e391]:
+              - generic [ref=e392]:
+                - generic [ref=e404]: 정**
+                - generic [ref=e405]: 8월 19일 (수)
+              - paragraph [ref=e406]: 휴직 이야기를 꺼냈을 때 판단하지 않고 들어주셨습니다. 다음 상담까지 뭘 해보면 좋을지 두 가지만 정해주신 게 도움이 됐어요.
+            - listitem [ref=e407]:
+              - generic [ref=e408]:
+                - generic [ref=e420]: 김**
+                - generic [ref=e421]: 8월 11일 (화)
+              - paragraph [ref=e422]: 예약 시간이 정확했고 통화 품질도 좋았습니다. 다만 제가 말이 길어져서 시간이 부족했는데 연장 기능을 몰라서 못 썼네요.
+        - button "상담 예약하기" [ref=e424]
+  - button "Open Next.js Dev Tools" [ref=e430] [cursor=pointer]
+  - alert [ref=e434]

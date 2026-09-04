@@ -1,0 +1,167 @@
+- generic [active] [ref=f10e1]:
+  - banner [ref=f10e2]:
+    - generic [ref=f10e3]:
+      - generic [ref=f10e4]: 마
+      - generic [ref=f10e5]: 마음결
+    - navigation [ref=f10e6]:
+      - link "이용자 앱" [ref=f10e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f10e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f10e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f10e22]
+  - main [ref=f10e27]:
+    - generic [ref=f10e28]:
+      - complementary [ref=f10e29]:
+        - generic [ref=f10e30]:
+          - generic [ref=f10e31]: 관
+          - generic [ref=f10e32]:
+            - generic [ref=f10e33]: 마스터 관리자
+            - generic [ref=f10e34]: 운영팀
+        - navigation [ref=f10e35]:
+          - link "대시보드" [ref=f10e36] [cursor=pointer]:
+            - /url: /admin
+          - link "의사 회원 관리" [ref=f10e42] [cursor=pointer]:
+            - /url: /admin/doctors
+          - link "상담 관리" [ref=f10e47] [cursor=pointer]:
+            - /url: /admin/consults
+          - link "결제 · 정산" [ref=f10e51] [cursor=pointer]:
+            - /url: /admin/payments
+          - link "후기 관리" [ref=f10e55] [cursor=pointer]:
+            - /url: /admin/reviews
+          - link "처방 가능 성분" [ref=f10e60] [cursor=pointer]:
+            - /url: /admin/ingredients
+      - generic [ref=f10e65]:
+        - generic [ref=f10e67]:
+          - heading "처방 가능 성분" [level=1] [ref=f10e68]
+          - paragraph [ref=f10e69]: 여기서 끈 성분은 의사 웹 처방전 화면에서 선택할 수 없습니다
+        - generic [ref=f10e70]:
+          - generic [ref=f10e71]:
+            - generic [ref=f10e72]: 전체 성분
+            - paragraph [ref=f10e75]: 15종
+          - generic [ref=f10e76]:
+            - generic [ref=f10e77]: 처방 허용
+            - paragraph [ref=f10e80]: 11종
+          - generic [ref=f10e81]:
+            - generic [ref=f10e82]: 처방 제한
+            - paragraph [ref=f10e85]: 4종
+        - generic [ref=f10e86]:
+          - generic [ref=f10e87]:
+            - heading "항우울제 (SSRI)" [level=2] [ref=f10e89]
+            - list [ref=f10e90]:
+              - listitem [ref=f10e91]:
+                - generic [ref=f10e92]:
+                  - generic [ref=f10e93]: 에스시탈로프람
+                  - generic [ref=f10e95]: 우울·불안 1차 선택
+                - switch "에스시탈로프람 처방 허용" [checked] [ref=f10e96]
+              - listitem [ref=f10e98]:
+                - generic [ref=f10e99]:
+                  - generic [ref=f10e100]: 설트랄린
+                  - generic [ref=f10e102]: 우울·공황
+                - switch "설트랄린 처방 허용" [checked] [ref=f10e103]
+              - listitem [ref=f10e105]:
+                - generic [ref=f10e106]:
+                  - generic [ref=f10e107]: 플루옥세틴
+                  - generic [ref=f10e109]: 우울·강박
+                - switch "플루옥세틴 처방 허용" [checked] [ref=f10e110]
+          - generic [ref=f10e112]:
+            - heading "항우울제 (NDRI)" [level=2] [ref=f10e114]
+            - list [ref=f10e115]:
+              - listitem [ref=f10e116]:
+                - generic [ref=f10e117]:
+                  - generic [ref=f10e118]: 부프로피온
+                  - generic [ref=f10e120]: 무기력·집중저하 동반
+                - switch "부프로피온 처방 허용" [checked] [ref=f10e121]
+          - generic [ref=f10e123]:
+            - heading "항우울제 (NaSSA)" [level=2] [ref=f10e125]
+            - list [ref=f10e126]:
+              - listitem [ref=f10e127]:
+                - generic [ref=f10e128]:
+                  - generic [ref=f10e129]: 미르타자핀
+                  - generic [ref=f10e131]: 불면·식욕저하 동반
+                - switch "미르타자핀 처방 허용" [checked] [ref=f10e132]
+          - generic [ref=f10e134]:
+            - heading "항불안제" [level=2] [ref=f10e136]
+            - list [ref=f10e137]:
+              - listitem [ref=f10e138]:
+                - generic [ref=f10e139]:
+                  - generic [ref=f10e140]: 부스피론
+                  - generic [ref=f10e142]: 비의존성 항불안
+                - switch "부스피론 처방 허용" [checked] [ref=f10e143]
+          - generic [ref=f10e145]:
+            - heading "베타차단제" [level=2] [ref=f10e147]
+            - list [ref=f10e148]:
+              - listitem [ref=f10e149]:
+                - generic [ref=f10e150]:
+                  - generic [ref=f10e151]: 프로프라놀롤
+                  - generic [ref=f10e153]: 수행불안·수전증
+                - switch "프로프라놀롤 처방 허용" [checked] [ref=f10e154]
+          - generic [ref=f10e156]:
+            - heading "수면유도" [level=2] [ref=f10e158]
+            - list [ref=f10e159]:
+              - listitem [ref=f10e160]:
+                - generic [ref=f10e161]:
+                  - generic [ref=f10e162]: 트라조돈
+                  - generic [ref=f10e164]: 비벤조계 수면 보조
+                - switch "트라조돈 처방 허용" [checked] [ref=f10e165]
+              - listitem [ref=f10e167]:
+                - generic [ref=f10e168]:
+                  - generic [ref=f10e169]: 멜라토닌 서방정
+                  - generic [ref=f10e171]: 수면리듬 교정
+                - switch "멜라토닌 서방정 처방 허용" [checked] [ref=f10e172]
+          - generic [ref=f10e174]:
+            - heading "비정형 항정신병" [level=2] [ref=f10e176]
+            - list [ref=f10e177]:
+              - listitem [ref=f10e178]:
+                - generic [ref=f10e179]:
+                  - generic [ref=f10e180]: 쿠에티아핀
+                  - generic [ref=f10e182]: 저용량 수면·기분안정
+                - switch "쿠에티아핀 처방 허용" [checked] [ref=f10e183]
+          - generic [ref=f10e185]:
+            - heading "벤조디아제핀" [level=2] [ref=f10e187]
+            - list [ref=f10e188]:
+              - listitem [ref=f10e189]:
+                - generic [ref=f10e190]:
+                  - generic [ref=f10e191]:
+                    - generic [ref=f10e192]: 알프라졸람
+                    - generic [ref=f10e193]: 처방 불가
+                  - generic [ref=f10e194]: 향정신성 · 비대면 처방 제한
+                - switch "알프라졸람 처방 허용" [ref=f10e195]
+              - listitem [ref=f10e197]:
+                - generic [ref=f10e198]:
+                  - generic [ref=f10e199]:
+                    - generic [ref=f10e200]: 클로나제팜
+                    - generic [ref=f10e201]: 처방 불가
+                  - generic [ref=f10e202]: 향정신성 · 비대면 처방 제한
+                - switch "클로나제팜 처방 허용" [ref=f10e203]
+          - generic [ref=f10e205]:
+            - heading "수면유도 (향정)" [level=2] [ref=f10e207]
+            - list [ref=f10e208]:
+              - listitem [ref=f10e209]:
+                - generic [ref=f10e210]:
+                  - generic [ref=f10e211]:
+                    - generic [ref=f10e212]: 졸피뎀
+                    - generic [ref=f10e213]: 처방 불가
+                  - generic [ref=f10e214]: 향정신성 · 비대면 처방 제한
+                - switch "졸피뎀 처방 허용" [ref=f10e215]
+          - generic [ref=f10e217]:
+            - heading "ADHD 치료제 (향정)" [level=2] [ref=f10e219]
+            - list [ref=f10e220]:
+              - listitem [ref=f10e221]:
+                - generic [ref=f10e222]:
+                  - generic [ref=f10e223]:
+                    - generic [ref=f10e224]: 메틸페니데이트
+                    - generic [ref=f10e225]: 처방 불가
+                  - generic [ref=f10e226]: 향정신성 · 대면 초진 필수
+                - switch "메틸페니데이트 처방 허용" [ref=f10e227]
+          - generic [ref=f10e229]:
+            - heading "ADHD 치료제 (비향정)" [level=2] [ref=f10e231]
+            - list [ref=f10e232]:
+              - listitem [ref=f10e233]:
+                - generic [ref=f10e234]:
+                  - generic [ref=f10e235]: 아토목세틴
+                  - generic [ref=f10e237]: 비향정 ADHD 치료
+                - switch "아토목세틴 처방 허용" [checked] [ref=f10e238]
+  - button "Open Next.js Dev Tools" [ref=f10e245] [cursor=pointer]
+  - alert [ref=f10e249]

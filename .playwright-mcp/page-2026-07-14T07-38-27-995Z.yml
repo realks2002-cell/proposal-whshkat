@@ -1,0 +1,62 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e4]:
+    - generic [ref=f6e5]: 9:41
+    - generic [ref=f6e16]:
+      - generic [ref=f6e18]:
+        - banner [ref=f6e19]:
+          - generic [ref=f6e20]:
+            - heading "브랜드 어드민" [level=1] [ref=f6e21]
+            - generic [ref=f6e24]: 읽기전용
+          - paragraph [ref=f6e28]: MONO LABEL · 위젯 사용 지표 집계
+        - generic [ref=f6e29]:
+          - generic [ref=f6e30]:
+            - generic [ref=f6e31]: 추천 요청수 (7일)
+            - paragraph [ref=f6e36]: 1,285
+            - paragraph [ref=f6e37]: 위젯 노출→분석
+          - generic [ref=f6e38]:
+            - generic [ref=f6e39]: 구매 전환율
+            - paragraph [ref=f6e45]: 18.6%
+            - paragraph [ref=f6e46]: 추천→구매 클릭
+          - generic [ref=f6e47]:
+            - generic [ref=f6e48]: 평균 핏 점수
+            - paragraph [ref=f6e53]: 87점
+            - paragraph [ref=f6e54]: 추천 결과 평균
+          - generic [ref=f6e55]:
+            - generic [ref=f6e56]: 반품률 변화
+            - paragraph [ref=f6e64]: "-31%"
+            - paragraph [ref=f6e65]: 도입 전 대비
+        - generic [ref=f6e67]:
+          - paragraph [ref=f6e68]: 최근 7일 추천 요청
+          - generic [ref=f6e69]:
+            - generic [ref=f6e70]: 1일
+            - generic [ref=f6e72]: 2일
+            - generic [ref=f6e74]: 3일
+            - generic [ref=f6e76]: 4일
+            - generic [ref=f6e78]: 5일
+            - generic [ref=f6e80]: 6일
+            - generic [ref=f6e82]: 7일
+        - generic [ref=f6e85]:
+          - paragraph [ref=f6e86]: 추천 사이즈 분포
+          - generic [ref=f6e87]:
+            - generic [ref=f6e88]:
+              - generic [ref=f6e89]: S
+              - generic [ref=f6e92]: 18%
+            - generic [ref=f6e93]:
+              - generic [ref=f6e94]: M
+              - generic [ref=f6e97]: 41%
+            - generic [ref=f6e98]:
+              - generic [ref=f6e99]: L
+              - generic [ref=f6e102]: 29%
+            - generic [ref=f6e103]:
+              - generic [ref=f6e104]: XL
+              - generic [ref=f6e107]: 12%
+      - navigation [ref=f6e108]:
+        - generic [ref=f6e109]:
+          - link "스토어" [ref=f6e110] [cursor=pointer]:
+            - /url: /
+          - link "내 옷장" [ref=f6e115] [cursor=pointer]:
+            - /url: /closet
+          - link "어드민" [ref=f6e118] [cursor=pointer]:
+            - /url: /admin
+  - button "Open Next.js Dev Tools" [ref=f6e128] [cursor=pointer]
+  - alert [ref=f6e132]

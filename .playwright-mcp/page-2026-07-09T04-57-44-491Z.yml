@@ -1,0 +1,511 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e6] [cursor=pointer]: JOONGYONG| FORMFACTORY
+      - text: 
+      - generic [ref=e7]:
+        - link "브랜드 철학" [ref=e8] [cursor=pointer]:
+          - /url: "#about"
+        - link "주요서비스업무" [ref=e9] [cursor=pointer]:
+          - /url: "#services"
+        - link "녹취·증명 패키지" [ref=e10] [cursor=pointer]:
+          - /url: "#investigation"
+        - link "성공사례" [ref=e11] [cursor=pointer]:
+          - /url: "#success-cases"
+        - link "업무 프로세스" [ref=e12] [cursor=pointer]:
+          - /url: "#process"
+        - link "수임료 안내" [ref=e13] [cursor=pointer]:
+          - /url: "#pricing"
+        - link "FAQ" [ref=e14] [cursor=pointer]:
+          - /url: "#faq"
+        - link "후기작성" [ref=e15] [cursor=pointer]:
+          - /url: "#review-section"
+      - generic [ref=e16]:
+        - link " 비대면위임신청" [ref=e17] [cursor=pointer]:
+          - /url: "#application-form-wrapper"
+          - generic [ref=e18]: 
+          - text: 비대면위임신청
+        - link "📞 전화상담예약" [ref=e19] [cursor=pointer]:
+          - /url: "#application-form-wrapper"
+        - button "🚨 긴급 의뢰" [ref=e20] [cursor=pointer]
+    - text: 
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e34]:
+        - generic:
+          - img
+        - 'textbox "어떤 서면 작성이 필요하신가요? (예: 녹취록, 내용증명, 인허가 등)" [ref=e35]'
+      - link " 내 의뢰 진행 현황 조회 " [ref=e37] [cursor=pointer]:
+        - /url: "#client-tracker-section"
+        - generic [ref=e38]: 
+        - generic [ref=e39]: 내 의뢰 진행 현황 조회
+        - generic [ref=e40]: 
+      - generic [ref=e41] [cursor=pointer]:
+        - generic [ref=e42]: Explore More
+        - generic [ref=e44]: 
+    - generic [ref=e48]: "오늘의 위임: 0건"
+  - generic [ref=e50]:
+    - generic [ref=e52]:
+      - generic [ref=e54]:
+        - button "" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: 
+        - button "" [ref=e57] [cursor=pointer]:
+          - generic [ref=e58]: 
+      - generic:
+        - generic: 
+        - heading "JOONGYONG" [level=2]
+        - paragraph: Formfactory
+      - generic:
+        - generic:
+          - generic:
+            - generic: 
+            - generic: "[최종검수] 대표행정사 염수현"
+          - generic:
+            - generic: 
+            - text: "[국가자격] 행정사"
+          - generic:
+            - generic: 
+            - text: "[국가자격] 공인중개사"
+          - generic:
+            - generic: 
+            - text: "[한국금융연수원] 국가공인자산관리사(FP)"
+          - generic:
+            - generic: 
+            - text: "[대한행정사회] 민원행정상담사"
+          - generic:
+            - generic: 
+            - text: "[대한행정사회] 행정처분구제분석사"
+        - generic:
+          - generic:
+            - generic: 
+            - generic: "[최종검수] 대표행정사 염수현"
+          - generic:
+            - generic: 
+            - text: "[국가자격] 행정사"
+          - generic:
+            - generic: 
+            - text: "[국가자격] 공인중개사"
+          - generic:
+            - generic: 
+            - text: "[한국금융연수원] 국가공인자산관리사(FP)"
+          - generic:
+            - generic: 
+            - text: "[대한행정사회] 민원행정상담사"
+          - generic:
+            - generic: 
+            - text: "[대한행정사회] 행정처분구제분석사"
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - paragraph [ref=e63]: Our Philosophy & Story
+        - heading "\"문서 설계를 이야기 하지만, 사람을 먼저 생각합니다.\"" [level=3] [ref=e65]:
+          - text: "\"문서 설계를 이야기 하지만,"
+          - generic [ref=e66]: 사람을 먼저 생각합니다."
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e70]: 
+          - heading "전문 전담팀의 1차 정밀 설계" [level=4] [ref=e71]
+          - paragraph [ref=e72]:
+            - text: 모든 사건은 획일적으로 처리될 수 없습니다.
+            - text: 각 파트별 전문 문서 작성자가 의뢰인의 사안을 심층 분석하고, 객관적 사실관계와 입증 전략을 치밀하게 구성하여 빈틈없는 1차 논리 프레임을 구축합니다.
+        - generic [ref=e73]:
+          - generic [ref=e75]: 
+          - heading "대표행정사의 최종 교차 검증" [level=4] [ref=e76]
+          - paragraph [ref=e77]: 전담팀이 설계한 서면은 최종적으로 '대표 행정사'의 깐깐한 검수를 거칩니다. 수사기관과 관청을 설득할 수 있는지, 단 한 글자의 오차도 없는 검증된 서면만이 중용의 직인을 얻습니다.
+        - generic [ref=e78]:
+          - generic [ref=e80]: 
+          - heading "단순 대서를 넘어선 권리 완성" [level=4] [ref=e81]
+          - paragraph [ref=e82]: 단 한 치의 빈틈도 허용하지 않는 중용만의 무결점 서면 설계 시스템을 바탕으로, 거대한 제도의 벽과 불리한 상황 앞에서도 결코 무너지지 않는 압도적 논리를 완성해 냅니다.
+      - generic [ref=e83]:
+        - paragraph [ref=e84]: 치밀한 논리와 압도적 증명력의 완성
+        - generic [ref=e86]: FORMFACTORY 전문가 일동
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - heading "주요 서비스 안내" [level=2] [ref=e90]
+      - paragraph [ref=e91]: 각 센터의 카드를 클릭하시면 해당 서비스의 수임료 안내로 바로 이동합니다.
+    - generic [ref=e93]:
+      - generic [ref=e95]:
+        - generic [ref=e97]: 
+        - generic [ref=e98]:
+          - generic [ref=e99]: 현재 정상 운영 중
+          - heading "100% 비대면 스마트 서면 설계 시스템" [level=4] [ref=e100]
+          - paragraph [ref=e101]: 전국 어디서나 실시간 온라인 접수 및 전문가 즉시 검토
+      - generic [ref=e102]:
+        - generic [ref=e104]: 
+        - generic [ref=e105]:
+          - generic [ref=e106]: 2026년 8월 전격 오픈 예정
+          - heading "전문 행정사 오프라인 현장 출동 서비스" [level=4] [ref=e107]
+          - paragraph [ref=e108]: 현장 사실조사, 토지 수용지 확인, 증거 보존 업무
+    - paragraph [ref=e110]:
+      - generic [ref=e111]: 
+      - text: 모든 서류는 행정사법 제2조에 따라 적법하게 작성되며, 법률 대리 등 변호사법 위반 업무는 절대 수행하지 않습니다.
+  - generic [ref=e113]:
+    - generic [ref=e114]:
+      - heading "디지털 증거 입증 패키지" [level=2] [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117]: 녹취록
+        - generic [ref=e118]: +
+        - generic [ref=e119]: 프리미엄 USB
+        - generic [ref=e120]: +
+        - generic [ref=e121]: 사실확인증명서
+        - generic [ref=e122]: +
+        - generic [ref=e123]: 증거자료사본
+      - paragraph [ref=e124]: 법원과 수사기관을 설득하는 무결점의 설계!
+    - generic [ref=e126]:
+      - img "디지털 증거 입증 패키지" [ref=e128]
+      - generic [ref=e129]:
+        - generic [ref=e131]:
+          - generic [ref=e133]: 
+          - generic [ref=e134]:
+            - 'heading "[1단계: 내용의 시각화] 정밀 타격 녹취록" [level=4] [ref=e135]'
+            - paragraph [ref=e136]: 수사관과 판사는 수십 분의 음성 및 영상(CCTV, 인터넷 방송, 화상회의 등) 파일을 일일이 듣거나 보지 않습니다. 핵심 발언만을 텍스트로 추출하여 사건의 실체를 한눈에 파악하게 만드는 가장 날카로운 무기입니다.
+        - generic [ref=e138]:
+          - generic [ref=e140]: 
+          - generic [ref=e141]:
+            - 'heading "[2단계: 원본의 무결성] 프리미엄 카드형 USB" [level=4] [ref=e142]'
+            - paragraph [ref=e143]: 법적 증거로 채택되기 위한 제1조건은 '조작이 없었다는 원본의 무결성'입니다. 폼팩토리(FORMFACTORY) 전용 카드형 USB에 안전하게 보존된 원본 파일은 조작 의혹을 원천 차단합니다.
+        - generic [ref=e145]:
+          - generic [ref=e147]: 
+          - generic [ref=e148]:
+            - 'heading "[3단계: 객관적 권위 부여] 행정사 사실확인증명서" [level=4] [ref=e149]'
+            - paragraph [ref=e150]: 개인이 제출한 녹취는 주관적 주장에 불과합니다. 행정사법 제2조에 의거, 행정사사무소 중용(JOONGYONG)의 공식 직인이 찍힌 증명서가 결합되는 순간, 법적 효력을 갖춘 '제3자의 객관적 증거'로 격상됩니다.
+        - generic [ref=e152]:
+          - generic [ref=e154]: 
+          - generic [ref=e155]:
+            - 'heading "[4단계: 입증의 마침표] 증거자료사본" [level=4] [ref=e156]'
+            - paragraph [ref=e157]: 모든 증거가 누락 없이 법원과 수사기관에 전달되도록, 원본과 동일한 효력을 지닌 고화질 증거자료 사본을 완벽하게 편철하여 패키지를 완성합니다.
+    - generic [ref=e158]:
+      - paragraph [ref=e159]:
+        - generic [ref=e160]: 
+        - text: 일반 통화뿐만 아니라 블랙박스, 유튜브 영상, 기업 화상회의 등 특수 매체도 완벽한 패키지 설계가 가능합니다.
+      - button "[ 🏆 패키지 수임료 확인 및 즉시 신청하기 ]" [ref=e161] [cursor=pointer]
+  - generic [ref=e163]:
+    - generic [ref=e164]:
+      - heading " 주요 성공·해결 사례" [level=2] [ref=e165]:
+        - generic [ref=e166]: 
+        - text: 주요 성공·해결 사례
+      - paragraph [ref=e167]: 치밀한 논리와 전문성으로 만들어낸 중용의 실제 해결사례입니다.
+    - paragraph [ref=e172]:
+      - generic [ref=e173]: 
+      - strong [ref=e174]: 「개인정보 보호법」 및 「행정사법」 제23조(비밀엄수의 의무)
+      - text: 에 의거, 의뢰인 특정 방지를 위해 본 사례의 모든 데이터는 철저히 가명 처리 및 재구성되었습니다.
+      - text: 본 사례는 업무 전문성을 증명하기 위한 참고용 자료이며, 개별 사건의 구체적 사실관계에 따라 실제 결과는 상이할 수 있습니다.
+  - generic [ref=e176]:
+    - generic [ref=e177]:
+      - heading "비대면 업무 진행 프로세스" [level=2] [ref=e178]
+      - paragraph [ref=e179]: 체계적이고 정교한 중용의 서면 설계 과정을 안내해 드립니다.
+    - generic [ref=e181]:
+      - generic [ref=e183]:
+        - generic [ref=e184]: "01"
+        - heading "의뢰 신청" [level=4] [ref=e185]
+        - paragraph [ref=e186]:
+          - text: 홈페이지 또는 전화상담예약
+          - text: 비대면 수임 신청 접수
+      - generic [ref=e187]:
+        - generic [ref=e188]: "02"
+        - heading "검토 및 입금" [level=4] [ref=e189]
+        - paragraph [ref=e190]:
+          - text: 전문가 검토 후 수임료 및 맞춤형 소요 시간 브리핑
+          - text: 의뢰인 수락 후 결제 진행
+      - generic [ref=e191]:
+        - generic [ref=e192]: "03"
+        - heading "서면 설계" [level=4] [ref=e193]
+        - paragraph [ref=e194]:
+          - text: 관련 법리 검토 및 최적의 논리로 서면 작성 착수
+          - text: (일반 24~48시간 소요)
+      - generic [ref=e195]:
+        - generic [ref=e196]: "04"
+        - heading "초안 검토" [level=4] [ref=e197]
+        - paragraph [ref=e198]:
+          - text: 초안 발송 및 피드백 반영
+          - text: (긴급 즉시, 일반 1영업일 내)
+      - generic [ref=e199]:
+        - generic [ref=e200]: "05"
+        - heading "최종 발송" [level=4] [ref=e201]
+        - paragraph [ref=e202]:
+          - text: 완성본 온라인 전달 및
+          - text: 익일특송 우편 발송 지원
+    - generic [ref=e203]:
+      - generic [ref=e204]:
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - generic [ref=e208]: 
+            - heading "[일반 서면]" [level=5] [ref=e209]
+          - paragraph [ref=e210]: 24시간 ~ 최대 48시간 내 완성 (1~2 영업일)
+          - paragraph [ref=e211]: 대표행정사의 깐깐한 최종 교차 검증을 위한 최소한의 물리적 시간입니다.
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - generic [ref=e215]: 
+            - heading "[🚨 긴급 서면]" [level=5] [ref=e216]
+          - list [ref=e217]:
+            - listitem [ref=e218]:
+              - generic [ref=e219]: 
+              - generic [ref=e220]:
+                - strong [ref=e221]: "17시 이전 결제(입금) 시:"
+                - text: 당일 밤 11시까지 최우선 발송
+            - listitem [ref=e222]:
+              - generic [ref=e223]: 
+              - generic [ref=e224]:
+                - strong [ref=e225]: "17시 이후 결제(입금) 시:"
+                - text: 익일 정오(12시)까지 최우선 발송
+          - paragraph [ref=e226]: "(*발송 기준: 1차 설계된 서면 초안 PDF를 의미함*)"
+        - generic [ref=e227]:
+          - generic [ref=e228]:
+            - generic [ref=e230]: 
+            - heading "[복합 프로젝트]" [level=5] [ref=e231]
+          - paragraph [ref=e232]: 맞춤형 스케줄링
+          - paragraph [ref=e233]: 폐기물/인허가, 사업계획서 등 심층 분석 사안은 사전 검토 후 완벽한 결과를 위한 소요 시간을 별도 브리핑합니다.
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - generic [ref=e237]: 
+          - heading "📞 유료 전화상담 예약자 전용 응대 시스템" [level=4] [ref=e238]
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - generic [ref=e241]: 평일 09:00 ~ 17:00 결제 시
+            - generic [ref=e242]: 결제 확인 후 순차적 당일 연락 및 상담
+            - generic [ref=e243]: (사전 검토 시간)
+          - generic [ref=e244]:
+            - generic [ref=e245]: 17:00 이후 결제 시
+            - generic [ref=e246]: 익일 오전 09:30~10:00 사이
+            - generic [ref=e247]: 최우선 연락
+      - generic [ref=e248]:
+        - heading "⚖️ JOONGYONG | FORMFACTORY 원칙과 고집" [level=4] [ref=e250]
+        - paragraph [ref=e251]:
+          - text: 사안의 사실관계가 지나치게 복잡하여 섣부른 작성이 오히려 의뢰인에게 법적 리스크를 초래할 우려가 있는 경우,
+          - text: 완벽한 권리 보호를 위해 무리한 일정 단축(긴급 의뢰)은 정중히 거절될 수 있습니다.
+  - generic [ref=e253]:
+    - generic [ref=e254]:
+      - heading "수임료 단가표" [level=2] [ref=e255]
+      - paragraph [ref=e256]: 업무별 표준 수임료를 투명하게 공개합니다. (VAT 별도)
+      - paragraph [ref=e257]:
+        - generic [ref=e258]: 
+        - text: 서비스 항목을 클릭하시면 비대면 신청으로 즉시 이동합니다.
+    - table [ref=e261]:
+      - rowgroup [ref=e262]:
+        - row "전담 센터 및 수임 분야 주요 내용 및 설명 예상 수임료" [ref=e263]:
+          - columnheader "전담 센터 및 수임 분야" [ref=e264]
+          - columnheader "주요 내용 및 설명" [ref=e265]
+          - columnheader "예상 수임료" [ref=e266]
+      - rowgroup
+    - paragraph [ref=e267]:
+      - generic [ref=e268]: 
+      - text: 긴급 서류 신청 시 업무 시급성에 따라 할증이 적용될 수 있습니다.
+  - generic [ref=e270]:
+    - generic [ref=e271]:
+      - heading "자주 묻는 질문 (FAQ)" [level=2] [ref=e272]
+      - paragraph [ref=e273]: 스마트 비대면 플랫폼 이용 전 가장 많이 궁금해하시는 사항들입니다.
+    - generic [ref=e275]:
+      - generic [ref=e277]:
+        - generic [ref=e278]: Q
+        - generic [ref=e279]:
+          - heading "상담 비용 3만 원이 추후 수임료에서 공제되나요?" [level=4] [ref=e280]
+          - paragraph [ref=e281]:
+            - text: 네, 실질적인 비용 혜택을 드립니다. 행정사사무소 중용은
+            - strong [ref=e282]: "'책임 상담제'"
+            - text: 를 시행합니다. 상담 시 결제하신 3만 원은 정밀 진단을 위한 최소 비용이며,
+            - strong [ref=e283]: 정식 위임 시 최종 수임료에서 전액 공제(차감)
+            - text: 하여 의뢰인의 부담을 합리적으로 낮춰드립니다.
+      - generic [ref=e285]:
+        - generic [ref=e286]: Q
+        - generic [ref=e287]:
+          - heading "행정사와 변호사의 업무 범위 차이는 무엇인가요?" [level=4] [ref=e288]
+          - paragraph [ref=e289]: 행정사는 행정기관에 제출하는 서류 작성, 권리·의무나 사실증명에 관한 서류 작성을 전문으로 합니다. 법원 소송 대리 및 법정 변론은 변호사만이 수행할 수 있으며, 중용은 수사기관 및 행정기관에 제출하는 '전략적 서면 설계'를 통해 분쟁의 조기 해결을 돕습니다.
+      - generic [ref=e291]:
+        - generic [ref=e292]: Q
+        - generic [ref=e293]:
+          - heading "행정사가 임금체불이나 노동위원회 서류를 작성하는 것이 합법인가요?" [level=4] [ref=e294]
+          - paragraph [ref=e295]:
+            - text: 네, 완벽하게 합법입니다. 최근 헌법재판소 결정 및 법원 판례에 따라 행정사는 고용노동청 및 근로복지공단 등에 제출하는
+            - strong [ref=e296]: 임금체불 진정서, 부당해고 구제신청서, 산재 서류 등의 작성 및 제출 대행
+            - text: 을 적법하게 수행합니다.
+            - text: 단, 중용은 노동위원회 출석이나 조사 동석 등
+            - strong [ref=e297]: 직접적인 '변론 대리'는 법률상 절대 수행하지 않습니다.
+            - text: 대신 수백만 원에 달하는 노무사 선임 비용이 부담스러운 분들을 위해, 오직 기관을 설득할 수 있는
+            - strong [ref=e298]: 치밀한 서면 설계
+            - text: 에만 집중하여 비용 대비 최고의 승소(인용) 프레임을 제공해 드립니다.
+      - generic [ref=e300]:
+        - generic [ref=e301]: Q
+        - generic [ref=e302]:
+          - heading "비대면으로 진행해도 서류의 법적 효력이 동일한가요?" [level=4] [ref=e303]
+          - paragraph [ref=e304]: 네, 동일합니다. 최근 모든 행정/사법 절차는 전자화되고 있으며, 비대면으로 자료를 전달받아 전문가가 작성한 서류에 행정사의 직인과 날인이 포함되면 공식적인 증거력을 갖습니다. 오히려 대면 시간과 비용을 절약할 수 있다는 장점이 있습니다.
+      - generic [ref=e306]:
+        - generic [ref=e307]: Q
+        - generic [ref=e308]:
+          - heading "완성된 서류의 수정은 몇 번까지 가능한가요?" [level=4] [ref=e309]
+          - paragraph [ref=e310]: 중용은 의뢰인의 만족을 최우선으로 합니다. 초안 발송 후 의뢰인의 피드백을 반영하여 실질적인 내용 오류나 보완 사항에 대해서는 원칙적으로 2회 무상 수정을 지원합니다. (단, 사실관계 자체가 완전히 바뀌는 경우에는 추가 비용이 발생할 수 있습니다.)
+      - generic [ref=e312]:
+        - generic [ref=e313]: Q
+        - generic [ref=e314]:
+          - heading "해외 거주 중인데 국내 행정 업무 의뢰가 가능합니까?" [level=4] [ref=e315]
+          - paragraph [ref=e316]: 물론입니다. 중용은 이메일, 카카오톡 등을 통해 해외 거주 교민분들의 국내 소송 증거 마련용 사실조사, 부동산 시세확인서 발급, 행정기관 민원 제기 업무를 성공적으로 수행해오고 있습니다. 시차를 고려한 소통 창구가 상시 운영 중입니다.
+      - generic [ref=e318]:
+        - generic [ref=e319]: Q
+        - generic [ref=e320]:
+          - heading "의뢰한 사실과 개인정보는 안전하게 보호되나요?" [level=4] [ref=e321]
+          - paragraph [ref=e322]: 행정사법 제23조에 따라 행정사는 직무상 알게 된 의뢰인의 비밀을 유출해서는 안 되는 엄격한 법적 비밀유지 의무를 가집니다. 위임받은 모든 정보와 서류는 업무 종료 후 관련 법령이 정한 보존 기간 동안 철저히 관리되며 외부 유출은 일절 불가능합니다.
+      - generic [ref=e324]:
+        - generic [ref=e325]: Q
+        - generic [ref=e326]:
+          - heading "수임료 외에 추가 비용이 발생하는 경우가 있나요?" [level=4] [ref=e327]
+          - paragraph [ref=e328]: 기본적으로 수임료에는 행정사의 서면 설계 노하우와 작성 비용이 포함됩니다. 다만, 행정기관에 납부하는 수수료(인지대, 증지대), 등기 우편료, 현장 조사를 위한 원거리 출장비 등 '실비'는 수임료와 별도로 청구됩니다.
+  - generic [ref=e329]:
+    - generic [ref=e331]:
+      - heading "의뢰인 소중한 후기 남기기" [level=2] [ref=e332]
+      - paragraph [ref=e333]: 서비스 이용 중 느끼신 소중한 의견을 들려주세요. 보내주신 내용은 관리자에게만 전달됩니다.
+    - generic [ref=e337]:
+      - generic [ref=e338]:
+        - generic [ref=e339]:
+          - generic [ref=e340]: 의뢰인 성함
+          - textbox "성함을 입력해주세요" [ref=e341]
+        - generic [ref=e342]:
+          - generic [ref=e343]: 의뢰 서비스 종류
+          - combobox [ref=e344]:
+            - option "서비스를 선택하세요" [selected]
+            - option "민사·형사·행정 서류"
+            - option "법적 증거 녹취록"
+            - option "사실확인서 발급"
+            - option "학교폭력 대응"
+            - option "행정심판 전문 구제"
+            - option "부동산시세확인·권리금"
+            - option "기타 행정 업무"
+      - generic [ref=e345]:
+        - generic [ref=e346]: 만족도 별점
+        - generic [ref=e347]:
+          - generic [ref=e348]: 
+          - generic [ref=e349]: 
+          - generic [ref=e350]: 
+          - generic [ref=e351]: 
+          - generic [ref=e352]: 
+      - generic [ref=e353]:
+        - generic [ref=e354]: 후기 내용
+        - textbox "FORMFACTORY와 함께한 경험을 자유롭게 남겨주세요." [ref=e355]
+      - generic [ref=e356]:
+        - generic [ref=e357]: 
+        - paragraph [ref=e358]:
+          - text: 남겨주신 후기는 관리자(대표행정사)에게만 비공개로 전달됩니다.
+          - text: 검토 후 익명화 처리되어 '의뢰인 리얼 후기' 섹션에 게시될 수 있음을 안내드립니다.
+      - button "후기 작성 완료" [ref=e359] [cursor=pointer]
+  - generic [ref=e361]:
+    - text: 
+    - generic [ref=e363]:
+      - heading "복잡한 서면 작성, 중용의 분야별 전담팀에게 맡겨주십시오." [level=2] [ref=e364]
+      - generic [ref=e365]:
+        - generic [ref=e366]:
+          - generic [ref=e368]:
+            - generic [ref=e369]: "1"
+            - generic [ref=e370]: 업무 선택
+          - generic [ref=e371]:
+            - generic [ref=e372]: "2"
+            - generic [ref=e373]: 사실·증빙
+          - generic [ref=e374]:
+            - generic [ref=e375]: "3"
+            - generic [ref=e376]: 정보·제출
+        - generic [ref=e377]:
+          - generic [ref=e378]:
+            - heading " 1. 의뢰하실 업무 선택" [level=3] [ref=e379]:
+              - generic [ref=e380]: 
+              - text: 1. 의뢰하실 업무 선택
+            - generic [ref=e381]:
+              - generic:
+                - img
+              - 'textbox "어떤 서면 작성이 필요하신가요? (예: 녹취록, 내용증명, 행정심판 등)" [ref=e382]'
+            - combobox [ref=e383]:
+              - option "원하시는 서면작성 서비스를 선택하세요" [selected]
+            - text: 
+            - 'textbox "제출기관명 (명확히 기재 예: 강남경찰서 / 서울특별시 등)" [ref=e384]'
+            - generic [ref=e385]:
+              - generic [ref=e386]:
+                - generic [ref=e387]:
+                  - generic [ref=e388]: 
+                  - text: 원하시는 서비스 항목이 없으신가요?
+                - paragraph [ref=e389]:
+                  - text: 상단의
+                  - strong [ref=e390]: 검색창
+                  - text: 이나
+                  - strong [ref=e391]: 선택 박스
+                  - text: 에 원하시는 업무가 없다면,
+                  - text: 우측 버튼을 눌러 직접 내용을 작성해 주십시오.
+              - button "기타 맞춤형 업무 직접 작성 " [ref=e393] [cursor=pointer]:
+                - text: 기타 맞춤형 업무 직접 작성
+                - generic [ref=e394]: 
+          - button "다음 단계로 (사실관계 작성) " [ref=e396] [cursor=pointer]:
+            - text: 다음 단계로 (사실관계 작성)
+            - generic [ref=e397]: 
+        - text:                 
+  - generic [ref=e400]:
+    - heading " 법률 준수 및 한계 고지" [level=4] [ref=e401]:
+      - generic [ref=e402]: 
+      - text: 법률 준수 및 한계 고지
+    - list [ref=e403]:
+      - listitem [ref=e404]:
+        - generic [ref=e405]: 
+        - generic [ref=e406]:
+          - strong [ref=e407]: "합법적 업무 수행:"
+          - text: 행정사사무소 중용(中庸)은 「행정사법」 제2조에 의거하여 행정기관에 제출하는 서류의 작성, 권리·의무나 사실증명에 관한 서류의 작성 및 대행 업무를 적법하게 수행합니다.
+      - listitem [ref=e408]:
+        - generic [ref=e409]: 
+        - generic [ref=e410]:
+          - strong [ref=e411]: "변호사법 엄수:"
+          - text: 당소는 「변호사법」을 엄격히 준수하며, 소송 대리, 법정 변론, 법률적 분쟁에 개입하여 실질적인 판결에 영향을 미치는 무단 법률 대리 행위는 일절 수행하지 않습니다.
+      - listitem [ref=e412]:
+        - generic [ref=e413]: 
+        - generic [ref=e414]:
+          - strong [ref=e415]: "전문 영역 집중:"
+          - text: 모든 서면은 의뢰인이 제공한 객관적 사실관계를 바탕으로 작성되며, 당소는 위임받은 행정 절차의 원활한 조력과 증명력 확보에만 전문가적 역량을 집중합니다.
+      - listitem [ref=e416]:
+        - generic [ref=e417]: 
+        - generic [ref=e418]:
+          - strong [ref=e419]: "공인노무사법 준수:"
+          - text: 당소는 노동행정 업무에 있어 헌법재판소 결정 및 판례에 따라 합법적인 '서류의 작성 및 제출 대행'에만 집중합니다. 노동위원회 심판 출석 대리, 노동청 조사 동석 등 공인노무사의 직역을 침해하는 불법 대리 행위는 일절 수행하지 않습니다.
+  - contentinfo [ref=e420]:
+    - generic [ref=e421]:
+      - generic [ref=e422]: 행정사사무소 중용(中庸) | FORMFACTORY
+      - generic [ref=e423]:
+        - generic [ref=e424]: "주소 : 경기도 화성시 만세구 팔탄면 온천로 101-1"
+        - generic [ref=e425]: "|"
+        - generic [ref=e426]: "TEL : 031-366-6334 (업무 제휴 및 일반 문의 전용)"
+        - generic [ref=e427]: "|"
+        - generic [ref=e428]: "FAX : 031-366-6870"
+        - generic [ref=e429]: "|"
+        - generic [ref=e430]: "E-MAIL : minwon828272@naver.com"
+      - generic [ref=e431]:
+        - generic [ref=e432]: "사업자등록번호 : 221-33-92255"
+        - generic [ref=e433]: "|"
+        - generic [ref=e434]: "신고번호 : 제 55300002021174호"
+        - generic [ref=e435]: "|"
+        - generic [ref=e436]: "통신판매업 신고번호 : 제 2026-화성만세-0263 호"
+        - generic [ref=e437]: "|"
+        - generic [ref=e438]: "대표행정사 : 염수현"
+      - generic [ref=e440]: "호스팅 서비스 제공자 : 아마존웹서비스(AWS)"
+      - generic [ref=e441]:
+        - generic [ref=e442]: © 2026 행정사사무소 중용(中庸)ㅣFORMFACTORY. All Rights Reserved.
+        - button " 관리자 로그인" [ref=e443] [cursor=pointer]:
+          - generic [ref=e444]: 
+          - text: 관리자 로그인
+  - generic [ref=e445]:
+    - link " GROUP" [ref=e446] [cursor=pointer]:
+      - /url: https://www.jyfactorygroup.com
+      - generic [ref=e448]: 
+      - generic [ref=e449]: GROUP
+    - link " 유튜브" [ref=e450] [cursor=pointer]:
+      - /url: https://www.youtube.com/watch?v=msJ9SIES49w&t=235s
+      - generic [ref=e452]: 
+      - generic [ref=e453]: 유튜브
+    - link "N 중용 블로그" [ref=e454] [cursor=pointer]:
+      - /url: https://blog.naver.com/minwon828272
+      - generic [ref=e456]: "N"
+      - generic [ref=e457]:
+        - text: 중용
+        - text: 블로그
+    - button " 노무 계산기" [ref=e458] [cursor=pointer]:
+      - generic [ref=e460]: 
+      - generic [ref=e461]:
+        - text: 노무
+        - text: 계산기
+    - link " 의뢰 조회" [ref=e462] [cursor=pointer]:
+      - /url: "#client-tracker-section"
+      - generic [ref=e464]: 
+      - generic [ref=e465]:
+        - text: 의뢰
+        - text: 조회
+    - button "▲ TOP" [ref=e466] [cursor=pointer]
+  - text:                                                                         

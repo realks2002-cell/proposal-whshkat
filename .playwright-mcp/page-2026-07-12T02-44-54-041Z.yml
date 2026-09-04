@@ -1,0 +1,578 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - generic [ref=f12e4]:
+      - generic [ref=f12e5]:
+        - generic [ref=f12e6]: Company Profile — 회사소개서
+        - generic [ref=f12e7]: bizstart.co.kr · Vol. 2026
+      - generic [ref=f12e8]: Bizstart
+      - separator [ref=f12e9]
+      - generic [ref=f12e10]: 웹 · 모바일 앱 · AI 업무자동화 — 풀스택 프로덕트 빌더
+      - generic [ref=f12e11]:
+        - generic [ref=f12e12]: Our Motto — 고객의 아이디어를 현실로
+        - heading "모든 아이디어를 현실로 만드는 개발 파트너" [level=1] [ref=f12e14]:
+          - text: 모든 아이디어를
+          - text: 현실로 만드는 개발 파트너
+        - paragraph [ref=f12e15]:
+          - text: 어떤 아이디어도 실현 가능하다는 믿음으로, 기획부터 설계·개발·운영까지
+          - text: 전 과정을 아우르는 원스톱 서비스를 제공합니다.
+      - generic [ref=f12e16]:
+        - generic [ref=f12e17]: Bizstart · 비즈스타트
+        - generic [ref=f12e18]: React · Next.js · Supabase · React Native · Generative AI
+        - generic [ref=f12e19]: kslee@bizstart.co.kr
+    - generic [ref=f12e20]:
+      - generic [ref=f12e21]:
+        - generic [ref=f12e23]: 회사 개요
+        - generic [ref=f12e24]: Company Overview
+        - generic [ref=f12e26]: "01"
+      - generic [ref=f12e27]:
+        - generic [ref=f12e28]:
+          - heading "고객의 아이디어를 비즈니스 가치로." [level=2] [ref=f12e29]:
+            - text: 고객의 아이디어를
+            - text: 비즈니스 가치로.
+          - paragraph [ref=f12e30]: 최적의 기술과 전략으로 고객의 아이디어에 귀 기울여 비즈니스 가치를 창출합니다. 웹과 모바일 앱의 기획부터 설계·개발·운영까지 전 과정을 아우르는 원스톱 서비스를 제공합니다.
+          - paragraph [ref=f12e31]: React·Next.js·Supabase 기반의 클라우드 네이티브 아키텍처로 안정적이고 확장 가능한 서비스를 구축하며, 복잡한 비즈니스 로직 구현에 특화된 전문 역량을 보유하고 있습니다. 기업 ERP, O2O, AI 업무자동화, GPS 위치 기반, iOS·Android 앱 분야에서 실시간 데이터 처리와 사용자 중심 구현에 강점을 가집니다.
+        - table [ref=f12e33]:
+          - rowgroup [ref=f12e34]:
+            - row "회사명 Bizstart (비즈스타트)" [ref=f12e35]:
+              - cell "회사명" [ref=f12e36]
+              - cell "Bizstart (비즈스타트)" [ref=f12e37]
+            - row "전문 분야 웹·앱 개발, AI 솔루션, 플랫폼 서비스" [ref=f12e38]:
+              - cell "전문 분야" [ref=f12e39]
+              - cell "웹·앱 개발, AI 솔루션, 플랫폼 서비스" [ref=f12e40]
+            - row "핵심 스택 React · Next.js · Supabase · React Native · PostGIS · Generative AI" [ref=f12e41]:
+              - cell "핵심 스택" [ref=f12e42]
+              - cell "React · Next.js · Supabase · React Native · PostGIS · Generative AI" [ref=f12e43]
+            - row "대표번호 031-282-1921 · 010-3406-1921" [ref=f12e44]:
+              - cell "대표번호" [ref=f12e45]
+              - cell "031-282-1921 · 010-3406-1921" [ref=f12e46]
+            - row "이메일 kslee@bizstart.co.kr" [ref=f12e47]:
+              - cell "이메일" [ref=f12e48]
+              - cell "kslee@bizstart.co.kr" [ref=f12e49]
+            - row "홈페이지 bizstart.co.kr" [ref=f12e50]:
+              - cell "홈페이지" [ref=f12e51]
+              - cell "bizstart.co.kr" [ref=f12e52]
+      - generic [ref=f12e53]:
+        - generic [ref=f12e54]: Bizstart
+        - generic [ref=f12e55]: Company Profile
+        - generic [ref=f12e56]: "02"
+    - generic [ref=f12e57]:
+      - generic [ref=f12e58]:
+        - generic [ref=f12e60]: 우리의 믿음
+        - generic [ref=f12e61]: Our Belief
+        - generic [ref=f12e63]: "02"
+      - paragraph [ref=f12e64]: Bizstart Never Stop
+      - generic [ref=f12e65]:
+        - text: “어떤 아이디어든 가능합니다.
+        - text: 포기하지 마세요.”
+      - paragraph [ref=f12e66]: 고객의 아이디어를 현실화하기 위해 그동안 많은 노력을 기울여 많은 성과를 이루었습니다. 우리는 아이디어를 듣고, 실현 방법을 함께 설계합니다.
+      - generic [ref=f12e67]:
+        - generic [ref=f12e68]:
+          - generic [ref=f12e69]: "01"
+          - heading "직접 대응" [level=3] [ref=f12e70]
+          - paragraph [ref=f12e71]: 기획자·개발자가 직접 소통합니다. 전달 과정에서 뜻이 흐려지지 않습니다.
+        - generic [ref=f12e72]:
+          - generic [ref=f12e73]: "02"
+          - heading "풀스택 원스톱" [level=3] [ref=f12e74]
+          - paragraph [ref=f12e75]: 기획·설계·개발·운영을 한 팀이 끝까지. 흩어지지 않는 책임.
+        - generic [ref=f12e76]:
+          - generic [ref=f12e77]: "03"
+          - heading "합리적 비용" [level=3] [ref=f12e78]
+          - paragraph [ref=f12e79]: 불필요한 거품 없이, 사업에 꼭 필요한 핵심 기능을 높은 완성도로.
+      - generic [ref=f12e80]:
+        - generic [ref=f12e81]: Bizstart
+        - generic [ref=f12e82]: Company Profile
+        - generic [ref=f12e83]: "03"
+    - generic [ref=f12e84]:
+      - generic [ref=f12e85]:
+        - generic [ref=f12e87]: 원스톱 서비스
+        - generic [ref=f12e88]: End-to-End Delivery
+        - generic [ref=f12e90]: "03"
+      - heading "기획부터 운영까지, 한 흐름으로." [level=2] [ref=f12e91]
+      - paragraph [ref=f12e92]: 웹·앱 서비스의 전 과정을 한 팀이 수행합니다. 클라우드 네이티브 아키텍처로 안정성·확장성·유지보수성을 모두 고려해 설계합니다.
+      - generic [ref=f12e93]:
+        - generic [ref=f12e94]:
+          - generic [ref=f12e95]: ▶
+          - generic [ref=f12e96]: STEP 01
+          - heading "기획" [level=4] [ref=f12e97]
+          - paragraph [ref=f12e98]: 아이디어를 서비스 구조로. 요구사항·플로우·정보구조 정의.
+        - generic [ref=f12e99]:
+          - generic [ref=f12e100]: ▶
+          - generic [ref=f12e101]: STEP 02
+          - heading "설계" [level=4] [ref=f12e102]
+          - paragraph [ref=f12e103]: 화면·데이터·API 설계. 확장 가능한 DB 스키마와 아키텍처.
+        - generic [ref=f12e104]:
+          - generic [ref=f12e105]: ▶
+          - generic [ref=f12e106]: STEP 03
+          - heading "개발" [level=4] [ref=f12e107]
+          - paragraph [ref=f12e108]: 웹·앱·서버 동시 구현. 실시간 데이터 처리와 UX 중심 완성.
+        - generic [ref=f12e109]:
+          - generic [ref=f12e110]: STEP 04
+          - heading "운영" [level=4] [ref=f12e111]
+          - paragraph [ref=f12e112]: 배포·모니터링·유지보수. 지능형 관리자 도구로 자립 운영.
+      - separator [ref=f12e113]
+      - generic [ref=f12e114]:
+        - generic [ref=f12e115]:
+          - generic [ref=f12e116]: ◆
+          - heading "클라우드 네이티브" [level=3] [ref=f12e117]
+          - paragraph [ref=f12e118]: Supabase·PostgreSQL 기반 실시간 DB, 확장 가능한 서버리스 구조.
+        - generic [ref=f12e119]:
+          - generic [ref=f12e120]: ◆
+          - heading "복잡한 로직 특화" [level=3] [ref=f12e121]
+          - paragraph [ref=f12e122]: 정산·매칭·발주 등 실제 업무 흐름을 정교하게 구현.
+        - generic [ref=f12e123]:
+          - generic [ref=f12e124]: ◆
+          - heading "사용자 중심" [level=3] [ref=f12e125]
+          - paragraph [ref=f12e126]: 실시간 처리와 직관적 UX로 실제로 쓰이는 서비스.
+      - generic [ref=f12e127]:
+        - generic [ref=f12e128]: Bizstart
+        - generic [ref=f12e129]: Company Profile
+        - generic [ref=f12e130]: "04"
+    - generic [ref=f12e131]:
+      - generic [ref=f12e132]:
+        - generic [ref=f12e134]: 주요 업무 분야 & 강점
+        - generic [ref=f12e135]: Fields & Strengths
+        - generic [ref=f12e137]: "04"
+      - generic [ref=f12e138]:
+        - generic [ref=f12e139]:
+          - generic [ref=f12e140]: "01"
+          - generic [ref=f12e141]:
+            - heading "아이디어 실현 중심 개발" [level=4] [ref=f12e142]
+            - paragraph [ref=f12e143]: 고객 아이디어를 맞춤형 솔루션으로. 기획→개발→운영 원스톱.
+        - generic [ref=f12e144]:
+          - generic [ref=f12e145]: "02"
+          - generic [ref=f12e146]:
+            - heading "최신 웹·앱 개발 전문성" [level=4] [ref=f12e147]
+            - paragraph [ref=f12e148]: React·Next.js·Supabase 클라우드 네이티브. 안정·확장·유지보수 설계.
+        - generic [ref=f12e149]:
+          - generic [ref=f12e150]: "03"
+          - generic [ref=f12e151]:
+            - heading "B2B 발주·구매·ERP 연계" [level=4] [ref=f12e152]
+            - paragraph [ref=f12e153]: 본사–거래처 발주·구매요청 집계, 차등단가·MOQ, ERP 엑셀 자동생성.
+        - generic [ref=f12e154]:
+          - generic [ref=f12e155]: "04"
+          - generic [ref=f12e156]:
+            - heading "매칭 플랫폼·O2O 특화" [level=4] [ref=f12e157]
+            - paragraph [ref=f12e158]: 구인·구직·예약·배달·중개·커뮤니티. 실시간·대규모 사용자 대응.
+        - generic [ref=f12e159]:
+          - generic [ref=f12e160]: "05"
+          - generic [ref=f12e161]:
+            - heading "위치 기반 서비스(LBS)" [level=4] [ref=f12e162]
+            - paragraph [ref=f12e163]: PostGIS 위치 처리, Google·카카오맵 연동, 거리·반경 검색.
+        - generic [ref=f12e164]:
+          - generic [ref=f12e165]: "06"
+          - generic [ref=f12e166]:
+            - heading "AI·업무 자동화 솔루션" [level=4] [ref=f12e167]
+            - paragraph [ref=f12e168]: ChatGPT·Gemini 연동, 업무 자동화로 운영 효율·생산성 향상.
+        - generic [ref=f12e169]:
+          - generic [ref=f12e170]: "07"
+          - generic [ref=f12e171]:
+            - heading "모바일 앱 통합 개발" [level=4] [ref=f12e172]
+            - paragraph [ref=f12e173]: 크로스 플랫폼 iOS·Android 동시 대응. 빠르고 효율적인 앱 개발.
+        - generic [ref=f12e174]:
+          - generic [ref=f12e175]: "08"
+          - generic [ref=f12e176]:
+            - heading "플랫폼 운영 기술 내재화" [level=4] [ref=f12e177]
+            - paragraph [ref=f12e178]: OAuth 소셜로그인, FCM 푸시, 카카오 알림톡, 관리자·운영 도구.
+        - generic [ref=f12e179]:
+          - generic [ref=f12e180]: "09"
+          - generic [ref=f12e181]:
+            - heading "고객 중심 합리적 개발" [level=4] [ref=f12e182]
+            - paragraph [ref=f12e183]: 불필요한 기능을 배제한 실용적 설계. 높은 완성도와 합리적 비용.
+        - generic [ref=f12e184]:
+          - generic [ref=f12e185]: "10"
+          - generic [ref=f12e186]:
+            - heading "유지보수·확장성 고려" [level=4] [ref=f12e187]
+            - paragraph [ref=f12e188]: 지속 성장 가능한 구조로 설계해 이후 확장·운영이 쉬운 코드.
+      - generic [ref=f12e189]:
+        - generic [ref=f12e190]: Bizstart
+        - generic [ref=f12e191]: Company Profile
+        - generic [ref=f12e192]: "05"
+    - generic [ref=f12e193]:
+      - generic [ref=f12e194]:
+        - generic [ref=f12e196]: 핵심 기술 스택 내재화
+        - generic [ref=f12e197]: In-house Tech Stack
+        - generic [ref=f12e199]: "05"
+      - paragraph [ref=f12e200]: 플랫폼 운영에 필요한 핵심 기술 스택을 자체 역량으로 직접 구현합니다. 외주에 의존하지 않는 내재화된 기술력.
+      - generic [ref=f12e201]:
+        - generic [ref=f12e202]:
+          - heading "Frontend & App" [level=4] [ref=f12e203]: Frontend & App
+          - generic [ref=f12e205]:
+            - generic [ref=f12e206]: React
+            - generic [ref=f12e207]: Next.js
+            - generic [ref=f12e208]: TypeScript
+            - generic [ref=f12e209]: Tailwind CSS
+            - generic [ref=f12e210]: React Native
+            - generic [ref=f12e211]: iOS / Android
+            - generic [ref=f12e212]: 반응형 웹
+        - generic [ref=f12e213]:
+          - heading "Backend & Data" [level=4] [ref=f12e214]: Backend & Data
+          - generic [ref=f12e216]:
+            - generic [ref=f12e217]: Supabase
+            - generic [ref=f12e218]: PostgreSQL
+            - generic [ref=f12e219]: PostGIS 위치처리
+            - generic [ref=f12e220]: 실시간 DB
+            - generic [ref=f12e221]: REST API
+            - generic [ref=f12e222]: AWS · 클라우드
+        - generic [ref=f12e223]:
+          - heading "Location & Messaging" [level=4] [ref=f12e224]: Location & Messaging
+          - generic [ref=f12e226]:
+            - generic [ref=f12e227]: Google Maps
+            - generic [ref=f12e228]: 카카오맵
+            - generic [ref=f12e229]: 거리·반경 검색
+            - generic [ref=f12e230]: FCM 푸시
+            - generic [ref=f12e231]: 카카오 알림톡
+        - generic [ref=f12e232]:
+          - heading "Auth & AI" [level=4] [ref=f12e233]: Auth & AI
+          - generic [ref=f12e235]:
+            - generic [ref=f12e236]: OAuth 소셜로그인
+            - generic [ref=f12e237]: Google · Kakao · Apple
+            - generic [ref=f12e238]: ChatGPT
+            - generic [ref=f12e239]: Gemini
+            - generic [ref=f12e240]: OCR
+            - generic [ref=f12e241]: 업무 자동화
+      - generic [ref=f12e242]:
+        - generic [ref=f12e243]: Bizstart
+        - generic [ref=f12e244]: Company Profile
+        - generic [ref=f12e245]: "06"
+    - generic [ref=f12e246]:
+      - generic [ref=f12e247]:
+        - generic [ref=f12e249]: AI · 업무 자동화
+        - generic [ref=f12e250]: AI & Automation
+        - generic [ref=f12e252]: "06"
+      - generic [ref=f12e253]:
+        - generic [ref=f12e254]:
+          - heading "비전문가도 직접 운영하고 자동화합니다." [level=2] [ref=f12e255]:
+            - text: 비전문가도 직접
+            - text: 운영하고 자동화합니다.
+          - paragraph [ref=f12e256]: 최신 AI 기술과 업무 자동화 솔루션을 적극 활용해 기업의 생산성을 높이는 디지털 혁신을 지원합니다. 생성형 AI 연계부터 지능형 관리자 페이지까지 — 개발 지식이 없어도 콘텐츠를 관리하고 운영을 자동화할 수 있는 환경을 제공합니다.
+        - list [ref=f12e257]:
+          - listitem [ref=f12e258]:
+            - generic [ref=f12e259]: A
+            - generic [ref=f12e260]:
+              - heading "생성형 AI 연계" [level=4] [ref=f12e261]
+              - paragraph [ref=f12e262]: ChatGPT·Gemini를 서비스에 연동 — 자동 분석·생성·요약·검색.
+          - listitem [ref=f12e263]:
+            - generic [ref=f12e264]: B
+            - generic [ref=f12e265]:
+              - heading "업무 자동화 시스템" [level=4] [ref=f12e266]
+              - paragraph [ref=f12e267]: 반복 업무를 자동 처리하는 워크플로로 운영 효율·생산성 향상.
+          - listitem [ref=f12e268]:
+            - generic [ref=f12e269]: C
+            - generic [ref=f12e270]:
+              - heading "지능형 관리자 페이지" [level=4] [ref=f12e271]
+              - paragraph [ref=f12e272]: 비전문가도 직접 콘텐츠·데이터를 관리하는 운영 도구 내장.
+          - listitem [ref=f12e273]:
+            - generic [ref=f12e274]: D
+            - generic [ref=f12e275]:
+              - heading "OCR·문서 자동 처리" [level=4] [ref=f12e276]
+              - paragraph [ref=f12e277]: 계약서·명세서를 인식·분석해 데이터로 — 수기 입력 제거.
+      - generic [ref=f12e278]:
+        - generic [ref=f12e279]: Bizstart
+        - generic [ref=f12e280]: Company Profile
+        - generic [ref=f12e281]: "07"
+    - generic [ref=f12e282]:
+      - generic [ref=f12e283]:
+        - generic [ref=f12e285]: 주요 실적
+        - generic [ref=f12e286]: Selected Work
+        - generic [ref=f12e288]: "07"
+      - paragraph [ref=f12e289]: 다양한 산업군에서 프로젝트 22건+을 수행했습니다. 매칭·O2O, ERP·자동화, AI, 위치기반까지.
+      - generic [ref=f12e290]:
+        - generic [ref=f12e291]:
+          - generic [ref=f12e292]: AI · 매칭 플랫폼
+          - heading "인플루언서 매칭 플랫폼 Amplia" [level=4] [ref=f12e293]
+          - paragraph [ref=f12e294]: 프로필 기반 AI 자동 매칭, 광고주 웹 + 크리에이터 앱, 캠페인 위저드·정산.
+          - generic [ref=f12e295]: Next.js · React Native · PostgreSQL
+        - generic [ref=f12e296]:
+          - generic [ref=f12e297]: AI · O2O 앱
+          - heading "AI 매칭 데이팅 앱 Pairing" [level=4] [ref=f12e298]
+          - paragraph [ref=f12e299]: AI 매칭 추천, 실시간 채팅, PG결제, 신원인증. 웹·iOS·Android.
+          - generic [ref=f12e300]: React Native · 실시간 · PG
+        - generic [ref=f12e301]:
+          - generic [ref=f12e302]: ERP · 자동화
+          - heading "건설현장 통합 관리 플랫폼" [level=4] [ref=f12e303]
+          - paragraph [ref=f12e304]: GPS 자동 출퇴근, 자동 임금계산, 자재발주까지 현장 업무 일원화.
+          - generic [ref=f12e305]: GPS · PostGIS · ERP
+        - generic [ref=f12e306]:
+          - generic [ref=f12e307]: B2B · SCM
+          - heading "제조업 B2B 구매 시스템" [level=4] [ref=f12e308]
+          - paragraph [ref=f12e309]: 거래처별 차등단가·MOQ, 발주·정산 관리, ERP 업로드 엑셀 자동생성.
+          - generic [ref=f12e310]: Next.js · Supabase
+        - generic [ref=f12e311]:
+          - generic [ref=f12e312]: AI · 문서자동화
+          - heading "계약서 자동 분석·관리" [level=4] [ref=f12e313]
+          - paragraph [ref=f12e314]: OCR + ChatGPT로 계약서를 인식·분석해 자동 정리하는 시스템.
+          - generic [ref=f12e315]: OCR · ChatGPT
+        - generic [ref=f12e316]:
+          - generic [ref=f12e317]: Generative AI
+          - heading "Tubelet — YouTube 다이제스트" [level=4] [ref=f12e318]
+          - paragraph [ref=f12e319]: 구독 채널을 매일 아침 한 장의 요약으로. 생성형 AI 서비스.
+          - generic [ref=f12e320]: Gen AI · Next.js
+        - generic [ref=f12e321]:
+          - generic [ref=f12e322]: SaaS · 3D
+          - heading "ISOPLAN 3D 렌더링 SaaS" [level=4] [ref=f12e323]
+          - paragraph [ref=f12e324]: 인테리어 3D 시뮬레이션, AI 연동 3D 자동 생성 솔루션.
+          - generic [ref=f12e325]: SaaS · 3D · AI
+        - generic [ref=f12e326]:
+          - generic [ref=f12e327]: O2O · 매칭
+          - heading "가사도우미·동행 서비스" [level=4] [ref=f12e328]
+          - paragraph [ref=f12e329]: PG결제, 예약 스케줄, 실시간 매칭까지 생활 O2O 플랫폼.
+          - generic [ref=f12e330]: 실시간 · PG · 예약
+        - generic [ref=f12e331]:
+          - generic [ref=f12e332]: 데이터 · BI
+          - heading "미국 조달 입찰 인텔리전스" [level=4] [ref=f12e333]
+          - paragraph [ref=f12e334]: 입찰 정보 자동 수집·분석, 지능형 데이터 파이프라인.
+          - generic [ref=f12e335]: 데이터 수집 · 분석
+      - generic [ref=f12e336]:
+        - generic [ref=f12e337]: Bizstart
+        - generic [ref=f12e338]: bizstart.co.kr — 대표 실적 9선
+        - generic [ref=f12e339]: "08"
+    - generic [ref=f12e340]:
+      - generic [ref=f12e341]:
+        - generic [ref=f12e343]: 주요 실적 — 전체 프로젝트
+        - generic [ref=f12e344]: Full Portfolio
+        - generic [ref=f12e346]: "07"
+      - paragraph [ref=f12e347]: 2021년부터 수행한 웹 · 앱 · 플랫폼 프로젝트입니다. (총 22건+ 중 발췌)
+      - generic [ref=f12e348]:
+        - generic [ref=f12e349]:
+          - generic [ref=f12e350]: "01"
+          - generic [ref=f12e351]: 매칭
+          - generic [ref=f12e352]: 인플루언서 매칭 플랫폼 Amplia — AI 자동매칭
+        - generic [ref=f12e353]:
+          - generic [ref=f12e354]: "13"
+          - generic [ref=f12e355]: AI
+          - generic [ref=f12e356]: AI 실시간 영어회화 코칭 앱 MVP
+        - generic [ref=f12e357]:
+          - generic [ref=f12e358]: "02"
+          - generic [ref=f12e359]: 매칭
+          - generic [ref=f12e360]: AI 매칭 데이팅 앱 Pairing — 채팅·PG·인증
+        - generic [ref=f12e361]:
+          - generic [ref=f12e362]: "14"
+          - generic [ref=f12e363]: 홈페이지
+          - generic [ref=f12e364]: 인력 도급 업체 홈페이지
+        - generic [ref=f12e365]:
+          - generic [ref=f12e366]: "03"
+          - generic [ref=f12e367]: ERP
+          - generic [ref=f12e368]: 건설현장 통합 관리 — GPS·임금·자재발주
+        - generic [ref=f12e369]:
+          - generic [ref=f12e370]: "15"
+          - generic [ref=f12e371]: 디자인
+          - generic [ref=f12e372]: 동서대 학생 진로 로드맵 제작 납품
+        - generic [ref=f12e373]:
+          - generic [ref=f12e374]: "04"
+          - generic [ref=f12e375]: 키오스크
+          - generic [ref=f12e376]: 학원 키오스크 — QR등원·수강신청·예약
+        - generic [ref=f12e377]:
+          - generic [ref=f12e378]: "16"
+          - generic [ref=f12e379]: BI
+          - generic [ref=f12e380]: 경영정보시스템(EIS) 구축
+        - generic [ref=f12e381]:
+          - generic [ref=f12e382]: "05"
+          - generic [ref=f12e383]: O2O
+          - generic [ref=f12e384]: 알바 구직 매칭앱 — GPS 자동 출퇴근
+        - generic [ref=f12e385]:
+          - generic [ref=f12e386]: "17"
+          - generic [ref=f12e387]: O2O
+          - generic [ref=f12e388]: 가사도우미·동행 서비스 — PG·예약·매칭
+        - generic [ref=f12e389]:
+          - generic [ref=f12e390]: "06"
+          - generic [ref=f12e391]: GenAI
+          - generic [ref=f12e392]: Tubelet — YouTube 다이제스트
+        - generic [ref=f12e393]:
+          - generic [ref=f12e394]: "18"
+          - generic [ref=f12e395]: 커머스
+          - generic [ref=f12e396]: 중소여행사 결제연동 홈페이지
+        - generic [ref=f12e397]:
+          - generic [ref=f12e398]: "07"
+          - generic [ref=f12e399]: SaaS
+          - generic [ref=f12e400]: ISOPLAN 3D 인테리어 렌더링 — AI 연동
+        - generic [ref=f12e401]:
+          - generic [ref=f12e402]: "19"
+          - generic [ref=f12e403]: 홈페이지
+          - generic [ref=f12e404]: IT기업 홈페이지 제작
+        - generic [ref=f12e405]:
+          - generic [ref=f12e406]: "08"
+          - generic [ref=f12e407]: 데이터
+          - generic [ref=f12e408]: 미국 조달 입찰 정보 자동수집 인텔리전스
+        - generic [ref=f12e409]:
+          - generic [ref=f12e410]: "20"
+          - generic [ref=f12e411]: 매칭
+          - generic [ref=f12e412]: 인력 아웃소싱 웹 + 관리 플랫폼
+        - generic [ref=f12e413]:
+          - generic [ref=f12e414]: "09"
+          - generic [ref=f12e415]: O2O
+          - generic [ref=f12e416]: 가사도우미 매칭 플랫폼
+        - generic [ref=f12e417]:
+          - generic [ref=f12e418]: "21"
+          - generic [ref=f12e419]: 홈페이지
+          - generic [ref=f12e420]: 센서 제조기업 다국어 홈페이지
+        - generic [ref=f12e421]:
+          - generic [ref=f12e422]: "10"
+          - generic [ref=f12e423]: 매칭
+          - generic [ref=f12e424]: 알바/구직 매칭 Web/App — 실시간 관제
+        - generic [ref=f12e425]:
+          - generic [ref=f12e426]: "22"
+          - generic [ref=f12e427]: SaaS
+          - generic [ref=f12e428]: Audio 합성 플랫폼 — BGM·성우
+        - generic [ref=f12e429]:
+          - generic [ref=f12e430]: "11"
+          - generic [ref=f12e431]: SCM
+          - generic [ref=f12e432]: 제조업 B2B 구매 시스템
+        - generic [ref=f12e433]:
+          - generic [ref=f12e434]: "23"
+          - generic [ref=f12e435]: 홈페이지
+          - generic [ref=f12e436]: 독학재수학원 반응형 웹 + 관리
+        - generic [ref=f12e437]:
+          - generic [ref=f12e438]: "12"
+          - generic [ref=f12e439]: AI
+          - generic [ref=f12e440]: OCR + ChatGPT 계약서 자동분석·관리
+        - generic [ref=f12e441]:
+          - generic [ref=f12e442]: "24"
+          - generic [ref=f12e443]: 홈페이지
+          - generic [ref=f12e444]: 학원 홈페이지 + 학생관리 — 화상코칭
+      - generic [ref=f12e445]:
+        - generic [ref=f12e446]: Bizstart
+        - generic [ref=f12e447]: bizstart.co.kr — 전체 포트폴리오
+        - generic [ref=f12e448]: "09"
+    - generic [ref=f12e449]:
+      - generic [ref=f12e450]:
+        - generic [ref=f12e452]: 전문 역량
+        - generic [ref=f12e453]: Core Capabilities
+        - generic [ref=f12e455]: "08"
+      - heading "기획–설계–개발–운영을 관통하는 3개의 전문 축." [level=2] [ref=f12e456]:
+        - text: 기획–설계–개발–운영을
+        - text: 관통하는 3개의 전문 축.
+      - paragraph [ref=f12e457]: 각 분야 전문 역량이 협업해 전 과정을 수행하며 고객 맞춤형 디지털 솔루션을 제공합니다.
+      - generic [ref=f12e458]:
+        - generic [ref=f12e459]:
+          - generic [ref=f12e460]: Axis 01
+          - heading "풀스택 & 아키텍처" [level=3] [ref=f12e461]:
+            - text: 풀스택 &
+            - text: 아키텍처
+          - generic [ref=f12e462]: 프로젝트 총괄·기술 아키텍처 설계, 웹·앱 기획·개발, DB 설계·서버 구축, AI 연동·업무 자동화.
+          - generic [ref=f12e463]: Tech
+          - generic [ref=f12e464]:
+            - generic [ref=f12e465]: React
+            - generic [ref=f12e466]: Next.js
+            - generic [ref=f12e467]: TypeScript
+            - generic [ref=f12e468]: Supabase
+            - generic [ref=f12e469]: PostgreSQL
+            - generic [ref=f12e470]: PostGIS
+            - generic [ref=f12e471]: REST·실시간
+            - generic [ref=f12e472]: ChatGPT·Gemini
+            - generic [ref=f12e473]: AWS
+        - generic [ref=f12e474]:
+          - generic [ref=f12e475]: Axis 02
+          - heading "모바일 앱 개발" [level=3] [ref=f12e476]:
+            - text: 모바일 앱
+            - text: 개발
+          - generic [ref=f12e477]: Android·iOS 앱 개발, 하이브리드 구축·유지보수, 스토어 배포 관리, 모바일 UX/UI 구현.
+          - generic [ref=f12e478]: Tech
+          - generic [ref=f12e479]:
+            - generic [ref=f12e480]: iOS / Android
+            - generic [ref=f12e481]: React Native
+            - generic [ref=f12e482]: FCM 푸시
+            - generic [ref=f12e483]: 소셜로그인
+            - generic [ref=f12e484]: 카카오 알림톡
+            - generic [ref=f12e485]: 외부 API 연동
+        - generic [ref=f12e486]:
+          - generic [ref=f12e487]: Axis 03
+          - heading "UI/UX & 프론트엔드" [level=3] [ref=f12e488]:
+            - text: UI/UX &
+            - text: 프론트엔드
+          - generic [ref=f12e489]: 사용자 인터페이스 설계, 관리자 페이지 구축, 반응형 웹 개발, 사용자 경험(UX) 개선.
+          - generic [ref=f12e490]: Tech
+          - generic [ref=f12e491]:
+            - generic [ref=f12e492]: React
+            - generic [ref=f12e493]: Next.js
+            - generic [ref=f12e494]: TypeScript
+            - generic [ref=f12e495]: Tailwind CSS
+            - generic [ref=f12e496]: 반응형 웹
+            - generic [ref=f12e497]: 대시보드
+      - generic [ref=f12e498]:
+        - generic [ref=f12e499]: Bizstart
+        - generic [ref=f12e500]: Company Profile
+        - generic [ref=f12e501]: "10"
+    - generic [ref=f12e502]:
+      - generic [ref=f12e503]:
+        - generic [ref=f12e505]: 연혁
+        - generic [ref=f12e506]: History
+        - generic [ref=f12e508]: "09"
+      - generic [ref=f12e509]:
+        - generic [ref=f12e510]:
+          - generic [ref=f12e511]: "2021"
+          - generic [ref=f12e512]: 웹 · 앱 개발 프로젝트 수행 시작
+        - generic [ref=f12e513]:
+          - generic [ref=f12e514]: "2022"
+          - generic [ref=f12e515]: 커머스 · 매칭 플랫폼으로 영역 확대
+        - generic [ref=f12e516]:
+          - generic [ref=f12e517]: "2023"
+          - generic [ref=f12e518]: GPT · Claude 기반 AI 도입 프로젝트 착수
+        - generic [ref=f12e519]:
+          - generic [ref=f12e520]: "2024"
+          - generic [ref=f12e521]: GPS · OCR 등 기술 스택 확장
+        - generic [ref=f12e522]:
+          - generic [ref=f12e523]: "2025"
+          - generic [ref=f12e524]: 비즈스타트로 조직개편 및 사명변경
+        - generic [ref=f12e525]:
+          - generic [ref=f12e526]: "2026"
+          - generic [ref=f12e527]: 다양한 산업군 대상 프로젝트 22건 수행NOW
+      - generic [ref=f12e528]:
+        - generic [ref=f12e529]: Bizstart
+        - generic [ref=f12e530]: Company Profile
+        - generic [ref=f12e531]: "11"
+    - generic [ref=f12e532]:
+      - generic [ref=f12e533]:
+        - generic [ref=f12e535]: 우리가 일하는 방식
+        - generic [ref=f12e536]: How We Work
+        - generic [ref=f12e538]: "10"
+      - heading "거품은 빼고, 완성도는 올립니다." [level=2] [ref=f12e539]:
+        - text: 거품은 빼고,
+        - text: 완성도는 올립니다.
+      - paragraph [ref=f12e540]: 불필요한 거품 없이, 사업에 꼭 필요한 핵심 기능을 합리적인 비용으로 높은 완성도에 구현하는 것 — 그것이 우리가 일하는 방식입니다.
+      - generic [ref=f12e541]:
+        - generic [ref=f12e542]:
+          - heading "핵심에 집중" [level=4] [ref=f12e543]
+          - paragraph [ref=f12e544]: 사업에 실제로 필요한 기능을 선별해 구현합니다. 쓰지 않을 기능에 비용을 쓰지 않습니다.
+        - generic [ref=f12e545]:
+          - heading "합리적 비용" [level=4] [ref=f12e546]
+          - paragraph [ref=f12e547]: 거품을 걷어낸 견적으로, 같은 예산에서 더 높은 완성도를 만듭니다.
+        - generic [ref=f12e548]:
+          - heading "높은 완성도" [level=4] [ref=f12e549]
+          - paragraph [ref=f12e550]: 실제로 쓰이는 서비스가 되도록 디테일과 안정성까지 챙깁니다.
+        - generic [ref=f12e551]:
+          - heading "함께 성장" [level=4] [ref=f12e552]
+          - paragraph [ref=f12e553]: 고객사의 비즈니스가 우리와 함께 성장하도록, 실질적이고 혁신적인 디지털 환경을 만듭니다.
+      - generic [ref=f12e554]:
+        - generic [ref=f12e555]: Bizstart
+        - generic [ref=f12e556]: Company Profile
+        - generic [ref=f12e557]: "12"
+    - generic [ref=f12e558]:
+      - generic [ref=f12e559]:
+        - generic [ref=f12e561]: Contact
+        - generic [ref=f12e562]: 연락처
+      - generic [ref=f12e564]: Bizstart
+      - separator [ref=f12e565]
+      - paragraph [ref=f12e566]:
+        - text: “고객의 아이디어를 현실로.”
+        - text: 당신의 다음 서비스, 함께 만들겠습니다.
+      - generic [ref=f12e567]:
+        - generic [ref=f12e568]:
+          - generic [ref=f12e569]: Email
+          - generic [ref=f12e570]: kslee@bizstart.co.kr
+        - generic [ref=f12e571]:
+          - generic [ref=f12e572]: Tel
+          - generic [ref=f12e573]: 031-282-1921 · 010-3406-1921
+        - generic [ref=f12e574]:
+          - generic [ref=f12e575]: Web
+          - generic [ref=f12e576]: bizstart.co.kr
+        - generic [ref=f12e577]:
+          - generic [ref=f12e578]: Address
+          - generic [ref=f12e579]: 경기도 용인시 기흥구 구갈로60번길 9, 6층
+        - generic [ref=f12e580]:
+          - generic [ref=f12e581]: 사업자등록번호
+          - generic [ref=f12e582]: 106-21-56239
+      - generic [ref=f12e583]:
+        - generic [ref=f12e584]: Bizstart
+        - generic [ref=f12e585]: Company Profile · 2026
+        - generic [ref=f12e586]: "13"
+  - button "PDF로 저장 (⌘P)" [ref=f12e588] [cursor=pointer]

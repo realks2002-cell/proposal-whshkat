@@ -1,0 +1,87 @@
+- generic [ref=f12e1]:
+  - banner [ref=f12e2]:
+    - generic [ref=f12e3]:
+      - generic [ref=f12e4]: 마
+      - generic [ref=f12e5]: 마음결
+    - navigation [ref=f12e6]:
+      - link "이용자 앱" [ref=f12e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f12e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f12e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f12e22]
+  - main [ref=f12e27]:
+    - generic [ref=f12e30]:
+      - generic [ref=f12e31]: 9:41
+      - generic [ref=f12e42]:
+        - generic [ref=f12e320]:
+          - generic [ref=f12e321]: 주변 약국
+          - generic [ref=f12e323]:
+            - button "연세온누리약국" [ref=f12e330]:
+              - generic [ref=f12e331]: 연세온누
+            - button "마포365약국" [ref=f12e333]:
+              - generic [ref=f12e334]: 마포36
+            - button "가온한마음약국" [ref=f12e336]:
+              - generic [ref=f12e337]: 가온한마
+            - button "서교중앙약국" [ref=f12e339]:
+              - generic [ref=f12e340]: 서교중앙
+            - button "합정메디컬약국" [ref=f12e342]:
+              - generic [ref=f12e343]: 합정메디
+            - button "현재 위치" [ref=f12e348]
+          - list [ref=f12e351]:
+            - listitem [ref=f12e352]:
+              - button "연세온누리약국 영업 중 180m 09:00 - 21:00 02-336-4180 전화하기 길찾기" [ref=f12e353]:
+                - generic [ref=f12e354]:
+                  - generic [ref=f12e355]: 연세온누리약국
+                  - generic [ref=f12e356]: 영업 중
+                  - generic [ref=f12e357]: 180m
+                - generic [ref=f12e358]:
+                  - generic [ref=f12e359]: 09:00 - 21:00
+                  - generic [ref=f12e363]: 02-336-4180
+                - generic [ref=f12e366]:
+                  - generic [ref=f12e367]: 전화하기
+                  - generic [ref=f12e370]: 길찾기
+            - listitem [ref=f12e373]:
+              - button "마포365약국 영업 중 320m 24시간 운영 02-712-0365" [ref=f12e374]:
+                - generic [ref=f12e375]:
+                  - generic [ref=f12e376]: 마포365약국
+                  - generic [ref=f12e377]: 영업 중
+                  - generic [ref=f12e378]: 320m
+                - generic [ref=f12e379]:
+                  - generic [ref=f12e380]: 24시간 운영
+                  - generic [ref=f12e384]: 02-712-0365
+            - listitem [ref=f12e387]:
+              - button "가온한마음약국 영업 중 540m 09:30 - 19:00 02-322-7714" [ref=f12e388]:
+                - generic [ref=f12e389]:
+                  - generic [ref=f12e390]: 가온한마음약국
+                  - generic [ref=f12e391]: 영업 중
+                  - generic [ref=f12e392]: 540m
+                - generic [ref=f12e393]:
+                  - generic [ref=f12e394]: 09:30 - 19:00
+                  - generic [ref=f12e398]: 02-322-7714
+            - listitem [ref=f12e401]:
+              - button "서교중앙약국 영업 중 760m 10:00 - 22:00 02-334-2288" [ref=f12e402]:
+                - generic [ref=f12e403]:
+                  - generic [ref=f12e404]: 서교중앙약국
+                  - generic [ref=f12e405]: 영업 중
+                  - generic [ref=f12e406]: 760m
+                - generic [ref=f12e407]:
+                  - generic [ref=f12e408]: 10:00 - 22:00
+                  - generic [ref=f12e412]: 02-334-2288
+            - listitem [ref=f12e415]:
+              - button "합정메디컬약국 영업 종료 1.1km 09:00 - 18:30 02-3143-9001" [ref=f12e416]:
+                - generic [ref=f12e417]:
+                  - generic [ref=f12e418]: 합정메디컬약국
+                  - generic [ref=f12e419]: 영업 종료
+                  - generic [ref=f12e420]: 1.1km
+                - generic [ref=f12e421]:
+                  - generic [ref=f12e422]: 09:00 - 18:30
+                  - generic [ref=f12e426]: 02-3143-9001
+        - navigation [ref=f12e298]:
+          - button "홈" [ref=f12e299]
+          - button "처방전" [ref=f12e302]
+          - button "약국" [active] [ref=f12e305]
+          - button "내 진료" [ref=f12e308]
+  - button "Open Next.js Dev Tools" [ref=f12e316] [cursor=pointer]
+  - alert [ref=f12e429]

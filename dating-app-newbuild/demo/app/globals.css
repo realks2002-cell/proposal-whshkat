@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+:root {
+  /* 중립 — Radix Mauve */
+  --bg: #FDFCFD;
+  --surface: #F9F8F9;
+  --soft: #F4F2F4;
+  --line: #E4E2E4;
+  --muted: #6F6E77;
+  --ink: #1A1523;
+
+  /* 브랜드 — Radix Crimson */
+  --primary: #E93D82;
+  --primary-hover: #DF3478;
+  --accent: #CB1D63;
+  --deep: #621639;
+
+  /* 기능색 */
+  --success: #059669;
+  --warning: #D97706;
+  --danger: #DC2626;
+
+  --ring: #E93D82;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+  --color-deep: var(--deep);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-ring: var(--ring);
+
+  --font-sans: "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.9375rem;
+  --text-3xl: 2.4375rem;
+  --text-4xl: 3.25rem;
+
+  --radius-sm: 5px;
+  --radius-md: 5px;
+  --radius-lg: 5px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg);
+}
+
+html { scroll-behavior: smooth; }
+
+/* --- 모션 --- */
+@keyframes sheetIn {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes toastIn {
+  from { transform: translateY(8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes popIn {
+  from { transform: scale(0.94); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes shutterFlash {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes msgIn {
+  from { transform: translateY(6px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes convergeLeft {
+  from { transform: translateX(-40px) scale(0.9); opacity: 0; }
+  to { transform: translateX(0) scale(1); opacity: 1; }
+}
+@keyframes convergeRight {
+  from { transform: translateX(40px) scale(0.9); opacity: 0; }
+  to { transform: translateX(0) scale(1); opacity: 1; }
+}
+@keyframes heartPop {
+  from { transform: translate(-50%, -50%) scale(0.4); opacity: 0; }
+  to { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+
+.sheet-in { animation: sheetIn 200ms cubic-bezier(.22,1,.36,1) both; }
+.toast-in { animation: toastIn 160ms cubic-bezier(.22,1,.36,1) both; }
+.pop-in { animation: popIn 200ms cubic-bezier(.22,1,.36,1) both; }
+.fade-in { animation: fadeIn 200ms ease-out both; }
+.flash { animation: shutterFlash 200ms ease-out both; }
+.msg-in { animation: msgIn 160ms cubic-bezier(.22,1,.36,1) both; }
+.converge-l { animation: convergeLeft 300ms cubic-bezier(.22,1,.36,1) both; }
+.converge-r { animation: convergeRight 300ms cubic-bezier(.22,1,.36,1) both; }
+.heart-pop { animation: heartPop 220ms cubic-bezier(.22,1,.36,1) 220ms both; }
+
+.no-scrollbar::-webkit-scrollbar { width: 0; height: 0; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sheet-in, .toast-in, .pop-in, .fade-in, .flash,
+  .msg-in, .converge-l, .converge-r, .heart-pop {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}

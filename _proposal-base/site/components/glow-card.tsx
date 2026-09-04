@@ -2,6 +2,42 @@
 
 import React, { useEffect, useRef, ReactNode } from "react";
 
+// 포인터 좌표는 :root CSS 변수에 프레임당 한 번만 기록한다.
+// 카드마다 document 리스너를 달면 카드 수만큼 핸들러가 중복 실행되어 화면이 버벅인다.
+let pointerSubscribers = 0;
+let pointerRaf: number | null = null;
+let lastPointer: { x: number; y: number } | null = null;
+
+const flushPointer = () => {
+  pointerRaf = null;
+  if (!lastPointer) return;
+  const { x, y } = lastPointer;
+  const root = document.documentElement.style;
+  root.setProperty("--x", x.toFixed(2));
+  root.setProperty("--xp", (x / window.innerWidth).toFixed(2));
+  root.setProperty("--y", y.toFixed(2));
+  root.setProperty("--yp", (y / window.innerHeight).toFixed(2));
+};
+
+const onPointerMove = (e: PointerEvent) => {
+  lastPointer = { x: e.clientX, y: e.clientY };
+  if (pointerRaf === null) pointerRaf = requestAnimationFrame(flushPointer);
+};
+
+const subscribePointer = () => {
+  if (pointerSubscribers++ === 0) {
+    document.addEventListener("pointermove", onPointerMove, { passive: true });
+  }
+};
+
+const unsubscribePointer = () => {
+  if (--pointerSubscribers === 0) {
+    document.removeEventListener("pointermove", onPointerMove);
+    if (pointerRaf !== null) { cancelAnimationFrame(pointerRaf); pointerRaf = null; }
+  }
+};
+
+
 interface GlowCardProps {
   children: ReactNode;
   className?: string;
@@ -38,17 +74,8 @@ const GlowCard: React.FC<GlowCardProps> = ({
   const cardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const syncPointer = (e: PointerEvent) => {
-      const { clientX: x, clientY: y } = e;
-      if (cardRef.current) {
-        cardRef.current.style.setProperty("--x", x.toFixed(2));
-        cardRef.current.style.setProperty("--xp", (x / window.innerWidth).toFixed(2));
-        cardRef.current.style.setProperty("--y", y.toFixed(2));
-        cardRef.current.style.setProperty("--yp", (y / window.innerHeight).toFixed(2));
-      }
-    };
-    document.addEventListener("pointermove", syncPointer);
-    return () => document.removeEventListener("pointermove", syncPointer);
+    subscribePointer();
+    return unsubscribePointer;
   }, []);
 
   const { base, spread } = glowColorMap[glowColor];

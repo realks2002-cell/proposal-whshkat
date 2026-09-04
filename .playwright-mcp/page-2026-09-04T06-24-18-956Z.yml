@@ -1,0 +1,270 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - complementary [ref=f10e3]:
+      - generic [ref=f10e4]:
+        - generic [ref=f10e5]: CR
+        - generic [ref=f10e6]:
+          - generic [ref=f10e7]: 카로드 모빌리티
+          - generic [ref=f10e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f10e9]:
+        - generic [ref=f10e10]:
+          - generic [ref=f10e11]: 영업
+          - list [ref=f10e12]:
+            - listitem [ref=f10e13]:
+              - link "대시보드" [ref=f10e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f10e21]:
+              - link "고객DB" [ref=f10e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f10e29]:
+              - link "DB 배분 5" [ref=f10e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f10e37]: DB 배분
+                - generic [ref=f10e38]: "5"
+            - listitem [ref=f10e39]:
+              - link "상담 관리 38" [ref=f10e40] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f10e45]: 상담 관리
+                - generic [ref=f10e46]: "38"
+            - listitem [ref=f10e47]:
+              - link "오픈DB 5" [ref=f10e353] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f10e53]: 오픈DB
+                - generic [ref=f10e54]: "5"
+            - listitem [ref=f10e55]:
+              - link "계약·출고" [ref=f10e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f10e62]:
+          - generic [ref=f10e63]: 분석 · 설정
+          - list [ref=f10e64]:
+            - listitem [ref=f10e65]:
+              - link "통계" [ref=f10e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f10e70]:
+              - link "시스템 관리" [ref=f10e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f10e75]
+    - generic [ref=f10e79]:
+      - banner [ref=f10e80]:
+        - generic [ref=f10e81]: 2026.09.04
+        - generic [ref=f10e84]: 오늘 재통화 38건
+        - generic [ref=f10e85]: 오픈DB 5건
+        - generic [ref=f10e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f10e88]
+          - button "알림" [ref=f10e89]
+          - generic [ref=f10e94]:
+            - generic [ref=f10e95]: 박
+            - combobox "사용자 전환" [ref=f10e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f10e97]: 오픈DB 5/5
+      - main [ref=f10e98]:
+        - generic [ref=f10e117]:
+          - generic [ref=f10e118]:
+            - heading "오픈DB" [level=1] [ref=f10e119]
+            - generic [ref=f10e120]: 3차 부재 / 7일 무접촉 조건으로 매일 08:30 자동 전환
+          - generic [ref=f10e121]: 오늘 획득 5 / 5건 · 한도 소진
+        - generic [ref=f10e123]:
+          - generic [ref=f10e124]:
+            - generic [ref=f10e125]:
+              - generic [ref=f10e131]:
+                - heading "가져갈 수 있는 고객" [level=2] [ref=f10e132]
+                - generic [ref=f10e133]: 5건 · 오픈 전환 최신순
+              - combobox [ref=f10e135] [cursor=pointer]:
+                - option "전체 사유" [selected]
+                - option "3차부재"
+                - option "7일 무접촉"
+            - table [ref=f10e138]:
+              - rowgroup [ref=f10e139]:
+                - row [ref=f10e140]:
+                  - columnheader "Lead ID" [ref=f10e141]
+                  - columnheader "고객명" [ref=f10e142]
+                  - columnheader "문의차량" [ref=f10e143]
+                  - columnheader "유입매체" [ref=f10e144]
+                  - columnheader "오픈 사유" [ref=f10e145]
+                  - columnheader "경유 이력" [ref=f10e146]
+                  - columnheader "대기" [ref=f10e147]
+                  - columnheader "액션" [ref=f10e148]
+              - rowgroup [ref=f10e149]:
+                - row [ref=f10e166]:
+                  - cell [ref=f10e167]:
+                    - link "L-2608-56" [ref=f10e168] [cursor=pointer]:
+                      - /url: /leads/L-2608-56
+                  - cell "황서윤 틱톡_초기비용0_숏폼" [ref=f10e169]:
+                    - text: 황서윤
+                    - generic [ref=f10e170]: 틱톡_초기비용0_숏폼
+                  - cell "볼보 XC60 B5" [ref=f10e171]
+                  - cell "TikTok" [ref=f10e172]
+                  - cell "7일 무접촉" [ref=f10e173]
+                  - cell "1번째 오픈 1인 경유" [ref=f10e175]:
+                    - generic [ref=f10e176]:
+                      - generic [ref=f10e177]: 1번째 오픈
+                      - generic [ref=f10e178]: 1인 경유
+                  - cell "23일" [ref=f10e179]
+                  - cell [ref=f10e180]:
+                    - button "가져가기" [disabled] [ref=f10e181]
+                - row [ref=f10e182]:
+                  - cell [ref=f10e183]:
+                    - link "L-2608-16" [ref=f10e184] [cursor=pointer]:
+                      - /url: /leads/L-2608-16
+                  - cell "한건우 메타_신차장기렌트_9월" [ref=f10e185]:
+                    - text: 한건우
+                    - generic [ref=f10e186]: 메타_신차장기렌트_9월
+                  - cell "렉서스 ES300h" [ref=f10e187]
+                  - cell "Meta" [ref=f10e188]
+                  - cell "7일 무접촉" [ref=f10e189]
+                  - cell "1번째 오픈 1인 경유" [ref=f10e191]:
+                    - generic [ref=f10e192]:
+                      - generic [ref=f10e193]: 1번째 오픈
+                      - generic [ref=f10e194]: 1인 경유
+                  - cell "25일" [ref=f10e195]
+                  - cell [ref=f10e196]:
+                    - button "가져가기" [disabled] [ref=f10e197]
+                - row [ref=f10e198]:
+                  - cell [ref=f10e199]:
+                    - link "L-2607-42" [ref=f10e200] [cursor=pointer]:
+                      - /url: /leads/L-2607-42
+                  - cell "권민호 인스타_수입차리스_릴스" [ref=f10e201]:
+                    - text: 권민호
+                    - generic [ref=f10e202]: 인스타_수입차리스_릴스
+                  - cell "아우디 A6 45 TFSI" [ref=f10e203]
+                  - cell "Instagram" [ref=f10e204]
+                  - cell "7일 무접촉" [ref=f10e205]
+                  - cell "1번째 오픈 1인 경유" [ref=f10e207]:
+                    - generic [ref=f10e208]:
+                      - generic [ref=f10e209]: 1번째 오픈
+                      - generic [ref=f10e210]: 1인 경유
+                  - cell "45일" [ref=f10e211]
+                  - cell [ref=f10e212]:
+                    - button "가져가기" [disabled] [ref=f10e213]
+                - row [ref=f10e214]:
+                  - cell [ref=f10e215]:
+                    - link "L-2607-71" [ref=f10e216] [cursor=pointer]:
+                      - /url: /leads/L-2607-71
+                  - cell "한은우 메타_무보증리스_리타겟" [ref=f10e217]:
+                    - text: 한은우
+                    - generic [ref=f10e218]: 메타_무보증리스_리타겟
+                  - cell "제네시스 GV70 2.5T" [ref=f10e219]
+                  - cell "Meta" [ref=f10e220]
+                  - cell "3차부재" [ref=f10e221]
+                  - cell "1번째 오픈 1인 경유" [ref=f10e223]:
+                    - generic [ref=f10e224]:
+                      - generic [ref=f10e225]: 1번째 오픈
+                      - generic [ref=f10e226]: 1인 경유
+                  - cell "47일" [ref=f10e227]
+                  - cell [ref=f10e228]:
+                    - button "가져가기" [disabled] [ref=f10e229]
+                - row [ref=f10e230]:
+                  - cell [ref=f10e231]:
+                    - link "L-2607-36" [ref=f10e232] [cursor=pointer]:
+                      - /url: /leads/L-2607-36
+                  - cell "홍시우 유튜브_리스vs렌트_인포" [ref=f10e233]:
+                    - text: 홍시우
+                    - generic [ref=f10e234]: 유튜브_리스vs렌트_인포
+                  - cell "벤츠 GLC300 4MATIC" [ref=f10e235]
+                  - cell "YouTube" [ref=f10e236]
+                  - cell "3차부재" [ref=f10e237]
+                  - cell "1번째 오픈 1인 경유" [ref=f10e239]:
+                    - generic [ref=f10e240]:
+                      - generic [ref=f10e241]: 1번째 오픈
+                      - generic [ref=f10e242]: 1인 경유
+                  - cell "57일" [ref=f10e243]
+                  - cell [ref=f10e244]:
+                    - button "가져가기" [disabled] [ref=f10e245]
+          - generic [ref=f10e246]:
+            - generic [ref=f10e247]:
+              - generic [ref=f10e253]:
+                - heading "사유별 발생 현황" [level=2] [ref=f10e254]
+                - generic [ref=f10e255]: 누적 오픈 전환 이력 기준
+              - generic [ref=f10e256]:
+                - generic [ref=f10e257]:
+                  - generic [ref=f10e259]:
+                    - generic [ref=f10e260]: 3차부재
+                    - generic [ref=f10e261]: 13건
+                  - generic [ref=f10e265]:
+                    - generic [ref=f10e266]: 7일 무접촉
+                    - generic [ref=f10e267]: 6건
+                - generic [ref=f10e270]:
+                  - generic [ref=f10e271]:
+                    - generic [ref=f10e272]: 누적 오픈 고객
+                    - generic [ref=f10e273]: 19건
+                  - generic [ref=f10e274]:
+                    - generic [ref=f10e275]: 재획득 완료
+                    - generic [ref=f10e276]: 14건
+                  - generic [ref=f10e277]:
+                    - generic [ref=f10e278]: 오픈 후 계약
+                    - generic [ref=f10e279]: 6건
+                  - generic [ref=f10e280]:
+                    - generic [ref=f10e281]: 오픈DB 계약률
+                    - generic [ref=f10e282]: 42.9%
+            - generic [ref=f10e283]:
+              - generic [ref=f10e290]:
+                - heading "직원별 획득 현황" [level=2] [ref=f10e291]
+                - generic [ref=f10e292]: 오픈DB 가져가기 누적
+              - table [ref=f10e294]:
+                - rowgroup [ref=f10e295]:
+                  - row [ref=f10e296]:
+                    - columnheader "담당자" [ref=f10e297]
+                    - columnheader "획득" [ref=f10e298]
+                    - columnheader "계약" [ref=f10e299]
+                    - columnheader "계약률" [ref=f10e300]
+                    - columnheader "오늘" [ref=f10e301]
+                - rowgroup [ref=f10e302]:
+                  - row [ref=f10e354]:
+                    - cell "박서준1팀" [ref=f10e304]
+                    - cell "5" [ref=f10e355]
+                    - cell "0" [ref=f10e306]
+                    - cell "0.0%" [ref=f10e307]
+                    - cell "5/5" [ref=f10e356]
+                  - row [ref=f10e309]:
+                    - cell "이지훈1팀" [ref=f10e310]
+                    - cell "3" [ref=f10e311]
+                    - cell "2" [ref=f10e312]
+                    - cell "66.7%" [ref=f10e313]
+                    - cell "0/5" [ref=f10e314]
+                  - row [ref=f10e315]:
+                    - cell "윤채원2팀" [ref=f10e316]
+                    - cell "3" [ref=f10e317]
+                    - cell "1" [ref=f10e318]
+                    - cell "33.3%" [ref=f10e319]
+                    - cell "0/5" [ref=f10e320]
+                  - row [ref=f10e321]:
+                    - cell "정유진2팀" [ref=f10e322]
+                    - cell "2" [ref=f10e323]
+                    - cell "1" [ref=f10e324]
+                    - cell "50.0%" [ref=f10e325]
+                    - cell "0/7" [ref=f10e326]
+                  - row [ref=f10e327]:
+                    - cell "김도현1팀" [ref=f10e328]
+                    - cell "1" [ref=f10e329]
+                    - cell "1" [ref=f10e330]
+                    - cell "100.0%" [ref=f10e331]
+                    - cell "0/7" [ref=f10e332]
+                  - row [ref=f10e333]:
+                    - cell "최민서1팀" [ref=f10e334]
+                    - cell "1" [ref=f10e335]
+                    - cell "1" [ref=f10e336]
+                    - cell "100.0%" [ref=f10e337]
+                    - cell "0/5" [ref=f10e338]
+                  - row [ref=f10e339]:
+                    - cell "강민혁2팀" [ref=f10e340]
+                    - cell "1" [ref=f10e341]
+                    - cell "0" [ref=f10e342]
+                    - cell "0.0%" [ref=f10e343]
+                    - cell "0/5" [ref=f10e344]
+                  - row [ref=f10e345]:
+                    - cell "임태호2팀" [ref=f10e346]
+                    - cell "0" [ref=f10e347]
+                    - cell "0" [ref=f10e348]
+                    - cell "0.0%" [ref=f10e349]
+                    - cell "0/5" [ref=f10e350]
+        - generic [ref=f10e357]: 권성민 고객을 가져왔습니다 — 오늘 획득 5/5
+  - button "Open Next.js Dev Tools" [ref=f10e112] [cursor=pointer]
+  - alert [ref=f10e352]

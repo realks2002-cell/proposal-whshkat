@@ -1,0 +1,369 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: CR
+        - generic [ref=e6]:
+          - generic [ref=e7]: 카로드 모빌리티
+          - generic [ref=e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 영업
+          - list [ref=e12]:
+            - listitem [ref=e13]:
+              - link "대시보드" [ref=e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e22]:
+              - link "고객DB" [ref=e23] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=e30]:
+              - link "DB 배분 5" [ref=e31] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=e38]: DB 배분
+                - generic [ref=e39]: "5"
+            - listitem [ref=e40]:
+              - link "상담 관리 33" [ref=e41] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=e46]: 상담 관리
+                - generic [ref=e47]: "33"
+            - listitem [ref=e48]:
+              - link "오픈DB 9" [ref=e49] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=e53]: 오픈DB
+                - generic [ref=e54]: "9"
+            - listitem [ref=e55]:
+              - link "계약·출고" [ref=e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=e62]:
+          - generic [ref=e63]: 분석 · 설정
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "통계" [ref=e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=e70]:
+              - link "시스템 관리" [ref=e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=e75]
+    - generic [ref=e79]:
+      - banner [ref=e80]:
+        - generic [ref=e81]: 2026.09.04
+        - generic [ref=e84]: 오늘 재통화 33건
+        - generic [ref=e85]: 오픈DB 9건
+        - generic [ref=e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=e88]
+          - button "알림" [ref=e89]
+          - generic [ref=e94]:
+            - generic [ref=e95]: 박
+            - combobox "사용자 전환" [ref=e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=e97]: 오픈DB 3/5
+      - main [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - heading "영업 대시보드" [level=1] [ref=e101]
+            - generic [ref=e102]: 2026.09.04 기준 · 최근 60일 인입 74건
+          - generic [ref=e103]:
+            - button [ref=e104]:
+              - link "통계 상세" [ref=e105] [cursor=pointer]:
+                - /url: /stats
+            - button [ref=e108]:
+              - link "오늘 상담 33건" [ref=e109] [cursor=pointer]:
+                - /url: /consult
+        - generic [ref=e110]:
+          - button "신규 DB New Leads 7 건 미접촉·미배정 포함" [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e114]:
+                - generic [ref=e115]: 신규 DB
+                - generic [ref=e116]: New Leads
+              - generic [ref=e121]:
+                - generic [ref=e122]: "7"
+                - generic [ref=e123]: 건
+              - generic [ref=e124]: 미접촉·미배정 포함
+          - button "상담중 In Progress 17 건 재통화 예약 포함" [ref=e128]:
+            - generic [ref=e129]:
+              - generic [ref=e131]:
+                - generic [ref=e132]: 상담중
+                - generic [ref=e133]: In Progress
+              - generic [ref=e137]:
+                - generic [ref=e138]: "17"
+                - generic [ref=e139]: 건
+              - generic [ref=e140]: 재통화 예약 포함
+          - button "견적 발송 Quoted 9 건 회신 대기" [ref=e144]:
+            - generic [ref=e145]:
+              - generic [ref=e147]:
+                - generic [ref=e148]: 견적 발송
+                - generic [ref=e149]: Quoted
+              - generic [ref=e154]:
+                - generic [ref=e155]: "9"
+                - generic [ref=e156]: 건
+              - generic [ref=e157]: 회신 대기
+          - button "계약 완료 Contracted 14 건 ▲ 18.9% 수수료 2,261만원" [ref=e161]:
+            - generic [ref=e162]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: 계약 완료
+                - generic [ref=e166]: Contracted
+              - generic [ref=e171]:
+                - generic [ref=e172]: "14"
+                - generic [ref=e173]: 건
+              - generic [ref=e174]:
+                - generic [ref=e175]: ▲ 18.9%
+                - generic [ref=e176]: 수수료 2,261만원
+        - generic [ref=e179]:
+          - generic [ref=e180]:
+            - generic [ref=e187]:
+              - heading "영업 퍼널" [level=2] [ref=e188]
+              - generic [ref=e189]: 광고비 → 인입 → 유효 → 통화 → 견적 → 계약
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e192]:
+                  - generic [ref=e193]:
+                    - generic [ref=e194]: 광고비 집행
+                    - generic [ref=e195]: Ad Spend
+                  - generic [ref=e199]: 5,440만원
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: 인입 DB
+                    - generic [ref=e203]: Leads
+                  - generic [ref=e204]: 100.0%
+                  - button "74건" [ref=e209] [cursor=pointer]
+                - generic [ref=e210]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: 유효 DB
+                    - generic [ref=e213]: Valid
+                  - generic [ref=e214]: 98.6%
+                  - button "73건" [ref=e219] [cursor=pointer]
+                - generic [ref=e220]:
+                  - generic [ref=e221]:
+                    - generic [ref=e222]: 통화 연결
+                    - generic [ref=e223]: Connected
+                  - generic [ref=e224]: 70.3%
+                  - button "52건" [ref=e229] [cursor=pointer]
+                - generic [ref=e230]:
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: 견적 발송
+                    - generic [ref=e233]: Quoted
+                  - generic [ref=e234]: 36.5%
+                  - button "27건" [ref=e239] [cursor=pointer]
+                - generic [ref=e240]:
+                  - generic [ref=e241]:
+                    - generic [ref=e242]: 계약 체결
+                    - generic [ref=e243]: Contracted
+                  - generic [ref=e244]: 18.9%
+                  - button "14건" [ref=e249] [cursor=pointer]
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - generic [ref=e252]: 계약당 획득비용 (CPA)
+                  - generic [ref=e253]: 389만원
+                - generic [ref=e254]:
+                  - generic [ref=e255]: 중개수수료 매출
+                  - generic [ref=e256]: 2,261만원
+                - generic [ref=e257]:
+                  - generic [ref=e258]: 기여이익
+                  - generic [ref=e259]: "-3,179만원"
+          - generic [ref=e260]:
+            - generic [ref=e261]:
+              - generic [ref=e267]:
+                - heading "오픈DB 현황" [level=2] [ref=e268]
+                - generic [ref=e269]: 자동전환 08:30 · 3차 부재 / 7일 무접촉
+              - button [ref=e271]:
+                - link "가져가기" [ref=e272] [cursor=pointer]:
+                  - /url: /opendb
+            - generic [ref=e273]:
+              - generic [ref=e274]:
+                - generic [ref=e275]:
+                  - generic [ref=e276]: 현재 오픈 풀
+                  - generic [ref=e277]: "9"
+                - generic [ref=e278]:
+                  - generic [ref=e279]: 내 오늘 획득
+                  - generic [ref=e280]:
+                    - text: "3"
+                    - generic [ref=e281]: / 5건
+              - generic [ref=e282]:
+                - generic [ref=e283]:
+                  - generic [ref=e284]: 3차부재
+                  - button "16건" [ref=e288]
+                - generic [ref=e289]:
+                  - generic [ref=e290]: 7일 무접촉
+                  - button "10건" [ref=e294]
+              - generic [ref=e295]:
+                - generic [ref=e296]:
+                  - generic [ref=e297]: 오픈DB 재계약 성사
+                  - generic [ref=e298]: 10건
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 오픈DB 계약률
+                  - generic [ref=e301]: 58.8%
+        - generic [ref=e302]:
+          - generic [ref=e303]:
+            - generic [ref=e313]:
+              - heading "직원별 실적" [level=2] [ref=e314]
+              - generic [ref=e315]: 중개수수료 매출 기준 순위
+            - table [ref=e317]:
+              - rowgroup [ref=e318]:
+                - row [ref=e319]:
+                  - columnheader "#" [ref=e320]
+                  - columnheader "담당자" [ref=e321]
+                  - columnheader "배정" [ref=e322]
+                  - columnheader "견적" [ref=e323]
+                  - columnheader "계약" [ref=e324]
+                  - columnheader "매출" [ref=e325]
+              - rowgroup [ref=e326]:
+                - row [ref=e327]:
+                  - cell "1" [ref=e328]
+                  - cell "강민혁2팀" [ref=e329]
+                  - cell [ref=e330]:
+                    - button "18" [ref=e331] [cursor=pointer]
+                  - cell [ref=e332]:
+                    - button "5" [ref=e333] [cursor=pointer]
+                  - cell [ref=e334]:
+                    - button "4" [ref=e335] [cursor=pointer]
+                  - cell "700만원" [ref=e336]
+                - row [ref=e341]:
+                  - cell "2" [ref=e342]
+                  - cell "박서준1팀" [ref=e343]
+                  - cell [ref=e344]:
+                    - button "9" [ref=e345] [cursor=pointer]
+                  - cell [ref=e346]:
+                    - button "4" [ref=e347] [cursor=pointer]
+                  - cell [ref=e348]:
+                    - button "3" [ref=e349] [cursor=pointer]
+                  - cell "655만원" [ref=e350]
+                - row [ref=e355]:
+                  - cell "3" [ref=e356]
+                  - cell "정유진2팀" [ref=e357]
+                  - cell [ref=e358]:
+                    - button "19" [ref=e359] [cursor=pointer]
+                  - cell [ref=e360]:
+                    - button "8" [ref=e361] [cursor=pointer]
+                  - cell [ref=e362]:
+                    - button "3" [ref=e363] [cursor=pointer]
+                  - cell "327만원" [ref=e364]
+                - row [ref=e369]:
+                  - cell "4" [ref=e370]
+                  - cell "최민서1팀" [ref=e371]
+                  - cell [ref=e372]:
+                    - button "10" [ref=e373] [cursor=pointer]
+                  - cell [ref=e374]:
+                    - button "2" [ref=e375] [cursor=pointer]
+                  - cell [ref=e376]:
+                    - button "2" [ref=e377] [cursor=pointer]
+                  - cell "322만원" [ref=e378]
+                - row [ref=e383]:
+                  - cell "5" [ref=e384]
+                  - cell "이지훈1팀" [ref=e385]
+                  - cell [ref=e386]:
+                    - button "15" [ref=e387] [cursor=pointer]
+                  - cell [ref=e388]:
+                    - button "6" [ref=e389] [cursor=pointer]
+                  - cell [ref=e390]:
+                    - button "1" [ref=e391] [cursor=pointer]
+                  - cell "147만원" [ref=e392]
+                - row [ref=e397]:
+                  - cell "6" [ref=e398]
+                  - cell "김도현1팀" [ref=e399]
+                  - cell [ref=e400]:
+                    - button "8" [ref=e401] [cursor=pointer]
+                  - cell [ref=e402]:
+                    - button "1" [ref=e403] [cursor=pointer]
+                  - cell [ref=e404]:
+                    - button "1" [ref=e405] [cursor=pointer]
+                  - cell "110만원" [ref=e406]
+                - row [ref=e411]:
+                  - cell "7" [ref=e412]
+                  - cell "윤채원2팀" [ref=e413]
+                  - cell [ref=e414]:
+                    - button "9" [ref=e415] [cursor=pointer]
+                  - cell [ref=e416]:
+                    - button "1" [ref=e417] [cursor=pointer]
+                  - cell "0" [ref=e418]
+                  - cell "0만원" [ref=e419]
+                - row [ref=e424]:
+                  - cell "8" [ref=e425]
+                  - cell "임태호2팀" [ref=e426]
+                  - cell "0" [ref=e427]
+                  - cell "0" [ref=e428]
+                  - cell "0" [ref=e429]
+                  - cell "0만원" [ref=e430]
+          - generic [ref=e435]:
+            - generic [ref=e442]:
+              - heading "매체별 실적" [level=2] [ref=e443]
+              - generic [ref=e444]: 계약 건수 기준 순위
+            - table [ref=e446]:
+              - rowgroup [ref=e447]:
+                - row [ref=e448]:
+                  - columnheader "#" [ref=e449]
+                  - columnheader "매체" [ref=e450]
+                  - columnheader "DB" [ref=e451]
+                  - columnheader "계약" [ref=e452]
+                  - columnheader "CPA" [ref=e453]
+                  - columnheader "기여이익" [ref=e454]
+              - rowgroup [ref=e455]:
+                - row [ref=e456]:
+                  - cell "1" [ref=e457]
+                  - cell "Meta페이스북 리드폼" [ref=e458]
+                  - cell [ref=e459]:
+                    - button "17" [ref=e460] [cursor=pointer]
+                  - cell [ref=e461]:
+                    - button "4" [ref=e462] [cursor=pointer]
+                  - cell "310만원" [ref=e463]
+                  - cell "-649만원" [ref=e464]
+                - row [ref=e469]:
+                  - cell "2" [ref=e470]
+                  - cell "Instagram릴스·피드" [ref=e471]
+                  - cell [ref=e472]:
+                    - button "14" [ref=e473] [cursor=pointer]
+                  - cell [ref=e474]:
+                    - button "3" [ref=e475] [cursor=pointer]
+                  - cell "287만원" [ref=e476]
+                  - cell "-606만원" [ref=e477]
+                - row [ref=e482]:
+                  - cell "3" [ref=e483]
+                  - cell "Naver검색·파워링크" [ref=e484]
+                  - cell [ref=e485]:
+                    - button "18" [ref=e486] [cursor=pointer]
+                  - cell [ref=e487]:
+                    - button "3" [ref=e488] [cursor=pointer]
+                  - cell "493만원" [ref=e489]
+                  - cell "-837만원" [ref=e490]
+                - row [ref=e495]:
+                  - cell "4" [ref=e496]
+                  - cell "YouTube인포·범퍼" [ref=e497]
+                  - cell [ref=e498]:
+                    - button "9" [ref=e499] [cursor=pointer]
+                  - cell [ref=e500]:
+                    - button "3" [ref=e501] [cursor=pointer]
+                  - cell "230만원" [ref=e502]
+                  - cell "-146만원" [ref=e503]
+                - row [ref=e508]:
+                  - cell "5" [ref=e509]
+                  - cell "Blog체험단·리뷰" [ref=e510]
+                  - cell [ref=e511]:
+                    - button "5" [ref=e512] [cursor=pointer]
+                  - cell [ref=e513]:
+                    - button "1" [ref=e514] [cursor=pointer]
+                  - cell "240만원" [ref=e515]
+                  - cell "-11만원" [ref=e516]
+                - row [ref=e521]:
+                  - cell "6" [ref=e522]
+                  - cell "TikTok숏폼 리드젠" [ref=e523]
+                  - cell [ref=e524]:
+                    - button "7" [ref=e525] [cursor=pointer]
+                  - cell "0" [ref=e526]
+                  - cell "-" [ref=e527]
+                  - cell "-520만원" [ref=e528]
+                - row [ref=e533]:
+                  - cell "7" [ref=e534]
+                  - cell "Encar제휴 인입" [ref=e535]
+                  - cell [ref=e536]:
+                    - button "4" [ref=e537] [cursor=pointer]
+                  - cell "0" [ref=e538]
+                  - cell "-" [ref=e539]
+                  - cell "-410만원" [ref=e540]
+  - alert [ref=e545]

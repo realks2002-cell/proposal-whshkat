@@ -1,0 +1,1277 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e2]:
+    - complementary [ref=f15e3]:
+      - generic [ref=f15e4]:
+        - generic [ref=f15e5]: CR
+        - generic [ref=f15e6]:
+          - generic [ref=f15e7]: 카로드 모빌리티
+          - generic [ref=f15e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f15e9]:
+        - generic [ref=f15e10]:
+          - generic [ref=f15e11]: 영업
+          - list [ref=f15e12]:
+            - listitem [ref=f15e13]:
+              - link "대시보드" [ref=f15e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f15e21]:
+              - link "고객DB" [ref=f15e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f15e30]:
+              - link "DB 배분 5" [ref=f15e31] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f15e38]: DB 배분
+                - generic [ref=f15e39]: "5"
+            - listitem [ref=f15e40]:
+              - link "상담 관리 38" [ref=f15e41] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f15e46]: 상담 관리
+                - generic [ref=f15e47]: "38"
+            - listitem [ref=f15e48]:
+              - link "오픈DB 5" [ref=f15e49] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f15e53]: 오픈DB
+                - generic [ref=f15e54]: "5"
+            - listitem [ref=f15e55]:
+              - link "계약·출고" [ref=f15e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f15e62]:
+          - generic [ref=f15e63]: 분석 · 설정
+          - list [ref=f15e64]:
+            - listitem [ref=f15e65]:
+              - link "통계" [ref=f15e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f15e70]:
+              - link "시스템 관리" [ref=f15e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f15e75]
+    - generic [ref=f15e79]:
+      - banner [ref=f15e80]:
+        - generic [ref=f15e81]: 2026.09.04
+        - generic [ref=f15e84]: 오늘 재통화 38건
+        - generic [ref=f15e85]: 오픈DB 5건
+        - generic [ref=f15e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f15e88]
+          - button "알림" [ref=f15e89]
+          - generic [ref=f15e94]:
+            - generic [ref=f15e95]: 박
+            - combobox "사용자 전환" [ref=f15e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f15e97]: 오픈DB 5/5
+      - main [ref=f15e98]:
+        - generic [ref=f15e99]:
+          - generic [ref=f15e100]:
+            - heading "고객DB" [level=1] [ref=f15e101]
+            - generic [ref=f15e102]: 전체 74건 중 74건 표시
+          - button "CSV 내보내기" [ref=f15e104]
+        - generic [ref=f15e108]:
+          - generic [ref=f15e117]:
+            - heading "고객 목록" [level=2] [ref=f15e118]
+            - generic [ref=f15e119]: 행을 클릭하면 담당자 이력 타임라인이 열립니다
+          - generic [ref=f15e120]:
+            - generic [ref=f15e121]:
+              - textbox "고객명 · 연락처 · Lead ID · 차량" [ref=f15e123]
+              - combobox [ref=f15e124] [cursor=pointer]:
+                - option "전체 매체" [selected]
+                - option "Meta"
+                - option "Instagram"
+                - option "TikTok"
+                - option "Naver"
+                - option "YouTube"
+                - option "Blog"
+                - option "Encar"
+              - combobox [ref=f15e125] [cursor=pointer]:
+                - option "전체 상태" [selected]
+                - option "신규"
+                - option "상담중"
+                - option "부재"
+                - option "견적발송"
+                - option "계약완료"
+                - option "계약취소"
+                - option "진행의사없음"
+                - option "결번·중복"
+              - combobox [ref=f15e126] [cursor=pointer]:
+                - option "전체 담당자" [selected]
+                - option "김도현"
+                - option "박서준"
+                - option "이지훈"
+                - option "최민서"
+                - option "정유진"
+                - option "강민혁"
+                - option "윤채원"
+                - option "임태호"
+            - table [ref=f15e128]:
+              - rowgroup [ref=f15e129]:
+                - row [ref=f15e130]:
+                  - columnheader "Lead ID" [ref=f15e131]
+                  - columnheader "고객명" [ref=f15e132]
+                  - columnheader "연락처" [ref=f15e133]
+                  - columnheader "문의차량" [ref=f15e134]
+                  - columnheader "유입매체" [ref=f15e135]
+                  - columnheader "캠페인" [ref=f15e136]
+                  - columnheader "최초담당자" [ref=f15e137]
+                  - columnheader "현재담당자" [ref=f15e138]
+                  - columnheader "상태" [ref=f15e139]
+                  - columnheader "등록일" [ref=f15e140]
+              - rowgroup [ref=f15e141]:
+                - row [ref=f15e142] [cursor=pointer]:
+                  - cell [ref=f15e143]:
+                    - link "L-2609-67" [ref=f15e144]:
+                      - /url: /leads/L-2609-67
+                  - cell [ref=f15e145]:
+                    - link "최예준" [ref=f15e146]:
+                      - /url: /leads/L-2609-67
+                  - cell "010-8312-3963" [ref=f15e147]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e148]
+                  - cell "YouTube" [ref=f15e149]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e150]
+                  - cell "박서준" [ref=f15e151]
+                  - cell "박서준" [ref=f15e152]
+                  - cell "신규" [ref=f15e154]
+                  - cell "2026-09-04" [ref=f15e156]
+                - row [ref=f15e157] [cursor=pointer]:
+                  - cell [ref=f15e158]:
+                    - link "L-2609-59" [ref=f15e159]:
+                      - /url: /leads/L-2609-59
+                  - cell [ref=f15e160]:
+                    - link "황재원" [ref=f15e161]:
+                      - /url: /leads/L-2609-59
+                  - cell "010-2477-1886" [ref=f15e162]
+                  - cell "제네시스 G80 2.5T" [ref=f15e163]
+                  - cell "Meta" [ref=f15e164]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e165]
+                  - cell "미배정" [ref=f15e166]
+                  - cell "오픈DB" [ref=f15e167]
+                  - cell "신규" [ref=f15e170]
+                  - cell "2026-09-04" [ref=f15e172]
+                - row [ref=f15e173] [cursor=pointer]:
+                  - cell [ref=f15e174]:
+                    - link "L-2609-44" [ref=f15e175]:
+                      - /url: /leads/L-2609-44
+                  - cell [ref=f15e176]:
+                    - link "한도윤" [ref=f15e177]:
+                      - /url: /leads/L-2609-44
+                  - cell "010-6061-5629" [ref=f15e178]
+                  - cell "렉서스 ES300h" [ref=f15e179]
+                  - cell "TikTok" [ref=f15e180]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e181]
+                  - cell "미배정" [ref=f15e182]
+                  - cell "오픈DB" [ref=f15e183]
+                  - cell "신규" [ref=f15e186]
+                  - cell "2026-09-02" [ref=f15e188]
+                - row [ref=f15e189] [cursor=pointer]:
+                  - cell [ref=f15e190]:
+                    - link "L-2609-74" [ref=f15e191]:
+                      - /url: /leads/L-2609-74
+                  - cell [ref=f15e192]:
+                    - link "정지우" [ref=f15e193]:
+                      - /url: /leads/L-2609-74
+                  - cell "010-6121-2191" [ref=f15e194]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e195]
+                  - cell "Blog" [ref=f15e196]
+                  - cell "블로그_견적비교_체험단" [ref=f15e197]
+                  - cell "강민혁" [ref=f15e198]
+                  - cell "강민혁" [ref=f15e199]
+                  - cell "신규" [ref=f15e201]
+                  - cell "2026-09-02" [ref=f15e203]
+                - row [ref=f15e204] [cursor=pointer]:
+                  - cell [ref=f15e205]:
+                    - link "L-2608-28" [ref=f15e206]:
+                      - /url: /leads/L-2608-28
+                  - cell [ref=f15e207]:
+                    - link "박유나" [ref=f15e208]:
+                      - /url: /leads/L-2608-28
+                  - cell "010-3191-2834" [ref=f15e209]
+                  - cell "벤츠 E250 아방가르드" [ref=f15e210]
+                  - cell "Meta" [ref=f15e211]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e212]
+                  - cell "박서준" [ref=f15e213]
+                  - cell "박서준" [ref=f15e214]
+                  - cell "결번·중복" [ref=f15e216]
+                  - cell "2026-08-31" [ref=f15e218]
+                - row [ref=f15e219] [cursor=pointer]:
+                  - cell [ref=f15e220]:
+                    - link "L-2608-19" [ref=f15e221]:
+                      - /url: /leads/L-2608-19
+                  - cell [ref=f15e222]:
+                    - link "윤건우" [ref=f15e223]:
+                      - /url: /leads/L-2608-19
+                  - cell "010-7986-4193" [ref=f15e224]
+                  - cell "벤츠 GLC300 4MATIC" [ref=f15e225]
+                  - cell "YouTube" [ref=f15e226]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e227]
+                  - cell "윤채원" [ref=f15e228]
+                  - cell "윤채원" [ref=f15e229]
+                  - cell "계약완료" [ref=f15e231]
+                  - cell "2026-08-30" [ref=f15e233]
+                - row [ref=f15e234] [cursor=pointer]:
+                  - cell [ref=f15e235]:
+                    - link "L-2608-72" [ref=f15e236]:
+                      - /url: /leads/L-2608-72
+                  - cell [ref=f15e237]:
+                    - link "조도윤" [ref=f15e238]:
+                      - /url: /leads/L-2608-72
+                  - cell "010-6148-1591" [ref=f15e239]
+                  - cell "현대 그랜저 하이브리드" [ref=f15e240]
+                  - cell "YouTube" [ref=f15e241]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e242]
+                  - cell "강민혁" [ref=f15e243]
+                  - cell "이지훈 2인 경유" [ref=f15e244]:
+                    - generic [ref=f15e245]:
+                      - text: 이지훈
+                      - generic [ref=f15e246]: 2인 경유
+                  - cell "계약완료" [ref=f15e247]
+                  - cell "2026-08-30" [ref=f15e249]
+                - row [ref=f15e250] [cursor=pointer]:
+                  - cell [ref=f15e251]:
+                    - link "L-2608-03" [ref=f15e252]:
+                      - /url: /leads/L-2608-03
+                  - cell [ref=f15e253]:
+                    - link "강현우" [ref=f15e254]:
+                      - /url: /leads/L-2608-03
+                  - cell "010-8716-3265" [ref=f15e255]
+                  - cell "BMW X3 xDrive20d" [ref=f15e256]
+                  - cell "Naver" [ref=f15e257]
+                  - cell "네이버_장기렌트_검색" [ref=f15e258]
+                  - cell "이지훈" [ref=f15e259]
+                  - cell "이지훈" [ref=f15e260]
+                  - cell "상담중" [ref=f15e262]
+                  - cell "2026-08-27" [ref=f15e264]
+                - row [ref=f15e265] [cursor=pointer]:
+                  - cell [ref=f15e266]:
+                    - link "L-2608-61" [ref=f15e267]:
+                      - /url: /leads/L-2608-61
+                  - cell [ref=f15e268]:
+                    - link "권건우" [ref=f15e269]:
+                      - /url: /leads/L-2608-61
+                  - cell "010-5867-5191" [ref=f15e270]
+                  - cell "기아 셀토스 1.6T" [ref=f15e271]
+                  - cell "Instagram" [ref=f15e272]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e273]
+                  - cell "미배정" [ref=f15e274]
+                  - cell "오픈DB" [ref=f15e275]
+                  - cell "신규" [ref=f15e278]
+                  - cell "2026-08-25" [ref=f15e280]
+                - row [ref=f15e281] [cursor=pointer]:
+                  - cell [ref=f15e282]:
+                    - link "L-2608-18" [ref=f15e283]:
+                      - /url: /leads/L-2608-18
+                  - cell [ref=f15e284]:
+                    - link "정하윤" [ref=f15e285]:
+                      - /url: /leads/L-2608-18
+                  - cell "010-3978-2760" [ref=f15e286]
+                  - cell "기아 셀토스 1.6T" [ref=f15e287]
+                  - cell "Instagram" [ref=f15e288]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e289]
+                  - cell "김도현" [ref=f15e290]
+                  - cell "김도현" [ref=f15e291]
+                  - cell "상담중" [ref=f15e293]
+                  - cell "2026-08-25" [ref=f15e295]
+                - row [ref=f15e296] [cursor=pointer]:
+                  - cell [ref=f15e297]:
+                    - link "L-2608-70" [ref=f15e298]:
+                      - /url: /leads/L-2608-70
+                  - cell [ref=f15e299]:
+                    - link "신승현" [ref=f15e300]:
+                      - /url: /leads/L-2608-70
+                  - cell "010-3658-7334" [ref=f15e301]
+                  - cell "현대 아이오닉5 롱레인지" [ref=f15e302]
+                  - cell "Naver" [ref=f15e303]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e304]
+                  - cell "이지훈" [ref=f15e305]
+                  - cell "박서준 2인 경유" [ref=f15e306]:
+                    - generic [ref=f15e307]:
+                      - text: 박서준
+                      - generic [ref=f15e308]: 2인 경유
+                  - cell "상담중" [ref=f15e309]
+                  - cell "2026-08-24" [ref=f15e311]
+                - row [ref=f15e312] [cursor=pointer]:
+                  - cell [ref=f15e313]:
+                    - link "L-2608-26" [ref=f15e314]:
+                      - /url: /leads/L-2608-26
+                  - cell [ref=f15e315]:
+                    - link "오수아" [ref=f15e316]:
+                      - /url: /leads/L-2608-26
+                  - cell "010-8582-9268" [ref=f15e317]
+                  - cell "기아 K8 2.5" [ref=f15e318]
+                  - cell "Blog" [ref=f15e319]
+                  - cell "블로그_견적비교_체험단" [ref=f15e320]
+                  - cell "정유진" [ref=f15e321]
+                  - cell "정유진" [ref=f15e322]
+                  - cell "견적발송" [ref=f15e324]
+                  - cell "2026-08-24" [ref=f15e326]
+                - row [ref=f15e327] [cursor=pointer]:
+                  - cell [ref=f15e328]:
+                    - link "L-2608-57" [ref=f15e329]:
+                      - /url: /leads/L-2608-57
+                  - cell [ref=f15e330]:
+                    - link "신채원" [ref=f15e331]:
+                      - /url: /leads/L-2608-57
+                  - cell "010-4645-6089" [ref=f15e332]
+                  - cell "르노 그랑콜레오스" [ref=f15e333]
+                  - cell "Encar" [ref=f15e334]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e335]
+                  - cell "윤채원" [ref=f15e336]
+                  - cell "박서준 2인 경유" [ref=f15e337]:
+                    - generic [ref=f15e338]:
+                      - text: 박서준
+                      - generic [ref=f15e339]: 2인 경유
+                  - cell "상담중" [ref=f15e340]
+                  - cell "2026-08-23" [ref=f15e342]
+                - row [ref=f15e343] [cursor=pointer]:
+                  - cell [ref=f15e344]:
+                    - link "L-2608-07" [ref=f15e345]:
+                      - /url: /leads/L-2608-07
+                  - cell [ref=f15e346]:
+                    - link "정동현" [ref=f15e347]:
+                      - /url: /leads/L-2608-07
+                  - cell "010-5116-5936" [ref=f15e348]
+                  - cell "르노 그랑콜레오스" [ref=f15e349]
+                  - cell "YouTube" [ref=f15e350]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e351]
+                  - cell "김도현" [ref=f15e352]
+                  - cell "김도현" [ref=f15e353]
+                  - cell "부재" [ref=f15e355]
+                  - cell "2026-08-22" [ref=f15e357]
+                - row [ref=f15e358] [cursor=pointer]:
+                  - cell [ref=f15e359]:
+                    - link "L-2608-41" [ref=f15e360]:
+                      - /url: /leads/L-2608-41
+                  - cell [ref=f15e361]:
+                    - link "정민호" [ref=f15e362]:
+                      - /url: /leads/L-2608-41
+                  - cell "010-3465-5320" [ref=f15e363]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e364]
+                  - cell "Naver" [ref=f15e365]
+                  - cell "네이버_법인차량_GFA" [ref=f15e366]
+                  - cell "이지훈" [ref=f15e367]
+                  - cell "이지훈" [ref=f15e368]
+                  - cell "진행의사없음" [ref=f15e370]
+                  - cell "2026-08-22" [ref=f15e372]
+                - row [ref=f15e373] [cursor=pointer]:
+                  - cell [ref=f15e374]:
+                    - link "L-2608-50" [ref=f15e375]:
+                      - /url: /leads/L-2608-50
+                  - cell [ref=f15e376]:
+                    - link "한다은" [ref=f15e377]:
+                      - /url: /leads/L-2608-50
+                  - cell "010-4292-2581" [ref=f15e378]
+                  - cell "기아 쏘렌토 하이브리드" [ref=f15e379]
+                  - cell "Blog" [ref=f15e380]
+                  - cell "블로그_견적비교_체험단" [ref=f15e381]
+                  - cell "강민혁" [ref=f15e382]
+                  - cell "강민혁" [ref=f15e383]
+                  - cell "신규" [ref=f15e385]
+                  - cell "2026-08-20" [ref=f15e387]
+                - row [ref=f15e388] [cursor=pointer]:
+                  - cell [ref=f15e389]:
+                    - link "L-2608-15" [ref=f15e390]:
+                      - /url: /leads/L-2608-15
+                  - cell [ref=f15e391]:
+                    - link "임서연" [ref=f15e392]:
+                      - /url: /leads/L-2608-15
+                  - cell "010-9291-3243" [ref=f15e393]
+                  - cell "기아 K8 2.5" [ref=f15e394]
+                  - cell "Naver" [ref=f15e395]
+                  - cell "네이버_장기렌트_검색" [ref=f15e396]
+                  - cell "최민서" [ref=f15e397]
+                  - cell "이지훈 2인 경유" [ref=f15e398]:
+                    - generic [ref=f15e399]:
+                      - text: 이지훈
+                      - generic [ref=f15e400]: 2인 경유
+                  - cell "계약완료" [ref=f15e401]
+                  - cell "2026-08-20" [ref=f15e403]
+                - row [ref=f15e404] [cursor=pointer]:
+                  - cell [ref=f15e405]:
+                    - link "L-2608-48" [ref=f15e406]:
+                      - /url: /leads/L-2608-48
+                  - cell [ref=f15e407]:
+                    - link "송민준" [ref=f15e408]:
+                      - /url: /leads/L-2608-48
+                  - cell "010-8395-3260" [ref=f15e409]
+                  - cell "현대 그랜저 하이브리드" [ref=f15e410]
+                  - cell "YouTube" [ref=f15e411]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e412]
+                  - cell "이지훈" [ref=f15e413]
+                  - cell "이지훈" [ref=f15e414]
+                  - cell "상담중" [ref=f15e416]
+                  - cell "2026-08-18" [ref=f15e418]
+                - row [ref=f15e419] [cursor=pointer]:
+                  - cell [ref=f15e420]:
+                    - link "L-2608-31" [ref=f15e421]:
+                      - /url: /leads/L-2608-31
+                  - cell [ref=f15e422]:
+                    - link "윤재원" [ref=f15e423]:
+                      - /url: /leads/L-2608-31
+                  - cell "010-2284-8667" [ref=f15e424]
+                  - cell "테슬라 모델Y RWD" [ref=f15e425]
+                  - cell "YouTube" [ref=f15e426]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e427]
+                  - cell "강민혁" [ref=f15e428]
+                  - cell "강민혁" [ref=f15e429]
+                  - cell "결번·중복" [ref=f15e431]
+                  - cell "2026-08-16" [ref=f15e433]
+                - row [ref=f15e434] [cursor=pointer]:
+                  - cell [ref=f15e435]:
+                    - link "L-2608-01" [ref=f15e436]:
+                      - /url: /leads/L-2608-01
+                  - cell [ref=f15e437]:
+                    - link "김은우" [ref=f15e438]:
+                      - /url: /leads/L-2608-01
+                  - cell "010-2799-6284" [ref=f15e439]
+                  - cell "기아 카니발 하이리무진" [ref=f15e440]
+                  - cell "Instagram" [ref=f15e441]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e442]
+                  - cell "김도현" [ref=f15e443]
+                  - cell "김도현" [ref=f15e444]
+                  - cell "부재" [ref=f15e446]
+                  - cell "2026-08-15" [ref=f15e448]
+                - row [ref=f15e449] [cursor=pointer]:
+                  - cell [ref=f15e450]:
+                    - link "L-2608-25" [ref=f15e451]:
+                      - /url: /leads/L-2608-25
+                  - cell [ref=f15e452]:
+                    - link "김준서" [ref=f15e453]:
+                      - /url: /leads/L-2608-25
+                  - cell "010-6955-5463" [ref=f15e454]
+                  - cell "현대 아이오닉5 롱레인지" [ref=f15e455]
+                  - cell "Instagram" [ref=f15e456]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e457]
+                  - cell "강민혁" [ref=f15e458]
+                  - cell "박서준 2인 경유" [ref=f15e459]:
+                    - generic [ref=f15e460]:
+                      - text: 박서준
+                      - generic [ref=f15e461]: 2인 경유
+                  - cell "견적발송" [ref=f15e462]
+                  - cell "2026-08-14" [ref=f15e464]
+                - row [ref=f15e465] [cursor=pointer]:
+                  - cell [ref=f15e466]:
+                    - link "L-2608-55" [ref=f15e467]:
+                      - /url: /leads/L-2608-55
+                  - cell [ref=f15e468]:
+                    - link "권성민" [ref=f15e469]:
+                      - /url: /leads/L-2608-55
+                  - cell "010-3479-4789" [ref=f15e470]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e471]
+                  - cell "YouTube" [ref=f15e472]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e473]
+                  - cell "윤채원" [ref=f15e474]
+                  - cell "박서준 2인 경유" [ref=f15e475]:
+                    - generic [ref=f15e476]:
+                      - text: 박서준
+                      - generic [ref=f15e477]: 2인 경유
+                  - cell "상담중" [ref=f15e478]
+                  - cell "2026-08-13" [ref=f15e480]
+                - row [ref=f15e481] [cursor=pointer]:
+                  - cell [ref=f15e482]:
+                    - link "L-2608-39" [ref=f15e483]:
+                      - /url: /leads/L-2608-39
+                  - cell [ref=f15e484]:
+                    - link "강형준" [ref=f15e485]:
+                      - /url: /leads/L-2608-39
+                  - cell "010-5828-7651" [ref=f15e486]
+                  - cell "현대 팰리세이드 3.8" [ref=f15e487]
+                  - cell "Naver" [ref=f15e488]
+                  - cell "네이버_장기렌트_검색" [ref=f15e489]
+                  - cell "정유진" [ref=f15e490]
+                  - cell "정유진" [ref=f15e491]
+                  - cell "신규" [ref=f15e493]
+                  - cell "2026-08-13" [ref=f15e495]
+                - row [ref=f15e496] [cursor=pointer]:
+                  - cell [ref=f15e497]:
+                    - link "L-2608-49" [ref=f15e498]:
+                      - /url: /leads/L-2608-49
+                  - cell [ref=f15e499]:
+                    - link "류리아" [ref=f15e500]:
+                      - /url: /leads/L-2608-49
+                  - cell "010-7460-7382" [ref=f15e501]
+                  - cell "기아 K8 2.5" [ref=f15e502]
+                  - cell "Instagram" [ref=f15e503]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e504]
+                  - cell "이지훈" [ref=f15e505]
+                  - cell "이지훈" [ref=f15e506]
+                  - cell "계약완료" [ref=f15e508]
+                  - cell "2026-08-13" [ref=f15e510]
+                - row [ref=f15e511] [cursor=pointer]:
+                  - cell [ref=f15e512]:
+                    - link "L-2608-47" [ref=f15e513]:
+                      - /url: /leads/L-2608-47
+                  - cell [ref=f15e514]:
+                    - link "안성민" [ref=f15e515]:
+                      - /url: /leads/L-2608-47
+                  - cell "010-5299-3829" [ref=f15e516]
+                  - cell "벤츠 GLC300 4MATIC" [ref=f15e517]
+                  - cell "Meta" [ref=f15e518]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e519]
+                  - cell "윤채원" [ref=f15e520]
+                  - cell "윤채원" [ref=f15e521]
+                  - cell "신규" [ref=f15e523]
+                  - cell "2026-08-13" [ref=f15e525]
+                - row [ref=f15e526] [cursor=pointer]:
+                  - cell [ref=f15e527]:
+                    - link "L-2608-43" [ref=f15e528]:
+                      - /url: /leads/L-2608-43
+                  - cell [ref=f15e529]:
+                    - link "강현우" [ref=f15e530]:
+                      - /url: /leads/L-2608-43
+                  - cell "010-5964-5875" [ref=f15e531]
+                  - cell "볼보 XC60 B5" [ref=f15e532]
+                  - cell "YouTube" [ref=f15e533]
+                  - cell "유튜브_출고후기_범퍼" [ref=f15e534]
+                  - cell "강민혁" [ref=f15e535]
+                  - cell "강민혁" [ref=f15e536]
+                  - cell "진행의사없음" [ref=f15e538]
+                  - cell "2026-08-12" [ref=f15e540]
+                - row [ref=f15e541] [cursor=pointer]:
+                  - cell [ref=f15e542]:
+                    - link "L-2608-56" [ref=f15e543]:
+                      - /url: /leads/L-2608-56
+                  - cell [ref=f15e544]:
+                    - link "황서윤" [ref=f15e545]:
+                      - /url: /leads/L-2608-56
+                  - cell "010-2740-7870" [ref=f15e546]
+                  - cell "볼보 XC60 B5" [ref=f15e547]
+                  - cell "TikTok" [ref=f15e548]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e549]
+                  - cell "정유진" [ref=f15e550]
+                  - cell "오픈DB" [ref=f15e551]
+                  - cell "부재" [ref=f15e554]
+                  - cell "2026-08-10" [ref=f15e556]
+                - row [ref=f15e557] [cursor=pointer]:
+                  - cell [ref=f15e558]:
+                    - link "L-2608-04" [ref=f15e559]:
+                      - /url: /leads/L-2608-04
+                  - cell [ref=f15e560]:
+                    - link "임지호" [ref=f15e561]:
+                      - /url: /leads/L-2608-04
+                  - cell "010-4632-6441" [ref=f15e562]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e563]
+                  - cell "Meta" [ref=f15e564]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e565]
+                  - cell "이지훈" [ref=f15e566]
+                  - cell "이지훈" [ref=f15e567]
+                  - cell "견적발송" [ref=f15e569]
+                  - cell "2026-08-09" [ref=f15e571]
+                - row [ref=f15e572] [cursor=pointer]:
+                  - cell [ref=f15e573]:
+                    - link "L-2608-16" [ref=f15e574]:
+                      - /url: /leads/L-2608-16
+                  - cell [ref=f15e575]:
+                    - link "한건우" [ref=f15e576]:
+                      - /url: /leads/L-2608-16
+                  - cell "010-5552-9616" [ref=f15e577]
+                  - cell "렉서스 ES300h" [ref=f15e578]
+                  - cell "Meta" [ref=f15e579]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e580]
+                  - cell "강민혁" [ref=f15e581]
+                  - cell "오픈DB" [ref=f15e582]
+                  - cell "부재" [ref=f15e585]
+                  - cell "2026-08-08" [ref=f15e587]
+                - row [ref=f15e588] [cursor=pointer]:
+                  - cell [ref=f15e589]:
+                    - link "L-2608-24" [ref=f15e590]:
+                      - /url: /leads/L-2608-24
+                  - cell [ref=f15e591]:
+                    - link "서건우" [ref=f15e592]:
+                      - /url: /leads/L-2608-24
+                  - cell "010-9077-1470" [ref=f15e593]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e594]
+                  - cell "YouTube" [ref=f15e595]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e596]
+                  - cell "박서준" [ref=f15e597]
+                  - cell "정유진 2인 경유" [ref=f15e598]:
+                    - generic [ref=f15e599]:
+                      - text: 정유진
+                      - generic [ref=f15e600]: 2인 경유
+                  - cell "견적발송" [ref=f15e601]
+                  - cell "2026-08-08" [ref=f15e603]
+                - row [ref=f15e604] [cursor=pointer]:
+                  - cell [ref=f15e605]:
+                    - link "L-2608-40" [ref=f15e606]:
+                      - /url: /leads/L-2608-40
+                  - cell [ref=f15e607]:
+                    - link "장예준" [ref=f15e608]:
+                      - /url: /leads/L-2608-40
+                  - cell "010-5671-5252" [ref=f15e609]
+                  - cell "현대 팰리세이드 3.8" [ref=f15e610]
+                  - cell "Meta" [ref=f15e611]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e612]
+                  - cell "강민혁" [ref=f15e613]
+                  - cell "강민혁" [ref=f15e614]
+                  - cell "견적발송" [ref=f15e616]
+                  - cell "2026-08-07" [ref=f15e618]
+                - row [ref=f15e619] [cursor=pointer]:
+                  - cell [ref=f15e620]:
+                    - link "L-2608-02" [ref=f15e621]:
+                      - /url: /leads/L-2608-02
+                  - cell [ref=f15e622]:
+                    - link "안서아" [ref=f15e623]:
+                      - /url: /leads/L-2608-02
+                  - cell "010-2747-2623" [ref=f15e624]
+                  - cell "기아 카니발 하이리무진" [ref=f15e625]
+                  - cell "Blog" [ref=f15e626]
+                  - cell "블로그_견적비교_체험단" [ref=f15e627]
+                  - cell "이지훈" [ref=f15e628]
+                  - cell "윤채원 2인 경유" [ref=f15e629]:
+                    - generic [ref=f15e630]:
+                      - text: 윤채원
+                      - generic [ref=f15e631]: 2인 경유
+                  - cell "상담중" [ref=f15e632]
+                  - cell "2026-08-06" [ref=f15e634]
+                - row [ref=f15e635] [cursor=pointer]:
+                  - cell [ref=f15e636]:
+                    - link "L-2608-45" [ref=f15e637]:
+                      - /url: /leads/L-2608-45
+                  - cell [ref=f15e638]:
+                    - link "권건우" [ref=f15e639]:
+                      - /url: /leads/L-2608-45
+                  - cell "010-2395-5864" [ref=f15e640]
+                  - cell "제네시스 G80 2.5T" [ref=f15e641]
+                  - cell "Encar" [ref=f15e642]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e643]
+                  - cell "강민혁" [ref=f15e644]
+                  - cell "강민혁" [ref=f15e645]
+                  - cell "견적발송" [ref=f15e647]
+                  - cell "2026-08-02" [ref=f15e649]
+                - row [ref=f15e650] [cursor=pointer]:
+                  - cell [ref=f15e651]:
+                    - link "L-2608-37" [ref=f15e652]:
+                      - /url: /leads/L-2608-37
+                  - cell [ref=f15e653]:
+                    - link "김재원" [ref=f15e654]:
+                      - /url: /leads/L-2608-37
+                  - cell "010-7011-5649" [ref=f15e655]
+                  - cell "BMW 520i M스포츠" [ref=f15e656]
+                  - cell "Instagram" [ref=f15e657]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e658]
+                  - cell "윤채원" [ref=f15e659]
+                  - cell "윤채원" [ref=f15e660]
+                  - cell "결번·중복" [ref=f15e662]
+                  - cell "2026-08-01" [ref=f15e664]
+                - row [ref=f15e665] [cursor=pointer]:
+                  - cell [ref=f15e666]:
+                    - link "L-2608-69" [ref=f15e667]:
+                      - /url: /leads/L-2608-69
+                  - cell [ref=f15e668]:
+                    - link "송정우" [ref=f15e669]:
+                      - /url: /leads/L-2608-69
+                  - cell "010-7026-5843" [ref=f15e670]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e671]
+                  - cell "Encar" [ref=f15e672]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e673]
+                  - cell "김도현" [ref=f15e674]
+                  - cell "김도현" [ref=f15e675]
+                  - cell "부재" [ref=f15e677]
+                  - cell "2026-08-01" [ref=f15e679]
+                - row [ref=f15e680] [cursor=pointer]:
+                  - cell [ref=f15e681]:
+                    - link "L-2608-52" [ref=f15e682]:
+                      - /url: /leads/L-2608-52
+                  - cell [ref=f15e683]:
+                    - link "최소율" [ref=f15e684]:
+                      - /url: /leads/L-2608-52
+                  - cell "010-4798-6898" [ref=f15e685]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e686]
+                  - cell "Meta" [ref=f15e687]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e688]
+                  - cell "박서준" [ref=f15e689]
+                  - cell "박서준" [ref=f15e690]
+                  - cell "계약완료" [ref=f15e692]
+                  - cell "2026-08-01" [ref=f15e694]
+                - row [ref=f15e695] [cursor=pointer]:
+                  - cell [ref=f15e696]:
+                    - link "L-2607-20" [ref=f15e697]:
+                      - /url: /leads/L-2607-20
+                  - cell [ref=f15e698]:
+                    - link "김태윤" [ref=f15e699]:
+                      - /url: /leads/L-2607-20
+                  - cell "010-6110-1029" [ref=f15e700]
+                  - cell "벤츠 E250 아방가르드" [ref=f15e701]
+                  - cell "TikTok" [ref=f15e702]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e703]
+                  - cell "박서준" [ref=f15e704]
+                  - cell "박서준" [ref=f15e705]
+                  - cell "진행의사없음" [ref=f15e707]
+                  - cell "2026-07-30" [ref=f15e709]
+                - row [ref=f15e710] [cursor=pointer]:
+                  - cell [ref=f15e711]:
+                    - link "L-2607-51" [ref=f15e712]:
+                      - /url: /leads/L-2607-51
+                  - cell [ref=f15e713]:
+                    - link "권현우" [ref=f15e714]:
+                      - /url: /leads/L-2607-51
+                  - cell "010-3947-7577" [ref=f15e715]
+                  - cell "기아 카니발 하이리무진" [ref=f15e716]
+                  - cell "Naver" [ref=f15e717]
+                  - cell "네이버_장기렌트_검색" [ref=f15e718]
+                  - cell "정유진" [ref=f15e719]
+                  - cell "정유진" [ref=f15e720]
+                  - cell "부재" [ref=f15e722]
+                  - cell "2026-07-28" [ref=f15e724]
+                - row [ref=f15e725] [cursor=pointer]:
+                  - cell [ref=f15e726]:
+                    - link "L-2607-22" [ref=f15e727]:
+                      - /url: /leads/L-2607-22
+                  - cell [ref=f15e728]:
+                    - link "오주원" [ref=f15e729]:
+                      - /url: /leads/L-2607-22
+                  - cell "010-4962-1483" [ref=f15e730]
+                  - cell "BMW 520i M스포츠" [ref=f15e731]
+                  - cell "Naver" [ref=f15e732]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e733]
+                  - cell "윤채원" [ref=f15e734]
+                  - cell "정유진 3인 경유" [ref=f15e735]:
+                    - generic [ref=f15e736]:
+                      - text: 정유진
+                      - generic [ref=f15e737]: 3인 경유
+                  - cell "계약완료" [ref=f15e738]
+                  - cell "2026-07-28" [ref=f15e740]
+                - row [ref=f15e741] [cursor=pointer]:
+                  - cell [ref=f15e742]:
+                    - link "L-2607-33" [ref=f15e743]:
+                      - /url: /leads/L-2607-33
+                  - cell [ref=f15e744]:
+                    - link "송민호" [ref=f15e745]:
+                      - /url: /leads/L-2607-33
+                  - cell "010-6613-7793" [ref=f15e746]
+                  - cell "현대 팰리세이드 3.8" [ref=f15e747]
+                  - cell "Encar" [ref=f15e748]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e749]
+                  - cell "이지훈" [ref=f15e750]
+                  - cell "이지훈" [ref=f15e751]
+                  - cell "신규" [ref=f15e753]
+                  - cell "2026-07-26" [ref=f15e755]
+                - row [ref=f15e756] [cursor=pointer]:
+                  - cell [ref=f15e757]:
+                    - link "L-2607-54" [ref=f15e758]:
+                      - /url: /leads/L-2607-54
+                  - cell [ref=f15e759]:
+                    - link "황지우" [ref=f15e760]:
+                      - /url: /leads/L-2607-54
+                  - cell "010-4830-5149" [ref=f15e761]
+                  - cell "기아 K8 2.5" [ref=f15e762]
+                  - cell "Instagram" [ref=f15e763]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e764]
+                  - cell "박서준" [ref=f15e765]
+                  - cell "최민서 3인 경유" [ref=f15e766]:
+                    - generic [ref=f15e767]:
+                      - text: 최민서
+                      - generic [ref=f15e768]: 3인 경유
+                  - cell "계약완료" [ref=f15e769]
+                  - cell "2026-07-25" [ref=f15e771]
+                - row [ref=f15e772] [cursor=pointer]:
+                  - cell [ref=f15e773]:
+                    - link "L-2607-27" [ref=f15e774]:
+                      - /url: /leads/L-2607-27
+                  - cell [ref=f15e775]:
+                    - link "임지호" [ref=f15e776]:
+                      - /url: /leads/L-2607-27
+                  - cell "010-3140-1976" [ref=f15e777]
+                  - cell "제네시스 G80 2.5T" [ref=f15e778]
+                  - cell "Naver" [ref=f15e779]
+                  - cell "네이버_장기렌트_검색" [ref=f15e780]
+                  - cell "최민서" [ref=f15e781]
+                  - cell "최민서" [ref=f15e782]
+                  - cell "상담중" [ref=f15e784]
+                  - cell "2026-07-23" [ref=f15e786]
+                - row [ref=f15e787] [cursor=pointer]:
+                  - cell [ref=f15e788]:
+                    - link "L-2607-29" [ref=f15e789]:
+                      - /url: /leads/L-2607-29
+                  - cell [ref=f15e790]:
+                    - link "최수아" [ref=f15e791]:
+                      - /url: /leads/L-2607-29
+                  - cell "010-2277-3121" [ref=f15e792]
+                  - cell "BMW 520i M스포츠" [ref=f15e793]
+                  - cell "Naver" [ref=f15e794]
+                  - cell "네이버_법인차량_GFA" [ref=f15e795]
+                  - cell "이지훈" [ref=f15e796]
+                  - cell "이지훈" [ref=f15e797]
+                  - cell "계약완료" [ref=f15e799]
+                  - cell "2026-07-23" [ref=f15e801]
+                - row [ref=f15e802] [cursor=pointer]:
+                  - cell [ref=f15e803]:
+                    - link "L-2607-30" [ref=f15e804]:
+                      - /url: /leads/L-2607-30
+                  - cell [ref=f15e805]:
+                    - link "류지환" [ref=f15e806]:
+                      - /url: /leads/L-2607-30
+                  - cell "010-9695-7318" [ref=f15e807]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e808]
+                  - cell "Instagram" [ref=f15e809]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e810]
+                  - cell "이지훈" [ref=f15e811]
+                  - cell "이지훈" [ref=f15e812]
+                  - cell "부재" [ref=f15e814]
+                  - cell "2026-07-22" [ref=f15e816]
+                - row [ref=f15e817] [cursor=pointer]:
+                  - cell [ref=f15e818]:
+                    - link "L-2607-13" [ref=f15e819]:
+                      - /url: /leads/L-2607-13
+                  - cell [ref=f15e820]:
+                    - link "홍은우" [ref=f15e821]:
+                      - /url: /leads/L-2607-13
+                  - cell "010-3439-2592" [ref=f15e822]
+                  - cell "기아 K8 2.5" [ref=f15e823]
+                  - cell "Instagram" [ref=f15e824]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e825]
+                  - cell "미배정" [ref=f15e826]
+                  - cell "오픈DB" [ref=f15e827]
+                  - cell "신규" [ref=f15e830]
+                  - cell "2026-07-20" [ref=f15e832]
+                - row [ref=f15e833] [cursor=pointer]:
+                  - cell [ref=f15e834]:
+                    - link "L-2607-42" [ref=f15e835]:
+                      - /url: /leads/L-2607-42
+                  - cell [ref=f15e836]:
+                    - link "권민호" [ref=f15e837]:
+                      - /url: /leads/L-2607-42
+                  - cell "010-7629-2133" [ref=f15e838]
+                  - cell "아우디 A6 45 TFSI" [ref=f15e839]
+                  - cell "Instagram" [ref=f15e840]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e841]
+                  - cell "정유진" [ref=f15e842]
+                  - cell "오픈DB" [ref=f15e843]
+                  - cell "부재" [ref=f15e846]
+                  - cell "2026-07-20" [ref=f15e848]
+                - row [ref=f15e849] [cursor=pointer]:
+                  - cell [ref=f15e850]:
+                    - link "L-2607-32" [ref=f15e851]:
+                      - /url: /leads/L-2607-32
+                  - cell [ref=f15e852]:
+                    - link "김우진" [ref=f15e853]:
+                      - /url: /leads/L-2607-32
+                  - cell "010-5946-3651" [ref=f15e854]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e855]
+                  - cell "TikTok" [ref=f15e856]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e857]
+                  - cell "정유진" [ref=f15e858]
+                  - cell "정유진" [ref=f15e859]
+                  - cell "부재" [ref=f15e861]
+                  - cell "2026-07-20" [ref=f15e863]
+                - row [ref=f15e864] [cursor=pointer]:
+                  - cell [ref=f15e865]:
+                    - link "L-2607-06" [ref=f15e866]:
+                      - /url: /leads/L-2607-06
+                  - cell [ref=f15e867]:
+                    - link "이예은" [ref=f15e868]:
+                      - /url: /leads/L-2607-06
+                  - cell "010-5922-3691" [ref=f15e869]
+                  - cell "기아 K8 2.5" [ref=f15e870]
+                  - cell "Instagram" [ref=f15e871]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e872]
+                  - cell "이지훈" [ref=f15e873]
+                  - cell "이지훈" [ref=f15e874]
+                  - cell "견적발송" [ref=f15e876]
+                  - cell "2026-07-19" [ref=f15e878]
+                - row [ref=f15e879] [cursor=pointer]:
+                  - cell [ref=f15e880]:
+                    - link "L-2607-21" [ref=f15e881]:
+                      - /url: /leads/L-2607-21
+                  - cell [ref=f15e882]:
+                    - link "조지우" [ref=f15e883]:
+                      - /url: /leads/L-2607-21
+                  - cell "010-6142-2610" [ref=f15e884]
+                  - cell "기아 스포티지 1.6T" [ref=f15e885]
+                  - cell "Encar" [ref=f15e886]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e887]
+                  - cell "윤채원" [ref=f15e888]
+                  - cell "윤채원" [ref=f15e889]
+                  - cell "견적발송" [ref=f15e891]
+                  - cell "2026-07-18" [ref=f15e893]
+                - row [ref=f15e894] [cursor=pointer]:
+                  - cell [ref=f15e895]:
+                    - link "L-2607-12" [ref=f15e896]:
+                      - /url: /leads/L-2607-12
+                  - cell [ref=f15e897]:
+                    - link "신민준" [ref=f15e898]:
+                      - /url: /leads/L-2607-12
+                  - cell "010-6761-6354" [ref=f15e899]
+                  - cell "제네시스 G80 2.5T" [ref=f15e900]
+                  - cell "YouTube" [ref=f15e901]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e902]
+                  - cell "최민서" [ref=f15e903]
+                  - cell "최민서" [ref=f15e904]
+                  - cell "계약취소" [ref=f15e906]
+                  - cell "2026-07-17" [ref=f15e908]
+                - row [ref=f15e909] [cursor=pointer]:
+                  - cell [ref=f15e910]:
+                    - link "L-2607-71" [ref=f15e911]:
+                      - /url: /leads/L-2607-71
+                  - cell [ref=f15e912]:
+                    - link "한은우" [ref=f15e913]:
+                      - /url: /leads/L-2607-71
+                  - cell "010-6719-3111" [ref=f15e914]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e915]
+                  - cell "Meta" [ref=f15e916]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e917]
+                  - cell "최민서" [ref=f15e918]
+                  - cell "오픈DB" [ref=f15e919]
+                  - cell "부재" [ref=f15e922]
+                  - cell "2026-07-17" [ref=f15e924]
+                - row [ref=f15e925] [cursor=pointer]:
+                  - cell [ref=f15e926]:
+                    - link "L-2607-64" [ref=f15e927]:
+                      - /url: /leads/L-2607-64
+                  - cell [ref=f15e928]:
+                    - link "송지우" [ref=f15e929]:
+                      - /url: /leads/L-2607-64
+                  - cell "010-2762-6734" [ref=f15e930]
+                  - cell "BMW 520i M스포츠" [ref=f15e931]
+                  - cell "Meta" [ref=f15e932]
+                  - cell "메타_신차장기렌트_9월" [ref=f15e933]
+                  - cell "최민서" [ref=f15e934]
+                  - cell "윤채원 2인 경유" [ref=f15e935]:
+                    - generic [ref=f15e936]:
+                      - text: 윤채원
+                      - generic [ref=f15e937]: 2인 경유
+                  - cell "계약완료" [ref=f15e938]
+                  - cell "2026-07-17" [ref=f15e940]
+                - row [ref=f15e941] [cursor=pointer]:
+                  - cell [ref=f15e942]:
+                    - link "L-2607-62" [ref=f15e943]:
+                      - /url: /leads/L-2607-62
+                  - cell [ref=f15e944]:
+                    - link "임주원" [ref=f15e945]:
+                      - /url: /leads/L-2607-62
+                  - cell "010-9250-6224" [ref=f15e946]
+                  - cell "제네시스 G80 2.5T" [ref=f15e947]
+                  - cell "Blog" [ref=f15e948]
+                  - cell "블로그_견적비교_체험단" [ref=f15e949]
+                  - cell "이지훈" [ref=f15e950]
+                  - cell "이지훈" [ref=f15e951]
+                  - cell "계약완료" [ref=f15e953]
+                  - cell "2026-07-14" [ref=f15e955]
+                - row [ref=f15e956] [cursor=pointer]:
+                  - cell [ref=f15e957]:
+                    - link "L-2607-46" [ref=f15e958]:
+                      - /url: /leads/L-2607-46
+                  - cell [ref=f15e959]:
+                    - link "신동현" [ref=f15e960]:
+                      - /url: /leads/L-2607-46
+                  - cell "010-2058-7880" [ref=f15e961]
+                  - cell "볼보 XC60 B5" [ref=f15e962]
+                  - cell "Naver" [ref=f15e963]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e964]
+                  - cell "최민서" [ref=f15e965]
+                  - cell "최민서" [ref=f15e966]
+                  - cell "상담중" [ref=f15e968]
+                  - cell "2026-07-12" [ref=f15e970]
+                - row [ref=f15e971] [cursor=pointer]:
+                  - cell [ref=f15e972]:
+                    - link "L-2607-65" [ref=f15e973]:
+                      - /url: /leads/L-2607-65
+                  - cell [ref=f15e974]:
+                    - link "송성민" [ref=f15e975]:
+                      - /url: /leads/L-2607-65
+                  - cell "010-7662-7658" [ref=f15e976]
+                  - cell "기아 스포티지 1.6T" [ref=f15e977]
+                  - cell "Naver" [ref=f15e978]
+                  - cell "네이버_법인차량_GFA" [ref=f15e979]
+                  - cell "이지훈" [ref=f15e980]
+                  - cell "이지훈" [ref=f15e981]
+                  - cell "상담중" [ref=f15e983]
+                  - cell "2026-07-11" [ref=f15e985]
+                - row [ref=f15e986] [cursor=pointer]:
+                  - cell [ref=f15e987]:
+                    - link "L-2607-23" [ref=f15e988]:
+                      - /url: /leads/L-2607-23
+                  - cell [ref=f15e989]:
+                    - link "홍예은" [ref=f15e990]:
+                      - /url: /leads/L-2607-23
+                  - cell "010-2656-5151" [ref=f15e991]
+                  - cell "르노 그랑콜레오스" [ref=f15e992]
+                  - cell "Meta" [ref=f15e993]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e994]
+                  - cell "미배정" [ref=f15e995]
+                  - cell "오픈DB" [ref=f15e996]
+                  - cell "신규" [ref=f15e999]
+                  - cell "2026-07-10" [ref=f15e1001]
+                - row [ref=f15e1002] [cursor=pointer]:
+                  - cell [ref=f15e1003]:
+                    - link "L-2607-60" [ref=f15e1004]:
+                      - /url: /leads/L-2607-60
+                  - cell [ref=f15e1005]:
+                    - link "한하린" [ref=f15e1006]:
+                      - /url: /leads/L-2607-60
+                  - cell "010-3856-8397" [ref=f15e1007]
+                  - cell "현대 팰리세이드 3.8" [ref=f15e1008]
+                  - cell "YouTube" [ref=f15e1009]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e1010]
+                  - cell "정유진" [ref=f15e1011]
+                  - cell "정유진" [ref=f15e1012]
+                  - cell "상담중" [ref=f15e1014]
+                  - cell "2026-07-09" [ref=f15e1016]
+                - row [ref=f15e1017] [cursor=pointer]:
+                  - cell [ref=f15e1018]:
+                    - link "L-2607-08" [ref=f15e1019]:
+                      - /url: /leads/L-2607-08
+                  - cell [ref=f15e1020]:
+                    - link "정형준" [ref=f15e1021]:
+                      - /url: /leads/L-2607-08
+                  - cell "010-8819-8564" [ref=f15e1022]
+                  - cell "BMW X3 xDrive20d" [ref=f15e1023]
+                  - cell "TikTok" [ref=f15e1024]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e1025]
+                  - cell "강민혁" [ref=f15e1026]
+                  - cell "강민혁" [ref=f15e1027]
+                  - cell "견적발송" [ref=f15e1029]
+                  - cell "2026-07-09" [ref=f15e1031]
+                - row [ref=f15e1032] [cursor=pointer]:
+                  - cell [ref=f15e1033]:
+                    - link "L-2607-73" [ref=f15e1034]:
+                      - /url: /leads/L-2607-73
+                  - cell [ref=f15e1035]:
+                    - link "정서윤" [ref=f15e1036]:
+                      - /url: /leads/L-2607-73
+                  - cell "010-9762-5772" [ref=f15e1037]
+                  - cell "현대 팰리세이드 3.8" [ref=f15e1038]
+                  - cell "Instagram" [ref=f15e1039]
+                  - cell "인스타_사회초년생_렌트" [ref=f15e1040]
+                  - cell "윤채원" [ref=f15e1041]
+                  - cell "김도현 2인 경유" [ref=f15e1042]:
+                    - generic [ref=f15e1043]:
+                      - text: 김도현
+                      - generic [ref=f15e1044]: 2인 경유
+                  - cell "계약완료" [ref=f15e1045]
+                  - cell "2026-07-08" [ref=f15e1047]
+                - row [ref=f15e1048] [cursor=pointer]:
+                  - cell [ref=f15e1049]:
+                    - link "L-2607-58" [ref=f15e1050]:
+                      - /url: /leads/L-2607-58
+                  - cell [ref=f15e1051]:
+                    - link "안승현" [ref=f15e1052]:
+                      - /url: /leads/L-2607-58
+                  - cell "010-3187-7991" [ref=f15e1053]
+                  - cell "기아 K8 2.5" [ref=f15e1054]
+                  - cell "Naver" [ref=f15e1055]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e1056]
+                  - cell "박서준" [ref=f15e1057]
+                  - cell "박서준" [ref=f15e1058]
+                  - cell "견적발송" [ref=f15e1060]
+                  - cell "2026-07-07" [ref=f15e1062]
+                - row [ref=f15e1063] [cursor=pointer]:
+                  - cell [ref=f15e1064]:
+                    - link "L-2607-53" [ref=f15e1065]:
+                      - /url: /leads/L-2607-53
+                  - cell [ref=f15e1066]:
+                    - link "오은서" [ref=f15e1067]:
+                      - /url: /leads/L-2607-53
+                  - cell "010-6083-2433" [ref=f15e1068]
+                  - cell "제네시스 G80 2.5T" [ref=f15e1069]
+                  - cell "Naver" [ref=f15e1070]
+                  - cell "네이버_법인차량_GFA" [ref=f15e1071]
+                  - cell "최민서" [ref=f15e1072]
+                  - cell "최민서" [ref=f15e1073]
+                  - cell "부재" [ref=f15e1075]
+                  - cell "2026-07-07" [ref=f15e1077]
+                - row [ref=f15e1078] [cursor=pointer]:
+                  - cell [ref=f15e1079]:
+                    - link "L-2607-36" [ref=f15e1080]:
+                      - /url: /leads/L-2607-36
+                  - cell [ref=f15e1081]:
+                    - link "홍시우" [ref=f15e1082]:
+                      - /url: /leads/L-2607-36
+                  - cell "010-4834-2977" [ref=f15e1083]
+                  - cell "벤츠 GLC300 4MATIC" [ref=f15e1084]
+                  - cell "YouTube" [ref=f15e1085]
+                  - cell "유튜브_리스vs렌트_인포" [ref=f15e1086]
+                  - cell "김도현" [ref=f15e1087]
+                  - cell "오픈DB" [ref=f15e1088]
+                  - cell "부재" [ref=f15e1091]
+                  - cell "2026-07-07" [ref=f15e1093]
+                - row [ref=f15e1094] [cursor=pointer]:
+                  - cell [ref=f15e1095]:
+                    - link "L-2607-34" [ref=f15e1096]:
+                      - /url: /leads/L-2607-34
+                  - cell [ref=f15e1097]:
+                    - link "김지호" [ref=f15e1098]:
+                      - /url: /leads/L-2607-34
+                  - cell "010-7646-7012" [ref=f15e1099]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e1100]
+                  - cell "Naver" [ref=f15e1101]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e1102]
+                  - cell "박서준" [ref=f15e1103]
+                  - cell "박서준" [ref=f15e1104]
+                  - cell "상담중" [ref=f15e1106]
+                  - cell "2026-07-06" [ref=f15e1108]
+                - row [ref=f15e1109] [cursor=pointer]:
+                  - cell [ref=f15e1110]:
+                    - link "L-2607-17" [ref=f15e1111]:
+                      - /url: /leads/L-2607-17
+                  - cell [ref=f15e1112]:
+                    - link "홍리아" [ref=f15e1113]:
+                      - /url: /leads/L-2607-17
+                  - cell "010-3758-9945" [ref=f15e1114]
+                  - cell "볼보 XC60 B5" [ref=f15e1115]
+                  - cell "Naver" [ref=f15e1116]
+                  - cell "네이버_법인차량_GFA" [ref=f15e1117]
+                  - cell "김도현" [ref=f15e1118]
+                  - cell "윤채원 2인 경유" [ref=f15e1119]:
+                    - generic [ref=f15e1120]:
+                      - text: 윤채원
+                      - generic [ref=f15e1121]: 2인 경유
+                  - cell "상담중" [ref=f15e1122]
+                  - cell "2026-07-05" [ref=f15e1124]
+                - row [ref=f15e1125] [cursor=pointer]:
+                  - cell [ref=f15e1126]:
+                    - link "L-2607-38" [ref=f15e1127]:
+                      - /url: /leads/L-2607-38
+                  - cell [ref=f15e1128]:
+                    - link "안지환" [ref=f15e1129]:
+                      - /url: /leads/L-2607-38
+                  - cell "010-2493-8255" [ref=f15e1130]
+                  - cell "벤츠 E250 아방가르드" [ref=f15e1131]
+                  - cell "Blog" [ref=f15e1132]
+                  - cell "블로그_견적비교_체험단" [ref=f15e1133]
+                  - cell "김도현" [ref=f15e1134]
+                  - cell "김도현" [ref=f15e1135]
+                  - cell "진행의사없음" [ref=f15e1137]
+                  - cell "2026-07-05" [ref=f15e1139]
+                - row [ref=f15e1140] [cursor=pointer]:
+                  - cell [ref=f15e1141]:
+                    - link "L-2607-35" [ref=f15e1142]:
+                      - /url: /leads/L-2607-35
+                  - cell [ref=f15e1143]:
+                    - link "황하윤" [ref=f15e1144]:
+                      - /url: /leads/L-2607-35
+                  - cell "010-3063-3988" [ref=f15e1145]
+                  - cell "제네시스 GV70 2.5T" [ref=f15e1146]
+                  - cell "Meta" [ref=f15e1147]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e1148]
+                  - cell "김도현" [ref=f15e1149]
+                  - cell "김도현" [ref=f15e1150]
+                  - cell "상담중" [ref=f15e1152]
+                  - cell "2026-07-05" [ref=f15e1154]
+                - row [ref=f15e1155] [cursor=pointer]:
+                  - cell [ref=f15e1156]:
+                    - link "L-2607-11" [ref=f15e1157]:
+                      - /url: /leads/L-2607-11
+                  - cell [ref=f15e1158]:
+                    - link "황수빈" [ref=f15e1159]:
+                      - /url: /leads/L-2607-11
+                  - cell "010-9121-2811" [ref=f15e1160]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e1161]
+                  - cell "Meta" [ref=f15e1162]
+                  - cell "메타_무보증리스_리타겟" [ref=f15e1163]
+                  - cell "윤채원" [ref=f15e1164]
+                  - cell "윤채원" [ref=f15e1165]
+                  - cell "계약취소" [ref=f15e1167]
+                  - cell "2026-07-04" [ref=f15e1169]
+                - row [ref=f15e1170] [cursor=pointer]:
+                  - cell [ref=f15e1171]:
+                    - link "L-2607-10" [ref=f15e1172]:
+                      - /url: /leads/L-2607-10
+                  - cell [ref=f15e1173]:
+                    - link "오예은" [ref=f15e1174]:
+                      - /url: /leads/L-2607-10
+                  - cell "010-4748-9334" [ref=f15e1175]
+                  - cell "기아 K8 2.5" [ref=f15e1176]
+                  - cell "Naver" [ref=f15e1177]
+                  - cell "네이버_리스승계_파워링크" [ref=f15e1178]
+                  - cell "최민서" [ref=f15e1179]
+                  - cell "최민서" [ref=f15e1180]
+                  - cell "계약완료" [ref=f15e1182]
+                  - cell "2026-07-04" [ref=f15e1184]
+                - row [ref=f15e1185] [cursor=pointer]:
+                  - cell [ref=f15e1186]:
+                    - link "L-2607-05" [ref=f15e1187]:
+                      - /url: /leads/L-2607-05
+                  - cell [ref=f15e1188]:
+                    - link "신은서" [ref=f15e1189]:
+                      - /url: /leads/L-2607-05
+                  - cell "010-8857-1850" [ref=f15e1190]
+                  - cell "쉐보레 트랙스 크로스오버" [ref=f15e1191]
+                  - cell "Naver" [ref=f15e1192]
+                  - cell "네이버_법인차량_GFA" [ref=f15e1193]
+                  - cell "박서준" [ref=f15e1194]
+                  - cell "박서준" [ref=f15e1195]
+                  - cell "진행의사없음" [ref=f15e1197]
+                  - cell "2026-07-03" [ref=f15e1199]
+                - row [ref=f15e1200] [cursor=pointer]:
+                  - cell [ref=f15e1201]:
+                    - link "L-2607-63" [ref=f15e1202]:
+                      - /url: /leads/L-2607-63
+                  - cell [ref=f15e1203]:
+                    - link "신은서" [ref=f15e1204]:
+                      - /url: /leads/L-2607-63
+                  - cell "010-8142-6915" [ref=f15e1205]
+                  - cell "테슬라 모델Y RWD" [ref=f15e1206]
+                  - cell "Naver" [ref=f15e1207]
+                  - cell "네이버_장기렌트_검색" [ref=f15e1208]
+                  - cell "이지훈" [ref=f15e1209]
+                  - cell "강민혁 2인 경유" [ref=f15e1210]:
+                    - generic [ref=f15e1211]:
+                      - text: 강민혁
+                      - generic [ref=f15e1212]: 2인 경유
+                  - cell "견적발송" [ref=f15e1213]
+                  - cell "2026-07-02" [ref=f15e1215]
+                - row [ref=f15e1216] [cursor=pointer]:
+                  - cell [ref=f15e1217]:
+                    - link "L-2607-09" [ref=f15e1218]:
+                      - /url: /leads/L-2607-09
+                  - cell [ref=f15e1219]:
+                    - link "김동현" [ref=f15e1220]:
+                      - /url: /leads/L-2607-09
+                  - cell "010-7114-5976" [ref=f15e1221]
+                  - cell "벤츠 E250 아방가르드" [ref=f15e1222]
+                  - cell "Encar" [ref=f15e1223]
+                  - cell "엔카_인증중고_렌트연계" [ref=f15e1224]
+                  - cell "정유진" [ref=f15e1225]
+                  - cell "정유진" [ref=f15e1226]
+                  - cell "계약완료" [ref=f15e1228]
+                  - cell "2026-07-02" [ref=f15e1230]
+                - row [ref=f15e1231] [cursor=pointer]:
+                  - cell [ref=f15e1232]:
+                    - link "L-2607-66" [ref=f15e1233]:
+                      - /url: /leads/L-2607-66
+                  - cell [ref=f15e1234]:
+                    - link "홍우진" [ref=f15e1235]:
+                      - /url: /leads/L-2607-66
+                  - cell "010-6210-2584" [ref=f15e1236]
+                  - cell "테슬라 모델Y RWD" [ref=f15e1237]
+                  - cell "Instagram" [ref=f15e1238]
+                  - cell "인스타_수입차리스_릴스" [ref=f15e1239]
+                  - cell "윤채원" [ref=f15e1240]
+                  - cell "윤채원" [ref=f15e1241]
+                  - cell "신규" [ref=f15e1243]
+                  - cell "2026-07-01" [ref=f15e1245]
+                - row [ref=f15e1246] [cursor=pointer]:
+                  - cell [ref=f15e1247]:
+                    - link "L-2607-68" [ref=f15e1248]:
+                      - /url: /leads/L-2607-68
+                  - cell [ref=f15e1249]:
+                    - link "홍채원" [ref=f15e1250]:
+                      - /url: /leads/L-2607-68
+                  - cell "010-7171-1568" [ref=f15e1251]
+                  - cell "렉서스 ES300h" [ref=f15e1252]
+                  - cell "TikTok" [ref=f15e1253]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f15e1254]
+                  - cell "정유진" [ref=f15e1255]
+                  - cell "정유진" [ref=f15e1256]
+                  - cell "견적발송" [ref=f15e1258]
+                  - cell "2026-07-01" [ref=f15e1260]
+                - row [ref=f15e1261] [cursor=pointer]:
+                  - cell [ref=f15e1262]:
+                    - link "L-2606-14" [ref=f15e1263]:
+                      - /url: /leads/L-2606-14
+                  - cell [ref=f15e1264]:
+                    - link "안다은" [ref=f15e1265]:
+                      - /url: /leads/L-2606-14
+                  - cell "010-4143-5954" [ref=f15e1266]
+                  - cell "볼보 XC60 B5" [ref=f15e1267]
+                  - cell "Blog" [ref=f15e1268]
+                  - cell "블로그_견적비교_체험단" [ref=f15e1269]
+                  - cell "이지훈" [ref=f15e1270]
+                  - cell "이지훈" [ref=f15e1271]
+                  - cell "계약완료" [ref=f15e1273]
+                  - cell "2026-06-30" [ref=f15e1275]
+  - button "Open Next.js Dev Tools" [ref=f15e1281] [cursor=pointer]
+  - alert [ref=f15e1285]

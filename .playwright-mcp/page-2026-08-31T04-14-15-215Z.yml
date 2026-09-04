@@ -1,0 +1,143 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - generic [ref=f6e4]: 마
+      - generic [ref=f6e5]: 마음결
+    - navigation [ref=f6e6]:
+      - link "이용자 앱" [ref=f6e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f6e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f6e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f6e22]
+  - main [ref=f6e27]:
+    - generic [ref=f6e28]:
+      - complementary [ref=f6e29]:
+        - generic [ref=f6e30]:
+          - generic [ref=f6e31]: 김
+          - generic [ref=f6e32]:
+            - generic [ref=f6e33]: 김서윤 원장
+            - generic [ref=f6e34]: 마음결정신건강의학과의원
+        - navigation [ref=f6e35]:
+          - link "오늘 일정" [ref=f6e36] [cursor=pointer]:
+            - /url: /doctor
+          - link "예약 관리" [ref=f6e42] [cursor=pointer]:
+            - /url: /doctor/schedule
+          - link "상담 진행" [ref=f6e46] [cursor=pointer]:
+            - /url: /doctor/consult
+          - link "처방전 발급" [ref=f6e51] [cursor=pointer]:
+            - /url: /doctor/prescribe
+          - link "환자 상담 이력" [ref=f6e56] [cursor=pointer]:
+            - /url: /doctor/patients
+      - generic [ref=f6e63]:
+        - generic [ref=f6e64]:
+          - generic [ref=f6e65]:
+            - heading "처방전 발급" [level=1] [ref=f6e66]
+            - paragraph [ref=f6e67]: 윤가영님 · 8월 31일 (월) 재진
+          - generic [ref=f6e68]:
+            - button "윤가영 · 08-31" [ref=f6e69]
+            - button "조민석 · 08-31" [ref=f6e70]
+            - button "한도윤 · 08-31" [ref=f6e71]
+            - button "윤가영 · 08-17" [ref=f6e72]
+        - generic [ref=f6e73]:
+          - generic [ref=f6e74]:
+            - heading "약제 검색" [level=2] [ref=f6e76]
+            - generic [ref=f6e77]:
+              - textbox "제품명 또는 성분명" [ref=f6e82]
+              - paragraph [ref=f6e83]: 비대면 처방 제한 성분 4종은 선택할 수 없습니다
+            - list [ref=f6e84]:
+              - listitem [ref=f6e85]:
+                - button "렉사프로정 10mg 에스시탈로프람" [ref=f6e86]:
+                  - generic [ref=f6e87]:
+                    - generic [ref=f6e88]: 렉사프로정 10mg
+                    - generic [ref=f6e89]: 에스시탈로프람
+              - listitem [ref=f6e91]:
+                - button "렉사프로정 5mg 에스시탈로프람" [ref=f6e92]:
+                  - generic [ref=f6e93]:
+                    - generic [ref=f6e94]: 렉사프로정 5mg
+                    - generic [ref=f6e95]: 에스시탈로프람
+              - listitem [ref=f6e97]:
+                - button "졸로푸트정 50mg 설트랄린" [ref=f6e98]:
+                  - generic [ref=f6e99]:
+                    - generic [ref=f6e100]: 졸로푸트정 50mg
+                    - generic [ref=f6e101]: 설트랄린
+              - listitem [ref=f6e103]:
+                - button "푸로작캡슐 20mg 플루옥세틴" [ref=f6e104]:
+                  - generic [ref=f6e105]:
+                    - generic [ref=f6e106]: 푸로작캡슐 20mg
+                    - generic [ref=f6e107]: 플루옥세틴
+              - listitem [ref=f6e109]:
+                - button "웰부트린서방정 150mg 부프로피온" [ref=f6e110]:
+                  - generic [ref=f6e111]:
+                    - generic [ref=f6e112]: 웰부트린서방정 150mg
+                    - generic [ref=f6e113]: 부프로피온
+              - listitem [ref=f6e115]:
+                - button "레메론정 15mg 미르타자핀" [ref=f6e116]:
+                  - generic [ref=f6e117]:
+                    - generic [ref=f6e118]: 레메론정 15mg
+                    - generic [ref=f6e119]: 미르타자핀
+              - listitem [ref=f6e121]:
+                - button "부스파정 5mg 부스피론" [ref=f6e122]:
+                  - generic [ref=f6e123]:
+                    - generic [ref=f6e124]: 부스파정 5mg
+                    - generic [ref=f6e125]: 부스피론
+              - listitem [ref=f6e127]:
+                - button "인데놀정 10mg 프로프라놀롤" [ref=f6e128]:
+                  - generic [ref=f6e129]:
+                    - generic [ref=f6e130]: 인데놀정 10mg
+                    - generic [ref=f6e131]: 프로프라놀롤
+              - listitem [ref=f6e133]:
+                - button "트리티코정 25mg 트라조돈" [ref=f6e134]:
+                  - generic [ref=f6e135]:
+                    - generic [ref=f6e136]: 트리티코정 25mg
+                    - generic [ref=f6e137]: 트라조돈
+              - listitem [ref=f6e139]:
+                - button "서카딘서방정 2mg 멜라토닌 서방정" [ref=f6e140]:
+                  - generic [ref=f6e141]:
+                    - generic [ref=f6e142]: 서카딘서방정 2mg
+                    - generic [ref=f6e143]: 멜라토닌 서방정
+              - listitem [ref=f6e145]:
+                - button "쎄로켈정 25mg 쿠에티아핀" [ref=f6e146]:
+                  - generic [ref=f6e147]:
+                    - generic [ref=f6e148]: 쎄로켈정 25mg
+                    - generic [ref=f6e149]: 쿠에티아핀
+              - listitem [ref=f6e151]:
+                - button "스트라테라캡슐 25mg 아토목세틴" [ref=f6e152]:
+                  - generic [ref=f6e153]:
+                    - generic [ref=f6e154]: 스트라테라캡슐 25mg
+                    - generic [ref=f6e155]: 아토목세틴
+              - listitem [ref=f6e157]:
+                - button "자낙스정 0.25mg 알프라졸람 처방 불가" [disabled] [ref=f6e158]:
+                  - generic [ref=f6e159]:
+                    - generic [ref=f6e160]: 자낙스정 0.25mg
+                    - generic [ref=f6e161]: 알프라졸람
+                  - generic [ref=f6e162]: 처방 불가
+              - listitem [ref=f6e166]:
+                - button "리보트릴정 0.5mg 클로나제팜 처방 불가" [disabled] [ref=f6e167]:
+                  - generic [ref=f6e168]:
+                    - generic [ref=f6e169]: 리보트릴정 0.5mg
+                    - generic [ref=f6e170]: 클로나제팜
+                  - generic [ref=f6e171]: 처방 불가
+              - listitem [ref=f6e175]:
+                - button "스틸녹스정 10mg 졸피뎀 처방 불가" [disabled] [ref=f6e176]:
+                  - generic [ref=f6e177]:
+                    - generic [ref=f6e178]: 스틸녹스정 10mg
+                    - generic [ref=f6e179]: 졸피뎀
+                  - generic [ref=f6e180]: 처방 불가
+              - listitem [ref=f6e184]:
+                - button "콘서타OROS서방정 18mg 메틸페니데이트 처방 불가" [disabled] [ref=f6e185]:
+                  - generic [ref=f6e186]:
+                    - generic [ref=f6e187]: 콘서타OROS서방정 18mg
+                    - generic [ref=f6e188]: 메틸페니데이트
+                  - generic [ref=f6e189]: 처방 불가
+          - generic [ref=f6e193]:
+            - generic [ref=f6e194]:
+              - heading "처방 내역 0건" [level=2] [ref=f6e196]
+              - paragraph [ref=f6e197]: 왼쪽에서 약제를 선택해 주세요
+            - generic [ref=f6e198]:
+              - heading "복약 안내" [level=2] [ref=f6e200]
+              - generic [ref=f6e201]:
+                - textbox "환자에게 함께 전달할 안내를 적습니다." [ref=f6e202]
+                - button "처방전 발급" [disabled]
+  - button "Open Next.js Dev Tools" [ref=f6e208] [cursor=pointer]

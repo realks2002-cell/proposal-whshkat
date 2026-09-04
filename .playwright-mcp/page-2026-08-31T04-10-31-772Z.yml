@@ -1,0 +1,56 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]: 마
+      - generic [ref=f1e5]: 마음결
+    - navigation [ref=f1e6]:
+      - link "이용자 앱" [ref=f1e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f1e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f1e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f1e22]
+  - main [ref=f1e27]:
+    - generic [ref=f1e30]:
+      - generic [ref=f1e31]: 9:41
+      - generic [ref=f1e42]:
+        - generic [ref=f1e320]:
+          - generic [ref=f1e321]: 내 진료
+          - generic [ref=f1e324]:
+            - generic [ref=f1e325]: 윤
+            - generic [ref=f1e326]:
+              - paragraph [ref=f1e327]: 윤가영
+              - paragraph [ref=f1e328]: 상담 2회 · 예정 2건
+          - generic [ref=f1e329]:
+            - button "예약" [ref=f1e330]
+            - button "완료" [ref=f1e332]
+            - button "결제" [ref=f1e333]
+          - generic [ref=f1e334]:
+            - generic [ref=f1e335]:
+              - generic [ref=f1e336]:
+                - generic [ref=f1e337]: 김서윤
+                - generic [ref=f1e338]: 예약 확정
+              - paragraph [ref=f1e339]: 마음결정신건강의학과의원
+              - generic [ref=f1e340]:
+                - generic [ref=f1e341]: 9월 2일 (수) 14:00
+                - generic [ref=f1e342]: 초진 30분
+                - generic [ref=f1e343]: 66,000원
+              - button "상담 연결" [ref=f1e344]
+            - generic [ref=f1e347]:
+              - generic [ref=f1e348]:
+                - generic [ref=f1e349]: 김서윤
+                - generic [ref=f1e350]: 예약 확정
+              - paragraph [ref=f1e351]: 마음결정신건강의학과의원
+              - generic [ref=f1e352]:
+                - generic [ref=f1e353]: 8월 31일 (월) 14:00
+                - generic [ref=f1e354]: 재진 15분
+                - generic [ref=f1e355]: 38,000원
+              - button "상담 연결" [ref=f1e356]
+        - navigation [ref=f1e298]:
+          - button "홈" [ref=f1e299]
+          - button "처방전" [ref=f1e302]
+          - button "약국" [ref=f1e305]
+          - button "내 진료" [active] [ref=f1e308]
+  - button "Open Next.js Dev Tools" [ref=f1e316] [cursor=pointer]
+  - alert [ref=f1e359]

@@ -1,0 +1,103 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - banner [ref=f10e3]:
+      - generic [ref=f10e4]:
+        - generic [ref=f10e5]:
+          - img [ref=f10e7]
+          - generic [ref=f10e10]:
+            - paragraph [ref=f10e11]: CoachHub
+            - paragraph [ref=f10e12]: B2B 코칭 관리 · 데모
+          - generic [ref=f10e13]: DEMO
+        - generic [ref=f10e14]:
+          - generic [ref=f10e15]:
+            - button "피코치" [ref=f10e16]:
+              - img [ref=f10e17]
+              - generic [ref=f10e20]: 피코치
+            - button "코치" [ref=f10e21]:
+              - img [ref=f10e22]
+              - generic [ref=f10e34]: 코치
+            - button "관리자" [ref=f10e35]:
+              - img [ref=f10e36]
+              - generic [ref=f10e41]: 관리자
+          - button "초기화" [ref=f10e42]:
+            - img [ref=f10e43]
+            - generic [ref=f10e46]: 초기화
+    - generic [ref=f10e48]:
+      - img [ref=f10e49]
+      - paragraph [ref=f10e51]: 로그인·DB 없이 동작하는 샘플 데이터 데모입니다. 입력한 내용은 이 브라우저(localStorage)에만 저장되며, 상단 역할을 바꿔 체크인 → 피드백 → 대시보드 집계가 실시간으로 연동되는 과정을 확인할 수 있습니다.
+    - main [ref=f10e52]:
+      - generic [ref=f10e53]:
+        - generic [ref=f10e55]:
+          - generic [ref=f10e56]:
+            - paragraph [ref=f10e57]: (주)하우컴퍼니 · 영업1팀
+            - heading "김지연님, 오늘도 한 걸음 🌱" [level=2] [ref=f10e58]
+          - generic [ref=f10e59]:
+            - generic [ref=f10e60]:
+              - heading "나의 코칭목표" [level=3] [ref=f10e61]
+              - button "전체 보기" [ref=f10e62]
+            - generic [ref=f10e63]:
+              - generic [ref=f10e64]:
+                - img [ref=f10e65]
+                - generic [ref=f10e68]:
+                  - generic [ref=f10e69]: 60%
+                  - generic [ref=f10e70]: 전체 진척도
+              - generic [ref=f10e71]:
+                - paragraph [ref=f10e72]: 구성원과의 소통을 높이고 심리적 안전감을 만든다
+                - generic [ref=f10e74]: 대인 · 의사소통
+                - paragraph [ref=f10e75]: 시작 5점 → 기대 8점 · 목표 2개
+          - generic [ref=f10e76]:
+            - heading "이번 주 체크인" [level=3] [ref=f10e78]
+            - generic [ref=f10e79]:
+              - generic [ref=f10e80]:
+                - img [ref=f10e82]
+                - generic [ref=f10e91]:
+                  - generic [ref=f10e93]: 미작성
+                  - paragraph [ref=f10e95]: 2024.05.20 ~ 2024.05.26 · 마감 5/26 (일)
+              - button "작성하기" [ref=f10e96]
+          - generic [ref=f10e97]:
+            - generic [ref=f10e98]:
+              - heading "핵심 행동지표" [level=3] [ref=f10e99]
+              - generic [ref=f10e100]: 6개
+            - generic [ref=f10e101]:
+              - generic [ref=f10e102]:
+                - generic [ref=f10e103]: "1"
+                - paragraph [ref=f10e105]: 회의 시작 시 팀원 의견을 먼저 묻는다
+                - generic [ref=f10e106]: 주 1회
+              - generic [ref=f10e107]:
+                - generic [ref=f10e108]: "2"
+                - paragraph [ref=f10e110]: 구성원이 말할 때 중간에 끊지 않고 끝까지 듣는다
+                - generic [ref=f10e111]: 매일
+              - generic [ref=f10e112]:
+                - generic [ref=f10e113]: "3"
+                - paragraph [ref=f10e115]: 주 1회 팀원에게 구체적으로 칭찬한다
+                - generic [ref=f10e116]: 주 1회
+          - generic [ref=f10e117]:
+            - heading "최근 코치 피드백" [level=3] [ref=f10e119]
+            - generic [ref=f10e121]:
+              - generic [ref=f10e122]:
+                - generic [ref=f10e123]:
+                  - generic [ref=f10e124]: 질문
+                  - generic [ref=f10e125]: 김서연 코치
+                - generic [ref=f10e126]: 2024.05.18
+              - paragraph [ref=f10e127]: 팀원들이 의견을 말하지 않았을 때, 어떤 질문을 던져볼 수 있을까요? 다음 회의에서는 '다른 관점이 있을까요?'라는 질문을 먼저 사용해보세요.
+              - paragraph [ref=f10e128]:
+                - img [ref=f10e129]
+                - text: "다음 세션: 의견을 이끌어내는 질문 방법"
+        - navigation [ref=f10e132]:
+          - generic [ref=f10e133]:
+            - button "홈" [ref=f10e134]:
+              - img [ref=f10e135]
+              - text: 홈
+            - button "목표/지표" [ref=f10e138]:
+              - img [ref=f10e139]
+              - text: 목표/지표
+            - button "체크인" [ref=f10e143]:
+              - img [ref=f10e144]
+              - text: 체크인
+            - button "알림" [ref=f10e148]:
+              - img [ref=f10e149]
+              - text: 알림
+            - button "마이" [ref=f10e152]:
+              - img [ref=f10e153]
+              - text: 마이
+  - alert [ref=f10e156]

@@ -1,0 +1,69 @@
+- generic [active] [ref=f13e1]:
+  - generic [ref=f13e2]:
+    - complementary [ref=f13e3]:
+      - generic [ref=f13e4]:
+        - generic [ref=f13e5]: CR
+        - generic [ref=f13e6]:
+          - generic [ref=f13e7]: 카로드 모빌리티
+          - generic [ref=f13e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f13e9]:
+        - generic [ref=f13e10]:
+          - generic [ref=f13e11]: 영업
+          - list [ref=f13e12]:
+            - listitem [ref=f13e13]:
+              - link "대시보드" [ref=f13e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f13e21]:
+              - link "고객DB" [ref=f13e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f13e29]:
+              - link "DB 배분 5" [ref=f13e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f13e37]: DB 배분
+                - generic [ref=f13e38]: "5"
+            - listitem [ref=f13e39]:
+              - link "상담 관리 38" [ref=f13e40] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f13e45]: 상담 관리
+                - generic [ref=f13e46]: "38"
+            - listitem [ref=f13e47]:
+              - link "오픈DB 7" [ref=f13e48] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f13e52]: 오픈DB
+                - generic [ref=f13e53]: "7"
+            - listitem [ref=f13e54]:
+              - link "계약·출고" [ref=f13e55] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f13e62]:
+          - generic [ref=f13e63]: 분석 · 설정
+          - list [ref=f13e64]:
+            - listitem [ref=f13e65]:
+              - link "통계" [ref=f13e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f13e70]:
+              - link "시스템 관리" [ref=f13e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f13e75]
+    - generic [ref=f13e79]:
+      - banner [ref=f13e80]:
+        - generic [ref=f13e81]: 2026.09.04
+        - generic [ref=f13e84]: 오늘 재통화 38건
+        - generic [ref=f13e85]: 오픈DB 7건
+        - generic [ref=f13e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f13e88]
+          - button "알림" [ref=f13e89]
+          - generic [ref=f13e94]:
+            - generic [ref=f13e95]: 박
+            - combobox "사용자 전환" [ref=f13e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f13e97]: 오픈DB 3/5
+      - main [ref=f13e98]
+  - button "Open Next.js Dev Tools" [ref=f13e112] [cursor=pointer]

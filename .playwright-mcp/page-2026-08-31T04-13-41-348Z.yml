@@ -1,0 +1,134 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - generic [ref=f4e4]: 마
+      - generic [ref=f4e5]: 마음결
+    - navigation [ref=f4e6]:
+      - link "이용자 앱" [ref=f4e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f4e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f4e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f4e22]
+  - main [ref=f4e27]:
+    - generic [ref=f4e28]:
+      - complementary [ref=f4e29]:
+        - generic [ref=f4e30]:
+          - generic [ref=f4e31]: 김
+          - generic [ref=f4e32]:
+            - generic [ref=f4e33]: 김서윤 원장
+            - generic [ref=f4e34]: 마음결정신건강의학과의원
+        - navigation [ref=f4e35]:
+          - link "오늘 일정" [ref=f4e36] [cursor=pointer]:
+            - /url: /doctor
+          - link "예약 관리" [ref=f4e42] [cursor=pointer]:
+            - /url: /doctor/schedule
+          - link "상담 진행" [ref=f4e46] [cursor=pointer]:
+            - /url: /doctor/consult
+          - link "처방전 발급" [ref=f4e51] [cursor=pointer]:
+            - /url: /doctor/prescribe
+          - link "환자 상담 이력" [ref=f4e56] [cursor=pointer]:
+            - /url: /doctor/patients
+      - generic [ref=f4e63]:
+        - generic [ref=f4e65]:
+          - heading "오늘 일정" [level=1] [ref=f4e66]
+          - paragraph [ref=f4e67]: 2026년 8월 31일 (월)
+        - generic [ref=f4e68]:
+          - generic [ref=f4e69]:
+            - paragraph [ref=f4e70]: 다음 상담까지
+            - paragraph [ref=f4e71]: 42:15
+            - generic [ref=f4e72]:
+              - generic [ref=f4e73]:
+                - generic [ref=f4e74]: 윤가영
+                - generic [ref=f4e75]: 재진 · 15분
+                - generic [ref=f4e76]: 14:00
+              - paragraph [ref=f4e77]: 약을 2주째 먹고 있는데 새벽에 두세 번 깹니다. 낮에는 나아졌어요.
+            - link [ref=f4e78] [cursor=pointer]:
+              - /url: /doctor/consult
+              - button "상담 화면 열기" [ref=f4e79]
+          - generic [ref=f4e84]:
+            - generic [ref=f4e85]:
+              - generic [ref=f4e86]: 오늘 상담
+              - paragraph [ref=f4e89]: 2건
+              - paragraph [ref=f4e90]: 총 45분
+            - generic [ref=f4e91]:
+              - generic [ref=f4e92]: 승인 대기
+              - paragraph [ref=f4e95]: 1건
+              - paragraph [ref=f4e96]: 예약 관리에서 처리
+            - generic [ref=f4e97]:
+              - generic [ref=f4e98]: 오늘 상담료
+              - paragraph [ref=f4e101]: 142,000원
+              - paragraph [ref=f4e102]: 정산 예정 금액
+            - generic [ref=f4e103]:
+              - generic [ref=f4e104]: 내 평점
+              - paragraph [ref=f4e107]: "4.9"
+              - paragraph [ref=f4e108]: 후기 214건
+        - generic [ref=f4e109]:
+          - generic [ref=f4e110]:
+            - heading "오늘 예약" [level=2] [ref=f4e111]
+            - link "전체 일정" [ref=f4e112] [cursor=pointer]:
+              - /url: /doctor/schedule
+          - list [ref=f4e115]:
+            - listitem [ref=f4e116]:
+              - generic [ref=f4e117]: 14:00
+              - generic [ref=f4e121]:
+                - generic [ref=f4e122]:
+                  - generic [ref=f4e123]: 윤가영
+                  - generic [ref=f4e124]: 31세
+                  - generic [ref=f4e125]: 재진 15분
+                - generic [ref=f4e126]: 약을 2주째 먹고 있는데 새벽에 두세 번 깹니다. 낮에는 나아졌어요.
+              - generic [ref=f4e127]: 확정
+              - generic [ref=f4e128]: 38,000원
+            - listitem [ref=f4e129]:
+              - generic [ref=f4e130]: 15:30
+              - generic [ref=f4e134]:
+                - generic [ref=f4e135]:
+                  - generic [ref=f4e136]: 조민석
+                  - generic [ref=f4e137]: 27세
+                  - generic [ref=f4e138]: 초진 30분
+                - generic [ref=f4e139]: 3개월 전 퇴사 후로 아침에 일어나기가 어렵습니다. 병원은 처음이라 뭘 말해야 할지 모르겠어요.
+              - generic [ref=f4e140]: 확정
+              - generic [ref=f4e141]: 66,000원
+            - listitem [ref=f4e142]:
+              - generic [ref=f4e143]: 17:00
+              - generic [ref=f4e147]:
+                - generic [ref=f4e148]:
+                  - generic [ref=f4e149]: 한도윤
+                  - generic [ref=f4e150]: 44세
+                  - generic [ref=f4e151]: 재진 15분
+                - generic [ref=f4e152]: 수면제 용량을 줄이고 싶습니다.
+              - generic [ref=f4e153]: 승인 대기
+              - generic [ref=f4e154]: 38,000원
+        - generic [ref=f4e155]:
+          - generic [ref=f4e156]:
+            - heading "이번 주 요약" [level=2] [ref=f4e158]
+            - generic [ref=f4e159]:
+              - generic [ref=f4e161]:
+                - generic [ref=f4e162]: 완료 상담
+                - generic [ref=f4e163]: 18건
+              - generic [ref=f4e167]:
+                - generic [ref=f4e168]: 재진 전환
+                - generic [ref=f4e169]: 11건
+              - generic [ref=f4e173]:
+                - generic [ref=f4e174]: 연장 결제
+                - generic [ref=f4e175]: 4건
+          - generic [ref=f4e178]:
+            - heading "최근 후기" [level=2] [ref=f4e180]
+            - list [ref=f4e181]:
+              - listitem [ref=f4e182]:
+                - generic [ref=f4e183]:
+                  - generic [ref=f4e184]: 이**
+                  - generic [ref=f4e185]: "5.0"
+                - paragraph [ref=f4e188]: 30분을 온전히 이야기한 건 처음이었어요.
+              - listitem [ref=f4e189]:
+                - generic [ref=f4e190]:
+                  - generic [ref=f4e191]: 정**
+                  - generic [ref=f4e192]: "5.0"
+                - paragraph [ref=f4e195]: 휴직 이야기를 판단 없이 들어주셨습니다.
+              - listitem [ref=f4e196]:
+                - generic [ref=f4e197]:
+                  - generic [ref=f4e198]: 김**
+                  - generic [ref=f4e199]: "4.0"
+                - paragraph [ref=f4e202]: 예약 시간이 정확했고 통화 품질도 좋았습니다.
+  - button "Open Next.js Dev Tools" [ref=f4e208] [cursor=pointer]

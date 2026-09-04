@@ -1,0 +1,10 @@
+@keyframes sferp-fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.sferp-demo .fade-up {
+  animation: sferp-fade-up 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sferp-demo .fade-up { animation-duration: 0.001ms !important; }
+}

@@ -1,0 +1,83 @@
+- generic [active] [ref=f47e1]:
+  - generic [ref=f47e2]:
+    - complementary [ref=f47e3]:
+      - generic [ref=f47e10]:
+        - generic [ref=f47e11]: DUST MONITOR
+        - generic [ref=f47e12]: Road PM Sensing
+      - navigation [ref=f47e13]:
+        - link "실시간 현황" [ref=f47e14] [cursor=pointer]:
+          - /url: /
+        - link "측정 이력" [ref=f47e18] [cursor=pointer]:
+          - /url: /data
+    - main [ref=f47e21]:
+      - generic [ref=f47e22]:
+        - generic [ref=f47e23]:
+          - generic [ref=f47e24]:
+            - heading "실시간 현황" [level=1] [ref=f47e25]
+            - generic [ref=f47e26]: 장치 확인 중
+          - generic [ref=f47e28]:
+            - generic [ref=f47e29]: 수신 없음
+            - generic [ref=f47e30]: 연결 중
+        - generic [ref=f47e31]:
+          - generic [ref=f47e33]:
+            - generic [ref=f47e34]:
+              - generic [ref=f47e35]:
+                - paragraph [ref=f47e36]: PM2.5
+                - paragraph [ref=f47e37]: 초미세먼지
+              - generic [ref=f47e38]: —
+            - generic [ref=f47e39]:
+              - generic [ref=f47e40]: —
+              - generic [ref=f47e41]: ㎍/m³
+          - generic [ref=f47e46]:
+            - generic [ref=f47e47]:
+              - generic [ref=f47e48]:
+                - paragraph [ref=f47e49]: PM10
+                - paragraph [ref=f47e50]: 미세먼지
+              - generic [ref=f47e51]: —
+            - generic [ref=f47e52]:
+              - generic [ref=f47e53]: —
+              - generic [ref=f47e54]: ㎍/m³
+          - generic [ref=f47e59]:
+            - generic [ref=f47e61]:
+              - paragraph [ref=f47e62]: 온도 / 습도
+              - paragraph [ref=f47e63]: BME280
+            - generic [ref=f47e64]:
+              - generic [ref=f47e65]: —
+              - generic [ref=f47e66]: ℃
+            - generic [ref=f47e67]: 습도 —%
+          - generic [ref=f47e72]:
+            - generic [ref=f47e74]:
+              - paragraph [ref=f47e75]: 오늘 수집
+              - paragraph [ref=f47e76]: 첫 수신 이후 기준
+            - generic [ref=f47e77]:
+              - generic [ref=f47e78]: "0"
+              - generic [ref=f47e79]: 건
+        - generic [ref=f47e83]:
+          - generic [ref=f47e84]:
+            - generic [ref=f47e88]:
+              - heading "최근 측정 추이" [level=2] [ref=f47e89]
+              - paragraph [ref=f47e90]: 최근 0건
+            - generic [ref=f47e92]:
+              - generic [ref=f47e93]: PM10
+              - generic [ref=f47e95]: PM2.5
+              - generic [ref=f47e97]: PM1.0
+          - generic [ref=f47e99]: 데이터가 쌓이면 그래프가 그려집니다
+        - generic [ref=f47e101]:
+          - generic [ref=f47e108]:
+            - heading "최근 수신" [level=2] [ref=f47e109]
+            - paragraph [ref=f47e110]: 원본 10건
+          - table [ref=f47e113]:
+            - rowgroup [ref=f47e114]:
+              - row [ref=f47e115]:
+                - columnheader "측정 시각" [ref=f47e116]
+                - columnheader "PM1.0" [ref=f47e117]
+                - columnheader "PM2.5" [ref=f47e118]
+                - columnheader "PM10" [ref=f47e119]
+                - columnheader "온도" [ref=f47e120]
+                - columnheader "습도" [ref=f47e121]
+                - columnheader "0.3㎛↑" [ref=f47e122]
+            - rowgroup [ref=f47e123]:
+              - row [ref=f47e124]:
+                - cell "아직 수신된 측정값이 없습니다" [ref=f47e125]
+  - button "Open Next.js Dev Tools" [ref=f47e131] [cursor=pointer]
+  - alert [ref=f47e135]

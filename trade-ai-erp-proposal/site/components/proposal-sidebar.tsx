@@ -3,17 +3,19 @@
 import { useEffect, useState } from "react";
 import {
   Boxes, ArrowRight, Layers, Activity, CalendarClock, FileBarChart,
-  ClipboardList, CreditCard, MessageSquare, ShieldCheck, LayoutDashboard, Ship,
+  ClipboardList, CreditCard, MessageSquare, ShieldCheck, LayoutDashboard, Ship, Gauge, Gift,
 } from "lucide-react";
 
 const NAV = [
   { id: "hero", label: "개요", icon: LayoutDashboard },
   { id: "features", label: "핵심 기능", icon: Boxes },
   { id: "flow", label: "진행 흐름", icon: Activity },
+  { id: "trust", label: "AI 신뢰 구조", icon: Gauge },
   { id: "stack", label: "기술 스택", icon: Layers },
   { id: "timeline", label: "개발 일정", icon: CalendarClock },
   { id: "report", label: "관리·보고", icon: FileBarChart },
   { id: "scope", label: "작업 범위", icon: ClipboardList },
+  { id: "bonus", label: "역제안·무상추가", icon: Gift },
   { id: "estimate", label: "견적", icon: CreditCard },
   { id: "collaboration", label: "협업·소통", icon: MessageSquare },
   { id: "maintenance", label: "유지보수", icon: ShieldCheck },

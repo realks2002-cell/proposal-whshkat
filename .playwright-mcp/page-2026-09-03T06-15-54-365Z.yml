@@ -1,0 +1,178 @@
+- generic [ref=f29e1]:
+  - generic [ref=f29e2]:
+    - complementary [ref=f29e3]:
+      - generic [ref=f29e4]:
+        - generic [ref=f29e11]:
+          - paragraph [ref=f29e12]: DUST MONITOR
+          - paragraph [ref=f29e13]: ROAD PM SENSING
+        - generic [ref=f29e14]:
+          - paragraph [ref=f29e15]: Device
+          - generic [ref=f29e16]:
+            - combobox "장치 선택" [ref=f29e17]:
+              - option "RD-001 · 강남대로" [selected]
+              - option "RD-002 · 올림픽대로"
+              - option "RD-003 · 세종대로"
+              - option "RD-004 · 본사 성능시험실"
+            - generic: ▼
+          - generic [ref=f29e18]:
+            - generic [ref=f29e19]: 정상
+            - generic [ref=f29e21]: 주기 10초
+        - navigation [ref=f29e22]:
+          - paragraph [ref=f29e23]: Monitoring
+          - list [ref=f29e24]:
+            - listitem [ref=f29e25]:
+              - link "실시간 모니터링" [ref=f29e26] [cursor=pointer]:
+                - /url: /demo
+            - listitem [ref=f29e31]:
+              - link "장치 목록" [ref=f29e32] [cursor=pointer]:
+                - /url: /demo/devices
+            - listitem [ref=f29e37]:
+              - link "로우 데이터" [ref=f29e38] [cursor=pointer]:
+                - /url: /demo/data
+            - listitem [ref=f29e42]:
+              - link "결측·재전송" [ref=f29e43] [cursor=pointer]:
+                - /url: /demo/gaps
+            - listitem [ref=f29e49]:
+              - link "장치 설정" [ref=f29e50] [cursor=pointer]:
+                - /url: /demo/settings
+        - generic [ref=f29e55]:
+          - paragraph [ref=f29e56]: Ingest Engine
+          - generic [ref=f29e57]:
+            - generic [ref=f29e58]:
+              - generic [ref=f29e59]: 가동 중
+              - generic [ref=f29e61]: MQTT
+            - generic [ref=f29e68]:
+              - generic [ref=f29e69]:
+                - term [ref=f29e70]: 오늘 적재
+                - definition [ref=f29e71]: 428,153행
+              - generic [ref=f29e72]:
+                - term [ref=f29e73]: 큐 지연
+                - definition [ref=f29e74]: 0.4s
+    - generic [ref=f29e75]:
+      - banner [ref=f29e76]:
+        - generic [ref=f29e77]:
+          - generic [ref=f29e78]: RD-001 · 강남대로
+          - generic [ref=f29e79]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+        - generic [ref=f29e80]:
+          - generic [ref=f29e81]: PM1.0 · PM2.5 · PM10 · 온도 · 습도
+          - generic [ref=f29e82]: 15:15:53
+      - main [ref=f29e83]:
+        - generic [ref=f29e84]:
+          - generic [ref=f29e85]:
+            - generic [ref=f29e86]:
+              - heading "실시간 모니터링" [level=1] [ref=f29e87]
+              - generic [ref=f29e88]: RD-001 · 강남대로
+            - generic [ref=f29e89]:
+              - generic [ref=f29e90]: 실시간 수신
+              - generic [ref=f29e92]: 15:15:53 기준
+          - generic [ref=f29e93]:
+            - generic [ref=f29e95]:
+              - generic [ref=f29e96]:
+                - generic [ref=f29e97]:
+                  - paragraph [ref=f29e98]: PM2.5 현재값
+                  - paragraph [ref=f29e99]: Fine Dust PM2.5
+                - generic [ref=f29e259]: 보통
+              - generic [ref=f29e100]:
+                - generic [ref=f29e101]: "31.1"
+                - generic [ref=f29e102]: ㎍/m³
+              - generic [ref=f29e103]: 포집 가동 · 기준 대비 16% 감소
+            - generic [ref=f29e107]:
+              - generic [ref=f29e108]:
+                - generic [ref=f29e109]:
+                  - paragraph [ref=f29e110]: PM10 현재값
+                  - paragraph [ref=f29e111]: Coarse Dust PM10
+                - generic [ref=f29e261]: 보통
+              - generic [ref=f29e112]:
+                - generic [ref=f29e113]: "49.3"
+                - generic [ref=f29e114]: ㎍/m³
+              - generic [ref=f29e115]: PM1.0 21.4 ㎍/m³ 동시 측정
+            - generic [ref=f29e119]:
+              - generic [ref=f29e121]:
+                - paragraph [ref=f29e122]: 온도 / 습도
+                - paragraph [ref=f29e123]: Temperature · Humidity
+              - generic [ref=f29e127]:
+                - generic [ref=f29e128]: "28.4"
+                - generic [ref=f29e129]: ℃
+              - generic [ref=f29e130]: 상대습도 38.7 %RH · BME280
+            - generic [ref=f29e134]:
+              - generic [ref=f29e136]:
+                - paragraph [ref=f29e137]: 오늘 수집 건수
+                - paragraph [ref=f29e138]: Records Collected Today
+              - generic [ref=f29e143]:
+                - generic [ref=f29e144]: 5,465
+                - generic [ref=f29e145]: 건
+              - generic [ref=f29e146]:
+                - text: 예상 5,495건 ·
+                - generic [ref=f29e262]: 결측 30건
+          - generic [ref=f29e149]:
+            - generic [ref=f29e150]:
+              - generic [ref=f29e151]:
+                - generic [ref=f29e155]:
+                  - heading "측정 항목 시계열" [level=2] [ref=f29e156]
+                  - paragraph [ref=f29e157]: 최근 60초 · 1초 단위 수신 스트림
+                - generic [ref=f29e159]:
+                  - button "PM1.0" [pressed] [ref=f29e160]
+                  - button "PM2.5" [pressed] [ref=f29e162]
+                  - button "PM10" [pressed] [ref=f29e164]
+              - generic [ref=f29e166]:
+                - generic [ref=f29e167]:
+                  - generic [ref=f29e168]:
+                    - generic:
+                      - generic: "80"
+                      - generic: "60"
+                      - generic: "40"
+                      - generic: "20"
+                      - generic: "0"
+                    - generic [ref=f29e180]:
+                      - generic [ref=f29e181]: 15:14:54
+                      - generic [ref=f29e182]: 15:15:24
+                      - generic [ref=f29e183]: 15:15:53
+                  - generic [ref=f29e184]: 최대 눈금 80 ㎍/m³
+                - generic [ref=f29e185]:
+                  - generic [ref=f29e191]:
+                    - paragraph [ref=f29e192]: 포집 장치
+                    - paragraph [ref=f29e193]: 가동 중 · PM2.5 16% 저감
+                  - generic [ref=f29e194]:
+                    - generic [ref=f29e195]:
+                      - generic [ref=f29e196]: 저감률
+                      - generic [ref=f29e198]: 16%
+                    - switch "포집 장치 전원" [checked] [active] [ref=f29e199]
+            - generic [ref=f29e201]:
+              - generic [ref=f29e202]:
+                - generic [ref=f29e207]:
+                  - heading "장치 상태" [level=2] [ref=f29e208]
+                  - paragraph [ref=f29e209]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+                - generic [ref=f29e210]: 정상
+              - generic [ref=f29e212]:
+                - generic [ref=f29e213]:
+                  - paragraph [ref=f29e214]: Last Received
+                  - paragraph [ref=f29e215]: 0초 전
+                  - paragraph [ref=f29e216]: 15:15:53 수신
+                - list [ref=f29e217]:
+                  - listitem [ref=f29e218]:
+                    - generic [ref=f29e223]:
+                      - paragraph [ref=f29e224]: PMS7003
+                      - paragraph [ref=f29e225]: 미세먼지 · PM1.0/2.5/10
+                    - generic [ref=f29e226]: 연결됨
+                  - listitem [ref=f29e227]:
+                    - generic [ref=f29e232]:
+                      - paragraph [ref=f29e233]: BME280
+                      - paragraph [ref=f29e234]: 온도 · 습도 · 기압
+                    - generic [ref=f29e235]: 연결됨
+                - generic [ref=f29e236]:
+                  - generic [ref=f29e237]:
+                    - term [ref=f29e238]: 미전송 대기
+                    - definition [ref=f29e239]: 30 건
+                  - generic [ref=f29e240]:
+                    - term [ref=f29e241]: 재전송 복구
+                    - definition [ref=f29e242]: 0 건
+                  - generic [ref=f29e243]:
+                    - term [ref=f29e244]: 펌웨어
+                    - definition [ref=f29e245]: v1.4.2
+                  - generic [ref=f29e246]:
+                    - term [ref=f29e247]: 설치일
+                    - definition [ref=f29e248]: 2026-06-18
+                - link "결측 구간 확인" [ref=f29e249] [cursor=pointer]:
+                  - /url: /demo/gaps
+  - button "Open Next.js Dev Tools" [ref=f29e255] [cursor=pointer]
+  - alert [ref=f29e271]

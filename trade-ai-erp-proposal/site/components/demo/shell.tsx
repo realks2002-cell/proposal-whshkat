@@ -5,7 +5,8 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   LayoutDashboard, FileText, ClipboardList, Ship, Mails, Search,
-  RotateCcw, Anchor, Sparkles, ArrowLeft, Bell, Database, AlertOctagon, Wallet,
+  RotateCcw, Anchor, Sparkles, ArrowLeft, Bell, Database, AlertOctagon, Wallet, Gift,
+  Calculator, Languages, FileBarChart,
 } from "lucide-react";
 import { useDemo } from "@/lib/demo/store";
 
@@ -19,8 +20,12 @@ const NAV = [
   { href: "/demo/search", label: "자연어 검색", icon: Search, ai: true, group: "AI 자동화" },
   { href: "/demo/finance", label: "매입·매출 재무", icon: Wallet, group: "재무·기준정보" },
   { href: "/demo/masters", label: "기준정보 관리", icon: Database, group: "재무·기준정보" },
+  { href: "/demo/landed-cost", label: "도착원가 계산기", icon: Calculator, group: "무상 추천기능" },
+  { href: "/demo/reply-draft", label: "다국어 회신 초안", icon: Languages, group: "무상 추천기능" },
+  { href: "/demo/nl-report", label: "경영 요약 리포트", icon: FileBarChart, group: "무상 추천기능" },
+  { href: "/demo/alerts", label: "알림 센터", icon: Bell, group: "무상 추천기능" },
 ];
-const GROUPS = ["현황", "영업·물류", "AI 자동화", "재무·기준정보"];
+const GROUPS = ["현황", "영업·물류", "AI 자동화", "재무·기준정보", "무상 추천기능"];
 
 export function DemoShell({ children }: { children: ReactNode }) {
   const { state, dispatch } = useDemo();
@@ -53,14 +58,14 @@ export function DemoShell({ children }: { children: ReactNode }) {
         <nav className="flex flex-1 flex-col overflow-y-auto px-3 pt-3">
           {GROUPS.map((g) => (
             <div key={g} className="mb-3">
-              <div className="mb-1.5 border-b border-[#121212] px-1 pb-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#121212]">{g}</div>
+              <div className="mb-1.5 border-b border-[#121212] px-1 pb-1 text-[13px] font-bold tracking-[0.02em] text-[#121212]">{g}</div>
               {NAV.filter((i) => i.group === g).map((item) => {
                 const active = item.href === "/demo" ? pathname === "/demo" : pathname.startsWith(item.href);
                 const Icon = item.icon;
                 return (
                   <Link
                     key={item.href} href={item.href}
-                    className={`-ml-px flex items-center gap-2.5 border-l-2 px-2.5 py-1.5 text-[12px] transition-colors ${
+                    className={`-ml-px flex items-center gap-2.5 border-l-2 px-2.5 py-1.5 text-[13px] transition-colors ${
                       active
                         ? "border-[#121212] font-bold text-[#121212]"
                         : "border-transparent text-[#4B5563] hover:border-[#E2E2E2] hover:text-[#121212]"
@@ -137,7 +142,7 @@ export function DemoShell({ children }: { children: ReactNode }) {
           시연용 데모 — 실제 데이터·로그인 없이 동작합니다. AI 분석/검색은 목업이며, 실제 구축 시 OpenAI API로 연동됩니다.
         </div>
 
-        <main className="mx-auto w-full max-w-6xl flex-1 p-5">{children}</main>
+        <main className="mx-auto w-full max-w-7xl flex-1 p-6">{children}</main>
       </div>
     </div>
   );

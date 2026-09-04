@@ -1,0 +1,168 @@
+- generic [ref=f26e2]:
+  - complementary [ref=f26e3]:
+    - generic [ref=f26e4]:
+      - generic [ref=f26e11]:
+        - paragraph [ref=f26e12]: DUST MONITOR
+        - paragraph [ref=f26e13]: ROAD PM SENSING
+      - generic [ref=f26e14]:
+        - paragraph [ref=f26e15]: Device
+        - generic [ref=f26e16]:
+          - combobox "장치 선택" [ref=f26e17]:
+            - option "RD-001 · 강남대로" [selected]
+            - option "RD-002 · 올림픽대로"
+            - option "RD-003 · 세종대로"
+            - option "RD-004 · 본사 성능시험실"
+          - generic: ▼
+        - generic [ref=f26e18]:
+          - generic [ref=f26e19]: 정상
+          - generic [ref=f26e21]: 주기 10초
+      - navigation [ref=f26e22]:
+        - paragraph [ref=f26e23]: Monitoring
+        - list [ref=f26e24]:
+          - listitem [ref=f26e25]:
+            - link "실시간 모니터링" [ref=f26e26] [cursor=pointer]:
+              - /url: /demo
+          - listitem [ref=f26e31]:
+            - link "장치 목록" [ref=f26e32] [cursor=pointer]:
+              - /url: /demo/devices
+          - listitem [ref=f26e37]:
+            - link "로우 데이터" [ref=f26e38] [cursor=pointer]:
+              - /url: /demo/data
+          - listitem [ref=f26e42]:
+            - link "결측·재전송" [ref=f26e43] [cursor=pointer]:
+              - /url: /demo/gaps
+          - listitem [ref=f26e49]:
+            - link "장치 설정" [ref=f26e50] [cursor=pointer]:
+              - /url: /demo/settings
+      - generic [ref=f26e55]:
+        - paragraph [ref=f26e56]: Ingest Engine
+        - generic [ref=f26e57]:
+          - generic [ref=f26e58]:
+            - generic [ref=f26e59]: 가동 중
+            - generic [ref=f26e61]: MQTT
+          - generic [ref=f26e68]:
+            - generic [ref=f26e69]:
+              - term [ref=f26e70]: 오늘 적재
+              - definition [ref=f26e71]: —행
+            - generic [ref=f26e72]:
+              - term [ref=f26e73]: 큐 지연
+              - definition [ref=f26e74]: 0.4s
+  - generic [ref=f26e75]:
+    - banner [ref=f26e76]:
+      - generic [ref=f26e77]:
+        - generic [ref=f26e78]: RD-001 · 강남대로
+        - generic [ref=f26e79]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+      - generic [ref=f26e80]:
+        - generic [ref=f26e81]: PM1.0 · PM2.5 · PM10 · 온도 · 습도
+        - generic [ref=f26e82]: "--:--:--"
+    - main [ref=f26e83]:
+      - generic [ref=f26e84]:
+        - generic [ref=f26e85]:
+          - generic [ref=f26e86]:
+            - heading "실시간 모니터링" [level=1] [ref=f26e87]
+            - generic [ref=f26e88]: RD-001 · 강남대로
+          - generic [ref=f26e89]:
+            - generic [ref=f26e90]: 실시간 수신
+            - generic [ref=f26e92]: "--:--:-- 기준"
+        - generic [ref=f26e93]:
+          - generic [ref=f26e95]:
+            - generic [ref=f26e97]:
+              - paragraph [ref=f26e98]: PM2.5 현재값
+              - paragraph [ref=f26e99]: Fine Dust PM2.5
+            - generic [ref=f26e100]:
+              - generic [ref=f26e101]: —
+              - generic [ref=f26e102]: ㎍/m³
+            - generic [ref=f26e103]: "기준: 좋음 0–15 / 보통 16–35 / 나쁨 36–75"
+          - generic [ref=f26e107]:
+            - generic [ref=f26e109]:
+              - paragraph [ref=f26e110]: PM10 현재값
+              - paragraph [ref=f26e111]: Coarse Dust PM10
+            - generic [ref=f26e112]:
+              - generic [ref=f26e113]: —
+              - generic [ref=f26e114]: ㎍/m³
+            - generic [ref=f26e115]: PM1.0 — ㎍/m³ 동시 측정
+          - generic [ref=f26e119]:
+            - generic [ref=f26e121]:
+              - paragraph [ref=f26e122]: 온도 / 습도
+              - paragraph [ref=f26e123]: Temperature · Humidity
+            - generic [ref=f26e127]:
+              - generic [ref=f26e128]: —
+              - generic [ref=f26e129]: ℃
+            - generic [ref=f26e130]: 상대습도 — %RH · BME280
+          - generic [ref=f26e134]:
+            - generic [ref=f26e136]:
+              - paragraph [ref=f26e137]: 오늘 수집 건수
+              - paragraph [ref=f26e138]: Records Collected Today
+            - generic [ref=f26e143]:
+              - generic [ref=f26e144]: —
+              - generic [ref=f26e145]: 건
+        - generic [ref=f26e149]:
+          - generic [ref=f26e150]:
+            - generic [ref=f26e151]:
+              - generic [ref=f26e155]:
+                - heading "측정 항목 시계열" [level=2] [ref=f26e156]
+                - paragraph [ref=f26e157]: 최근 60초 · 1초 단위 수신 스트림
+              - generic [ref=f26e159]:
+                - button "PM1.0" [pressed] [ref=f26e160]
+                - button "PM2.5" [pressed] [ref=f26e162]
+                - button "PM10" [pressed] [ref=f26e164]
+            - generic [ref=f26e166]:
+              - generic [ref=f26e167]:
+                - generic [ref=f26e168]:
+                  - generic:
+                    - generic: "40"
+                    - generic: "30"
+                    - generic: "20"
+                    - generic: "10"
+                    - generic: "0"
+                  - generic [ref=f26e180]:
+                    - generic [ref=f26e181]: "--:--:--"
+                    - generic [ref=f26e182]: "--:--:--"
+                    - generic [ref=f26e183]: "--:--:--"
+                - generic [ref=f26e184]: 최대 눈금 40 ㎍/m³
+              - generic [ref=f26e185]:
+                - generic [ref=f26e191]:
+                  - paragraph [ref=f26e192]: 포집 장치
+                  - paragraph [ref=f26e193]: 정지 · 기준값 측정
+                - generic [ref=f26e194]:
+                  - generic [ref=f26e195]:
+                    - generic [ref=f26e196]: 저감률
+                    - generic [ref=f26e198]: 0%
+                  - switch "포집 장치 전원" [ref=f26e199]
+          - generic [ref=f26e201]:
+            - generic [ref=f26e202]:
+              - generic [ref=f26e207]:
+                - heading "장치 상태" [level=2] [ref=f26e208]
+                - paragraph [ref=f26e209]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+              - generic [ref=f26e210]: 정상
+            - generic [ref=f26e212]:
+              - generic [ref=f26e213]:
+                - paragraph [ref=f26e214]: Last Received
+                - paragraph [ref=f26e215]: —
+                - paragraph [ref=f26e216]: "--:--:-- 수신"
+              - list [ref=f26e217]:
+                - listitem [ref=f26e218]:
+                  - generic [ref=f26e223]:
+                    - paragraph [ref=f26e224]: PMS7003
+                    - paragraph [ref=f26e225]: 미세먼지 · PM1.0/2.5/10
+                  - generic [ref=f26e226]: 연결됨
+                - listitem [ref=f26e227]:
+                  - generic [ref=f26e232]:
+                    - paragraph [ref=f26e233]: BME280
+                    - paragraph [ref=f26e234]: 온도 · 습도 · 기압
+                  - generic [ref=f26e235]: 연결됨
+              - generic [ref=f26e236]:
+                - generic [ref=f26e237]:
+                  - term [ref=f26e238]: 미전송 대기
+                  - definition [ref=f26e239]: —
+                - generic [ref=f26e240]:
+                  - term [ref=f26e241]: 재전송 복구
+                  - definition [ref=f26e242]: —
+                - generic [ref=f26e243]:
+                  - term [ref=f26e244]: 펌웨어
+                  - definition [ref=f26e245]: v1.4.2
+                - generic [ref=f26e246]:
+                  - term [ref=f26e247]: 설치일
+                  - definition [ref=f26e248]: 2026-06-18
+              - link "결측 구간 확인" [ref=f26e249] [cursor=pointer]:
+                - /url: /demo/gaps

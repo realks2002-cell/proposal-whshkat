@@ -1,0 +1,257 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e5]:
+          - img [ref=f5e7]
+          - generic [ref=f5e10]:
+            - paragraph [ref=f5e11]: 동네링크
+            - paragraph [ref=f5e12]: 위치기반 제휴매장 중개 · 데모
+          - generic [ref=f5e13]: DEMO
+        - generic [ref=f5e14]:
+          - generic [ref=f5e15]:
+            - button "사용자" [ref=f5e16]:
+              - img [ref=f5e17]
+              - text: 사용자
+            - button "관리자" [ref=f5e20]:
+              - img [ref=f5e21]
+              - text: 관리자
+          - button "초기화" [ref=f5e24]:
+            - img [ref=f5e25]
+            - generic [ref=f5e28]: 초기화
+    - main [ref=f5e29]:
+      - generic [ref=f5e30]:
+        - generic [ref=f5e32]:
+          - button "주변 탐색" [ref=f5e33]:
+            - img [ref=f5e34]
+            - text: 주변 탐색
+          - button "내 예약" [ref=f5e38]:
+            - img [ref=f5e39]
+            - text: 내 예약
+          - button "커뮤니티" [ref=f5e42]:
+            - img [ref=f5e43]
+            - text: 커뮤니티
+        - generic [ref=f5e46]:
+          - generic [ref=f5e47]:
+            - generic [ref=f5e48]:
+              - generic [ref=f5e49]:
+                - img [ref=f5e50]
+                - generic [ref=f5e53]: 현재 위치
+                - generic [ref=f5e54]: 강남역
+              - generic [ref=f5e55]:
+                - button "전체" [ref=f5e56]
+                - button "뷰티" [ref=f5e57]
+                - button "헬스" [ref=f5e58]
+                - button "공방" [ref=f5e59]
+                - button "스터디카페" [ref=f5e60]
+                - button "반려동물" [ref=f5e61]
+                - button "카페" [ref=f5e62]
+              - generic [ref=f5e63]:
+                - generic [ref=f5e64]:
+                  - generic [ref=f5e65]:
+                    - img [ref=f5e66]
+                    - text: 검색 반경
+                  - generic [ref=f5e67]: 3km 이내
+                - slider "검색 반경" [ref=f5e68]: "1"
+                - generic [ref=f5e69]:
+                  - generic [ref=f5e70]: 1km
+                  - generic [ref=f5e71]: 3km
+                  - generic [ref=f5e72]: 5km
+            - generic [ref=f5e73]:
+              - generic [ref=f5e74]: 9곳 · 거리순
+              - generic [ref=f5e75]: 샘플 데이터
+            - generic [ref=f5e76]:
+              - button "글로우 뷰티라운지 영업중 뷰티 4.8 (214) 80m · 서울 강남구 강남대로 396" [ref=f5e121]:
+                - img [ref=f5e123]
+                - generic [ref=f5e130]:
+                  - generic [ref=f5e131]:
+                    - heading "글로우 뷰티라운지" [level=3] [ref=f5e132]
+                    - generic [ref=f5e133]: 영업중
+                  - generic [ref=f5e135]:
+                    - generic [ref=f5e136]:
+                      - img [ref=f5e137]
+                      - text: 뷰티
+                    - generic [ref=f5e143]:
+                      - img [ref=f5e144]
+                      - generic [ref=f5e146]: "4.8"
+                      - generic [ref=f5e147]: (214)
+                  - paragraph [ref=f5e148]:
+                    - img [ref=f5e149]
+                    - text: 80m · 서울 강남구 강남대로 396
+                - img [ref=f5e152]
+              - button "데일리 로스터리 영업중 카페 4.5 (389) 108m · 서울 강남구 강남대로 342" [ref=f5e154]:
+                - img [ref=f5e156]
+                - generic [ref=f5e159]:
+                  - generic [ref=f5e160]:
+                    - heading "데일리 로스터리" [level=3] [ref=f5e161]
+                    - generic [ref=f5e162]: 영업중
+                  - generic [ref=f5e164]:
+                    - generic [ref=f5e165]:
+                      - img [ref=f5e166]
+                      - text: 카페
+                    - generic [ref=f5e168]:
+                      - img [ref=f5e169]
+                      - generic [ref=f5e171]: "4.5"
+                      - generic [ref=f5e172]: (389)
+                  - paragraph [ref=f5e173]:
+                    - img [ref=f5e174]
+                    - text: 108m · 서울 강남구 강남대로 342
+                - img [ref=f5e177]
+              - button "리프트짐 역삼점 영업중 헬스 4.3 (287) 714m · 서울 강남구 역삼로 180" [ref=f5e179]:
+                - img [ref=f5e181]
+                - generic [ref=f5e188]:
+                  - generic [ref=f5e189]:
+                    - heading "리프트짐 역삼점" [level=3] [ref=f5e190]
+                    - generic [ref=f5e191]: 영업중
+                  - generic [ref=f5e193]:
+                    - generic [ref=f5e194]:
+                      - img [ref=f5e195]
+                      - text: 헬스
+                    - generic [ref=f5e201]:
+                      - img [ref=f5e202]
+                      - generic [ref=f5e204]: "4.3"
+                      - generic [ref=f5e205]: (287)
+                  - paragraph [ref=f5e206]:
+                    - img [ref=f5e207]
+                    - text: 714m · 서울 강남구 역삼로 180
+                - img [ref=f5e210]
+              - button "코어핏 스튜디오 영업중 헬스 4.6 (331) 910m · 서울 강남구 테헤란로 152" [ref=f5e212]:
+                - img [ref=f5e214]
+                - generic [ref=f5e221]:
+                  - generic [ref=f5e222]:
+                    - heading "코어핏 스튜디오" [level=3] [ref=f5e223]
+                    - generic [ref=f5e224]: 영업중
+                  - generic [ref=f5e226]:
+                    - generic [ref=f5e227]:
+                      - img [ref=f5e228]
+                      - text: 헬스
+                    - generic [ref=f5e234]:
+                      - img [ref=f5e235]
+                      - generic [ref=f5e237]: "4.6"
+                      - generic [ref=f5e238]: (331)
+                  - paragraph [ref=f5e239]:
+                    - img [ref=f5e240]
+                    - text: 910m · 서울 강남구 테헤란로 152
+                - img [ref=f5e243]
+              - button "밤샘 스터디라운지 영업중 스터디카페 4.2 (121) 1.3km · 서울 강남구 테헤란로 210" [ref=f5e245]:
+                - img [ref=f5e247]
+                - generic [ref=f5e250]:
+                  - generic [ref=f5e251]:
+                    - heading "밤샘 스터디라운지" [level=3] [ref=f5e252]
+                    - generic [ref=f5e253]: 영업중
+                  - generic [ref=f5e255]:
+                    - generic [ref=f5e256]:
+                      - img [ref=f5e257]
+                      - text: 스터디카페
+                    - generic [ref=f5e259]:
+                      - img [ref=f5e260]
+                      - generic [ref=f5e262]: "4.2"
+                      - generic [ref=f5e263]: (121)
+                  - paragraph [ref=f5e264]:
+                    - img [ref=f5e265]
+                    - text: 1.3km · 서울 강남구 테헤란로 210
+                - img [ref=f5e268]
+              - button "포커스 스터디카페 영업중 스터디카페 4.4 (452) 1.5km · 서울 강남구 서초대로 77길" [ref=f5e270]:
+                - img [ref=f5e272]
+                - generic [ref=f5e275]:
+                  - generic [ref=f5e276]:
+                    - heading "포커스 스터디카페" [level=3] [ref=f5e277]
+                    - generic [ref=f5e278]: 영업중
+                  - generic [ref=f5e280]:
+                    - generic [ref=f5e281]:
+                      - img [ref=f5e282]
+                      - text: 스터디카페
+                    - generic [ref=f5e284]:
+                      - img [ref=f5e285]
+                      - generic [ref=f5e287]: "4.4"
+                      - generic [ref=f5e288]: (452)
+                  - paragraph [ref=f5e289]:
+                    - img [ref=f5e290]
+                    - text: 1.5km · 서울 강남구 서초대로 77길
+                - img [ref=f5e293]
+              - button "손끝공방 영업중 공방 4.9 (98) 1.6km · 서울 강남구 논현로 132길" [ref=f5e295]:
+                - img [ref=f5e297]
+                - generic [ref=f5e302]:
+                  - generic [ref=f5e303]:
+                    - heading "손끝공방" [level=3] [ref=f5e304]
+                    - generic [ref=f5e305]: 영업중
+                  - generic [ref=f5e307]:
+                    - generic [ref=f5e308]:
+                      - img [ref=f5e309]
+                      - text: 공방
+                    - generic [ref=f5e313]:
+                      - img [ref=f5e314]
+                      - generic [ref=f5e316]: "4.9"
+                      - generic [ref=f5e317]: (98)
+                  - paragraph [ref=f5e318]:
+                    - img [ref=f5e319]
+                    - text: 1.6km · 서울 강남구 논현로 132길
+                - img [ref=f5e322]
+              - button "무드 네일바 영업중 뷰티 4.8 (143) 1.6km · 서울 강남구 봉은사로 108" [ref=f5e324]:
+                - img [ref=f5e326]
+                - generic [ref=f5e333]:
+                  - generic [ref=f5e334]:
+                    - heading "무드 네일바" [level=3] [ref=f5e335]
+                    - generic [ref=f5e336]: 영업중
+                  - generic [ref=f5e338]:
+                    - generic [ref=f5e339]:
+                      - img [ref=f5e340]
+                      - text: 뷰티
+                    - generic [ref=f5e346]:
+                      - img [ref=f5e347]
+                      - generic [ref=f5e349]: "4.8"
+                      - generic [ref=f5e350]: (143)
+                  - paragraph [ref=f5e351]:
+                    - img [ref=f5e352]
+                    - text: 1.6km · 서울 강남구 봉은사로 108
+                - img [ref=f5e355]
+              - button "멍냥살롱 영업중 반려동물 4.7 (176) 1.9km · 서울 강남구 선릉로 221" [ref=f5e357]:
+                - img [ref=f5e359]
+                - generic [ref=f5e365]:
+                  - generic [ref=f5e366]:
+                    - heading "멍냥살롱" [level=3] [ref=f5e367]
+                    - generic [ref=f5e368]: 영업중
+                  - generic [ref=f5e370]:
+                    - generic [ref=f5e371]:
+                      - img [ref=f5e372]
+                      - text: 반려동물
+                    - generic [ref=f5e377]:
+                      - img [ref=f5e378]
+                      - generic [ref=f5e380]: "4.7"
+                      - generic [ref=f5e381]: (176)
+                  - paragraph [ref=f5e382]:
+                    - img [ref=f5e383]
+                    - text: 1.9km · 서울 강남구 선릉로 221
+                - img [ref=f5e386]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - button [ref=f5e389] [cursor=pointer]
+                  - button [ref=f5e393] [cursor=pointer]
+                  - button [ref=f5e395] [cursor=pointer]
+                  - button [ref=f5e397] [cursor=pointer]
+                  - button [ref=f5e399] [cursor=pointer]
+                  - button [ref=f5e401] [cursor=pointer]
+                  - button [ref=f5e403] [cursor=pointer]
+                  - button [ref=f5e405] [cursor=pointer]
+                  - button [ref=f5e407] [cursor=pointer]
+                  - button [ref=f5e409] [cursor=pointer]
+              - generic:
+                - generic [ref=f5e411]:
+                  - button "Zoom in" [disabled] [ref=f5e412]: +
+                  - button "Zoom out" [ref=f5e413] [cursor=pointer]: −
+                - generic [ref=f5e414]:
+                  - link "Leaflet" [ref=f5e415] [cursor=pointer]:
+                    - /url: https://leafletjs.com
+                    - img [ref=f5e416]
+                    - text: Leaflet
+                  - text: "| ©"
+                  - link "OpenStreetMap" [ref=f5e420] [cursor=pointer]:
+                    - /url: https://www.openstreetmap.org/copyright
+            - generic: 지도의 핀을 클릭하거나 카드에 마우스를 올려보세요
+  - button "Open Next.js Dev Tools" [ref=f5e117] [cursor=pointer]:
+    - img [ref=f5e118]
+  - alert [ref=f5e421]

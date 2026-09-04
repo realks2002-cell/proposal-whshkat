@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개발자 회의 용어 사전</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --ink:#111418; --sub:#5b636e; --line:#e5e8ec; --bg:#ffffff; --soft:#f6f8fa;
+    --star:#d43e76; --code:#0b7285;
+    --c1:#2563eb; --c2:#7c3aed; --c3:#0891b2; --c4:#dc2626; --c5:#059669; --c6:#d97706; --c7:#4f46e5; --c8:#6b7280;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;
+    color:var(--ink); background:var(--soft); margin:0; line-height:1.5;
+    font-size:15px; letter-spacing:-0.01em;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:40px 24px 80px;}
+  header.hero{
+    background:var(--ink); color:#fff; border-radius:14px; padding:32px 32px 28px; margin-bottom:28px;
+  }
+  header.hero h1{font-size:30px; font-weight:800; margin:0 0 8px; letter-spacing:-0.03em;}
+  header.hero p{margin:0; color:#c7ccd4; font-size:15px;}
+  .legend{margin-top:16px; display:flex; gap:16px; flex-wrap:wrap; font-size:13px; color:#aeb4bd;}
+  .legend b{color:#fff;}
+  .star{color:var(--star); font-weight:800;}
+
+  section{background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin-bottom:18px; break-inside:avoid;}
+  h2{
+    font-size:19px; font-weight:800; margin:0 0 16px; padding-left:12px;
+    border-left:5px solid var(--accent, #2563eb); letter-spacing:-0.02em;
+  }
+  section:nth-of-type(1) h2{--accent:var(--c1)}
+  section:nth-of-type(2) h2{--accent:var(--c2)}
+  section:nth-of-type(3) h2{--accent:var(--c3)}
+  section:nth-of-type(4) h2{--accent:var(--c4)}
+  section:nth-of-type(5) h2{--accent:var(--c5)}
+  section:nth-of-type(6) h2{--accent:var(--c6)}
+  section:nth-of-type(7) h2{--accent:var(--c7)}
+  section:nth-of-type(8) h2{--accent:var(--c8)}
+
+  .term{padding:9px 0; border-bottom:1px dashed var(--line); break-inside:avoid;}
+  .term:last-child{border-bottom:none;}
+  .term .t{font-weight:700; font-size:15px;}
+  .term .en{color:var(--sub); font-weight:500; font-size:13px;}
+  .term .d{color:#2a2f36; margin-top:2px;}
+  .term.s .t::before{content:"★ "; color:var(--star);}
+  .term.s{background:#fdf2f7; margin:0 -12px; padding:9px 12px; border-radius:8px; border-bottom:1px dashed #f3d3e2;}
+  .ex{display:inline-block; margin-top:4px; font-size:13.5px; color:var(--code); background:#e7f5f8; padding:2px 8px; border-radius:6px;}
+  .ex::before{content:"💬 ";}
+  code, .kw{background:var(--soft); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:13px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}
+
+  .phrases{background:#fff8f0; border:1px solid #f2e1cf;}
+  .phrases li{margin:7px 0;}
+  .help{background:var(--ink); color:#fff; text-align:center; padding:26px;}
+  .help .q{font-size:18px; font-weight:800; margin:10px 0; color:#ffd7e6;}
+
+  @media (max-width:640px){ body{font-size:14px} header.hero h1{font-size:24px} }
+
+  @media print{
+    body{background:#fff; font-size:11.5px;}
+    .wrap{max-width:none; padding:0;}
+    header.hero{background:#111 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; border-radius:0; padding:20px 24px;}
+    section{border:1px solid #d0d4d9; box-shadow:none; padding:14px 16px; margin-bottom:10px;}
+    .term.s, .ex, .phrases, .help{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    h2{font-size:15px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>개발자 회의 용어 사전</h1>
+  <p>개발자끼리 회의할 때 실제로 쓰는 용어 — 쉬운 뜻 + 회의 예문</p>
+  <div class="legend">
+    <span><span class="star">★</span> = 아주 자주 나옴 (우선 암기)</span>
+    <span>💬 = 회의에서 이렇게 쓰인다</span>
+    <span><b>⌘P</b> → PDF로 저장</span>
+  </div>
+</header>
+
+<section>
+  <h2>1. 프로젝트 · 협업 일반</h2>
+  <div class="term s"><span class="t">킥오프</span> <span class="en">Kick-off</span><div class="d">프로젝트 시작 첫 회의. <span class="ex">다음 주에 킥오프 잡죠.</span></div></div>
+  <div class="term s"><span class="t">스코프</span> <span class="en">Scope</span><div class="d">작업 범위. 어디까지 하고 어디부터 안 하는지. <span class="ex">그건 이번 스코프 밖이에요.</span></div></div>
+  <div class="term s"><span class="t">요구사항</span> <span class="en">Requirements</span><div class="d">고객이 원하는 기능 목록. "요구사항 정의서"로 문서화.</div></div>
+  <div class="term s"><span class="t">스펙</span> <span class="en">Spec</span><div class="d">명세. 뭘 어떻게 만들지 상세 규격. <span class="ex">스펙 나오면 견적 드릴게요.</span></div></div>
+  <div class="term"><span class="t">R&amp;R</span> <span class="en">Role &amp; Responsibility</span><div class="d">역할 분담. 누가 뭘 맡나. <span class="ex">프론트·백엔드 R&amp;R 정리하죠.</span></div></div>
+  <div class="term"><span class="t">마일스톤</span> <span class="en">Milestone</span><div class="d">중간 목표 지점. "1개월차 기획 완료" 같은 체크포인트.</div></div>
+  <div class="term"><span class="t">데드라인 / 납기</span> <span class="en">Deadline</span><div class="d">마감 기한.</div></div>
+  <div class="term"><span class="t">리소스</span> <span class="en">Resource</span><div class="d">투입 인력·시간·비용. <span class="ex">리소스가 부족해 일정 조정 필요해요.</span></div></div>
+  <div class="term s"><span class="t">MVP</span> <span class="en">Minimum Viable Product</span><div class="d">최소 기능 제품. 핵심만 먼저 만든 버전. <span class="ex">일단 MVP부터 내고 고도화하죠.</span></div></div>
+  <div class="term"><span class="t">고도화</span><div class="d">완성된 걸 나중에 더 좋게 개선·확장.</div></div>
+  <div class="term"><span class="t">스프린트</span> <span class="en">Sprint</span><div class="d">1~2주 단위로 끊어 개발하는 주기 (애자일).</div></div>
+  <div class="term"><span class="t">백로그</span> <span class="en">Backlog</span><div class="d">앞으로 할 일 목록 (쌓아둔 작업).</div></div>
+  <div class="term"><span class="t">이슈</span> <span class="en">Issue</span><div class="d">처리해야 할 일 또는 문제.</div></div>
+  <div class="term"><span class="t">블로커</span> <span class="en">Blocker</span><div class="d">이거 때문에 다음 작업 못 하는 막힌 지점. <span class="ex">이게 블로커라 먼저 풀어야 해요.</span></div></div>
+  <div class="term"><span class="t">디펜던시</span> <span class="en">Dependency</span><div class="d">의존 관계. A가 끝나야 B 가능.</div></div>
+  <div class="term"><span class="t">핸드오프</span> <span class="en">Hand-off</span><div class="d">다음 담당자에게 인수인계.</div></div>
+</section>
+
+<section>
+  <h2>2. 코드 · Git (버전 관리)</h2>
+  <div class="term s"><span class="t">레포 / 저장소</span> <span class="en">Repository, Repo</span><div class="d">코드가 저장된 곳 (주로 GitHub). <span class="ex">레포 초대해 주세요.</span></div></div>
+  <div class="term s"><span class="t">커밋</span> <span class="en">Commit</span><div class="d">변경 사항을 기록하는 저장 단위.</div></div>
+  <div class="term s"><span class="t">푸시 / 풀</span> <span class="en">Push / Pull</span><div class="d">푸시=내 코드 올리기, 풀=남의 코드 내려받기.</div></div>
+  <div class="term s"><span class="t">브랜치</span> <span class="en">Branch</span><div class="d">코드의 갈래. 메인 안 건드리고 따로 작업하는 가지. <span class="ex">별도 브랜치 파서 작업할게요.</span></div></div>
+  <div class="term s"><span class="t">머지</span> <span class="en">Merge</span><div class="d">브랜치를 합치기.</div></div>
+  <div class="term"><span class="t">컨플릭트 / 충돌</span> <span class="en">Conflict</span><div class="d">두 사람이 같은 부분 고쳐서 합칠 때 부딪힘. <span class="ex">머지 컨플릭트 났어요.</span></div></div>
+  <div class="term s"><span class="t">PR</span> <span class="en">Pull Request</span><div class="d">"내 코드 합쳐도 될까요?" 요청. 리뷰받는 단위.</div></div>
+  <div class="term s"><span class="t">코드 리뷰</span> <span class="en">Code Review</span><div class="d">남의 코드를 검토·승인.</div></div>
+  <div class="term"><span class="t">리베이스</span> <span class="en">Rebase</span><div class="d">브랜치 기준점을 최신으로 갈아끼우기 (히스토리 정리).</div></div>
+  <div class="term"><span class="t">롤백</span> <span class="en">Rollback</span><div class="d">예전 상태로 되돌리기. <span class="ex">문제 생기면 바로 롤백하죠.</span></div></div>
+  <div class="term"><span class="t">리버트</span> <span class="en">Revert</span><div class="d">특정 커밋만 취소.</div></div>
+</section>
+
+<section>
+  <h2>3. 코드 · 개발 개념</h2>
+  <div class="term s"><span class="t">함수</span> <span class="en">Function</span><div class="d">특정 동작을 하는 코드 덩어리. "저장 함수", "로그인 함수".</div></div>
+  <div class="term s"><span class="t">변수</span> <span class="en">Variable</span><div class="d">값을 담아두는 상자.</div></div>
+  <div class="term s"><span class="t">라이브러리</span> <span class="en">Library</span><div class="d">남이 만들어둔 코드 묶음 (가져다 씀).</div></div>
+  <div class="term s"><span class="t">프레임워크</span> <span class="en">Framework</span><div class="d">개발의 뼈대·틀 (React, Next.js 등).</div></div>
+  <div class="term s"><span class="t">리팩토링</span> <span class="en">Refactoring</span><div class="d">동작은 그대로 두고 코드 구조만 깔끔하게 정리.</div></div>
+  <div class="term s"><span class="t">레거시</span> <span class="en">Legacy</span><div class="d">오래되고 손대기 껄끄러운 기존 코드. <span class="ex">레거시라 조심히 건드려야 해요.</span></div></div>
+  <div class="term"><span class="t">하드코딩</span> <span class="en">Hard-coding</span><div class="d">값을 코드에 박아넣음 (유연하지 않음).</div></div>
+  <div class="term s"><span class="t">버그</span> <span class="en">Bug</span><div class="d">코드 오류.</div></div>
+  <div class="term s"><span class="t">디버깅</span> <span class="en">Debugging</span><div class="d">버그 원인 찾아 고치기.</div></div>
+  <div class="term s"><span class="t">사이드 이펙트</span> <span class="en">Side Effect</span><div class="d">한 곳 고쳤는데 다른 데가 깨지는 부작용. <span class="ex">사이드 이펙트 없는지 확인할게요.</span></div></div>
+  <div class="term s"><span class="t">엣지 케이스</span> <span class="en">Edge Case</span><div class="d">흔치 않은 예외 상황 (빈 값, 0, 초과 등). <span class="ex">엣지 케이스 처리 필요해요.</span></div></div>
+  <div class="term"><span class="t">예외 처리</span> <span class="en">Exception Handling</span><div class="d">에러 나도 안 죽게 대비.</div></div>
+  <div class="term"><span class="t">비동기 / 동기</span> <span class="en">Async / Sync</span><div class="d">비동기=기다리지 않고 동시에, 동기=순서대로 하나씩.</div></div>
+  <div class="term"><span class="t">로직</span> <span class="en">Logic</span><div class="d">동작 규칙·흐름. "정산 로직", "계산 로직".</div></div>
+  <div class="term"><span class="t">파싱</span> <span class="en">Parsing</span><div class="d">데이터를 읽어서 쓸 수 있게 분해 (엑셀 파싱 등).</div></div>
+</section>
+
+<section>
+  <h2>4. 프론트-백엔드 통신 ★ 이번 회의 핵심</h2>
+  <div class="term s"><span class="t">프론트엔드</span> <span class="en">Front-end</span><div class="d">사용자가 보는 화면 (브라우저).</div></div>
+  <div class="term s"><span class="t">백엔드</span> <span class="en">Back-end</span><div class="d">눈에 안 보이는 서버·데이터 처리.</div></div>
+  <div class="term s"><span class="t">API</span><div class="d">프론트와 백엔드가 대화하는 창구/규약. <span class="ex">이 버튼은 어떤 API 부르나요?</span></div></div>
+  <div class="term s"><span class="t">REST API</span><div class="d">가장 흔한 API 방식 (주소로 요청 주고받음).</div></div>
+  <div class="term s"><span class="t">엔드포인트</span> <span class="en">Endpoint</span><div class="d">API 주소 하나 (예: <code>/api/orders</code>). <span class="ex">주문 엔드포인트 스펙 주세요.</span></div></div>
+  <div class="term s"><span class="t">fetch / 요청</span> <span class="en">Request</span><div class="d">프론트가 서버에 "이 데이터 줘/저장해" 부르는 것.</div></div>
+  <div class="term s"><span class="t">응답</span> <span class="en">Response</span><div class="d">서버가 돌려주는 결과.</div></div>
+  <div class="term s"><span class="t">JSON</span><div class="d">데이터를 주고받는 표준 형식 (<code>{ "name": "홍길동" }</code>).</div></div>
+  <div class="term"><span class="t">페이로드</span> <span class="en">Payload</span><div class="d">요청·응답에 실어 보내는 실제 데이터 덩어리.</div></div>
+  <div class="term"><span class="t">파라미터 / 쿼리</span> <span class="en">Parameter</span><div class="d">요청에 딸려 보내는 조건값 (예: <code>?page=2</code>).</div></div>
+  <div class="term s"><span class="t">상태 코드</span> <span class="en">Status Code</span><div class="d"><span class="kw">200</span> 성공 · <span class="kw">400</span> 요청 잘못 · <span class="kw">401/403</span> 권한없음 · <span class="kw">404</span> 없음 · <span class="kw">500</span> 서버에러. <span class="ex">지금 500 떨어져요.</span></div></div>
+  <div class="term s"><span class="t">CORS</span><div class="d">다른 주소끼리 통신 허용 설정. 자주 막힘. <span class="ex">CORS 열어주세요.</span></div></div>
+  <div class="term s"><span class="t">인증 / 인가</span> <span class="en">Authentication / Authorization</span><div class="d">인증=누구인지 확인(로그인), 인가=권한 있는지 확인.</div></div>
+  <div class="term s"><span class="t">토큰</span> <span class="en">Token</span><div class="d">로그인 증표 (JWT 등). 요청마다 들고 감.</div></div>
+  <div class="term"><span class="t">세션</span> <span class="en">Session</span><div class="d">서버가 기억하는 로그인 상태.</div></div>
+  <div class="term"><span class="t">웹훅</span> <span class="en">Webhook</span><div class="d">이벤트 생기면 서버가 먼저 알려주는 역방향 호출.</div></div>
+  <div class="term s"><span class="t">바인딩 / 연결</span><div class="d">화면 버튼 ↔ 서버 API를 실제로 이어붙이는 것.</div></div>
+</section>
+
+<section>
+  <h2>5. 데이터 · 데이터베이스 (DB)</h2>
+  <div class="term s"><span class="t">DB</span> <span class="en">Database</span><div class="d">데이터 저장소.</div></div>
+  <div class="term s"><span class="t">스키마</span> <span class="en">Schema</span><div class="d">DB의 구조 설계 (어떤 표에 어떤 칸).</div></div>
+  <div class="term s"><span class="t">테이블</span> <span class="en">Table</span><div class="d">데이터 표. "회원 테이블", "주문 테이블".</div></div>
+  <div class="term"><span class="t">컬럼 / 필드</span> <span class="en">Column</span><div class="d">표의 세로 칸 (이름·이메일 등 항목).</div></div>
+  <div class="term"><span class="t">레코드 / 로우</span> <span class="en">Record / Row</span><div class="d">표의 가로 한 줄 (데이터 1건).</div></div>
+  <div class="term s"><span class="t">ERD</span><div class="d">테이블들의 관계를 그린 설계도.</div></div>
+  <div class="term s"><span class="t">쿼리</span> <span class="en">Query</span><div class="d">DB에 데이터 요청하는 명령 (SQL).</div></div>
+  <div class="term s"><span class="t">CRUD</span><div class="d">Create·Read·Update·Delete (생성·조회·수정·삭제). 데이터 기본 4동작.</div></div>
+  <div class="term"><span class="t">마이그레이션</span> <span class="en">Migration</span><div class="d">DB 구조 변경을 반영/이관.</div></div>
+  <div class="term"><span class="t">인덱스</span> <span class="en">Index</span><div class="d">조회 속도 올리는 색인.</div></div>
+  <div class="term s"><span class="t">트랜잭션</span> <span class="en">Transaction</span><div class="d">여러 작업을 "다 되거나 다 취소" 한 묶음으로 (돈 계산 필수). <span class="ex">환불은 트랜잭션으로 묶어야 매출이 안 꼬여요.</span></div></div>
+  <div class="term"><span class="t">정규화</span> <span class="en">Normalization</span><div class="d">데이터 중복 없이 깔끔하게 나누는 설계.</div></div>
+  <div class="term s"><span class="t">PostgreSQL / MySQL</span><div class="d">대표적인 관계형 DB (표 기반).</div></div>
+</section>
+
+<section>
+  <h2>6. 인프라 · 배포</h2>
+  <div class="term s"><span class="t">서버</span> <span class="en">Server</span><div class="d">백엔드가 돌아가는 컴퓨터.</div></div>
+  <div class="term s"><span class="t">클라우드</span> <span class="en">Cloud</span><div class="d">빌려 쓰는 원격 서버 (AWS·NCP 등).</div></div>
+  <div class="term s"><span class="t">AWS</span><div class="d">아마존 클라우드. <span class="kw">EC2</span>=서버 · <span class="kw">RDS</span>=관리형 DB · <span class="kw">S3</span>=파일 창고 · <span class="kw">CloudFront</span>=CDN.</div></div>
+  <div class="term"><span class="t">CDN</span><div class="d">전 세계에 캐싱해 빠르게 배달하는 망 (CloudFront 등).</div></div>
+  <div class="term s"><span class="t">배포</span> <span class="en">Deploy</span><div class="d">만든 걸 실제 서버에 올려 서비스 개시. <span class="ex">오늘 밤 배포 예정이에요.</span></div></div>
+  <div class="term s"><span class="t">환경</span> <span class="en">Environment</span><div class="d">로컬(내 컴)·스테이징(테스트)·프로덕션(실서비스). <span class="ex">프로덕션 말고 스테이징에서 먼저 보죠.</span></div></div>
+  <div class="term s"><span class="t">환경변수</span> <span class="en">Environment Variable</span><div class="d">비밀번호·접속정보를 코드 밖에 따로 빼둔 값. <span class="ex">DB 정보는 환경변수로 분리해요.</span></div></div>
+  <div class="term s"><span class="t">도메인</span> <span class="en">Domain</span><div class="d">사이트 주소 (jyformfactory.com).</div></div>
+  <div class="term s"><span class="t">도커 / 컨테이너</span> <span class="en">Docker / Container</span><div class="d">앱을 통째로 포장해 어디서든 똑같이 실행. <span class="ex">컨테이너로 배포할게요.</span></div></div>
+  <div class="term"><span class="t">CI/CD</span><div class="d">코드 올리면 자동으로 테스트·배포되는 파이프라인.</div></div>
+  <div class="term"><span class="t">SSL / HTTPS</span><div class="d">통신 암호화 (자물쇠).</div></div>
+  <div class="term"><span class="t">다운타임</span> <span class="en">Downtime</span><div class="d">서비스 중단 시간.</div></div>
+</section>
+
+<section>
+  <h2>7. 품질 · 테스트</h2>
+  <div class="term s"><span class="t">QA</span> <span class="en">Quality Assurance</span><div class="d">품질 검증 단계.</div></div>
+  <div class="term s"><span class="t">테스트</span> <span class="en">Test</span><div class="d">제대로 동작하는지 확인 (유닛/통합/E2E).</div></div>
+  <div class="term"><span class="t">UAT</span> <span class="en">User Acceptance Test</span><div class="d">고객이 직접 써보는 인수 테스트.</div></div>
+  <div class="term s"><span class="t">핫픽스</span> <span class="en">Hotfix</span><div class="d">급한 버그 긴급 수정.</div></div>
+  <div class="term"><span class="t">리그레션</span> <span class="en">Regression</span><div class="d">고쳤더니 예전 기능이 다시 깨짐.</div></div>
+  <div class="term s"><span class="t">콘솔 / F12</span> <span class="en">Console</span><div class="d">브라우저 개발자 도구. 에러 확인. <span class="ex">콘솔에 에러 0 확인했어요.</span></div></div>
+  <div class="term"><span class="t">로그</span> <span class="en">Log</span><div class="d">시스템이 남기는 기록 (문제 추적용).</div></div>
+</section>
+
+<section>
+  <h2>8. 방법론 · 문화</h2>
+  <div class="term"><span class="t">애자일 / 워터폴</span> <span class="en">Agile / Waterfall</span><div class="d">애자일=짧게 반복·유연 / 워터폴=기획→설계→개발→테스트 순차.</div></div>
+  <div class="term"><span class="t">스탠드업 / 데일리</span> <span class="en">Stand-up</span><div class="d">매일 짧게 진행 공유하는 회의.</div></div>
+  <div class="term"><span class="t">PoC</span> <span class="en">Proof of Concept</span><div class="d">되는지 검증하는 시험 구현.</div></div>
+  <div class="term s"><span class="t">테크 스택</span> <span class="en">Tech Stack</span><div class="d">사용하는 기술 조합 (React+Node+PostgreSQL 등).</div></div>
+  <div class="term"><span class="t">오버 엔지니어링</span><div class="d">필요 이상으로 복잡하게 만듦 (지양).</div></div>
+  <div class="term"><span class="t">테크 부채</span> <span class="en">Technical Debt</span><div class="d">급하게 짜서 나중에 갚아야 할 코드 빚.</div></div>
+</section>
+
+<section class="phrases">
+  <h2 style="--accent:var(--c6)">🗣️ 회의에서 자주 튀어나오는 표현</h2>
+  <ul>
+    <li>"그건 <b>스코프 밖</b>이에요." (범위 아님)</li>
+    <li>"<b>스펙</b> 확정되면 견적 드릴게요."</li>
+    <li>"<b>레거시</b>라 조심히 봐야 해요."</li>
+    <li>"<b>사이드 이펙트</b> 없는지 확인하겠습니다."</li>
+    <li>"지금 <b>500 떨어져요</b>." (서버 에러)</li>
+    <li>"<b>CORS</b> 열어주세요."</li>
+    <li>"이거 <b>엔드포인트</b> 스펙 주시면 붙일게요."</li>
+    <li>"<b>프로덕션</b>에 바로 올리지 말고 <b>스테이징</b>에서 보죠."</li>
+    <li>"<b>트랜잭션</b>으로 묶어야 데이터 안 꼬여요."</li>
+    <li>"일단 <b>MVP</b>로 내고 <b>고도화</b>하죠."</li>
+    <li>"<b>PR</b> 올렸으니 <b>리뷰</b> 부탁해요."</li>
+    <li>"<b>환경변수</b>로 분리했습니다."</li>
+  </ul>
+</section>
+
+<section class="help">
+  <div>🆘 모르는 용어가 나오면</div>
+  <div class="q">"그 용어를 어떤 의미로 쓰시는지 한 번만 확인해도 될까요?"</div>
+  <div style="color:#c7ccd4; font-size:14px;">→ 오히려 <b style="color:#fff">정확히 맞추려는 프로</b>로 보여요. 모르는 척 넘기는 것보다 100배 낫습니다.</div>
+</section>
+
+</div>
+</body>
+</html>

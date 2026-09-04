@@ -1,0 +1,640 @@
+- generic [active] [ref=f31e1]:
+  - main [ref=f31e2]:
+    - complementary [ref=f31e3]:
+      - generic [ref=f31e4]: 도로 미세먼지 IoT
+      - navigation [ref=f31e17]:
+        - paragraph [ref=f31e18]: 제안 목차
+        - list [ref=f31e19]:
+          - listitem [ref=f31e20]:
+            - link "개요" [ref=f31e21] [cursor=pointer]:
+              - /url: "#hero"
+          - listitem [ref=f31e27]:
+            - link "과업 이해" [ref=f31e28] [cursor=pointer]:
+              - /url: "#understanding"
+          - listitem [ref=f31e32]:
+            - link "일정 리스크 대응" [ref=f31e33] [cursor=pointer]:
+              - /url: "#concern"
+          - listitem [ref=f31e36]:
+            - link "데이터 무손실 구조" [ref=f31e37] [cursor=pointer]:
+              - /url: "#data-integrity"
+          - listitem [ref=f31e42]:
+            - link "미정 범위 의견" [ref=f31e43] [cursor=pointer]:
+              - /url: "#open-scope"
+          - listitem [ref=f31e47]:
+            - link "성공 기준" [ref=f31e48] [cursor=pointer]:
+              - /url: "#success"
+          - listitem [ref=f31e52]:
+            - link "구현 방식" [ref=f31e53] [cursor=pointer]:
+              - /url: "#implementation"
+          - listitem [ref=f31e56]:
+            - link "개발 일정" [ref=f31e57] [cursor=pointer]:
+              - /url: "#timeline"
+          - listitem [ref=f31e62]:
+            - link "관리·보고" [ref=f31e63] [cursor=pointer]:
+              - /url: "#report"
+          - listitem [ref=f31e67]:
+            - link "산출물" [ref=f31e68] [cursor=pointer]:
+              - /url: "#deliverables"
+          - listitem [ref=f31e79]:
+            - link "범위 제외" [ref=f31e80] [cursor=pointer]:
+              - /url: "#exclusions"
+          - listitem [ref=f31e84]:
+            - link "기술 스택" [ref=f31e85] [cursor=pointer]:
+              - /url: "#stack"
+          - listitem [ref=f31e90]:
+            - link "유사 프로젝트" [ref=f31e91] [cursor=pointer]:
+              - /url: "#portfolio"
+          - listitem [ref=f31e99]:
+            - link "협업·소통" [ref=f31e100] [cursor=pointer]:
+              - /url: "#collaboration"
+          - listitem [ref=f31e103]:
+            - link "견적" [ref=f31e104] [cursor=pointer]:
+              - /url: "#estimate"
+          - listitem [ref=f31e107]:
+            - link "유지보수" [ref=f31e108] [cursor=pointer]:
+              - /url: "#maintenance"
+      - link "견적 보기" [ref=f31e112] [cursor=pointer]:
+        - /url: "#estimate"
+    - generic [ref=f31e115]:
+      - generic:
+        - generic:
+          - img "Background Paths"
+        - generic:
+          - img "Background Paths"
+      - generic [ref=f31e116]:
+        - paragraph [ref=f31e117]: Wishket Proposal · 도로 미세먼지 측정 장치 데이터 수집·저장 시스템
+        - heading "측정값 한 줄도 잃지 않습니다" [level=1] [ref=f31e118]: 측정값 한 줄도잃지 않습니다
+        - paragraph [ref=f31e119]: 도로 위 장치가 멈춰도, 통신이 끊겨도 — 성능을 증명할 데이터는 남습니다. 이 시스템은 특허로 등록한 측정 방법이 실제로 작동함을 증명하는 검증 장비입니다. 화려한 기능보다 측정값이 하나도 빠지지 않고 쌓이는 것이 유일한 성공 조건입니다.
+        - generic [ref=f31e120]:
+          - generic [ref=f31e121]:
+            - paragraph [ref=f31e122]: 총 기간
+            - paragraph [ref=f31e123]: 45일
+          - generic [ref=f31e124]:
+            - paragraph [ref=f31e125]: 견적
+            - paragraph [ref=f31e126]: 700만원
+          - generic [ref=f31e127]:
+            - paragraph [ref=f31e128]: 스택
+            - paragraph [ref=f31e129]: Raspberry Pi + Next.js
+          - generic [ref=f31e130]:
+            - paragraph [ref=f31e131]: 핵심
+            - paragraph [ref=f31e132]: 데이터 무손실
+        - paragraph [ref=f31e134]:
+          - generic [ref=f31e135]:
+            - generic [ref=f31e136]: 정
+            - generic [ref=f31e137]: 밀
+            - generic [ref=f31e138]: 한
+            - generic [ref=f31e139]: 기
+            - generic [ref=f31e140]: 획
+            - generic [ref=f31e141]: 이
+            - generic [ref=f31e142]: 없
+            - generic [ref=f31e143]: 어
+            - generic [ref=f31e144]: 도
+            - generic [ref=f31e145]: ","
+            - generic [ref=f31e146]: 개
+            - generic [ref=f31e147]: 발
+            - generic [ref=f31e148]: 관
+            - generic [ref=f31e149]: 련
+            - generic [ref=f31e150]: 지
+            - generic [ref=f31e151]: 식
+            - generic [ref=f31e152]: 이
+            - generic [ref=f31e153]: 없
+            - generic [ref=f31e154]: 어
+            - generic [ref=f31e155]: 도
+            - generic [ref=f31e156]: .
+            - generic [ref=f31e157]: .
+            - generic [ref=f31e158]: .
+          - generic [ref=f31e159]:
+            - generic [ref=f31e160]: 저
+            - generic [ref=f31e161]: 희
+            - generic [ref=f31e162]: 와
+            - generic [ref=f31e163]: 함
+            - generic [ref=f31e164]: 께
+            - generic [ref=f31e165]: 라
+            - generic [ref=f31e166]: 면
+            - generic [ref=f31e167]: 가
+            - generic [ref=f31e168]: 능
+            - generic [ref=f31e169]: 합
+            - generic [ref=f31e170]: 니
+            - generic [ref=f31e171]: 다
+            - generic [ref=f31e172]: "!"
+            - generic [ref=f31e173]: "!"
+            - generic [ref=f31e174]: "!"
+    - generic [ref=f31e176]:
+      - generic [ref=f31e177]:
+        - paragraph [ref=f31e178]: Understanding
+        - heading "과업 이해" [level=2] [ref=f31e179]
+      - paragraph [ref=f31e180]: 이 시스템은 외부 고객에게 내놓는 일반적인 서비스가 아니라, 특허로 등록한 측정 방법이 실제 장치로도 작동함을 증명하는 검증 장비라고 이해했습니다. 도로에 세운 포집 제품의 성능을, 현장에 가지 않고도 데이터로 확인하는 것이 이번 단계의 목표입니다.
+      - generic [ref=f31e181]:
+        - generic [ref=f31e182]:
+          - paragraph [ref=f31e183]: 일반 서비스였다면
+          - paragraph [ref=f31e184]: 화면 개수, 디자인 완성도, 부가 기능이 우선순위였을 것입니다.
+        - generic [ref=f31e185]:
+          - paragraph [ref=f31e186]: 검증 장비이기 때문에
+          - paragraph [ref=f31e187]: 측정값이 하나도 빠지지 않고 쌓이는 것이 유일한 성공 조건입니다. 그래서 이 제안서도 화면보다 저장 구조의 신뢰성에 가장 많은 분량을 할애했습니다.
+    - generic [ref=f31e189]:
+      - generic [ref=f31e190]:
+        - paragraph [ref=f31e191]: 핵심 승부처 · Concern → Answer
+        - heading "일정을 맞추지 못할까 봐 걱정되신다면" [level=2] [ref=f31e192]
+      - paragraph [ref=f31e194]: “일정을 맞추지 못하는 상황이 가장 우려되는 부분입니다.” — 공고 원문
+      - paragraph [ref=f31e198]: IoT 프로젝트가 늦어지는 진짜 이유는 개발이 느려서가 아니라, 하드웨어와 소프트웨어가 만나는 지점에서 원인을 못 찾아 시간을 태우기 때문입니다. 값이 이상하게 나오면 그게 배선 문제인지, 센서 불량인지, 코드 버그인지 구분이 안 돼 며칠씩 흘러가는 경우가 많습니다.
+      - paragraph [ref=f31e200]: 그래서 저희는 착수 즉시 동일 부품(Raspberry Pi 5 + PMS7003 + BME280)을 저희 비용으로 갖춰 실물로 개발합니다.
+      - generic [ref=f31e201]:
+        - generic [ref=f31e203]:
+          - heading "값이 안 나올 때 원인이 즉시 갈립니다" [level=3] [ref=f31e208]
+          - paragraph [ref=f31e209]: 저희 실물 장치에서 코드가 이미 검증된 상태로 발주사 실장치에 붙기 때문에, 값이 이상하면 배선·센서 문제인지 코드 문제인지 바로 구분됩니다. "뭐가 문제인지 몰라서" 태우는 시간이 사라집니다.
+        - generic [ref=f31e211]:
+          - heading "일정이 하드웨어 조립에 묶이지 않습니다" [level=3] [ref=f31e217]
+          - paragraph [ref=f31e218]: 발주사의 부품 선정·조립·배선을 기다리지 않고 소프트웨어를 병렬로 완성합니다. 실장치가 도착하면 이미 동작을 마친 프로그램을 그대로 연결·검증만 하면 됩니다.
+    - generic [ref=f31e220]:
+      - generic [ref=f31e221]:
+        - paragraph [ref=f31e222]: 핵심 승부처 · Data Integrity
+        - heading "데이터를 잃지 않는 구조" [level=2] [ref=f31e223]
+      - paragraph [ref=f31e224]: 핵심 원칙은 하나입니다. 보내고 나서 저장하는 게 아니라, 저장하고 나서 보낸다. 순서를 바꾸는 것만으로 통신이 며칠 끊겨도 복구 후 빈 구간이 채워지는 구조가 됩니다.
+      - generic [ref=f31e225]:
+        - generic [ref=f31e226]:
+          - generic [ref=f31e228]:
+            - paragraph [ref=f31e232]: 측정
+            - paragraph [ref=f31e233]: 설정된 주기마다 센서값 읽기
+          - generic [ref=f31e237]:
+            - paragraph [ref=f31e243]: 장치 내 저장
+            - paragraph [ref=f31e244]: 먼저 로컬(SQLite)에 기록
+          - generic [ref=f31e248]:
+            - paragraph [ref=f31e253]: 서버 전송 시도
+            - paragraph [ref=f31e254]: 저장된 값을 서버로 전송
+        - generic [ref=f31e255]:
+          - generic [ref=f31e256]:
+            - paragraph [ref=f31e260]: 전송 성공
+            - paragraph [ref=f31e261]: 서버에 "보냄" 표시가 남습니다.
+          - generic [ref=f31e262]:
+            - paragraph [ref=f31e267]: 전송 실패
+            - paragraph [ref=f31e268]: 장치에 계속 쌓이다가, 연결이 복구되면 밀린 것부터 순서대로 재전송됩니다.
+      - paragraph [ref=f31e269]: 재전송 과정에서는 이미 도착한 값이 중복 저장되지 않도록 장치별·시각별로 구분해 처리합니다.
+    - generic [ref=f31e274]:
+      - generic [ref=f31e275]:
+        - paragraph [ref=f31e276]: Open Scope · 전문가 의견
+        - heading "아직 정하지 않은 범위에 대한 의견" [level=2] [ref=f31e277]
+      - paragraph [ref=f31e278]: 공고에서 확정하지 못했다고 하신 두 항목에 대해, 저희 의견을 말씀드립니다.
+      - generic [ref=f31e279]:
+        - generic [ref=f31e280]:
+          - heading "① 측정 주기 — 촘촘히 쌓고, 볼 때 묶어서 보기를 권합니다" [level=3] [ref=f31e286]
+          - paragraph [ref=f31e287]: 촘촘히 쌓으면 시간당 평균은 언제든 나중에 계산할 수 있지만, 1시간에 한 번만 저장하면 그 사이 구간은 영원히 알 수 없습니다. 도로 미세먼지는 차량 통행에 따라 순간적으로 치솟기 때문에, 1시간 평균만 남기면 포집 제품이 그 피크를 얼마나 잡았는지가 통계에 묻혀 버립니다.
+          - generic [ref=f31e288]:
+            - generic [ref=f31e289]:
+              - paragraph [ref=f31e290]: 10초 주기
+              - paragraph [ref=f31e291]: 하루 8,640행
+            - generic [ref=f31e292]:
+              - paragraph [ref=f31e293]: 1년 누적
+              - paragraph [ref=f31e294]: 약 315만 행
+            - generic [ref=f31e295]:
+              - paragraph [ref=f31e296]: 저장 용량
+              - paragraph [ref=f31e297]: 수백 MB 수준
+          - paragraph [ref=f31e298]: "권고: 장치는 10~60초 주기로 원본을 그대로 적재하고, 화면에서는 1분·10분·1시간 단위로 묶어 조회합니다. 주기는 코드 수정 없이 설정값으로 바꿀 수 있게 만듭니다."
+          - paragraph [ref=f31e299]: 다만 장치가 배터리 전원이라면 측정 주기가 소비 전력과 직결되므로, 전원 방식을 먼저 확인이 필요합니다.
+        - generic [ref=f31e302]:
+          - heading "② 웹 대시보드 — 이번엔 기본 그래프까지만" [level=3] [ref=f31e308]
+          - paragraph [ref=f31e309]: 숫자 목록만으로는 "포집 제품 켰을 때/껐을 때 차이"가 눈에 잘 들어오지 않습니다. 시계열 선 그래프 하나만 있어도 보고·발표 자료로 그대로 쓸 수 있습니다. 다만 본격적인 대시보드는 데이터가 어느 정도 쌓여 무엇을 보고 싶은지가 분명해진 뒤에 만드는 편이 낫습니다.
+          - paragraph [ref=f31e310]: "권고: 이번 범위에는 선 그래프 1종 + 항목 토글 + 기간 선택까지만 포함합니다."
+          - paragraph [ref=f31e312]: 나중에 붙이는 건 쉽습니다 — 저장 구조만 제대로 잡으면 화면 작업일 뿐입니다. 그래서 이번 단계의 진짜 핵심은 화면이 아니라 되돌리기 어려운 저장 구조 설계입니다.
+    - generic [ref=f31e314]:
+      - generic [ref=f31e315]:
+        - paragraph [ref=f31e316]: Definition of Done
+        - heading "이 프로젝트의 성공 기준" [level=2] [ref=f31e317]
+      - paragraph [ref=f31e318]: 전문가로서, 아래 5가지가 확인되면 이 프로젝트는 성공적으로 마무리되었다고 봅니다.
+      - generic [ref=f31e319]:
+        - generic [ref=f31e321]:
+          - generic [ref=f31e322]: "1"
+          - heading "전원만 넣으면 측정 시작" [level=3] [ref=f31e327]
+          - paragraph [ref=f31e328]: 사람이 프로그램을 실행시키지 않아도, 전원이 들어오면 자동으로 측정이 시작됩니다.
+        - generic [ref=f31e330]:
+          - generic [ref=f31e331]: "2"
+          - heading "끊긴 구간이 복구 후 채워짐" [level=3] [ref=f31e337]
+          - paragraph [ref=f31e338]: 통신이 며칠 끊겨도 연결이 복구되면 빈 구간이 순서대로 다시 채워집니다.
+        - generic [ref=f31e340]:
+          - generic [ref=f31e341]: "3"
+          - heading "장치가 죽은 것을 알 수 있음" [level=3] [ref=f31e347]
+          - paragraph [ref=f31e348]: 장치별 마지막 수신 시각을 확인해, 현장에 가지 않아도 이상을 감지할 수 있습니다.
+        - generic [ref=f31e350]:
+          - generic [ref=f31e351]: "4"
+          - heading "원하는 기간을 CSV로 즉시 확인" [level=3] [ref=f31e358]
+          - paragraph [ref=f31e359]: 조건에 맞는 기간을 CSV로 받아 엑셀에서 바로 분석·보고에 쓸 수 있습니다.
+        - generic [ref=f31e361]:
+          - generic [ref=f31e362]: "5"
+          - heading "실운영 후 함께 확인하고 인수" [level=3] [ref=f31e369]
+          - paragraph [ref=f31e370]: 며칠 실제 운영한 뒤 빠진 측정값이 있는지 함께 확인하고, 그 결과로 인수 여부를 판단합니다.
+    - generic [ref=f31e372]:
+      - generic [ref=f31e373]:
+        - paragraph [ref=f31e374]: How We Build It
+        - heading "구현 방식" [level=2] [ref=f31e375]
+      - paragraph [ref=f31e376]: 개발자가 없는 발주사께서 이해하실 수 있도록, 7가지 구현 방식을 쉬운 말로 정리했습니다.
+      - generic [ref=f31e377]:
+        - generic [ref=f31e379]:
+          - generic [ref=f31e386]:
+            - paragraph [ref=f31e387]: "01"
+            - heading "센서 값 읽기" [level=3] [ref=f31e388]
+          - list [ref=f31e389]:
+            - listitem [ref=f31e390]: 미세먼지 센서(시리얼)·온습도 센서(요청) 방식 차이를 각각 처리
+            - listitem [ref=f31e393]: 범위를 벗어난 이상값은 저장 전 검증 로직으로 걸러냄
+        - generic [ref=f31e397]:
+          - generic [ref=f31e403]:
+            - paragraph [ref=f31e404]: "02"
+            - heading "전원 인가 시 자동 실행" [level=3] [ref=f31e405]
+          - list [ref=f31e406]:
+            - listitem [ref=f31e407]: systemd 서비스로 등록해 부팅과 동시에 수집 프로그램 자동 시작
+            - listitem [ref=f31e410]: 프로그램이 멈추면 OS가 자동으로 재시작
+        - generic [ref=f31e414]:
+          - generic [ref=f31e422]:
+            - paragraph [ref=f31e423]: "03"
+            - heading "끊겨도 안 잃는 저장·재전송" [level=3] [ref=f31e424]
+          - list [ref=f31e425]:
+            - listitem [ref=f31e426]: 전송 전 장치 로컬에 먼저 기록
+            - listitem [ref=f31e429]: 통신 복구 시 밀린 순서대로 재전송 + 중복 방지
+        - generic [ref=f31e433]:
+          - generic [ref=f31e440]:
+            - paragraph [ref=f31e441]: "04"
+            - heading "서버 적재" [level=3] [ref=f31e442]
+          - list [ref=f31e443]:
+            - listitem [ref=f31e444]: 장치 식별자·측정 시각·항목별 값으로 구분 저장
+            - listitem [ref=f31e447]: 기간 조회가 빨라지도록 시각 기준 색인 설계
+        - generic [ref=f31e451]:
+          - generic [ref=f31e456]:
+            - paragraph [ref=f31e457]: "05"
+            - heading "조회·CSV" [level=3] [ref=f31e458]
+          - list [ref=f31e459]:
+            - listitem [ref=f31e460]: 기간·항목·장치 조건으로 목록 조회
+            - listitem [ref=f31e463]: 엑셀에서 열어도 한글이 깨지지 않는 CSV 내려받기
+        - generic [ref=f31e467]:
+          - generic [ref=f31e477]:
+            - paragraph [ref=f31e478]: "06"
+            - heading "장치 생존 확인" [level=3] [ref=f31e479]
+          - list [ref=f31e480]:
+            - listitem [ref=f31e481]: 장치별 마지막 수신 시각 표시
+            - listitem [ref=f31e484]: 일정 시간 이상 수신이 없으면 지연으로 구분 표시
+        - generic [ref=f31e488]:
+          - generic [ref=f31e494]:
+            - paragraph [ref=f31e495]: "07"
+            - heading "보안" [level=3] [ref=f31e496]
+          - list [ref=f31e497]:
+            - listitem [ref=f31e498]: 장치마다 고유 인증 키를 부여해 서버가 위조 데이터를 거름
+            - listitem [ref=f31e501]: 웹 조회 화면은 로그인 후에만 접근 가능
+    - generic [ref=f31e505]:
+      - generic [ref=f31e506]:
+        - paragraph [ref=f31e507]: Timeline
+        - heading "45일 일정 & 마일스톤" [level=2] [ref=f31e508]
+      - paragraph [ref=f31e509]: 저희 소프트웨어 개발과 발주사의 하드웨어 조립이 병렬로 진행됩니다. 2단계(저장 구조·측정 주기 확정) 끝이 되돌리기 어려운 분기점이며, 그 이후로는 계획대로 순서를 밟습니다.
+      - generic [ref=f31e510]:
+        - generic [ref=f31e511]:
+          - generic [ref=f31e513]:
+            - generic [ref=f31e514]: W1 · Day 1–7
+            - generic [ref=f31e515]: 킥오프 · 저장 구조·측정 주기 확정
+          - paragraph [ref=f31e516]: 요구사항 확정 · DB 스키마·측정값 저장 구조 설계 · 측정 주기 확정. 이 지점 이후 변경은 재작업 비용이 커지는 되돌리기 어려운 분기점입니다.
+          - paragraph [ref=f31e517]: "병렬 진행 — 발주사: 부품 최종 선정·구매 시작"
+        - generic [ref=f31e522]:
+          - generic [ref=f31e524]:
+            - generic [ref=f31e525]: W2 · Day 8–14
+            - generic [ref=f31e526]: 라즈베리파이 수집 프로그램 개발
+          - paragraph [ref=f31e527]: 저희 비용으로 마련한 동일 부품(Raspberry Pi 5 + PMS7003 + BME280)으로 센서 연동·자동 실행·재전송 로직 개발
+          - paragraph [ref=f31e528]: "병렬 진행 — 발주사: 하드웨어 조립·배선 진행 (서로 기다리지 않음)"
+        - generic [ref=f31e533]:
+          - generic [ref=f31e535]:
+            - generic [ref=f31e536]: W3 · Day 15–24
+            - generic [ref=f31e537]: 데이터 수신 서버 · API · DB 구축
+          - paragraph [ref=f31e538]: 측정값 수신·적재, 장치 식별자 기준 구분 저장, 기간 제한 없는 이력 누적 구조 구현
+          - paragraph [ref=f31e539]: "병렬 진행 — 발주사: 하드웨어 조립 계속"
+        - generic [ref=f31e544]:
+          - generic [ref=f31e546]:
+            - generic [ref=f31e547]: W4 · Day 25–32
+            - generic [ref=f31e548]: 웹 조회 화면 개발
+          - paragraph [ref=f31e549]: 기간·항목·장치 조건 목록 조회, CSV 다운로드, 장치 상태 확인, 기본 그래프
+          - paragraph [ref=f31e550]: "병렬 진행 — 발주사: 조립 완료 목표"
+        - generic [ref=f31e555]:
+          - generic [ref=f31e557]:
+            - generic [ref=f31e558]: W5 · Day 33–40
+            - generic [ref=f31e559]: 통합 테스트 · 발주사 실장치 연동
+          - paragraph [ref=f31e560]: 자체 장비로 검증을 마친 프로그램을 발주사 실제 장치에 연결해 현장 데이터로 재검증
+          - paragraph [ref=f31e561]: "병렬 진행 — 발주사: 도로 현장 설치"
+        - generic [ref=f31e566]:
+          - generic [ref=f31e568]:
+            - generic [ref=f31e569]: W6 · Day 41–45
+            - generic [ref=f31e570]: 실운영 검증 · 문서화 · 이관
+          - paragraph [ref=f31e571]: 며칠 실제 운영 후 빠진 측정값 여부 함께 확인 · 매뉴얼·저장 구조 정의서 작성 · 계정·소스코드 인계
+    - generic [ref=f31e573]:
+      - generic [ref=f31e574]:
+        - paragraph [ref=f31e575]: Management & Reporting
+        - heading "이렇게 관리하고, 이렇게 보고합니다" [level=2] [ref=f31e576]
+      - generic [ref=f31e577]:
+        - generic [ref=f31e578]:
+          - paragraph [ref=f31e579]: 계약 후가 더 중요합니다. 진행 상황을 실데이터로 투명하게 보여드리고, 매주 정기 보고로 “지금 어디까지 됐는지”를 항상 확인하실 수 있게 합니다.
+          - generic [ref=f31e580]:
+            - generic [ref=f31e581]:
+              - heading "실시간 진행 대시보드" [level=3] [ref=f31e588]
+              - paragraph [ref=f31e589]: 진척률·일정·이슈를 언제든 열어 보실 수 있는 보드를 상시 제공합니다.
+            - generic [ref=f31e590]:
+              - heading "실데이터 기반 보고" [level=3] [ref=f31e595]
+              - paragraph [ref=f31e596]: 임의 수치가 아니라 실제 커밋·완료 항목·체크 결과로 진척을 보고합니다.
+            - generic [ref=f31e597]:
+              - heading "주간 정기 보고" [level=3] [ref=f31e603]
+              - paragraph [ref=f31e604]: 매주 정해진 요일에 (완료/계획/진행률/이슈)를 정리해 보내드립니다.
+            - generic [ref=f31e605]:
+              - heading "품질·리스크 가시화" [level=3] [ref=f31e609]
+              - paragraph [ref=f31e610]: 지연·리스크를 숨기지 않고 조기에 공유해 함께 대응합니다.
+        - generic [ref=f31e611]:
+          - generic [ref=f31e612]:
+            - generic [ref=f31e613]: 68%
+            - paragraph [ref=f31e618]: 전체 진척률
+            - paragraph [ref=f31e619]: 68% 완료
+          - generic [ref=f31e620]:
+            - paragraph [ref=f31e624]: 작업 상태
+            - paragraph [ref=f31e625]: 완료 55 · 진행 25 · 대기 20
+          - generic [ref=f31e626]:
+            - paragraph [ref=f31e636]: 주별 진행
+            - paragraph [ref=f31e637]: W1 → W6 누적
+          - generic [ref=f31e638]:
+            - generic [ref=f31e641]:
+              - generic [ref=f31e642]: 기획·설계
+              - generic [ref=f31e646]: 개발(자체 장비)
+              - generic [ref=f31e650]: 서버·DB
+              - generic [ref=f31e654]: 웹 조회
+              - generic [ref=f31e658]: 실장치 연동
+            - paragraph [ref=f31e661]: 항목별 완료율
+            - paragraph [ref=f31e662]: 설계 → 실장치 연동
+      - paragraph [ref=f31e663]: "* 위 수치는 실제 제공되는 진행 리포트의 예시 화면이며, 특정 고객 데이터가 아닙니다."
+    - generic [ref=f31e665]:
+      - generic [ref=f31e666]:
+        - paragraph [ref=f31e667]: Deliverables
+        - heading "산출물" [level=2] [ref=f31e668]
+      - generic [ref=f31e669]:
+        - paragraph [ref=f31e670]: 기본 산출물
+        - list [ref=f31e673]:
+          - listitem [ref=f31e674]: 전체 소스코드 (발주사 소유 저장소)
+          - listitem [ref=f31e677]: DB 스키마
+          - listitem [ref=f31e680]: 측정값 저장 구조 정의서
+          - listitem [ref=f31e683]: 설치·구동·배포 매뉴얼
+      - generic [ref=f31e686]:
+        - paragraph [ref=f31e687]: 추가로 제공하는 것 — 센서 자가진단 도구
+        - paragraph [ref=f31e690]: 개발자 없이도 담당자가 센서 연결 상태를 직접 확인할 수 있는 자가진단 도구를 함께 드립니다. 값이 안 나올 때, 저희를 부르지 않고도 배선·전원 문제인지 먼저 확인하실 수 있습니다.
+    - generic [ref=f31e692]:
+      - generic [ref=f31e693]:
+        - paragraph [ref=f31e694]: Out of Scope
+        - heading "범위 제외" [level=2] [ref=f31e695]
+      - paragraph [ref=f31e696]: 범위를 흐릿하게 두지 않는 것이 서로에 대한 신뢰라고 생각합니다. 아래 항목은 이번 견적·일정에 포함하지 않습니다.
+      - list [ref=f31e698]:
+        - listitem [ref=f31e699]: 하드웨어 구매·조립·배선 (발주사 범위)
+        - listitem [ref=f31e703]: 장치에 부착되는 LED 창·터치 패널
+        - listitem [ref=f31e707]: 외부 고객을 대상으로 한 서비스 기능
+        - listitem [ref=f31e711]: 별도 UI·UX 디자인 작업 (목록 확인 수준의 화면까지)
+    - generic [ref=f31e716]:
+      - generic [ref=f31e717]:
+        - paragraph [ref=f31e718]: Stack & Design
+        - heading "기술 스택 & 화면 예시" [level=2] [ref=f31e719]
+      - generic [ref=f31e720]:
+        - generic [ref=f31e726]:
+          - paragraph [ref=f31e727]: 장치
+          - paragraph [ref=f31e728]: Raspberry Pi 4/5 + Python
+          - paragraph [ref=f31e729]: 센서 연동·자동 반복 측정
+        - generic [ref=f31e736]:
+          - paragraph [ref=f31e737]: 장치 내 저장
+          - paragraph [ref=f31e738]: SQLite
+          - paragraph [ref=f31e739]: 파일 하나로 동작 — 별도 DB 설치·관리 부담 없음
+        - generic [ref=f31e747]:
+          - paragraph [ref=f31e748]: 자동 구동
+          - paragraph [ref=f31e749]: systemd
+          - paragraph [ref=f31e750]: 전원 인가 자동 실행 + 멈추면 자가 재시작
+        - generic [ref=f31e757]:
+          - paragraph [ref=f31e758]: 서버·웹
+          - paragraph [ref=f31e759]: Next.js
+          - paragraph [ref=f31e760]: API 서버와 조회 화면을 한 코드베이스로 관리
+        - generic [ref=f31e766]:
+          - paragraph [ref=f31e767]: 데이터베이스
+          - paragraph [ref=f31e768]: PostgreSQL (Supabase)
+          - paragraph [ref=f31e769]: 기간 제한 없는 측정 이력 누적
+      - generic [ref=f31e770]:
+        - generic [ref=f31e771]:
+          - paragraph [ref=f31e772]: SQLite — 끊겨도 잃지 않음
+          - paragraph [ref=f31e773]: 장치 내부에 파일 하나로 동작해 별도 설치·관리 부담이 없고, 통신이 끊겨도 로컬에 안전하게 쌓입니다.
+        - generic [ref=f31e774]:
+          - paragraph [ref=f31e775]: systemd — 사람 손이 필요 없음
+          - paragraph [ref=f31e776]: 전원만 넣으면 자동으로 측정이 시작되고, 프로그램이 죽어도 OS가 스스로 재시작합니다.
+        - generic [ref=f31e777]:
+          - paragraph [ref=f31e778]: Supabase — 발주사 명의로 그대로 이전
+          - paragraph [ref=f31e779]: 계정을 발주사 명의로 생성해 데이터베이스·서버 환경을 그대로 넘겨드릴 수 있습니다. 공고에서 요청하신 부분입니다.
+        - generic [ref=f31e780]:
+          - paragraph [ref=f31e781]: Next.js — 하나의 코드베이스
+          - paragraph [ref=f31e782]: 데이터 수신 서버(API)와 로우 데이터 열람 웹 화면을 같은 코드베이스로 관리해, 유지보수 지점이 하나로 단순해집니다.
+      - generic [ref=f31e785]:
+        - generic [ref=f31e786]: measure-log.internal
+        - generic [ref=f31e792]:
+          - generic [ref=f31e799]:
+            - generic [ref=f31e801]: DEV-01 최근 수신
+            - generic [ref=f31e802]: 09:12:40 (3초 전)
+          - table [ref=f31e804]:
+            - rowgroup [ref=f31e805]:
+              - row [ref=f31e806]:
+                - columnheader "시각" [ref=f31e807]
+                - columnheader "장치" [ref=f31e808]
+                - columnheader "PM1.0" [ref=f31e809]
+                - columnheader "PM2.5" [ref=f31e810]
+                - columnheader "PM10" [ref=f31e811]
+                - columnheader "온도" [ref=f31e812]
+                - columnheader "습도" [ref=f31e813]
+            - rowgroup [ref=f31e814]:
+              - row [ref=f31e815]:
+                - cell "09:12:40" [ref=f31e816]
+                - cell "DEV-01" [ref=f31e817]
+                - cell "8" [ref=f31e818]
+                - cell "14" [ref=f31e819]
+                - cell "22" [ref=f31e820]
+                - cell "24.1" [ref=f31e821]
+                - cell "51" [ref=f31e822]
+              - row [ref=f31e823]:
+                - cell "09:12:30" [ref=f31e824]
+                - cell "DEV-01" [ref=f31e825]
+                - cell "9" [ref=f31e826]
+                - cell "15" [ref=f31e827]
+                - cell "24" [ref=f31e828]
+                - cell "24.1" [ref=f31e829]
+                - cell "51" [ref=f31e830]
+              - row [ref=f31e831]:
+                - cell "09:12:20" [ref=f31e832]
+                - cell "DEV-01" [ref=f31e833]
+                - cell "8" [ref=f31e834]
+                - cell "13" [ref=f31e835]
+                - cell "21" [ref=f31e836]
+                - cell "24.0" [ref=f31e837]
+                - cell "52" [ref=f31e838]
+              - row [ref=f31e839]:
+                - cell "09:12:10" [ref=f31e840]
+                - cell "DEV-01" [ref=f31e841]
+                - cell "10" [ref=f31e842]
+                - cell "17" [ref=f31e843]
+                - cell "26" [ref=f31e844]
+                - cell "24.0" [ref=f31e845]
+                - cell "52" [ref=f31e846]
+        - generic: 화면 예시 — 실제 화면은 기획 확정 단계에서 함께 정합니다
+      - paragraph [ref=f31e858]: "* 로우 데이터 열람 화면 예시입니다. 세부 화면은 기획 확정 단계에서 함께 정합니다."
+    - generic [ref=f31e860]:
+      - generic [ref=f31e861]:
+        - paragraph [ref=f31e862]: Similar Work
+        - heading "유사 프로젝트" [level=2] [ref=f31e863]
+      - paragraph [ref=f31e864]: 라즈베리파이 하드웨어 실적을 내세우기보다, 이번 과업의 뼈대인 "주기 수집 → 실패 시 재시도 → 이력 누적 → 조회·엑셀" 구조를 실제로 운영해 본 경험을 말씀드립니다.
+      - generic [ref=f31e865]:
+        - generic [ref=f31e867]:
+          - heading "Us-mil — 외부 API 주기 수집·모니터링" [level=3] [ref=f31e876]
+          - paragraph [ref=f31e877]: 외부 공공 API를 Cron 배치로 주기 수집하고, 실패 시 재시도·Sync 로그로 수집 상태를 모니터링합니다. 다중 필터 검색과 Excel 5천 건 내보내기까지 — 이번 프로젝트의 "주기 수집 → 재시도 → 이력 조회 → CSV/Excel" 구조와 거의 동일합니다.
+        - generic [ref=f31e879]:
+          - heading "예성 — 대용량 이력 데이터·엑셀 처리" [level=3] [ref=f31e884]
+          - paragraph [ref=f31e885]: PostgreSQL 32테이블·127 마이그레이션 규모의 이력 데이터를 설계하고, ExcelJS로 대량 데이터를 뽑아내며, 실시간 상태 추적과 이탈(이상) 감지를 운영 중입니다.
+        - generic [ref=f31e887]:
+          - heading "휴멘드 — 실시간 상태 전이·재알림" [level=3] [ref=f31e892]
+          - paragraph [ref=f31e893]: pending→arrived→noshow 같은 실시간 상태 전이 모니터링과 Cron 기반 재알림을 실제 서비스에 적용했습니다. 장치 생존 확인(마지막 수신 시각 추적) 로직에 그대로 활용되는 경험입니다.
+      - paragraph [ref=f31e894]: 이번 프로젝트에서 새로 실험할 것이 적다는 점이 45일이라는 일정을 지킬 수 있는 근거입니다.
+    - generic [ref=f31e896]:
+      - generic [ref=f31e897]:
+        - paragraph [ref=f31e898]: Collaboration
+        - heading "이렇게 소통하고, 단계마다 확인합니다" [level=2] [ref=f31e899]
+      - paragraph [ref=f31e900]: 프로젝트 진행 중 아래 방식으로 소통하며, 막연한 진행이 아니라 단계마다 결과물을 직접 보여드리고 확인받은 뒤 다음으로 넘어갑니다.
+      - generic [ref=f31e901]:
+        - generic [ref=f31e907]:
+          - paragraph [ref=f31e908]: 실시간 소통
+          - paragraph [ref=f31e909]: 카카오톡 · 전화
+        - generic [ref=f31e915]:
+          - paragraph [ref=f31e916]: 진행 상황 공유
+          - paragraph [ref=f31e917]: Notion
+        - generic [ref=f31e925]:
+          - paragraph [ref=f31e926]: 정기 미팅
+          - paragraph [ref=f31e927]: Google Meet (주 1회 + 수시)
+        - generic [ref=f31e932]:
+          - paragraph [ref=f31e933]: 오프라인
+          - paragraph [ref=f31e934]: 필요 시 대면 진행
+      - generic [ref=f31e935]:
+        - heading "단계별 고객 확인 프로세스" [level=3] [ref=f31e936]
+        - paragraph [ref=f31e937]: 매 단계마다 동작하는 결과물을 직접 보여드리고, 고객의 확인을 받은 뒤 다음 단계로 넘어갑니다.
+      - generic [ref=f31e938]:
+        - generic [ref=f31e940]:
+          - generic [ref=f31e941]: 1단계
+          - heading "킥오프 · 요구사항 확정" [level=3] [ref=f31e947]
+          - generic [ref=f31e948]:
+            - paragraph [ref=f31e949]:
+              - generic [ref=f31e950]: 산출물
+              - generic [ref=f31e951]: 요구사항 정의서, 전체 일정표(마일스톤)
+            - paragraph [ref=f31e952]:
+              - generic [ref=f31e953]: 고객 확인
+              - generic [ref=f31e954]: 측정 항목·장치 구성·범위를 함께 검토하고 합의합니다.
+        - generic [ref=f31e956]:
+          - generic [ref=f31e957]: 2단계
+          - heading "저장 구조 · 측정 주기 확정" [level=3] [ref=f31e964]
+          - generic [ref=f31e965]:
+            - paragraph [ref=f31e966]:
+              - generic [ref=f31e967]: 산출물
+              - generic [ref=f31e968]: DB 스키마 초안, 측정 주기 설정값
+            - paragraph [ref=f31e969]:
+              - generic [ref=f31e970]: 고객 확인
+              - generic [ref=f31e971]: 되돌리기 어려운 지점이므로, 저장 구조와 측정 주기를 여기서 명확히 확정합니다.
+        - generic [ref=f31e973]:
+          - generic [ref=f31e974]: 3단계
+          - heading "1차(핵심) 기능 개발" [level=3] [ref=f31e987]
+          - generic [ref=f31e988]:
+            - paragraph [ref=f31e989]:
+              - generic [ref=f31e990]: 산출물
+              - generic [ref=f31e991]: 저희 자체 장비로 값이 쌓이는 것을 보여드리는 테스트 장치
+            - paragraph [ref=f31e992]:
+              - generic [ref=f31e993]: 고객 확인
+              - generic [ref=f31e994]: 화상 미팅으로 실제 측정값이 서버에 쌓이는 것을 시연합니다.
+        - generic [ref=f31e996]:
+          - generic [ref=f31e997]: 4단계
+          - heading "2차 기능 개발 (웹 조회)" [level=3] [ref=f31e1002]
+          - generic [ref=f31e1003]:
+            - paragraph [ref=f31e1004]:
+              - generic [ref=f31e1005]: 산출물
+              - generic [ref=f31e1006]: 목록 조회·CSV·그래프가 붙은 테스트 버전
+            - paragraph [ref=f31e1007]:
+              - generic [ref=f31e1008]: 고객 확인
+              - generic [ref=f31e1009]: 직접 조건을 걸어 조회해 보시고 피드백을 반영합니다.
+        - generic [ref=f31e1011]:
+          - generic [ref=f31e1012]: 5단계
+          - heading "통합 점검 · 실장치 연동(UAT)" [level=3] [ref=f31e1019]
+          - generic [ref=f31e1020]:
+            - paragraph [ref=f31e1021]:
+              - generic [ref=f31e1022]: 산출물
+              - generic [ref=f31e1023]: 발주사 실제 장치로 연동한 최종 점검 버전
+            - paragraph [ref=f31e1024]:
+              - generic [ref=f31e1025]: 고객 확인
+              - generic [ref=f31e1026]: 도로 현장 데이터로 직접 확인하시고, 발견된 항목을 함께 정리합니다.
+        - generic [ref=f31e1028]:
+          - generic [ref=f31e1029]: 6단계
+          - heading "최종 검수 · 납품" [level=3] [ref=f31e1035]
+          - generic [ref=f31e1036]:
+            - paragraph [ref=f31e1037]:
+              - generic [ref=f31e1038]: 산출물
+              - generic [ref=f31e1039]: 운영 환경 배포본, 소스코드, 사용 안내
+            - paragraph [ref=f31e1040]:
+              - generic [ref=f31e1041]: 고객 확인
+              - generic [ref=f31e1042]: 며칠 실운영 후 빠진 측정값이 있는지 함께 확인하고 인수 여부를 판단합니다.
+      - paragraph [ref=f31e1043]: "* 진행 중에는 매주 정해진 요일에 (이번 주 완료 / 다음 주 계획 / 진행률 / 이슈)를 정리해 보내드리고, Notion 진행 보드를 상시 열어 드립니다."
+    - generic [ref=f31e1045]:
+      - generic [ref=f31e1046]:
+        - paragraph [ref=f31e1047]: Estimate
+        - heading "견적" [level=2] [ref=f31e1048]
+      - generic [ref=f31e1049]:
+        - generic [ref=f31e1050]:
+          - generic [ref=f31e1051]:
+            - paragraph [ref=f31e1052]: 장치 수집 프로그램
+            - paragraph [ref=f31e1053]: 센서 연동 · 자동 실행(systemd) · 전송 실패 시 임시 보관·재전송
+          - generic [ref=f31e1054]: 2,000,000원
+        - generic [ref=f31e1055]:
+          - generic [ref=f31e1056]:
+            - paragraph [ref=f31e1057]: 데이터 수신 서버 · API · DB
+            - paragraph [ref=f31e1058]: 측정값 수신·적재 · 장치 식별자 구분 저장 · 기간 색인 설계
+          - generic [ref=f31e1059]: 2,000,000원
+        - generic [ref=f31e1060]:
+          - generic [ref=f31e1061]:
+            - paragraph [ref=f31e1062]: 웹 조회 화면 · CSV · 그래프
+            - paragraph [ref=f31e1063]: 기간·항목·장치 조건 조회 · CSV 다운로드 · 장치 상태 확인 · 기본 시계열 그래프
+          - generic [ref=f31e1064]: 1,500,000원
+        - generic [ref=f31e1065]:
+          - generic [ref=f31e1066]:
+            - paragraph [ref=f31e1067]: 테스트 · 배포 · 문서화 · 이관
+            - paragraph [ref=f31e1068]: 통합 테스트 · 발주사 명의 서버 배포 · 매뉴얼·저장 구조 정의서 · 소스코드 인계
+          - generic [ref=f31e1069]: 1,500,000원
+        - generic [ref=f31e1070]:
+          - generic [ref=f31e1071]: 총 금액
+          - generic [ref=f31e1072]: 7,000,000원
+    - generic [ref=f31e1074]:
+      - generic [ref=f31e1075]:
+        - paragraph [ref=f31e1076]: After Service
+        - heading "납품 후 유지보수 약속" [level=2] [ref=f31e1077]
+      - paragraph [ref=f31e1078]: 납품으로 끝나지 않습니다. 아래 내용을 계약서에 명시하고 이행합니다.
+      - generic [ref=f31e1079]:
+        - generic [ref=f31e1081]:
+          - paragraph [ref=f31e1087]: 품질 보증
+          - heading "납품 후 무한책임 무상 수정" [level=3] [ref=f31e1088]
+          - paragraph [ref=f31e1089]: 납품 후 발생하는 품질 이슈에 대해서는 별도 비용 없이 무한책임을 지고 수정해 드립니다. (계약서에 보증)
+        - generic [ref=f31e1091]:
+          - paragraph [ref=f31e1099]: 무료 업그레이드
+          - heading "기능 개선 및 추가 요청 무상 지원" [level=3] [ref=f31e1100]
+          - paragraph [ref=f31e1101]: 간단한 기능 개선 및 추가 요청은 무상으로 지원해 드립니다.
+        - generic [ref=f31e1103]:
+          - paragraph [ref=f31e1109]: 서버 호스팅 1년 무료
+          - heading "서버 호스팅 비용 1년 무료" [level=3] [ref=f31e1110]
+          - paragraph [ref=f31e1111]: 당사 사용 서버 사용시, 서버 호스팅 비용을 1년간 저희가 부담합니다.
+        - generic [ref=f31e1113]:
+          - paragraph [ref=f31e1119]: 유지관리 1년 무료
+          - heading "유지관리 비용 1년 무료" [level=3] [ref=f31e1120]
+          - paragraph [ref=f31e1121]: 서버 점검, 보안 패치 등 운영 유지관리를 1년간 무료로 제공합니다.
+        - generic [ref=f31e1123]:
+          - paragraph [ref=f31e1128]: 역제안 무료 추가
+          - heading "개발자만 아는 유용하고 편리한 기능을 고객에게 역제안하여 무료 추가" [level=3] [ref=f31e1129]
+          - paragraph [ref=f31e1130]: 고객이 미처 생각하지 못한 유용한 기능을 개발자 관점에서 먼저 제안하고 무료로 추가합니다.
+        - generic [ref=f31e1132]:
+          - paragraph [ref=f31e1138]: 고도화 30% 할인
+          - heading "향후 고도화 필요시 가격대비 30% 낮은 비용으로 개발" [level=3] [ref=f31e1139]
+          - paragraph [ref=f31e1140]: 기능 고도화가 필요할 때 시장 가격 대비 30% 낮은 비용으로 개발합니다.
+    - generic [ref=f31e1142]:
+      - paragraph [ref=f31e1143]: Let's Start
+      - heading "45일 뒤, 도로 위 장치가 보내오는 데이터로 성능을 증명하세요" [level=2] [ref=f31e1144]: 45일 뒤, 도로 위 장치가 보내오는데이터로 성능을 증명하세요
+      - paragraph [ref=f31e1145]: 저장 구조부터 되돌리기 어려운 지점까지, 확인해야 할 것을 먼저 짚어 드렸습니다. 궁금하신 점은 언제든 편하게 문의해 주세요.
+      - link "견적 다시 보기" [ref=f31e1146] [cursor=pointer]:
+        - /url: "#estimate"
+    - generic [ref=f31e1150]:
+      - paragraph [ref=f31e1151]: 도로 미세먼지 측정 장치 데이터 수집·저장 시스템 · 신규 구축 제안서
+      - paragraph [ref=f31e1152]: 본 문서는 제안용이며, 세부 사항은 협의 후 확정됩니다.
+  - button "Open Next.js Dev Tools" [ref=f31e1158] [cursor=pointer]

@@ -1,0 +1,186 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "모 모심" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e5]: 모
+        - generic [ref=f3e6]: 모심
+      - heading "용품 견적" [level=1] [ref=f3e7]
+      - link "1588-0119" [ref=f3e9] [cursor=pointer]:
+        - /url: tel:1588-0119
+  - main [ref=f3e13]:
+    - heading "장례용품 견적" [level=2] [ref=f3e15]
+    - generic [ref=f3e17]:
+      - generic [ref=f3e18]:
+        - generic [ref=f3e19]:
+          - heading "관" [level=3] [ref=f3e20]
+          - generic [ref=f3e21]: 필수
+          - generic [ref=f3e22]: 1구
+        - generic [ref=f3e23]:
+          - button "오동나무 3치 국내산 오동, 기본 사양 780,000원" [ref=f3e24]:
+            - generic [ref=f3e25]: 오동나무 3치
+            - generic [ref=f3e27]: 국내산 오동, 기본 사양
+            - generic [ref=f3e28]: 780,000원
+          - button "향나무 5치 무늬목 마감, 내부 융 1,650,000원" [ref=f3e29]:
+            - generic [ref=f3e30]: 향나무 5치
+            - generic [ref=f3e34]: 무늬목 마감, 내부 융
+            - generic [ref=f3e35]: 1,650,000원
+          - button "홍송 7치 통원목, 조각 장식 2,900,000원" [ref=f3e36]:
+            - generic [ref=f3e37]: 홍송 7치
+            - generic [ref=f3e39]: 통원목, 조각 장식
+            - generic [ref=f3e40]: 2,900,000원
+          - button "화장용 표준관 화장 전용 경량 사양 450,000원" [ref=f3e41]:
+            - generic [ref=f3e42]: 화장용 표준관
+            - generic [ref=f3e44]: 화장 전용 경량 사양
+            - generic [ref=f3e45]: 450,000원
+      - generic [ref=f3e46]:
+        - generic [ref=f3e47]:
+          - heading "수의" [level=3] [ref=f3e48]
+          - generic [ref=f3e49]: 필수
+          - generic [ref=f3e50]: 1벌
+        - generic [ref=f3e51]:
+          - button "면 혼방 수의 기본 사양, 남녀 공용 구성 620,000원" [ref=f3e52]:
+            - generic [ref=f3e53]: 면 혼방 수의
+            - generic [ref=f3e55]: 기본 사양, 남녀 공용 구성
+            - generic [ref=f3e56]: 620,000원
+          - button "대마 수의 국내 봉제, 12품 구성 1,280,000원" [ref=f3e57]:
+            - generic [ref=f3e58]: 대마 수의
+            - generic [ref=f3e62]: 국내 봉제, 12품 구성
+            - generic [ref=f3e63]: 1,280,000원
+          - button "안동포 수의 안동 생산 확인증 동봉 2,750,000원" [ref=f3e64]:
+            - generic [ref=f3e65]: 안동포 수의
+            - generic [ref=f3e67]: 안동 생산 확인증 동봉
+            - generic [ref=f3e68]: 2,750,000원
+      - generic [ref=f3e69]:
+        - generic [ref=f3e70]:
+          - heading "제단 장식" [level=3] [ref=f3e71]
+          - generic [ref=f3e72]: 필수
+          - generic [ref=f3e73]: 1식
+        - generic [ref=f3e74]:
+          - button "기본 제단 국화 중심 생화 장식 550,000원" [ref=f3e75]:
+            - generic [ref=f3e76]: 기본 제단
+            - generic [ref=f3e78]: 국화 중심 생화 장식
+            - generic [ref=f3e79]: 550,000원
+          - button "고급 제단 국화·백합 혼합, 2단 구성 1,200,000원" [ref=f3e80]:
+            - generic [ref=f3e81]: 고급 제단
+            - generic [ref=f3e85]: 국화·백합 혼합, 2단 구성
+            - generic [ref=f3e86]: 1,200,000원
+          - button "프리미엄 제단 서양란 포함, 3단 구성 2,400,000원" [ref=f3e87]:
+            - generic [ref=f3e88]: 프리미엄 제단
+            - generic [ref=f3e90]: 서양란 포함, 3단 구성
+            - generic [ref=f3e91]: 2,400,000원
+      - generic [ref=f3e92]:
+        - generic [ref=f3e93]:
+          - heading "유골함" [level=3] [ref=f3e94]
+          - generic [ref=f3e95]: 선택
+          - generic [ref=f3e96]: 1개
+        - generic [ref=f3e97]:
+          - button "백자 유골함 국내 도예 제작 340,000원" [ref=f3e98]:
+            - generic [ref=f3e99]: 백자 유골함
+            - generic [ref=f3e101]: 국내 도예 제작
+            - generic [ref=f3e102]: 340,000원
+          - button "대리석 유골함 밀폐 패킹 포함 620,000원" [ref=f3e103]:
+            - generic [ref=f3e104]: 대리석 유골함
+            - generic [ref=f3e106]: 밀폐 패킹 포함
+            - generic [ref=f3e107]: 620,000원
+          - button "황동 유골함 봉안당 규격 적합 890,000원" [ref=f3e108]:
+            - generic [ref=f3e109]: 황동 유골함
+            - generic [ref=f3e111]: 봉안당 규격 적합
+            - generic [ref=f3e112]: 890,000원
+        - button "선택 안 함" [ref=f3e113]
+      - generic [ref=f3e114]:
+        - generic [ref=f3e115]:
+          - heading "운구 차량" [level=3] [ref=f3e116]
+          - generic [ref=f3e117]: 필수
+          - generic [ref=f3e118]: 1대
+        - generic [ref=f3e119]:
+          - button "운구차 단독 장례식장 → 화장시설 편도 280,000원" [ref=f3e120]:
+            - generic [ref=f3e121]: 운구차 단독
+            - generic [ref=f3e123]: 장례식장 → 화장시설 편도
+            - generic [ref=f3e124]: 280,000원
+          - button "운구차 + 리무진 25인승 왕복, 기사 포함 520,000원" [ref=f3e125]:
+            - generic [ref=f3e126]: 운구차 + 리무진 25인승
+            - generic [ref=f3e130]: 왕복, 기사 포함
+            - generic [ref=f3e131]: 520,000원
+          - button "운구차 + 리무진 45인승 왕복, 기사 포함 780,000원" [ref=f3e132]:
+            - generic [ref=f3e133]: 운구차 + 리무진 45인승
+            - generic [ref=f3e135]: 왕복, 기사 포함
+            - generic [ref=f3e136]: 780,000원
+        - generic [ref=f3e137]:
+          - generic [ref=f3e138]: 리무진 대수
+          - generic [ref=f3e139]:
+            - button "수량 감소" [disabled] [ref=f3e140]: −
+            - generic [ref=f3e141]: "1"
+            - button "수량 증가" [ref=f3e142]: +
+      - generic [ref=f3e143]:
+        - generic [ref=f3e144]:
+          - heading "장례지도사" [level=3] [ref=f3e145]
+          - generic [ref=f3e146]: 필수
+          - generic [ref=f3e147]: 1인
+        - generic [ref=f3e148]:
+          - button "3일장 상주 지도사 입관·발인 전 과정 동행 850,000원" [ref=f3e149]:
+            - generic [ref=f3e150]: 3일장 상주 지도사
+            - generic [ref=f3e154]: 입관·발인 전 과정 동행
+            - generic [ref=f3e155]: 850,000원
+          - button "2일장 지도사 가족장 기준 620,000원" [ref=f3e156]:
+            - generic [ref=f3e157]: 2일장 지도사
+            - generic [ref=f3e159]: 가족장 기준
+            - generic [ref=f3e160]: 620,000원
+        - generic [ref=f3e161]:
+          - generic [ref=f3e162]: 배정 인원
+          - generic [ref=f3e163]:
+            - button "수량 감소" [disabled] [ref=f3e164]: −
+            - generic [ref=f3e165]: "1"
+            - button "수량 증가" [ref=f3e166]: +
+      - generic [ref=f3e167]:
+        - generic [ref=f3e168]:
+          - heading "접객 도우미" [level=3] [ref=f3e169]
+          - generic [ref=f3e170]: 선택
+          - generic [ref=f3e171]: 1인
+        - generic [ref=f3e172]:
+          - button "접객 도우미 (3일) 조리·상차림·설거지 포함 430,000원" [ref=f3e173]:
+            - generic [ref=f3e174]: 접객 도우미 (3일)
+            - generic [ref=f3e178]: 조리·상차림·설거지 포함
+            - generic [ref=f3e179]: 430,000원
+          - button "접객 도우미 (2일) 조리·상차림 포함 300,000원" [ref=f3e180]:
+            - generic [ref=f3e181]: 접객 도우미 (2일)
+            - generic [ref=f3e183]: 조리·상차림 포함
+            - generic [ref=f3e184]: 300,000원
+        - generic [ref=f3e185]:
+          - generic [ref=f3e186]: 인원
+          - generic [ref=f3e187]:
+            - button "수량 감소" [ref=f3e188]: −
+            - generic [ref=f3e189]: "2"
+            - button "수량 증가" [ref=f3e190]: +
+        - button "선택 안 함" [ref=f3e191]
+      - generic [ref=f3e192]:
+        - generic [ref=f3e193]:
+          - heading "상복 대여" [level=3] [ref=f3e194]
+          - generic [ref=f3e195]: 선택
+          - generic [ref=f3e196]: 1벌
+        - generic [ref=f3e197]:
+          - button "남성 상복 정장·완장·넥타이 일체 42,000원" [ref=f3e198]:
+            - generic [ref=f3e199]: 남성 상복
+            - generic [ref=f3e201]: 정장·완장·넥타이 일체
+            - generic [ref=f3e202]: 42,000원
+          - button "여성 상복 한복·머리핀 일체 48,000원" [ref=f3e203]:
+            - generic [ref=f3e204]: 여성 상복
+            - generic [ref=f3e206]: 한복·머리핀 일체
+            - generic [ref=f3e207]: 48,000원
+        - button "선택 안 함" [ref=f3e208]
+    - generic [ref=f3e210]:
+      - generic [ref=f3e211]:
+        - paragraph [ref=f3e212]: 6개 항목
+        - paragraph [ref=f3e213]: 6,360,000원
+      - button "견적서 보기" [ref=f3e214]
+  - navigation [ref=f3e215]:
+    - generic [ref=f3e216]:
+      - link "빈소 찾기" [ref=f3e217] [cursor=pointer]:
+        - /url: /
+      - link "용품 견적" [ref=f3e221] [cursor=pointer]:
+        - /url: /estimate
+      - link "부고장" [ref=f3e224] [cursor=pointer]:
+        - /url: /obituary
+      - link "내 예약" [ref=f3e228] [cursor=pointer]:
+        - /url: /bookings
+  - button "Open Next.js Dev Tools" [ref=f3e237] [cursor=pointer]

@@ -1,0 +1,217 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - complementary [ref=f11e3]:
+      - generic [ref=f11e4]:
+        - generic [ref=f11e5]: CR
+        - generic [ref=f11e6]:
+          - generic [ref=f11e7]: 카로드 모빌리티
+          - generic [ref=f11e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f11e9]:
+        - generic [ref=f11e10]:
+          - generic [ref=f11e11]: 영업
+          - list [ref=f11e12]:
+            - listitem [ref=f11e13]:
+              - link "대시보드" [ref=f11e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f11e21]:
+              - link "고객DB" [ref=f11e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f11e29]:
+              - link "DB 배분 5" [ref=f11e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f11e37]: DB 배분
+                - generic [ref=f11e38]: "5"
+            - listitem [ref=f11e39]:
+              - link "상담 관리 38" [ref=f11e40] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f11e46]: 상담 관리
+                - generic [ref=f11e47]: "38"
+            - listitem [ref=f11e48]:
+              - link "오픈DB 5" [ref=f11e49] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f11e53]: 오픈DB
+                - generic [ref=f11e54]: "5"
+            - listitem [ref=f11e55]:
+              - link "계약·출고" [ref=f11e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f11e62]:
+          - generic [ref=f11e63]: 분석 · 설정
+          - list [ref=f11e64]:
+            - listitem [ref=f11e65]:
+              - link "통계" [ref=f11e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f11e70]:
+              - link "시스템 관리" [ref=f11e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f11e75]
+    - generic [ref=f11e79]:
+      - banner [ref=f11e80]:
+        - generic [ref=f11e81]: 2026.09.04
+        - generic [ref=f11e84]: 오늘 재통화 38건
+        - generic [ref=f11e85]: 오픈DB 5건
+        - generic [ref=f11e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f11e88]
+          - button "알림" [ref=f11e89]
+          - generic [ref=f11e94]:
+            - generic [ref=f11e95]: 박
+            - combobox "사용자 전환" [ref=f11e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f11e97]: 오픈DB 5/5
+      - main [ref=f11e98]:
+        - generic [ref=f11e99]:
+          - generic [ref=f11e100]:
+            - heading "상담 관리" [level=1] [ref=f11e101]
+            - generic [ref=f11e102]: 2026.09.04 재통화 예약 5건 · 내 진행중 7건
+          - combobox [ref=f11e104] [cursor=pointer]:
+            - option "내 담당만" [selected]
+            - option "전체 담당자"
+        - generic [ref=f11e105]:
+          - generic [ref=f11e106]:
+            - generic [ref=f11e114]:
+              - heading "오늘 할 일" [level=2] [ref=f11e115]
+              - generic [ref=f11e116]: 재통화 예약 시각순 · 결과 버튼을 누르면 부재 차수가 자동 증가합니다
+            - list [ref=f11e118]:
+              - listitem [ref=f11e119]:
+                - generic [ref=f11e120]:
+                  - generic [ref=f11e121]: 11:30
+                  - generic [ref=f11e126]:
+                    - generic [ref=f11e127]:
+                      - link "최예준" [ref=f11e128] [cursor=pointer]:
+                        - /url: /leads/L-2609-67
+                      - generic [ref=f11e129]: 신규
+                    - generic [ref=f11e130]: 010-8312-3963 · 제네시스 GV70 2.5T · YouTube · 담당 박서준
+                  - button "통화 결과 입력" [ref=f11e131]
+              - listitem [ref=f11e132]:
+                - generic [ref=f11e133]:
+                  - generic [ref=f11e134]: 13:00
+                  - generic [ref=f11e139]:
+                    - generic [ref=f11e140]:
+                      - link "김준서" [ref=f11e141] [cursor=pointer]:
+                        - /url: /leads/L-2608-25
+                      - generic [ref=f11e142]: 견적발송
+                      - generic [ref=f11e143]: 오픈 1회 경유
+                    - generic [ref=f11e144]: 010-6955-5463 · 현대 아이오닉5 롱레인지 · Instagram · 담당 박서준
+                  - button "통화 결과 입력" [ref=f11e145]
+              - listitem [ref=f11e146]:
+                - generic [ref=f11e147]:
+                  - generic [ref=f11e148]: 14:00
+                  - generic [ref=f11e153]:
+                    - generic [ref=f11e154]:
+                      - link "안승현" [ref=f11e155] [cursor=pointer]:
+                        - /url: /leads/L-2607-58
+                      - generic [ref=f11e156]: 견적발송
+                    - generic [ref=f11e157]: 010-3187-7991 · 기아 K8 2.5 · Naver · 담당 박서준
+                  - button "통화 결과 입력" [ref=f11e158]
+              - listitem [ref=f11e159]:
+                - generic [ref=f11e160]:
+                  - generic [ref=f11e161]: 16:40
+                  - generic [ref=f11e166]:
+                    - generic [ref=f11e167]:
+                      - link "신승현" [ref=f11e168] [cursor=pointer]:
+                        - /url: /leads/L-2608-70
+                      - generic [ref=f11e169]: 상담중
+                      - generic [ref=f11e170]: 오픈 1회 경유
+                    - generic [ref=f11e171]: 010-3658-7334 · 현대 아이오닉5 롱레인지 · Naver · 담당 박서준
+                  - button "통화 결과 입력" [ref=f11e172]
+              - listitem [ref=f11e173]:
+                - generic [ref=f11e174]:
+                  - generic [ref=f11e175]: 17:20
+                  - generic [ref=f11e180]:
+                    - generic [ref=f11e181]:
+                      - link "김지호" [ref=f11e182] [cursor=pointer]:
+                        - /url: /leads/L-2607-34
+                      - generic [ref=f11e183]: 상담중
+                    - generic [ref=f11e184]: 010-7646-7012 · 쉐보레 트랙스 크로스오버 · Naver · 담당 박서준
+                  - button "통화 결과 입력" [ref=f11e185]
+          - generic [ref=f11e186]:
+            - generic [ref=f11e187]:
+              - generic [ref=f11e194]:
+                - heading "내 진행중 고객" [level=2] [ref=f11e195]
+                - generic [ref=f11e196]: 박서준 · 1팀
+              - table [ref=f11e199]:
+                - rowgroup [ref=f11e200]:
+                  - row [ref=f11e201]:
+                    - columnheader "고객명" [ref=f11e202]
+                    - columnheader "문의차량" [ref=f11e203]
+                    - columnheader "상태" [ref=f11e204]
+                    - columnheader "재통화" [ref=f11e205]
+                - rowgroup [ref=f11e206]:
+                  - row [ref=f11e207]:
+                    - cell [ref=f11e208]:
+                      - link "최예준" [ref=f11e209] [cursor=pointer]:
+                        - /url: /leads/L-2609-67
+                    - cell "제네시스 GV70 2.5T" [ref=f11e210]
+                    - cell "신규" [ref=f11e211]
+                    - cell "11:30" [ref=f11e213]
+                  - row [ref=f11e214]:
+                    - cell [ref=f11e215]:
+                      - link "신승현" [ref=f11e216] [cursor=pointer]:
+                        - /url: /leads/L-2608-70
+                    - cell "현대 아이오닉5 롱레인지" [ref=f11e217]
+                    - cell "상담중" [ref=f11e218]
+                    - cell "16:40" [ref=f11e220]
+                  - row [ref=f11e221]:
+                    - cell [ref=f11e222]:
+                      - link "신채원" [ref=f11e223] [cursor=pointer]:
+                        - /url: /leads/L-2608-57
+                    - cell "르노 그랑콜레오스" [ref=f11e224]
+                    - cell "상담중" [ref=f11e225]
+                    - cell "-" [ref=f11e227]
+                  - row [ref=f11e228]:
+                    - cell [ref=f11e229]:
+                      - link "김준서" [ref=f11e230] [cursor=pointer]:
+                        - /url: /leads/L-2608-25
+                    - cell "현대 아이오닉5 롱레인지" [ref=f11e231]
+                    - cell "견적발송" [ref=f11e232]
+                    - cell "13:00" [ref=f11e234]
+                  - row [ref=f11e235]:
+                    - cell [ref=f11e236]:
+                      - link "권성민" [ref=f11e237] [cursor=pointer]:
+                        - /url: /leads/L-2608-55
+                    - cell "제네시스 GV70 2.5T" [ref=f11e238]
+                    - cell "상담중" [ref=f11e239]
+                    - cell "-" [ref=f11e241]
+                  - row [ref=f11e242]:
+                    - cell [ref=f11e243]:
+                      - link "안승현" [ref=f11e244] [cursor=pointer]:
+                        - /url: /leads/L-2607-58
+                    - cell "기아 K8 2.5" [ref=f11e245]
+                    - cell "견적발송" [ref=f11e246]
+                    - cell "14:00" [ref=f11e248]
+                  - row [ref=f11e249]:
+                    - cell [ref=f11e250]:
+                      - link "김지호" [ref=f11e251] [cursor=pointer]:
+                        - /url: /leads/L-2607-34
+                    - cell "쉐보레 트랙스 크로스오버" [ref=f11e252]
+                    - cell "상담중" [ref=f11e253]
+                    - cell "17:20" [ref=f11e255]
+            - generic [ref=f11e256]:
+              - generic [ref=f11e264]:
+                - heading "부재 단계 현황" [level=2] [ref=f11e265]
+                - generic [ref=f11e266]: 3차 부재 시 오픈DB로 자동 전환
+              - generic [ref=f11e268]:
+                - generic [ref=f11e269]:
+                  - generic [ref=f11e270]: 1차 부재
+                  - generic [ref=f11e271]: 2회 남음
+                  - generic [ref=f11e272]: "3"
+                  - generic [ref=f11e273]: 건
+                - generic [ref=f11e274]:
+                  - generic [ref=f11e275]: 2차 부재
+                  - generic [ref=f11e276]: 1회 남음
+                  - generic [ref=f11e277]: "4"
+                  - generic [ref=f11e278]: 건
+                - generic [ref=f11e279]:
+                  - generic [ref=f11e280]: 3차 부재
+                  - generic [ref=f11e281]: 다음 자동전환 대상
+                  - generic [ref=f11e282]: "0"
+                  - generic [ref=f11e283]: 건
+  - button "Open Next.js Dev Tools" [ref=f11e289] [cursor=pointer]
+  - alert [ref=f11e293]

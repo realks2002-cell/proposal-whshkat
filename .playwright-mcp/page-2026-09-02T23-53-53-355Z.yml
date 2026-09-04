@@ -1,0 +1,555 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e2]:
+    - complementary [ref=f15e3]:
+      - generic [ref=f15e8]:
+        - generic [ref=f15e9]: CFS Ledger
+        - generic [ref=f15e10]: K-IFRS Consolidated
+      - generic [ref=f15e11]:
+        - generic [ref=f15e12]:
+          - generic [ref=f15e13]: 법인 및 결산기수
+          - generic [ref=f15e14]: FY2026
+        - generic [ref=f15e20]:
+          - text: 연결 총괄
+          - generic [ref=f15e21]: (14)
+        - combobox [ref=f15e22]:
+          - option "2026-01 본결산 (확정)"
+          - option "2026-02 본결산 (확정)"
+          - option "2026-03 본결산 (확정)"
+          - option "2026-04 본결산 (확정)"
+          - option "2026-05 본결산 (확정)"
+          - option "2026-06 본결산 (확정)" [selected]
+      - navigation [ref=f15e23]:
+        - paragraph [ref=f15e24]: 로컬 메인 메뉴
+        - paragraph [ref=f15e25]: 자산 관리
+        - link "대시보드" [ref=f15e26] [cursor=pointer]:
+          - /url: /demo
+        - link "자산 등록·조회" [ref=f15e33] [cursor=pointer]:
+          - /url: /demo/assets
+        - link "엑셀 일괄 업로드" [ref=f15e46] [cursor=pointer]:
+          - /url: /demo/upload
+        - paragraph [ref=f15e51]: 결산
+        - link "월별 마감 2" [ref=f15e52] [cursor=pointer]:
+          - /url: /demo/close
+          - generic [ref=f15e56]: 월별 마감
+          - generic [ref=f15e57]: "2"
+        - link "연결결산 (CFS)" [ref=f15e58] [cursor=pointer]:
+          - /url: /demo/cfs
+        - link "데이터 이관 대사" [ref=f15e64] [cursor=pointer]:
+          - /url: /demo/migration
+        - paragraph [ref=f15e73]: 기준정보
+        - link "회계정책 마스터" [ref=f15e74] [cursor=pointer]:
+          - /url: /demo/policy
+      - generic [ref=f15e77]:
+        - generic [ref=f15e78]:
+          - generic [ref=f15e79]: 언어 / Lang
+          - generic [ref=f15e84]:
+            - button "ko" [ref=f15e85]
+            - button "en" [ref=f15e86]
+            - button "zh" [ref=f15e87]
+        - generic [ref=f15e88]:
+          - generic [ref=f15e89]: K-IFRS Engine v4.8
+          - generic [ref=f15e90]:
+            - text: 통합서버 정상
+            - generic [ref=f15e92]: 12/14
+    - generic [ref=f15e93]:
+      - banner [ref=f15e94]:
+        - generic [ref=f15e95]:
+          - generic [ref=f15e96]: 2026-06 본결산 (확정)
+          - generic [ref=f15e97]: IFRS CFS Mode
+        - generic [ref=f15e98]:
+          - generic [ref=f15e99]:
+            - generic [ref=f15e100]: USD/KRW
+            - generic [ref=f15e101]: 1,386.50
+            - generic [ref=f15e102]: ▲2.40
+          - generic [ref=f15e103]:
+            - generic [ref=f15e104]: CNY/KRW
+            - generic [ref=f15e105]: "194.20"
+            - generic [ref=f15e106]: ▼1.10
+          - generic [ref=f15e107]:
+            - generic [ref=f15e108]: 100JPY/KRW
+            - generic [ref=f15e109]: "942.00"
+            - generic [ref=f15e110]: ―0.00
+        - generic [ref=f15e111]:
+          - button "검색" [ref=f15e112]
+          - button "알림" [ref=f15e116]
+          - generic [ref=f15e121]:
+            - generic [ref=f15e122]:
+              - paragraph [ref=f15e123]:
+                - text: 김재무 팀장
+                - generic [ref=f15e124]: 최고관리자
+              - paragraph [ref=f15e125]: 본사 재무회계팀 (Consolidation)
+            - generic [ref=f15e126]: 김
+      - main [ref=f15e127]:
+        - generic [ref=f15e128]:
+          - generic [ref=f15e129]:
+            - generic [ref=f15e130]:
+              - generic [ref=f15e131]:
+                - generic [ref=f15e132]: K-IFRS 1016
+                - heading "고정자산 통합원장 및 상세 실사 관리" [level=1] [ref=f15e133]
+                - generic [ref=f15e134]: Total 588 Assets
+              - paragraph [ref=f15e135]: 글로벌 14개 해외법인 연결 고정자산 취득·상각 스케줄 및 K-IFRS 상각비 안분 검증
+            - generic [ref=f15e136]:
+              - button "엑셀 대량 업로드 & 검증" [ref=f15e137]
+              - button "원장 엑셀 내보내기" [ref=f15e141]
+              - button "바코드/RFID 라벨 출력" [ref=f15e145]
+              - button "신규 자산 등록" [ref=f15e152]
+          - generic [ref=f15e155]:
+            - generic [ref=f15e156]:
+              - textbox "자산코드 · 품명 · 모델명 검색" [ref=f15e158]
+              - generic [ref=f15e159]:
+                - generic [ref=f15e160]: 연결법인
+                - button "전체 (588)" [ref=f15e161]:
+                  - text: 전체
+                  - generic [ref=f15e162]: (588)
+                - button "미국법인 US-01 (34)" [ref=f15e163]:
+                  - text: 미국법인 US-01
+                  - generic [ref=f15e164]: (34)
+                - button "상해법인 CN-01 (50)" [ref=f15e165]:
+                  - text: 상해법인 CN-01
+                  - generic [ref=f15e166]: (50)
+                - button "일본법인 JP-01 (42)" [ref=f15e167]:
+                  - text: 일본법인 JP-01
+                  - generic [ref=f15e168]: (42)
+                - button "체코법인 CZ-01 (37)" [ref=f15e169]:
+                  - text: 체코법인 CZ-01
+                  - generic [ref=f15e170]: (37)
+                - button "싱가포르법인 SG-01 (40)" [ref=f15e171]:
+                  - text: 싱가포르법인 SG-01
+                  - generic [ref=f15e172]: (40)
+            - generic [ref=f15e173]:
+              - generic [ref=f15e174]:
+                - button "전체 588" [ref=f15e175]
+                - button "기계장치 196" [ref=f15e176]
+                - button "비품·집기 129" [ref=f15e177]
+                - button "차량운반구 70" [ref=f15e178]
+                - button "건물·구축물 80" [ref=f15e179]
+                - button "소프트웨어 60" [ref=f15e180]
+                - button "산업재산권 53" [ref=f15e181]
+              - generic [ref=f15e182]:
+                - generic [ref=f15e183]:
+                  - text: 합산 취득가
+                  - strong [ref=f15e185]: ₩71,661,661,970
+                - generic [ref=f15e186]:
+                  - text: 평균 잔여내용연수
+                  - strong [ref=f15e187]: 60.7개월
+          - generic [ref=f15e188]:
+            - generic [ref=f15e189]:
+              - generic [ref=f15e190]:
+                - heading "고정자산 마스터 레코드 (전체)" [level=2] [ref=f15e193]
+                - generic [ref=f15e194]: 1–15 of 196
+              - generic [ref=f15e195]:
+                - table [ref=f15e197]:
+                  - rowgroup [ref=f15e198]:
+                    - row [ref=f15e199]:
+                      - columnheader [ref=f15e200]
+                      - columnheader "자산코드 / 식별태그" [ref=f15e201]
+                      - columnheader "품명 및 규격" [ref=f15e202]
+                      - columnheader "취득원가 (LOCAL / KRW)" [ref=f15e203]
+                      - columnheader "상각진행률" [ref=f15e204]
+                      - columnheader "장부가액 (NBV)" [ref=f15e205]
+                      - columnheader "상각상태" [ref=f15e206]
+                  - rowgroup [ref=f15e207]:
+                    - row [ref=f15e208] [cursor=pointer]:
+                      - cell [ref=f15e209]:
+                        - checkbox "US-01-MA-0006" [ref=f15e211]
+                      - cell "US-01-MA-0006 US-01 · Dallas Fab 1" [ref=f15e212]:
+                        - generic [ref=f15e213]: US-01-MA-0006
+                        - generic [ref=f15e214]: US-01 · Dallas Fab 1
+                      - 'cell "Injection Molding Press 200T #9 기계장치 / 정액법 120M" [ref=f15e215]':
+                        - generic [ref=f15e216]: "Injection Molding Press 200T #9"
+                        - generic [ref=f15e217]: 기계장치 / 정액법 120M
+                      - cell "USD 292,700.00 ₩405,828,550" [ref=f15e218]:
+                        - generic [ref=f15e219]: USD 292,700.00
+                        - generic [ref=f15e220]: ₩405,828,550
+                      - cell "30.0% 36 / 120M" [ref=f15e221]:
+                        - generic [ref=f15e222]: 30.0%
+                        - generic [ref=f15e225]: 36 / 120M
+                      - cell "USD 204,896.00 ₩284,088,304" [ref=f15e226]:
+                        - generic [ref=f15e227]: USD 204,896.00
+                        - generic [ref=f15e228]: ₩284,088,304
+                      - cell "정상 상각 중" [ref=f15e229]
+                    - row [ref=f15e231] [cursor=pointer]:
+                      - cell [ref=f15e232]:
+                        - checkbox "US-01-MA-0011" [ref=f15e233]
+                      - cell "US-01-MA-0011 US-01 · Austin Fab 2" [ref=f15e234]:
+                        - generic [ref=f15e235]: US-01-MA-0011
+                        - generic [ref=f15e236]: US-01 · Austin Fab 2
+                      - 'cell "SMT Assembly Line Conveyor #7 기계장치 / 정액법 120M" [ref=f15e237]':
+                        - generic [ref=f15e238]: "SMT Assembly Line Conveyor #7"
+                        - generic [ref=f15e239]: 기계장치 / 정액법 120M
+                      - cell "USD 358,300.00 ₩496,782,950" [ref=f15e240]:
+                        - generic [ref=f15e241]: USD 358,300.00
+                        - generic [ref=f15e242]: ₩496,782,950
+                      - cell "46.7% 56 / 120M" [ref=f15e243]:
+                        - generic [ref=f15e244]: 46.7%
+                        - generic [ref=f15e247]: 56 / 120M
+                      - cell "USD 191,140.00 ₩265,015,610" [ref=f15e248]:
+                        - generic [ref=f15e249]: USD 191,140.00
+                        - generic [ref=f15e250]: ₩265,015,610
+                      - cell "정상 상각 중" [ref=f15e251]
+                    - row [ref=f15e253] [cursor=pointer]:
+                      - cell [ref=f15e254]:
+                        - checkbox "US-01-MA-0012" [ref=f15e255]
+                      - cell "US-01-MA-0012 US-01 · San Jose Lab" [ref=f15e256]:
+                        - generic [ref=f15e257]: US-01-MA-0012
+                        - generic [ref=f15e258]: US-01 · San Jose Lab
+                      - 'cell "High-Precision CNC Milling Machine #5 기계장치 / 정액법 120M" [ref=f15e259]':
+                        - generic [ref=f15e260]: "High-Precision CNC Milling Machine #5"
+                        - generic [ref=f15e261]: 기계장치 / 정액법 120M
+                      - cell "USD 115,700.00 ₩160,418,050" [ref=f15e262]:
+                        - generic [ref=f15e263]: USD 115,700.00
+                        - generic [ref=f15e264]: ₩160,418,050
+                      - cell "0.8% 1 / 120M" [ref=f15e265]:
+                        - generic [ref=f15e266]: 0.8%
+                        - generic [ref=f15e269]: 1 / 120M
+                      - cell "USD 114,736.00 ₩159,081,464" [ref=f15e270]:
+                        - generic [ref=f15e271]: USD 114,736.00
+                        - generic [ref=f15e272]: ₩159,081,464
+                      - cell "정상 상각 중" [ref=f15e273]
+                    - row [ref=f15e275] [cursor=pointer]:
+                      - cell [ref=f15e276]:
+                        - checkbox "US-01-MA-0013" [ref=f15e277]
+                      - cell "US-01-MA-0013 US-01 · Dallas Fab 1" [ref=f15e278]:
+                        - generic [ref=f15e279]: US-01-MA-0013
+                        - generic [ref=f15e280]: US-01 · Dallas Fab 1
+                      - 'cell "Injection Molding Press 200T #3 기계장치 / 정액법 120M" [ref=f15e281]':
+                        - generic [ref=f15e282]: "Injection Molding Press 200T #3"
+                        - generic [ref=f15e283]: 기계장치 / 정액법 120M
+                      - cell "USD 384,300.00 ₩532,831,950" [ref=f15e284]:
+                        - generic [ref=f15e285]: USD 384,300.00
+                        - generic [ref=f15e286]: ₩532,831,950
+                      - cell "43.3% 52 / 120M" [ref=f15e287]:
+                        - generic [ref=f15e288]: 43.3%
+                        - generic [ref=f15e291]: 52 / 120M
+                      - cell "USD 217,796.00 ₩301,974,154" [ref=f15e292]:
+                        - generic [ref=f15e293]: USD 217,796.00
+                        - generic [ref=f15e294]: ₩301,974,154
+                      - cell "정상 상각 중" [ref=f15e295]
+                    - row [ref=f15e297] [cursor=pointer]:
+                      - cell [ref=f15e298]:
+                        - checkbox "US-01-MA-0014" [ref=f15e299]
+                      - cell "US-01-MA-0014 US-01 · Dallas Fab 1" [ref=f15e300]:
+                        - generic [ref=f15e301]: US-01-MA-0014
+                        - generic [ref=f15e302]: US-01 · Dallas Fab 1
+                      - 'cell "Injection Molding Press 200T #3 기계장치 / 정액법 120M" [ref=f15e303]':
+                        - generic [ref=f15e304]: "Injection Molding Press 200T #3"
+                        - generic [ref=f15e305]: 기계장치 / 정액법 120M
+                      - cell "USD 189,600.00 ₩262,880,400" [ref=f15e306]:
+                        - generic [ref=f15e307]: USD 189,600.00
+                        - generic [ref=f15e308]: ₩262,880,400
+                      - cell "33.3% 40 / 120M" [ref=f15e309]:
+                        - generic [ref=f15e310]: 33.3%
+                        - generic [ref=f15e313]: 40 / 120M
+                      - cell "USD 126,400.00 ₩175,253,600" [ref=f15e314]:
+                        - generic [ref=f15e315]: USD 126,400.00
+                        - generic [ref=f15e316]: ₩175,253,600
+                      - cell "정상 상각 중" [ref=f15e317]
+                    - row [ref=f15e319] [cursor=pointer]:
+                      - cell [ref=f15e320]:
+                        - checkbox "US-01-MA-0019" [ref=f15e321]
+                      - cell "US-01-MA-0019 US-01 · San Jose Lab" [ref=f15e322]:
+                        - generic [ref=f15e323]: US-01-MA-0019
+                        - generic [ref=f15e324]: US-01 · San Jose Lab
+                      - 'cell "Laser Cutting System #8 기계장치 / 정액법 120M" [ref=f15e325]':
+                        - generic [ref=f15e326]: "Laser Cutting System #8"
+                        - generic [ref=f15e327]: 기계장치 / 정액법 120M
+                      - cell "USD 97,600.00 ₩135,322,400" [ref=f15e328]:
+                        - generic [ref=f15e329]: USD 97,600.00
+                        - generic [ref=f15e330]: ₩135,322,400
+                      - cell "27.5% 33 / 120M" [ref=f15e331]:
+                        - generic [ref=f15e332]: 27.5%
+                        - generic [ref=f15e335]: 33 / 120M
+                      - cell "USD 70,771.00 ₩98,123,992" [ref=f15e336]:
+                        - generic [ref=f15e337]: USD 70,771.00
+                        - generic [ref=f15e338]: ₩98,123,992
+                      - cell "정상 상각 중" [ref=f15e339]
+                    - row [ref=f15e341] [cursor=pointer]:
+                      - cell [ref=f15e342]:
+                        - checkbox "US-01-MA-0021" [ref=f15e343]
+                      - cell "US-01-MA-0021 US-01 · San Jose Lab" [ref=f15e344]:
+                        - generic [ref=f15e345]: US-01-MA-0021
+                        - generic [ref=f15e346]: US-01 · San Jose Lab
+                      - 'cell "High-Precision CNC Milling Machine #8 기계장치 / 정액법 120M" [ref=f15e347]':
+                        - generic [ref=f15e348]: "High-Precision CNC Milling Machine #8"
+                        - generic [ref=f15e349]: 기계장치 / 정액법 120M
+                      - cell "USD 220,500.00 ₩305,723,250" [ref=f15e350]:
+                        - generic [ref=f15e351]: USD 220,500.00
+                        - generic [ref=f15e352]: ₩305,723,250
+                      - cell "84.1% 101 / 120M" [ref=f15e353]:
+                        - generic [ref=f15e354]: 84.1%
+                        - generic [ref=f15e357]: 101 / 120M
+                      - cell "USD 34,963.00 ₩48,476,200" [ref=f15e358]:
+                        - generic [ref=f15e359]: USD 34,963.00
+                        - generic [ref=f15e360]: ₩48,476,200
+                      - cell "정상 상각 중" [ref=f15e361]
+                    - row [ref=f15e363] [cursor=pointer]:
+                      - cell [ref=f15e364]:
+                        - checkbox "US-01-MA-0024" [ref=f15e365]
+                      - cell "US-01-MA-0024 US-01 · Dallas Fab 1" [ref=f15e366]:
+                        - generic [ref=f15e367]: US-01-MA-0024
+                        - generic [ref=f15e368]: US-01 · Dallas Fab 1
+                      - 'cell "Injection Molding Press 200T #6 기계장치 / 정액법 120M" [ref=f15e369]':
+                        - generic [ref=f15e370]: "Injection Molding Press 200T #6"
+                        - generic [ref=f15e371]: 기계장치 / 정액법 120M
+                      - cell "USD 201,100.00 ₩278,825,150" [ref=f15e372]:
+                        - generic [ref=f15e373]: USD 201,100.00
+                        - generic [ref=f15e374]: ₩278,825,150
+                      - cell "6.7% 8 / 120M" [ref=f15e375]:
+                        - generic [ref=f15e376]: 6.7%
+                        - generic [ref=f15e379]: 8 / 120M
+                      - cell "USD 187,700.00 ₩260,246,050" [ref=f15e380]:
+                        - generic [ref=f15e381]: USD 187,700.00
+                        - generic [ref=f15e382]: ₩260,246,050
+                      - cell "정상 상각 중" [ref=f15e383]
+                    - row [ref=f15e385] [cursor=pointer]:
+                      - cell [ref=f15e386]:
+                        - checkbox "US-01-MA-0025" [ref=f15e387]
+                      - cell "US-01-MA-0025 US-01 · Austin Fab 2" [ref=f15e388]:
+                        - generic [ref=f15e389]: US-01-MA-0025
+                        - generic [ref=f15e390]: US-01 · Austin Fab 2
+                      - 'cell "Wafer Inspection Spectrometer #4 기계장치 / 정액법 120M" [ref=f15e391]':
+                        - generic [ref=f15e392]: "Wafer Inspection Spectrometer #4"
+                        - generic [ref=f15e393]: 기계장치 / 정액법 120M
+                      - cell "USD 290,800.00 ₩403,194,200" [ref=f15e394]:
+                        - generic [ref=f15e395]: USD 290,800.00
+                        - generic [ref=f15e396]: ₩403,194,200
+                      - cell "55.0% 66 / 120M" [ref=f15e397]:
+                        - generic [ref=f15e398]: 55.0%
+                        - generic [ref=f15e401]: 66 / 120M
+                      - cell "USD 130,882.00 ₩181,467,893" [ref=f15e402]:
+                        - generic [ref=f15e403]: USD 130,882.00
+                        - generic [ref=f15e404]: ₩181,467,893
+                      - cell "정상 상각 중" [ref=f15e405]
+                    - row [ref=f15e407] [cursor=pointer]:
+                      - cell [ref=f15e408]:
+                        - checkbox "US-01-MA-0026" [ref=f15e409]
+                      - cell "US-01-MA-0026 US-01 · San Jose Lab" [ref=f15e410]:
+                        - generic [ref=f15e411]: US-01-MA-0026
+                        - generic [ref=f15e412]: US-01 · San Jose Lab
+                      - 'cell "High-Precision CNC Milling Machine #8 기계장치 / 정액법 120M" [ref=f15e413]':
+                        - generic [ref=f15e414]: "High-Precision CNC Milling Machine #8"
+                        - generic [ref=f15e415]: 기계장치 / 정액법 120M
+                      - cell "USD 72,000.00 ₩99,828,000" [ref=f15e416]:
+                        - generic [ref=f15e417]: USD 72,000.00
+                        - generic [ref=f15e418]: ₩99,828,000
+                      - cell "10.0% 12 / 120M" [ref=f15e419]:
+                        - generic [ref=f15e420]: 10.0%
+                        - generic [ref=f15e423]: 12 / 120M
+                      - cell "USD 64,800.00 ₩89,845,200" [ref=f15e424]:
+                        - generic [ref=f15e425]: USD 64,800.00
+                        - generic [ref=f15e426]: ₩89,845,200
+                      - cell "정상 상각 중" [ref=f15e427]
+                    - row [ref=f15e429] [cursor=pointer]:
+                      - cell [ref=f15e430]:
+                        - checkbox "US-01-MA-0030" [ref=f15e431]
+                      - cell "US-01-MA-0030 US-01 · Austin Fab 2" [ref=f15e432]:
+                        - generic [ref=f15e433]: US-01-MA-0030
+                        - generic [ref=f15e434]: US-01 · Austin Fab 2
+                      - 'cell "SMT Assembly Line Conveyor #4 기계장치 / 정액법 120M" [ref=f15e435]':
+                        - generic [ref=f15e436]: "SMT Assembly Line Conveyor #4"
+                        - generic [ref=f15e437]: 기계장치 / 정액법 120M
+                      - cell "USD 113,400.00 ₩157,229,100" [ref=f15e438]:
+                        - generic [ref=f15e439]: USD 113,400.00
+                        - generic [ref=f15e440]: ₩157,229,100
+                      - cell "67.5% 81 / 120M" [ref=f15e441]:
+                        - generic [ref=f15e442]: 67.5%
+                        - generic [ref=f15e445]: 81 / 120M
+                      - cell "USD 36,855.00 ₩51,099,458" [ref=f15e446]:
+                        - generic [ref=f15e447]: USD 36,855.00
+                        - generic [ref=f15e448]: ₩51,099,458
+                      - cell "정상 상각 중" [ref=f15e449]
+                    - row [ref=f15e451] [cursor=pointer]:
+                      - cell [ref=f15e452]:
+                        - checkbox "US-02-MA-0001" [ref=f15e453]
+                      - cell "US-02-MA-0001 US-02 · San Jose Lab" [ref=f15e454]:
+                        - generic [ref=f15e455]: US-02-MA-0001
+                        - generic [ref=f15e456]: US-02 · San Jose Lab
+                      - 'cell "Wafer Inspection Spectrometer #8 기계장치 / 정액법 96M" [ref=f15e457]':
+                        - generic [ref=f15e458]: "Wafer Inspection Spectrometer #8"
+                        - generic [ref=f15e459]: 기계장치 / 정액법 96M
+                      - cell "USD 336,300.00 ₩466,279,950" [ref=f15e460]:
+                        - generic [ref=f15e461]: USD 336,300.00
+                        - generic [ref=f15e462]: ₩466,279,950
+                      - cell "68.7% 66 / 96M" [ref=f15e463]:
+                        - generic [ref=f15e464]: 68.7%
+                        - generic [ref=f15e467]: 66 / 96M
+                      - cell "USD 105,102.00 ₩145,723,923" [ref=f15e468]:
+                        - generic [ref=f15e469]: USD 105,102.00
+                        - generic [ref=f15e470]: ₩145,723,923
+                      - cell "정상 상각 중" [ref=f15e471]
+                    - row [ref=f15e473] [cursor=pointer]:
+                      - cell [ref=f15e474]:
+                        - checkbox "US-02-MA-0002" [ref=f15e475]
+                      - cell "US-02-MA-0002 US-02 · San Jose Lab" [ref=f15e476]:
+                        - generic [ref=f15e477]: US-02-MA-0002
+                        - generic [ref=f15e478]: US-02 · San Jose Lab
+                      - 'cell "Wafer Inspection Spectrometer #8 기계장치 / 정액법 96M" [ref=f15e479]':
+                        - generic [ref=f15e480]: "Wafer Inspection Spectrometer #8"
+                        - generic [ref=f15e481]: 기계장치 / 정액법 96M
+                      - cell "USD 443,000.00 ₩614,219,500" [ref=f15e482]:
+                        - generic [ref=f15e483]: USD 443,000.00
+                        - generic [ref=f15e484]: ₩614,219,500
+                      - cell "68.7% 66 / 96M" [ref=f15e485]:
+                        - generic [ref=f15e486]: 68.7%
+                        - generic [ref=f15e489]: 66 / 96M
+                      - cell "USD 138,476.00 ₩191,996,974" [ref=f15e490]:
+                        - generic [ref=f15e491]: USD 138,476.00
+                        - generic [ref=f15e492]: ₩191,996,974
+                      - cell "정상 상각 중" [ref=f15e493]
+                    - row [ref=f15e495] [cursor=pointer]:
+                      - cell [ref=f15e496]:
+                        - checkbox "US-02-MA-0003" [ref=f15e497]
+                      - cell "US-02-MA-0003 US-02 · Austin Fab 2" [ref=f15e498]:
+                        - generic [ref=f15e499]: US-02-MA-0003
+                        - generic [ref=f15e500]: US-02 · Austin Fab 2
+                      - 'cell "SMT Assembly Line Conveyor #4 기계장치 / 정액법 96M" [ref=f15e501]':
+                        - generic [ref=f15e502]: "SMT Assembly Line Conveyor #4"
+                        - generic [ref=f15e503]: 기계장치 / 정액법 96M
+                      - cell "USD 106,300.00 ₩147,384,950" [ref=f15e504]:
+                        - generic [ref=f15e505]: USD 106,300.00
+                        - generic [ref=f15e506]: ₩147,384,950
+                      - cell "4.2% 4 / 96M" [ref=f15e507]:
+                        - generic [ref=f15e508]: 4.2%
+                        - generic [ref=f15e511]: 4 / 96M
+                      - cell "USD 101,872.00 ₩141,245,528" [ref=f15e512]:
+                        - generic [ref=f15e513]: USD 101,872.00
+                        - generic [ref=f15e514]: ₩141,245,528
+                      - cell "정상 상각 중" [ref=f15e515]
+                    - row [ref=f15e517] [cursor=pointer]:
+                      - cell [ref=f15e518]:
+                        - checkbox "US-02-MA-0004" [ref=f15e519]
+                      - cell "US-02-MA-0004 US-02 · Austin Fab 2" [ref=f15e520]:
+                        - generic [ref=f15e521]: US-02-MA-0004
+                        - generic [ref=f15e522]: US-02 · Austin Fab 2
+                      - 'cell "SMT Assembly Line Conveyor #4 기계장치 / 정액법 96M" [ref=f15e523]':
+                        - generic [ref=f15e524]: "SMT Assembly Line Conveyor #4"
+                        - generic [ref=f15e525]: 기계장치 / 정액법 96M
+                      - cell "USD 242,900.00 ₩336,780,850" [ref=f15e526]:
+                        - generic [ref=f15e527]: USD 242,900.00
+                        - generic [ref=f15e528]: ₩336,780,850
+                      - cell "39.6% 38 / 96M" [ref=f15e529]:
+                        - generic [ref=f15e530]: 39.6%
+                        - generic [ref=f15e533]: 38 / 96M
+                      - cell "USD 146,760.00 ₩203,482,740" [ref=f15e534]:
+                        - generic [ref=f15e535]: USD 146,760.00
+                        - generic [ref=f15e536]: ₩203,482,740
+                      - cell "정상 상각 중" [ref=f15e537]
+                - generic [ref=f15e539]:
+                  - generic [ref=f15e540]:
+                    - text: 페이지당 행
+                    - strong [ref=f15e541]: 15개
+                  - generic [ref=f15e542]:
+                    - button [disabled] [ref=f15e543]
+                    - button "1" [ref=f15e546]
+                    - button "2" [ref=f15e547]
+                    - button "3" [ref=f15e548]
+                    - generic [ref=f15e549]: …
+                    - button "14" [ref=f15e550]
+                    - button [ref=f15e551]
+            - generic [ref=f15e555]:
+              - generic [ref=f15e556]:
+                - generic [ref=f15e557]:
+                  - generic [ref=f15e558]: US-01-MA-0006
+                  - generic [ref=f15e559]: 정상 상각중
+                - generic [ref=f15e560]:
+                  - button "수정" [ref=f15e561]
+                  - button "이력" [ref=f15e565]
+              - generic [ref=f15e570]:
+                - generic [ref=f15e571]:
+                  - 'heading "Injection Molding Press 200T #9" [level=2] [ref=f15e572]'
+                  - paragraph [ref=f15e573]: "국문 품명: 레이저 커팅기 · 정액법 120개월 (기계장치)"
+                - generic [ref=f15e574]:
+                  - generic [ref=f15e577]:
+                    - paragraph [ref=f15e578]: FANUC
+                    - paragraph [ref=f15e579]: SN-89118
+                  - generic [ref=f15e580]: 실사 2025.11
+                - generic [ref=f15e584]:
+                  - generic [ref=f15e585]:
+                    - paragraph [ref=f15e586]: 설치 법인 · 사이트
+                    - paragraph [ref=f15e587]: US-01 · Dallas Fab 1
+                  - generic [ref=f15e588]:
+                    - paragraph [ref=f15e589]: 관리 책임자
+                    - paragraph [ref=f15e590]: Lisa Moreau (수석)
+                  - generic [ref=f15e591]:
+                    - paragraph [ref=f15e592]: 제조사 · 일련번호
+                    - paragraph [ref=f15e593]: FANUC · SN-89118
+                  - generic [ref=f15e594]:
+                    - paragraph [ref=f15e595]: 취득일자
+                    - paragraph [ref=f15e596]: 2023-07-25
+                - generic [ref=f15e597]:
+                  - generic [ref=f15e598]:
+                    - paragraph [ref=f15e599]: 취득원가 (USD)
+                    - paragraph [ref=f15e600]: 292,700.00
+                    - paragraph [ref=f15e601]: ₩405,828,550
+                  - generic [ref=f15e602]:
+                    - paragraph [ref=f15e603]: 감가상각누계액
+                    - paragraph [ref=f15e604]: 87,804.00
+                    - paragraph [ref=f15e605]: 36개월 누적 (30.0%)
+                  - generic [ref=f15e606]:
+                    - paragraph [ref=f15e607]: 기말 장부가액
+                    - paragraph [ref=f15e608]: 204,896.00
+                    - paragraph [ref=f15e609]: ₩284,088,304
+                - generic [ref=f15e610]:
+                  - generic [ref=f15e611]:
+                    - paragraph [ref=f15e612]: 회계 상각 규칙 & 월 상각액
+                    - generic [ref=f15e613]: 정액법(SLM) · 잔존가 0%
+                  - generic [ref=f15e614]:
+                    - generic [ref=f15e615]: 내용연수 120개월 (총 10년)
+                    - generic [ref=f15e616]:
+                      - text: 월 상각비 USD 2,439.00
+                      - generic [ref=f15e617]: (₩3,381,674)
+                  - generic [ref=f15e620]:
+                    - generic [ref=f15e621]: 취득 2023년 07월
+                    - generic [ref=f15e622]: 경과 36개월 · 잔여 84개월
+                    - generic [ref=f15e623]: 만기 2033년 6월
+                - generic [ref=f15e624]:
+                  - generic [ref=f15e625]:
+                    - paragraph [ref=f15e626]: 관리부서 안분 배부율
+                    - generic [ref=f15e627]: 100.0% 정합성 검증 Pass
+                  - list [ref=f15e631]:
+                    - listitem [ref=f15e632]:
+                      - generic [ref=f15e634]: 웨이퍼 제조 1팀
+                      - generic [ref=f15e635]: (CC-1029)
+                      - generic [ref=f15e636]: 월 USD 2,439.00
+                      - generic [ref=f15e637]: 100.0%
+                - generic [ref=f15e638]:
+                  - generic [ref=f15e639]:
+                    - paragraph [ref=f15e640]:
+                      - text: 감가상각 회계전표 기표 이력
+                      - generic [ref=f15e641]: (최근 3회차)
+                    - button "전체 36회차 조회" [ref=f15e642]
+                  - table [ref=f15e644]:
+                    - rowgroup [ref=f15e645]:
+                      - row [ref=f15e646]:
+                        - columnheader "결산월" [ref=f15e647]
+                        - columnheader "전표번호" [ref=f15e648]
+                        - columnheader "월 상각액" [ref=f15e649]
+                        - columnheader "ERP 전송" [ref=f15e650]
+                    - rowgroup [ref=f15e651]:
+                      - row [ref=f15e652]:
+                        - cell "2026-06 (36회)" [ref=f15e653]:
+                          - text: 2026-06
+                          - generic [ref=f15e654]: (36회)
+                        - cell "JV-US-01-202606-5806" [ref=f15e655]
+                        - cell "2,439.00" [ref=f15e656]
+                        - cell "확정완료" [ref=f15e657]
+                      - row [ref=f15e658]:
+                        - cell "2026-05 (35회)" [ref=f15e659]:
+                          - text: 2026-05
+                          - generic [ref=f15e660]: (35회)
+                        - cell "JV-US-01-202605-4188" [ref=f15e661]
+                        - cell "2,439.00" [ref=f15e662]
+                        - cell "확정완료" [ref=f15e663]
+                      - row [ref=f15e664]:
+                        - cell "2026-04 (34회)" [ref=f15e665]:
+                          - text: 2026-04
+                          - generic [ref=f15e666]: (34회)
+                        - cell "JV-US-01-202604-2568" [ref=f15e667]
+                        - cell "2,439.00" [ref=f15e668]
+                        - cell "확정완료" [ref=f15e669]
+                - generic [ref=f15e670]:
+                  - button "자산 손상/폐기 조치" [ref=f15e671]
+                  - generic [ref=f15e675]:
+                    - button "이동/관리처 변경" [ref=f15e676]
+                    - button "K-IFRS 상각표 인쇄" [ref=f15e680]
+  - button "Open Next.js Dev Tools" [ref=f15e690] [cursor=pointer]

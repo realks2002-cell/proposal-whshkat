@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>제안서 컬러 팔레트 · 글로벌 맵 소셜</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body {
+    font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif; color:#1A1726; -webkit-font-smoothing:antialiased;
+    background-color:#ffffff;
+    background-image:
+      radial-gradient(at 12% -5%, rgba(124,108,255,0.16), transparent 45%),
+      radial-gradient(at 95% 4%, rgba(45,212,191,0.14), transparent 45%),
+      radial-gradient(at 8% 70%, rgba(255,145,200,0.12), transparent 45%),
+      radial-gradient(at 55% 105%, rgba(120,200,255,0.12), transparent 50%);
+    background-attachment:fixed; background-repeat:no-repeat;
+  }
+  .mono { font-variant-numeric: tabular-nums; }
+  .gradient-text { background:linear-gradient(100deg,#6C5CE7,#14B8A6); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+</style>
+</head>
+<body class="antialiased">
+<div class="max-w-5xl mx-auto px-6 py-16">
+
+  <header class="mb-12">
+    <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#0F766E] mb-3">Color System</p>
+    <h1 class="text-3xl font-bold tracking-tight">글로벌 맵 소셜 — 제안서 팔레트</h1>
+    <p class="mt-3 text-[#6A6680] text-lg">화이트 + 파스텔 그라데이션 · 일렉트릭 인디고 / 딥 틸 — 차세대 소셜 톤</p>
+  </header>
+
+  <!-- Brand -->
+  <section class="mb-12">
+    <h2 class="text-lg font-semibold tracking-tight mb-4">브랜드 컬러</h2>
+    <div class="grid sm:grid-cols-3 gap-4">
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-28 flex items-end p-4" style="background:#6C5CE7"><span class="text-white text-sm font-semibold">Aa 가나다</span></div>
+        <div class="p-4"><p class="text-sm font-semibold">Primary · 일렉트릭 인디고</p><p class="mono text-xs text-[#6A6680] mt-1">#6C5CE7</p><p class="text-xs text-[#6A6680] mt-2">CTA·강조·로고 / 흰 텍스트</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-28 flex items-end p-4" style="background:#5A4AD6"><span class="text-white text-sm font-semibold">Aa 가나다</span></div>
+        <div class="p-4"><p class="text-sm font-semibold">Primary Hover</p><p class="mono text-xs text-[#6A6680] mt-1">#5A4AD6</p><p class="text-xs text-[#6A6680] mt-2">버튼 hover 상태</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-28 flex items-end p-4" style="background:#0F766E"><span class="text-white text-sm font-semibold">Aa 가나다</span></div>
+        <div class="p-4"><p class="text-sm font-semibold">Accent · 딥 틸</p><p class="mono text-xs text-[#6A6680] mt-1">#0F766E</p><p class="text-xs text-[#6A6680] mt-2">eyebrow·포인트·아이콘</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Neutrals -->
+  <section class="mb-12">
+    <h2 class="text-lg font-semibold tracking-tight mb-4">중립 컬러</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24" style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #E8E5F3"></div>
+        <div class="p-3"><p class="text-xs font-semibold">Background</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#FFFFFF</p><p class="text-[11px] text-[#6A6680] mt-1.5">+ 파스텔 그라데이션</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24" style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #E8E5F3"></div>
+        <div class="p-3"><p class="text-xs font-semibold">Surface</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#FFFFFF</p><p class="text-[11px] text-[#6A6680] mt-1.5">카드·표면</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24" style="background:#F4F2FF"></div>
+        <div class="p-3"><p class="text-xs font-semibold">Soft</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#F4F2FF</p><p class="text-[11px] text-[#6A6680] mt-1.5">소프트 패널</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24" style="background:#E8E5F3"></div>
+        <div class="p-3"><p class="text-xs font-semibold">Line</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#E8E5F3</p><p class="text-[11px] text-[#6A6680] mt-1.5">보더·구분선</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24 flex items-end p-3" style="background:#6A6680"><span class="text-white text-[11px]">Aa</span></div>
+        <div class="p-3"><p class="text-xs font-semibold">Muted</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#6A6680</p><p class="text-[11px] text-[#6A6680] mt-1.5">보조 텍스트</p></div>
+      </div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden">
+        <div class="h-24 flex items-end p-3" style="background:#1A1726"><span class="text-white text-[11px]">Aa</span></div>
+        <div class="p-3"><p class="text-xs font-semibold">Ink</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#1A1726</p><p class="text-[11px] text-[#6A6680] mt-1.5">본문 텍스트</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Functional -->
+  <section class="mb-12">
+    <h2 class="text-lg font-semibold tracking-tight mb-4">기능색 <span class="text-sm font-normal text-[#6A6680]">· 의미 고정 + 포커스링</span></h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24 flex items-end p-3" style="background:#10B981"><span class="text-white text-[11px]">Aa</span></div><div class="p-3"><p class="text-xs font-semibold">Success · 성공</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#10B981</p><p class="text-[11px] text-[#6A6680] mt-1.5">완료·활성</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24 flex items-end p-3" style="background:#F59E0B"><span class="text-white text-[11px]">Aa</span></div><div class="p-3"><p class="text-xs font-semibold">Warning · 경고</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#F59E0B</p><p class="text-[11px] text-[#6A6680] mt-1.5">주의·대기</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24 flex items-end p-3" style="background:#EF4444"><span class="text-white text-[11px]">Aa</span></div><div class="p-3"><p class="text-xs font-semibold">Danger · 위험</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#EF4444</p><p class="text-[11px] text-[#6A6680] mt-1.5">삭제·오류</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24 flex items-end p-3" style="background:#6C5CE7"><span class="text-white text-[11px]">Aa</span></div><div class="p-3"><p class="text-xs font-semibold">Info · 정보</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#6C5CE7</p><p class="text-[11px] text-[#6A6680] mt-1.5">정보 배너(primary)</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24" style="background:#6C5CE7;box-shadow:inset 0 0 0 3px rgba(108,92,231,.3)"></div><div class="p-3"><p class="text-xs font-semibold">Ring · 포커스링</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#6C5CE7</p><p class="text-[11px] text-[#6A6680] mt-1.5">포커스 링(primary)</p></div></div>
+    </div>
+  </section>
+
+  <!-- Pastel gradients -->
+  <section class="mb-12">
+    <h2 class="text-lg font-semibold tracking-tight mb-4">파스텔 그라데이션 톤 <span class="text-sm font-normal text-[#6A6680]">· 배경 메시 + 강조 그라데이션</span></h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24" style="background:linear-gradient(135deg,#fff,rgba(124,108,255,.5))"></div><div class="p-3"><p class="text-xs font-semibold">라벤더</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#7C6CFF · 12%</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24" style="background:linear-gradient(135deg,#fff,rgba(45,212,191,.5))"></div><div class="p-3"><p class="text-xs font-semibold">민트</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#2DD4BF · 14%</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24" style="background:linear-gradient(135deg,#fff,rgba(255,145,200,.5))"></div><div class="p-3"><p class="text-xs font-semibold">핑크</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#FF91C8 · 12%</p></div></div>
+      <div class="rounded-[5px] border border-[#E8E5F3] bg-white overflow-hidden"><div class="h-24" style="background:linear-gradient(100deg,#6C5CE7,#14B8A6)"></div><div class="p-3"><p class="text-xs font-semibold">강조 그라데이션</p><p class="mono text-[11px] text-[#6A6680] mt-0.5">#6C5CE7 → #14B8A6</p></div></div>
+    </div>
+  </section>
+
+  <!-- Preview -->
+  <section class="mb-12">
+    <h2 class="text-lg font-semibold tracking-tight mb-4">조합 미리보기</h2>
+    <div class="rounded-[5px] border border-[#E8E5F3] overflow-hidden">
+      <div class="flex h-16">
+        <div style="background:#FFFFFF;flex:4;box-shadow:inset 0 0 0 1px #E8E5F3"></div>
+        <div style="background:#6C5CE7;flex:2"></div>
+        <div style="background:#0F766E;flex:1"></div>
+        <div style="background:#1A1726;flex:1.5"></div>
+        <div style="background:#F4F2FF;flex:1.5"></div>
+      </div>
+      <div class="bg-white p-5 flex flex-wrap items-center gap-3">
+        <button class="rounded-[5px] text-white text-sm font-semibold px-5 py-2.5" style="background:#6C5CE7">주요 액션</button>
+        <button class="rounded-[5px] border border-[#E8E5F3] bg-white text-[#1A1726] text-sm font-semibold px-5 py-2.5">보조</button>
+        <span class="rounded-full text-xs font-semibold px-3 py-1" style="background:#F4F2FF;color:#6C5CE7">배지</span>
+        <span class="rounded-full text-xs font-semibold px-3 py-1" style="background:#10B9811f;color:#10B981">성공</span>
+        <span class="rounded-full text-xs font-semibold px-3 py-1" style="background:#F59E0B1f;color:#B45309">경고</span>
+        <span class="rounded-full text-xs font-semibold px-3 py-1" style="background:#EF44441f;color:#EF4444">위험</span>
+        <span class="text-sm font-extrabold gradient-text">AI로 매칭</span>
+        <span class="text-xs font-semibold uppercase tracking-[0.18em]" style="color:#0F766E">Proposal</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tokens -->
+  <section>
+    <h2 class="text-lg font-semibold tracking-tight mb-4">globals.css 토큰</h2>
+    <pre class="rounded-[5px] bg-[#1A1726] text-[#EDEAF6] text-xs p-4 overflow-x-auto mono">:root {
+  /* 중립 */
+  --bg: #FFFFFF;        /* + 파스텔 그라데이션 메시 */
+  --surface: #FFFFFF;
+  --soft: #F4F2FF;
+  --line: #E8E5F3;
+  --muted: #6A6680;
+  --ink: #1A1726;
+  /* 브랜드 */
+  --primary: #6C5CE7;
+  --primary-hover: #5A4AD6;
+  --primary-foreground: #FFFFFF;
+  --accent: #0F766E;
+  --ring: #6C5CE7;
+  /* 기능색 (의미 고정) */
+  --success: #10B981;
+  --warning: #F59E0B;
+  --destructive: #EF4444;
+  /* 오버레이 */
+  --overlay: rgba(0,0,0,0.4);
+}</pre>
+  </section>
+</div>
+</body>
+</html>

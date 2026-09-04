@@ -1,0 +1,40 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]: 마
+      - generic [ref=f2e5]: 마음결
+    - navigation [ref=f2e6]:
+      - link "이용자 앱" [ref=f2e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f2e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f2e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f2e22]
+  - main [ref=f2e27]:
+    - generic [ref=f2e388]:
+      - generic [ref=f2e389]: 9:41
+      - generic [ref=f2e696]:
+        - generic [ref=f2e697]:
+          - paragraph [ref=f2e698]: 재진 상담 · 15분
+          - generic [ref=f2e699]: 김
+          - paragraph [ref=f2e701]: 김서윤
+          - paragraph [ref=f2e702]: 마음결정신건강의학과의원
+          - generic [ref=f2e725]:
+            - generic [ref=f2e726]: 남은 시간
+            - generic [ref=f2e727]: 04:53
+        - generic [ref=f2e707]:
+          - button "음소거" [ref=f2e708]
+          - button "상담 종료" [ref=f2e712]
+          - button "스피커" [pressed] [ref=f2e717]
+        - generic [ref=f2e729]:
+          - paragraph [ref=f2e731]: 상담 종료 5분 전입니다
+          - paragraph [ref=f2e732]: 지금 연장하면 통화를 끊지 않고 5분을 더 사용할 수 있습니다.
+          - generic [ref=f2e733]:
+            - generic [ref=f2e734]: 5분 연장
+            - generic [ref=f2e735]: 12,000원
+          - generic [ref=f2e736]:
+            - button "괜찮아요" [ref=f2e737]
+            - button "5분 연장" [ref=f2e738]
+  - button "Open Next.js Dev Tools" [ref=f2e316] [cursor=pointer]
+  - alert [ref=f2e347]

@@ -1,0 +1,88 @@
+- generic [active] [ref=f13e1]:
+  - banner [ref=f13e2]:
+    - generic [ref=f13e3]:
+      - generic [ref=f13e4]: 마
+      - generic [ref=f13e5]: 마음결
+    - navigation [ref=f13e6]:
+      - link "이용자 앱" [ref=f13e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f13e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f13e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f13e22]
+  - main [ref=f13e27]:
+    - generic [ref=f13e28]:
+      - complementary [ref=f13e29]:
+        - generic [ref=f13e30]:
+          - generic [ref=f13e31]: 김
+          - generic [ref=f13e32]:
+            - generic [ref=f13e33]: 김서윤 원장
+            - generic [ref=f13e34]: 마음결정신건강의학과의원
+        - navigation [ref=f13e35]:
+          - link "오늘 일정" [ref=f13e36] [cursor=pointer]:
+            - /url: /doctor
+          - link "예약 관리" [ref=f13e42] [cursor=pointer]:
+            - /url: /doctor/schedule
+          - link "상담 진행" [ref=f13e46] [cursor=pointer]:
+            - /url: /doctor/consult
+          - link "처방전 발급" [ref=f13e51] [cursor=pointer]:
+            - /url: /doctor/prescribe
+          - link "환자 상담 이력" [ref=f13e56] [cursor=pointer]:
+            - /url: /doctor/patients
+      - generic [ref=f13e63]:
+        - generic [ref=f13e65]:
+          - heading "환자 상담 이력" [level=1] [ref=f13e66]
+          - paragraph [ref=f13e67]: 내가 진행한 상담 건만 조회됩니다 · 환자 4명
+        - generic [ref=f13e68]:
+          - generic [ref=f13e69]:
+            - textbox "환자 이름" [ref=f13e75]
+            - list [ref=f13e76]:
+              - listitem [ref=f13e77]:
+                - button "서예린 22세 9월 1일 (화) 상담 1회" [ref=f13e78]:
+                  - generic [ref=f13e79]:
+                    - generic [ref=f13e80]: 서예린
+                    - generic [ref=f13e81]: 22세
+                    - generic [ref=f13e82]: 9월 1일 (화)
+                  - generic [ref=f13e83]: 상담 1회
+              - listitem [ref=f13e85]:
+                - button "윤가영 31세 8월 31일 (월) 상담 2회 재진 1" [ref=f13e86]:
+                  - generic [ref=f13e87]:
+                    - generic [ref=f13e88]: 윤가영
+                    - generic [ref=f13e89]: 31세
+                    - generic [ref=f13e90]: 8월 31일 (월)
+                  - generic [ref=f13e91]:
+                    - generic [ref=f13e92]: 상담 2회
+                    - generic [ref=f13e93]: 재진 1
+              - listitem [ref=f13e94]:
+                - button "조민석 27세 8월 31일 (월) 상담 1회" [ref=f13e95]:
+                  - generic [ref=f13e96]:
+                    - generic [ref=f13e97]: 조민석
+                    - generic [ref=f13e98]: 27세
+                    - generic [ref=f13e99]: 8월 31일 (월)
+                  - generic [ref=f13e100]: 상담 1회
+              - listitem [ref=f13e102]:
+                - button "한도윤 44세 8월 31일 (월) 상담 1회 재진 1" [ref=f13e103]:
+                  - generic [ref=f13e104]:
+                    - generic [ref=f13e105]: 한도윤
+                    - generic [ref=f13e106]: 44세
+                    - generic [ref=f13e107]: 8월 31일 (월)
+                  - generic [ref=f13e108]:
+                    - generic [ref=f13e109]: 상담 1회
+                    - generic [ref=f13e110]: 재진 1
+          - generic [ref=f13e111]:
+            - heading "서예린님 상담 기록" [level=2] [ref=f13e113]
+            - list [ref=f13e114]:
+              - listitem [ref=f13e115]:
+                - generic [ref=f13e116]:
+                  - generic [ref=f13e117]: 초진
+                  - generic [ref=f13e118]: 9월 1일 (화) 11:00
+                  - generic [ref=f13e119]: 30분
+                  - generic [ref=f13e120]: 요청
+                  - generic [ref=f13e121]: 66,000원
+                - generic [ref=f13e122]:
+                  - generic [ref=f13e123]: 갑자기 심장이 빨리 뛴다
+                  - generic [ref=f13e124]: 이유 없이 가슴이 답답하다
+                  - generic [ref=f13e125]: 복용 중인 약 없음
+  - button "Open Next.js Dev Tools" [ref=f13e131] [cursor=pointer]
+  - alert [ref=f13e135]

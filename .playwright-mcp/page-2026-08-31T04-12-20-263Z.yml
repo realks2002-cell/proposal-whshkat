@@ -1,0 +1,45 @@
+- generic [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]: 마
+      - generic [ref=f2e5]: 마음결
+    - navigation [ref=f2e6]:
+      - link "이용자 앱" [ref=f2e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f2e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f2e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f2e22]
+  - main [ref=f2e27]:
+    - generic [ref=f2e388]:
+      - generic [ref=f2e389]: 9:41
+      - generic [ref=f2e400]:
+        - generic [ref=f2e669]:
+          - generic [ref=f2e670]: 내 진료
+          - generic [ref=f2e673]:
+            - generic [ref=f2e674]: 윤
+            - generic [ref=f2e675]:
+              - paragraph [ref=f2e676]: 윤가영
+              - paragraph [ref=f2e677]: 상담 2회 · 예정 1건
+          - generic [ref=f2e678]:
+            - button "예약" [ref=f2e679]
+            - button "완료" [ref=f2e681]
+            - button "결제" [ref=f2e682]
+          - generic [ref=f2e684]:
+            - generic [ref=f2e685]:
+              - generic [ref=f2e686]: 김서윤
+              - generic [ref=f2e687]: 예약 확정
+            - paragraph [ref=f2e688]: 마음결정신건강의학과의원
+            - generic [ref=f2e689]:
+              - generic [ref=f2e690]: 8월 31일 (월) 14:00
+              - generic [ref=f2e691]: 재진 15분
+              - generic [ref=f2e692]: 38,000원
+            - button "상담 연결" [ref=f2e693]
+        - navigation [ref=f2e656]:
+          - button "홈" [ref=f2e657]
+          - button "처방전" [ref=f2e660]
+          - button "약국" [ref=f2e663]
+          - button "내 진료" [active] [ref=f2e666]
+  - button "Open Next.js Dev Tools" [ref=f2e316] [cursor=pointer]
+  - alert [ref=f2e347]

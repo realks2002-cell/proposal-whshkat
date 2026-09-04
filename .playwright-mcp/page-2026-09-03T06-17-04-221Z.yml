@@ -1,0 +1,148 @@
+- generic [active] [ref=f32e1]:
+  - generic [ref=f32e2]:
+    - complementary [ref=f32e3]:
+      - generic [ref=f32e4]:
+        - generic [ref=f32e11]:
+          - paragraph [ref=f32e12]: DUST MONITOR
+          - paragraph [ref=f32e13]: ROAD PM SENSING
+        - generic [ref=f32e14]:
+          - paragraph [ref=f32e15]: Device
+          - generic [ref=f32e16]:
+            - combobox "장치 선택" [ref=f32e17]:
+              - option "RD-001 · 강남대로" [selected]
+              - option "RD-002 · 올림픽대로"
+              - option "RD-003 · 세종대로"
+              - option "RD-004 · 본사 성능시험실"
+            - generic: ▼
+          - generic [ref=f32e18]:
+            - generic [ref=f32e19]: 정상
+            - generic [ref=f32e21]: 주기 10초
+        - navigation [ref=f32e22]:
+          - paragraph [ref=f32e23]: Monitoring
+          - list [ref=f32e24]:
+            - listitem [ref=f32e25]:
+              - link "실시간 모니터링" [ref=f32e26] [cursor=pointer]:
+                - /url: /demo
+            - listitem [ref=f32e30]:
+              - link "장치 목록" [ref=f32e31] [cursor=pointer]:
+                - /url: /demo/devices
+            - listitem [ref=f32e36]:
+              - link "로우 데이터" [ref=f32e37] [cursor=pointer]:
+                - /url: /demo/data
+            - listitem [ref=f32e42]:
+              - link "결측·재전송" [ref=f32e43] [cursor=pointer]:
+                - /url: /demo/gaps
+            - listitem [ref=f32e49]:
+              - link "장치 설정" [ref=f32e50] [cursor=pointer]:
+                - /url: /demo/settings
+        - generic [ref=f32e55]:
+          - paragraph [ref=f32e56]: Ingest Engine
+          - generic [ref=f32e57]:
+            - generic [ref=f32e58]:
+              - generic [ref=f32e59]: 가동 중
+              - generic [ref=f32e61]: MQTT
+            - generic [ref=f32e68]:
+              - generic [ref=f32e69]:
+                - term [ref=f32e70]: 오늘 적재
+                - definition [ref=f32e71]: —행
+              - generic [ref=f32e72]:
+                - term [ref=f32e73]: 큐 지연
+                - definition [ref=f32e74]: 0.4s
+    - generic [ref=f32e75]:
+      - banner [ref=f32e76]:
+        - generic [ref=f32e77]:
+          - generic [ref=f32e78]: RD-001 · 강남대로
+          - generic [ref=f32e79]: 서울 서초구 강남대로 402 · 중앙분리대 스탠드
+        - generic [ref=f32e80]:
+          - generic [ref=f32e81]: PM1.0 · PM2.5 · PM10 · 온도 · 습도
+          - generic [ref=f32e82]: "--:--:--"
+      - main [ref=f32e83]:
+        - generic [ref=f32e84]:
+          - generic [ref=f32e85]:
+            - generic [ref=f32e86]:
+              - heading "로우 데이터 조회" [level=1] [ref=f32e87]
+              - generic [ref=f32e88]: 원본 10초 · 0행
+            - button "CSV 다운로드" [disabled] [ref=f32e90]
+          - generic [ref=f32e94]:
+            - heading "조회 조건" [level=2] [ref=f32e100]
+            - generic [ref=f32e101]:
+              - generic [ref=f32e102]:
+                - generic [ref=f32e103]:
+                  - generic [ref=f32e104]: 기간 시작
+                  - textbox "기간 시작" [ref=f32e105]
+                - generic [ref=f32e106]:
+                  - generic [ref=f32e107]: 기간 종료
+                  - textbox "기간 종료 최대 7일 범위" [ref=f32e108]
+                  - generic [ref=f32e109]: 최대 7일 범위
+                - generic [ref=f32e110]:
+                  - generic [ref=f32e111]: 장치
+                  - combobox "장치" [ref=f32e112]:
+                    - option "RD-001 · 강남대로" [selected]
+                    - option "RD-002 · 올림픽대로"
+                    - option "RD-003 · 세종대로"
+                    - option "RD-004 · 본사 성능시험실"
+                - generic [ref=f32e113]:
+                  - generic [ref=f32e114]: 집계 단위
+                  - generic [ref=f32e115]:
+                    - button "집계 단위 1분 10분 1시간" [ref=f32e116]: 원본 10초
+                    - button "1분" [ref=f32e117]
+                    - button "10분" [ref=f32e118]
+                    - button "1시간" [ref=f32e119]
+              - generic [ref=f32e120]:
+                - generic [ref=f32e121]: Metrics
+                - generic [ref=f32e122] [cursor=pointer]:
+                  - checkbox "PM1.0" [checked] [ref=f32e123]
+                  - text: PM1.0
+                - generic [ref=f32e124] [cursor=pointer]:
+                  - checkbox "PM2.5" [checked] [ref=f32e125]
+                  - text: PM2.5
+                - generic [ref=f32e126] [cursor=pointer]:
+                  - checkbox "PM10" [checked] [ref=f32e127]
+                  - text: PM10
+                - generic [ref=f32e128] [cursor=pointer]:
+                  - checkbox "온도" [checked] [ref=f32e129]
+                  - text: 온도
+                - generic [ref=f32e130] [cursor=pointer]:
+                  - checkbox "습도" [checked] [ref=f32e131]
+                  - text: 습도
+          - generic [ref=f32e132]:
+            - generic [ref=f32e133]:
+              - generic [ref=f32e137]:
+                - heading "측정 이력" [level=2] [ref=f32e138]
+                - paragraph [ref=f32e139]: 원본 10초 기준 · 총 0행
+              - generic [ref=f32e141]:
+                - button "이전 페이지" [disabled] [ref=f32e142]
+                - generic [ref=f32e145]: 1 / 1
+                - button "다음 페이지" [disabled] [ref=f32e146]
+            - generic [ref=f32e149]:
+              - table [ref=f32e151]:
+                - rowgroup [ref=f32e152]:
+                  - row [ref=f32e153]:
+                    - columnheader "측정 시각" [ref=f32e154]
+                    - columnheader "장치" [ref=f32e155]
+                    - columnheader "PM1.0㎍/m³" [ref=f32e156]
+                    - columnheader "PM2.5㎍/m³" [ref=f32e157]
+                    - columnheader "PM10㎍/m³" [ref=f32e158]
+                    - columnheader "온도℃" [ref=f32e159]
+                    - columnheader "습도%" [ref=f32e160]
+                - rowgroup [ref=f32e161]:
+                  - row [ref=f32e162]:
+                    - cell [ref=f32e163]
+                  - row [ref=f32e165]:
+                    - cell [ref=f32e166]
+                  - row [ref=f32e168]:
+                    - cell [ref=f32e169]
+                  - row [ref=f32e171]:
+                    - cell [ref=f32e172]
+                  - row [ref=f32e174]:
+                    - cell [ref=f32e175]
+                  - row [ref=f32e177]:
+                    - cell [ref=f32e178]
+                  - row [ref=f32e180]:
+                    - cell [ref=f32e181]
+                  - row [ref=f32e183]:
+                    - cell [ref=f32e184]
+              - generic [ref=f32e186]:
+                - generic [ref=f32e187]: 0행
+                - generic [ref=f32e188]: CSV 예상 용량 약 1 KB
+  - button "Open Next.js Dev Tools" [ref=f32e194] [cursor=pointer]

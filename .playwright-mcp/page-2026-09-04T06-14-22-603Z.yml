@@ -1,0 +1,345 @@
+- generic [active] [ref=f61e1]:
+  - generic [ref=f61e2]:
+    - complementary [ref=f61e3]:
+      - generic [ref=f61e4]:
+        - generic [ref=f61e5]: DS
+        - generic [ref=f61e6]:
+          - generic [ref=f61e7]: 대성기계
+          - generic [ref=f61e8]: 통합 운영 시스템
+      - navigation [ref=f61e9]:
+        - generic [ref=f61e10]:
+          - generic [ref=f61e11]: 운영
+          - list [ref=f61e12]:
+            - listitem [ref=f61e13]:
+              - link "대시보드" [ref=f61e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f61e21]:
+              - link "주문 접수" [ref=f61e22] [cursor=pointer]:
+                - /url: /orders/new
+            - listitem [ref=f61e28]:
+              - link "주문 목록" [ref=f61e29] [cursor=pointer]:
+                - /url: /orders
+            - listitem [ref=f61e34]:
+              - link "출고·발송 7" [ref=f61e35] [cursor=pointer]:
+                - /url: /shipping
+                - generic [ref=f61e41]: 출고·발송
+                - generic [ref=f61e42]: "7"
+        - generic [ref=f61e43]:
+          - generic [ref=f61e44]: 재고 · 마스터
+          - list [ref=f61e45]:
+            - listitem [ref=f61e46]:
+              - link "재고 7" [ref=f61e47] [cursor=pointer]:
+                - /url: /inventory
+                - generic [ref=f61e58]: 재고
+                - generic [ref=f61e59]: "7"
+            - listitem [ref=f61e60]:
+              - link "품목·단가" [ref=f61e61] [cursor=pointer]:
+                - /url: /items
+            - listitem [ref=f61e67]:
+              - link "거래처" [ref=f61e68] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=f61e75]:
+          - generic [ref=f61e76]: 문서 · 분석
+          - list [ref=f61e77]:
+            - listitem [ref=f61e78]:
+              - link "견적서·거래명세서" [ref=f61e79] [cursor=pointer]:
+                - /url: /documents
+            - listitem [ref=f61e84]:
+              - link "집계" [ref=f61e85] [cursor=pointer]:
+                - /url: /reports
+      - button "데이터 초기화" [ref=f61e90]
+    - generic [ref=f61e94]:
+      - banner [ref=f61e95]:
+        - generic [ref=f61e96]: 2026.09.04
+        - generic [ref=f61e99]: 2026년 9월 마감 진행중
+        - generic [ref=f61e100]:
+          - textbox "주문번호 · 거래처 · 품번 검색" [ref=f61e102]
+          - button "알림" [ref=f61e103]
+          - generic [ref=f61e108]:
+            - generic [ref=f61e109]: 김
+            - generic [ref=f61e110]:
+              - generic [ref=f61e111]: 김영수
+              - generic [ref=f61e112]: 영업관리팀
+      - main [ref=f61e113]:
+        - generic [ref=f61e114]:
+          - generic [ref=f61e116]:
+            - heading "거래처" [level=1] [ref=f61e117]
+            - generic [ref=f61e118]: 10곳 · 미수금 합계 ₩32,380,000
+          - generic [ref=f61e119]:
+            - generic [ref=f61e120]:
+              - generic [ref=f61e123]:
+                - textbox "거래처명 · 코드 · 담당자 · 전화번호" [ref=f61e125]
+                - combobox [ref=f61e126] [cursor=pointer]:
+                  - option "전체 등급" [selected]
+                  - option "A등급"
+                  - option "B등급"
+                  - option "C등급"
+              - generic [ref=f61e127]:
+                - generic [ref=f61e135]:
+                  - heading "거래처 목록" [level=2] [ref=f61e136]
+                  - generic [ref=f61e137]: 10곳
+                - table [ref=f61e140]:
+                  - rowgroup [ref=f61e141]:
+                    - row [ref=f61e142]:
+                      - columnheader "코드" [ref=f61e143]
+                      - columnheader "거래처명" [ref=f61e144]
+                      - columnheader "담당자" [ref=f61e145]
+                      - columnheader "연락처" [ref=f61e146]
+                      - columnheader "등급" [ref=f61e147]
+                      - columnheader "누적 매출" [ref=f61e148]
+                      - columnheader "미수금" [ref=f61e149]
+                  - rowgroup [ref=f61e150]:
+                    - row [ref=f61e151] [cursor=pointer]:
+                      - cell "CU-1024" [ref=f61e152]
+                      - cell "한신정밀공업" [ref=f61e153]
+                      - cell "김성호 과장" [ref=f61e154]
+                      - cell "031-433-7182" [ref=f61e155]
+                      - cell "A" [ref=f61e156]
+                      - cell "5,616,800" [ref=f61e157]
+                      - cell "4,180,000" [ref=f61e158]
+                    - row [ref=f61e159] [cursor=pointer]:
+                      - cell "CU-1031" [ref=f61e160]
+                      - cell "대원테크" [ref=f61e161]
+                      - cell "박정민 대리" [ref=f61e162]
+                      - cell "032-812-4460" [ref=f61e163]
+                      - cell "B" [ref=f61e164]
+                      - cell "2,617,500" [ref=f61e165]
+                      - cell "0" [ref=f61e166]
+                    - row [ref=f61e167] [cursor=pointer]:
+                      - cell "CU-1042" [ref=f61e168]
+                      - cell "삼진기공" [ref=f61e169]
+                      - cell "이재호 부장" [ref=f61e170]
+                      - cell "055-337-9021" [ref=f61e171]
+                      - cell "A" [ref=f61e172]
+                      - cell "3,600,400" [ref=f61e173]
+                      - cell "12,750,000" [ref=f61e174]
+                    - row [ref=f61e175] [cursor=pointer]:
+                      - cell "CU-1055" [ref=f61e176]
+                      - cell "유성정공" [ref=f61e177]
+                      - cell "최민석 과장" [ref=f61e178]
+                      - cell "031-491-2288" [ref=f61e179]
+                      - cell "B" [ref=f61e180]
+                      - cell "1,427,000" [ref=f61e181]
+                      - cell "1,980,000" [ref=f61e182]
+                    - row [ref=f61e183] [cursor=pointer]:
+                      - cell "CU-1063" [ref=f61e184]
+                      - cell "동일산업기계" [ref=f61e185]
+                      - cell "강태우 대리" [ref=f61e186]
+                      - cell "043-264-1170" [ref=f61e187]
+                      - cell "C" [ref=f61e188]
+                      - cell "1,219,100" [ref=f61e189]
+                      - cell "640,000" [ref=f61e190]
+                    - row [ref=f61e191] [cursor=pointer]:
+                      - cell "CU-1078" [ref=f61e192]
+                      - cell "태광메탈" [ref=f61e193]
+                      - cell "노현우 차장" [ref=f61e194]
+                      - cell "051-317-6640" [ref=f61e195]
+                      - cell "B" [ref=f61e196]
+                      - cell "2,552,200" [ref=f61e197]
+                      - cell "3,420,000" [ref=f61e198]
+                    - row [ref=f61e199] [cursor=pointer]:
+                      - cell "CU-1090" [ref=f61e200]
+                      - cell "신흥특수강" [ref=f61e201]
+                      - cell "임동규 과장" [ref=f61e202]
+                      - cell "063-465-3312" [ref=f61e203]
+                      - cell "C" [ref=f61e204]
+                      - cell "832,800" [ref=f61e205]
+                      - cell "0" [ref=f61e206]
+                    - row [ref=f61e207] [cursor=pointer]:
+                      - cell "CU-1104" [ref=f61e208]
+                      - cell "창성엔지니어링" [ref=f61e209]
+                      - cell "서지훈 대리" [ref=f61e210]
+                      - cell "053-583-2200" [ref=f61e211]
+                      - cell "B" [ref=f61e212]
+                      - cell "1,793,700" [ref=f61e213]
+                      - cell "2,110,000" [ref=f61e214]
+                    - row [ref=f61e215] [cursor=pointer]:
+                      - cell "CU-1117" [ref=f61e216]
+                      - cell "미래정밀" [ref=f61e217]
+                      - cell "황준영 사원" [ref=f61e218]
+                      - cell "031-8043-5510" [ref=f61e219]
+                      - cell "C" [ref=f61e220]
+                      - cell "752,400" [ref=f61e221]
+                      - cell "0" [ref=f61e222]
+                    - row [ref=f61e223] [cursor=pointer]:
+                      - cell "CU-1125" [ref=f61e224]
+                      - cell "대륙기계" [ref=f61e225]
+                      - cell "양세진 부장" [ref=f61e226]
+                      - cell "052-296-7744" [ref=f61e227]
+                      - cell "A" [ref=f61e228]
+                      - cell "2,611,300" [ref=f61e229]
+                      - cell "7,300,000" [ref=f61e230]
+            - generic [ref=f61e231]:
+              - generic [ref=f61e232]:
+                - generic [ref=f61e233]:
+                  - generic [ref=f61e240]:
+                    - heading "한신정밀공업" [level=2] [ref=f61e241]
+                    - generic [ref=f61e242]: CU-1024 · A등급 · 거래 시작 2019-03-11
+                  - link [ref=f61e244] [cursor=pointer]:
+                    - /url: /orders/new
+                    - button "주문 접수" [ref=f61e245]
+                - generic [ref=f61e250]:
+                  - generic [ref=f61e251]:
+                    - generic [ref=f61e252]:
+                      - term [ref=f61e256]: 대표번호
+                      - definition [ref=f61e257]: 031-433-7182
+                    - generic [ref=f61e258]:
+                      - term [ref=f61e263]: 이메일
+                      - definition [ref=f61e264]: sh.kim@hanshin-p.co.kr
+                    - generic [ref=f61e265]:
+                      - term [ref=f61e270]: 주소
+                      - definition [ref=f61e271]: 경기 시흥시 정왕대로 234 시화공단 3바 512
+                  - generic [ref=f61e272]:
+                    - generic [ref=f61e273]:
+                      - generic [ref=f61e274]: 대표자
+                      - generic [ref=f61e275]: 정한신
+                    - generic [ref=f61e276]:
+                      - generic [ref=f61e277]: 담당자
+                      - generic [ref=f61e278]: 김성호 과장
+                    - generic [ref=f61e279]:
+                      - generic [ref=f61e280]: 사업자번호
+                      - generic [ref=f61e281]: 134-81-20517
+                  - generic [ref=f61e282]:
+                    - generic [ref=f61e283]: 보유 기계
+                    - generic [ref=f61e284]: DS-450 자동절단기 2대, DS-220 면취기 1대
+                  - generic [ref=f61e285]:
+                    - generic [ref=f61e286]:
+                      - generic [ref=f61e287]: 누적 주문
+                      - generic [ref=f61e288]: 11건
+                    - generic [ref=f61e289]:
+                      - generic [ref=f61e290]: 누적 매출
+                      - generic [ref=f61e291]: 562만원
+                    - generic [ref=f61e292]:
+                      - generic [ref=f61e293]: 미수금
+                      - generic [ref=f61e297]: 418만원
+              - generic [ref=f61e298]:
+                - generic [ref=f61e305]:
+                  - heading "계약 단가" [level=2] [ref=f61e306]
+                  - generic [ref=f61e307]: 3품목 개별 단가 적용중
+                - table [ref=f61e309]:
+                  - rowgroup [ref=f61e310]:
+                    - row [ref=f61e311]:
+                      - columnheader "품번" [ref=f61e312]
+                      - columnheader "품목" [ref=f61e313]
+                      - columnheader "기준단가" [ref=f61e314]
+                      - columnheader "계약단가" [ref=f61e315]
+                      - columnheader "할인율" [ref=f61e316]
+                  - rowgroup [ref=f61e317]:
+                    - row [ref=f61e318]:
+                      - cell "FL-2100" [ref=f61e319]
+                      - cell "유압 필터 엘리먼트" [ref=f61e320]
+                      - cell "38,000" [ref=f61e321]
+                      - cell "31,500" [ref=f61e322]
+                      - cell "17%" [ref=f61e323]
+                    - row [ref=f61e324]:
+                      - cell "FL-2200" [ref=f61e325]
+                      - cell "리턴 필터 엘리먼트" [ref=f61e326]
+                      - cell "29,000" [ref=f61e327]
+                      - cell "24,000" [ref=f61e328]
+                      - cell "17%" [ref=f61e329]
+                    - row [ref=f61e330]:
+                      - cell "CT-4400" [ref=f61e331]
+                      - cell "초경 커터날" [ref=f61e332]
+                      - cell "187,000" [ref=f61e333]
+                      - cell "158,000" [ref=f61e334]
+                      - cell "16%" [ref=f61e335]
+              - generic [ref=f61e336]:
+                - generic [ref=f61e344]:
+                  - heading "주요 주문 품목" [level=2] [ref=f61e345]
+                  - generic [ref=f61e346]: 누적 금액 상위 5
+                - table [ref=f61e348]:
+                  - rowgroup [ref=f61e349]:
+                    - row [ref=f61e350]:
+                      - columnheader "품번" [ref=f61e351]
+                      - columnheader "품목" [ref=f61e352]
+                      - columnheader "누적 수량" [ref=f61e353]
+                      - columnheader "누적 금액" [ref=f61e354]
+                  - rowgroup [ref=f61e355]:
+                    - row [ref=f61e356]:
+                      - cell "GR-8210" [ref=f61e357]
+                      - cell "유압작동유" [ref=f61e358]
+                      - cell "20" [ref=f61e359]
+                      - cell "1,196,000" [ref=f61e360]
+                    - row [ref=f61e361]:
+                      - cell "CT-4400" [ref=f61e362]
+                      - cell "초경 커터날" [ref=f61e363]
+                      - cell "5" [ref=f61e364]
+                      - cell "790,000" [ref=f61e365]
+                    - row [ref=f61e366]:
+                      - cell "PK-1100" [ref=f61e367]
+                      - cell "실린더 패킹 세트" [ref=f61e368]
+                      - cell "12" [ref=f61e369]
+                      - cell "675,600" [ref=f61e370]
+                    - row [ref=f61e371]:
+                      - cell "FL-2310" [ref=f61e372]
+                      - cell "에어 라인 필터" [ref=f61e373]
+                      - cell "14" [ref=f61e374]
+                      - cell "541,800" [ref=f61e375]
+                    - row [ref=f61e376]:
+                      - cell "HH-7001" [ref=f61e377]
+                      - cell "유압호스 ASSY" [ref=f61e378]
+                      - cell "11" [ref=f61e379]
+                      - cell "503,800" [ref=f61e380]
+              - generic [ref=f61e381]:
+                - generic [ref=f61e389]:
+                  - heading "거래 이력" [level=2] [ref=f61e390]
+                  - generic [ref=f61e391]: 최근 10건
+                - table [ref=f61e393]:
+                  - rowgroup [ref=f61e394]:
+                    - row [ref=f61e395]:
+                      - columnheader "주문번호" [ref=f61e396]
+                      - columnheader "일자" [ref=f61e397]
+                      - columnheader "합계" [ref=f61e398]
+                      - columnheader "상태" [ref=f61e399]
+                  - rowgroup [ref=f61e400]:
+                    - row [ref=f61e401]:
+                      - cell "SO-202609-056" [ref=f61e402]
+                      - cell "2026-09-04" [ref=f61e403]
+                      - cell "61,050" [ref=f61e404]
+                      - cell "출고완료" [ref=f61e405]
+                    - row [ref=f61e407]:
+                      - cell "SO-202609-051" [ref=f61e408]
+                      - cell "2026-09-02" [ref=f61e409]
+                      - cell "864,490" [ref=f61e410]
+                      - cell "출고대기" [ref=f61e411]
+                    - row [ref=f61e413]:
+                      - cell "SO-202608-041" [ref=f61e414]
+                      - cell "2026-08-28" [ref=f61e415]
+                      - cell "1,202,740" [ref=f61e416]
+                      - cell "출고완료" [ref=f61e417]
+                    - row [ref=f61e419]:
+                      - cell "SO-202608-037" [ref=f61e420]
+                      - cell "2026-08-06" [ref=f61e421]
+                      - cell "185,900" [ref=f61e422]
+                      - cell "출고완료" [ref=f61e423]
+                    - row [ref=f61e425]:
+                      - cell "SO-202608-031" [ref=f61e426]
+                      - cell "2026-08-03" [ref=f61e427]
+                      - cell "313,170" [ref=f61e428]
+                      - cell "출고완료" [ref=f61e429]
+                    - row [ref=f61e431]:
+                      - cell "SO-202607-018" [ref=f61e432]
+                      - cell "2026-07-29" [ref=f61e433]
+                      - cell "491,920" [ref=f61e434]
+                      - cell "출고완료" [ref=f61e435]
+                    - row [ref=f61e437]:
+                      - cell "SO-202607-024" [ref=f61e438]
+                      - cell "2026-07-15" [ref=f61e439]
+                      - cell "377,740" [ref=f61e440]
+                      - cell "출고완료" [ref=f61e441]
+                    - row [ref=f61e443]:
+                      - cell "SO-202607-017" [ref=f61e444]
+                      - cell "2026-07-08" [ref=f61e445]
+                      - cell "1,048,850" [ref=f61e446]
+                      - cell "출고완료" [ref=f61e447]
+                    - row [ref=f61e449]:
+                      - cell "SO-202607-028" [ref=f61e450]
+                      - cell "2026-07-03" [ref=f61e451]
+                      - cell "1,024,980" [ref=f61e452]
+                      - cell "출고완료" [ref=f61e453]
+                    - row [ref=f61e455]:
+                      - cell "SO-202606-002" [ref=f61e456]
+                      - cell "2026-06-27" [ref=f61e457]
+                      - cell "343,200" [ref=f61e458]
+                      - cell "출고완료" [ref=f61e459]
+  - alert [ref=f61e461]

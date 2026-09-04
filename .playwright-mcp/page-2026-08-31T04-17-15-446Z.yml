@@ -1,0 +1,47 @@
+- generic [active] [ref=f15e1]:
+  - banner [ref=f15e2]:
+    - generic [ref=f15e3]:
+      - generic [ref=f15e4]: 마
+      - generic [ref=f15e5]: 마음결
+    - navigation [ref=f15e6]:
+      - link "이용자 앱" [ref=f15e7] [cursor=pointer]:
+        - /url: /
+      - link "의사 웹" [ref=f15e11] [cursor=pointer]:
+        - /url: /doctor
+      - link "관리자" [ref=f15e17] [cursor=pointer]:
+        - /url: /admin
+    - button "초기화" [ref=f15e22]
+  - main [ref=f15e27]:
+    - generic [ref=f15e30]:
+      - generic [ref=f15e31]: 9:41
+      - generic [ref=f15e368]:
+        - generic [ref=f15e369]:
+          - button "뒤로" [ref=f15e370]
+          - generic [ref=f15e373]: 후기 작성
+        - generic [ref=f15e374]:
+          - generic [ref=f15e375]:
+            - generic [ref=f15e376]: 박
+            - paragraph [ref=f15e377]: 박준호
+            - paragraph [ref=f15e378]: 7월 28일 (화) · 초진 30분
+            - generic [ref=f15e379]:
+              - button "1점" [ref=f15e380]
+              - button "2점" [ref=f15e383]
+              - button "3점" [ref=f15e386]
+              - button "4점" [ref=f15e389]
+              - button "5점" [ref=f15e392]
+            - paragraph
+          - generic [ref=f15e395]:
+            - heading "어떤 점이 좋았나요" [level=2] [ref=f15e396]
+            - generic [ref=f15e397]:
+              - button "말을 끝까지 들어줬어요" [ref=f15e398]
+              - button "설명이 이해하기 쉬웠어요" [ref=f15e399]
+              - button "약을 강요하지 않았어요" [ref=f15e400]
+              - button "시간이 충분했어요" [ref=f15e401]
+              - button "정시에 연결됐어요" [ref=f15e402]
+          - generic [ref=f15e403]:
+            - heading "상담은 어떠셨나요" [level=2] [ref=f15e404]
+            - textbox "다음에 이 선생님을 찾을 분들에게 도움이 될 이야기를 남겨주세요." [ref=f15e405]
+        - generic [ref=f15e406]:
+          - button "별점을 선택해 주세요" [disabled]
+  - button "Open Next.js Dev Tools" [ref=f15e316] [cursor=pointer]
+  - alert [ref=f15e347]

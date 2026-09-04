@@ -1,0 +1,39 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - generic [ref=f2e5]:
+      - heading "이용권 구매" [level=1] [ref=f2e6]
+      - paragraph [ref=f2e7]: 한 번 결제로 전편을 잠금 해제하세요.
+      - generic [ref=f2e8]:
+        - generic [ref=f2e14]:
+          - paragraph [ref=f2e15]: 달을 삼킨 밤 · 전편 이용권
+          - paragraph [ref=f2e16]: 유료 회차 전체를 무제한으로 열람할 수 있어요.
+        - generic [ref=f2e17]:
+          - generic [ref=f2e18]: 유료 회차 전체 무제한 열람
+          - generic [ref=f2e21]: 삽화 · 앰비언트 사운드 풀 감상
+          - generic [ref=f2e24]: 밑줄 · 이어보기 기기 간 유지
+      - generic [ref=f2e27]:
+        - generic [ref=f2e28]:
+          - generic [ref=f2e29]: 정가
+          - generic [ref=f2e30]: 5,500원
+        - generic [ref=f2e31]:
+          - generic [ref=f2e32]:
+            - text: 결제 금액
+            - generic [ref=f2e33]: 29% 할인
+          - generic [ref=f2e34]: 3,900원
+      - generic [ref=f2e35]:
+        - generic [ref=f2e38]: 신용/체크카드
+        - generic [ref=f2e39]: 안전결제
+      - button "3,900원 결제하기" [ref=f2e43]
+      - paragraph [ref=f2e47]: 데모 화면입니다 · 실제 결제는 이루어지지 않아요
+    - navigation [ref=f2e48]:
+      - generic [ref=f2e49]:
+        - link "홈" [ref=f2e50] [cursor=pointer]:
+          - /url: /
+        - link "뷰어" [ref=f2e54] [cursor=pointer]:
+          - /url: /viewer/ep-2
+        - link "이용권" [ref=f2e57] [cursor=pointer]:
+          - /url: /payment
+        - link "마이" [ref=f2e60] [cursor=pointer]:
+          - /url: /mypage
+  - button "Open Next.js Dev Tools" [ref=f2e69] [cursor=pointer]
+  - alert [ref=f2e73]

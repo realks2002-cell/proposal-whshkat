@@ -22,6 +22,21 @@
   --violet-200: #ddd6fe;
 }
 
+@keyframes pathDriftA {
+  from { transform: translate3d(-2%, 0, 0); }
+  to   { transform: translate3d(2%, -1%, 0); }
+}
+@keyframes pathDriftB {
+  from { transform: translate3d(2%, 0, 0); }
+  to   { transform: translate3d(-2%, 1%, 0); }
+}
+.path-drift-a, .path-drift-b { will-change: transform; backface-visibility: hidden; }
+.path-drift-a { animation: pathDriftA 26s ease-in-out infinite alternate; }
+.path-drift-b { animation: pathDriftB 34s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .path-drift-a, .path-drift-b { animation: none; }
+}
+
 @keyframes aurora {
   from { background-position: 50% 50%, 50% 50%; }
   to { background-position: 350% 50%, 350% 50%; }

@@ -1,0 +1,359 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - complementary [ref=f12e3]:
+      - generic [ref=f12e4]:
+        - generic [ref=f12e5]: CR
+        - generic [ref=f12e6]:
+          - generic [ref=f12e7]: 카로드 모빌리티
+          - generic [ref=f12e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f12e9]:
+        - generic [ref=f12e10]:
+          - generic [ref=f12e11]: 영업
+          - list [ref=f12e12]:
+            - listitem [ref=f12e13]:
+              - link "대시보드" [ref=f12e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f12e21]:
+              - link "고객DB" [ref=f12e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f12e29]:
+              - link "DB 배분 5" [ref=f12e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f12e38]: DB 배분
+                - generic [ref=f12e39]: "5"
+            - listitem [ref=f12e40]:
+              - link "상담 관리 38" [ref=f12e41] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f12e46]: 상담 관리
+                - generic [ref=f12e47]: "38"
+            - listitem [ref=f12e48]:
+              - link "오픈DB 5" [ref=f12e49] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f12e53]: 오픈DB
+                - generic [ref=f12e54]: "5"
+            - listitem [ref=f12e55]:
+              - link "계약·출고" [ref=f12e56] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f12e62]:
+          - generic [ref=f12e63]: 분석 · 설정
+          - list [ref=f12e64]:
+            - listitem [ref=f12e65]:
+              - link "통계" [ref=f12e66] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f12e70]:
+              - link "시스템 관리" [ref=f12e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f12e75]
+    - generic [ref=f12e79]:
+      - banner [ref=f12e80]:
+        - generic [ref=f12e81]: 2026.09.04
+        - generic [ref=f12e84]: 오늘 재통화 38건
+        - generic [ref=f12e85]: 오픈DB 5건
+        - generic [ref=f12e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f12e88]
+          - button "알림" [ref=f12e89]
+          - generic [ref=f12e94]:
+            - generic [ref=f12e95]: 박
+            - combobox "사용자 전환" [ref=f12e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f12e97]: 오픈DB 5/5
+      - main [ref=f12e98]:
+        - generic [ref=f12e100]:
+          - heading "DB 배분" [level=1] [ref=f12e101]
+          - generic [ref=f12e102]: 미배정 5건 · 선택 0건
+        - generic [ref=f12e103]:
+          - generic [ref=f12e104]:
+            - generic [ref=f12e105]:
+              - generic [ref=f12e114]:
+                - heading "미배정 DB" [level=2] [ref=f12e115]
+                - generic [ref=f12e116]: 체크 후 자동배정(순번제) 또는 담당자를 지정해 수동배정
+              - generic [ref=f12e117]:
+                - button "자동배정 (순번제)" [disabled] [ref=f12e118]
+                - combobox [ref=f12e119] [cursor=pointer]:
+                  - option "담당자 선택" [selected]
+                  - option "김도현 · 1팀"
+                  - option "박서준 · 1팀"
+                  - option "이지훈 · 1팀"
+                  - option "최민서 · 1팀"
+                  - option "정유진 · 2팀"
+                  - option "강민혁 · 2팀"
+                  - option "윤채원 · 2팀"
+                - button "수동배정" [disabled] [ref=f12e120]
+            - table [ref=f12e123]:
+              - rowgroup [ref=f12e124]:
+                - row [ref=f12e125]:
+                  - columnheader [ref=f12e126]:
+                    - checkbox "전체 선택" [ref=f12e127] [cursor=pointer]
+                  - columnheader "Lead ID" [ref=f12e128]
+                  - columnheader "고객명" [ref=f12e129]
+                  - columnheader "연락처" [ref=f12e130]
+                  - columnheader "문의차량" [ref=f12e131]
+                  - columnheader "유입매체" [ref=f12e132]
+                  - columnheader "캠페인" [ref=f12e133]
+                  - columnheader "등록일" [ref=f12e134]
+              - rowgroup [ref=f12e135]:
+                - row [ref=f12e136]:
+                  - cell [ref=f12e137]:
+                    - checkbox "황재원 선택" [ref=f12e138] [cursor=pointer]
+                  - cell [ref=f12e139]:
+                    - link "L-2609-59" [ref=f12e140] [cursor=pointer]:
+                      - /url: /leads/L-2609-59
+                  - cell "황재원" [ref=f12e141]
+                  - cell "010-2477-1886" [ref=f12e142]
+                  - cell "제네시스 G80 2.5T" [ref=f12e143]
+                  - cell "Meta" [ref=f12e144]
+                  - cell "메타_무보증리스_리타겟" [ref=f12e145]
+                  - cell "2026-09-04" [ref=f12e146]
+                - row [ref=f12e147]:
+                  - cell [ref=f12e148]:
+                    - checkbox "한도윤 선택" [ref=f12e149] [cursor=pointer]
+                  - cell [ref=f12e150]:
+                    - link "L-2609-44" [ref=f12e151] [cursor=pointer]:
+                      - /url: /leads/L-2609-44
+                  - cell "한도윤" [ref=f12e152]
+                  - cell "010-6061-5629" [ref=f12e153]
+                  - cell "렉서스 ES300h" [ref=f12e154]
+                  - cell "TikTok" [ref=f12e155]
+                  - cell "틱톡_초기비용0_숏폼" [ref=f12e156]
+                  - cell "2026-09-02" [ref=f12e157]
+                - row [ref=f12e158]:
+                  - cell [ref=f12e159]:
+                    - checkbox "권건우 선택" [ref=f12e160] [cursor=pointer]
+                  - cell [ref=f12e161]:
+                    - link "L-2608-61" [ref=f12e162] [cursor=pointer]:
+                      - /url: /leads/L-2608-61
+                  - cell "권건우" [ref=f12e163]
+                  - cell "010-5867-5191" [ref=f12e164]
+                  - cell "기아 셀토스 1.6T" [ref=f12e165]
+                  - cell "Instagram" [ref=f12e166]
+                  - cell "인스타_사회초년생_렌트" [ref=f12e167]
+                  - cell "2026-08-25" [ref=f12e168]
+                - row [ref=f12e169]:
+                  - cell [ref=f12e170]:
+                    - checkbox "홍은우 선택" [ref=f12e171] [cursor=pointer]
+                  - cell [ref=f12e172]:
+                    - link "L-2607-13" [ref=f12e173] [cursor=pointer]:
+                      - /url: /leads/L-2607-13
+                  - cell "홍은우" [ref=f12e174]
+                  - cell "010-3439-2592" [ref=f12e175]
+                  - cell "기아 K8 2.5" [ref=f12e176]
+                  - cell "Instagram" [ref=f12e177]
+                  - cell "인스타_사회초년생_렌트" [ref=f12e178]
+                  - cell "2026-07-20" [ref=f12e179]
+                - row [ref=f12e180]:
+                  - cell [ref=f12e181]:
+                    - checkbox "홍예은 선택" [ref=f12e182] [cursor=pointer]
+                  - cell [ref=f12e183]:
+                    - link "L-2607-23" [ref=f12e184] [cursor=pointer]:
+                      - /url: /leads/L-2607-23
+                  - cell "홍예은" [ref=f12e185]
+                  - cell "010-2656-5151" [ref=f12e186]
+                  - cell "르노 그랑콜레오스" [ref=f12e187]
+                  - cell "Meta" [ref=f12e188]
+                  - cell "메타_무보증리스_리타겟" [ref=f12e189]
+                  - cell "2026-07-10" [ref=f12e190]
+          - generic [ref=f12e191]:
+            - generic [ref=f12e198]:
+              - heading "담당자별 진행중 보유량" [level=2] [ref=f12e199]
+              - generic [ref=f12e200]: 자동배정은 보유량이 적은 순으로 순환합니다
+            - generic [ref=f12e202]:
+              - generic [ref=f12e203]:
+                - generic [ref=f12e204]:
+                  - generic [ref=f12e205]: 최민서
+                  - generic [ref=f12e206]: 1팀 · 영업사원
+                - generic [ref=f12e209]: 3건
+              - generic [ref=f12e210]:
+                - generic [ref=f12e211]:
+                  - generic [ref=f12e212]: 김도현
+                  - generic [ref=f12e213]: 1팀 · 팀장
+                - generic [ref=f12e216]: 5건
+              - generic [ref=f12e217]:
+                - generic [ref=f12e218]:
+                  - generic [ref=f12e219]: 윤채원
+                  - generic [ref=f12e220]: 2팀 · 영업사원
+                - generic [ref=f12e223]: 5건
+              - generic [ref=f12e224]:
+                - generic [ref=f12e225]:
+                  - generic [ref=f12e226]: 강민혁
+                  - generic [ref=f12e227]: 2팀 · 영업사원
+                - generic [ref=f12e230]: 6건
+              - generic [ref=f12e231]:
+                - generic [ref=f12e232]:
+                  - generic [ref=f12e233]: 박서준
+                  - generic [ref=f12e234]: 1팀 · 영업사원
+                - generic [ref=f12e237]: 7건
+              - generic [ref=f12e238]:
+                - generic [ref=f12e239]:
+                  - generic [ref=f12e240]: 이지훈
+                  - generic [ref=f12e241]: 1팀 · 영업사원
+                - generic [ref=f12e244]: 7건
+              - generic [ref=f12e245]:
+                - generic [ref=f12e246]:
+                  - generic [ref=f12e247]: 정유진
+                  - generic [ref=f12e248]: 2팀 · 팀장
+                - generic [ref=f12e251]: 7건
+        - generic [ref=f12e252]:
+          - generic [ref=f12e260]:
+            - heading "배정 이력" [level=2] [ref=f12e261]
+            - generic [ref=f12e262]: 자동·수동 배정과 오픈DB 획득이 모두 기록됩니다
+          - table [ref=f12e264]:
+            - rowgroup [ref=f12e265]:
+              - row [ref=f12e266]:
+                - columnheader "일시" [ref=f12e267]
+                - columnheader "Lead ID" [ref=f12e268]
+                - columnheader "고객명" [ref=f12e269]
+                - columnheader "유형" [ref=f12e270]
+                - columnheader "담당자" [ref=f12e271]
+                - columnheader "내용" [ref=f12e272]
+                - columnheader "현재 상태" [ref=f12e273]
+            - rowgroup [ref=f12e274]:
+              - row [ref=f12e275]:
+                - cell "2026-09-04 15:47" [ref=f12e276]
+                - cell [ref=f12e277]:
+                  - link "L-2609-67" [ref=f12e278] [cursor=pointer]:
+                    - /url: /leads/L-2609-67
+                - cell "최예준" [ref=f12e279]
+                - cell "수동배정" [ref=f12e280]
+                - cell "박서준" [ref=f12e282]
+                - cell "팀장 수동배정 — 최초 담당자 지정" [ref=f12e283]
+                - cell "신규" [ref=f12e284]
+              - row [ref=f12e286]:
+                - cell "2026-09-04 14:57" [ref=f12e287]
+                - cell [ref=f12e288]:
+                  - link "L-2608-57" [ref=f12e289] [cursor=pointer]:
+                    - /url: /leads/L-2608-57
+                - cell "신채원" [ref=f12e290]
+                - cell "오픈DB 획득" [ref=f12e291]
+                - cell "박서준" [ref=f12e293]
+                - cell "오픈DB 가져가기 — 박서준 담당 재배정 (1회차 획득)" [ref=f12e294]
+                - cell "상담중" [ref=f12e295]
+              - row [ref=f12e297]:
+                - cell "2026-09-04 13:32" [ref=f12e298]
+                - cell [ref=f12e299]:
+                  - link "L-2608-55" [ref=f12e300] [cursor=pointer]:
+                    - /url: /leads/L-2608-55
+                - cell "권성민" [ref=f12e301]
+                - cell "오픈DB 획득" [ref=f12e302]
+                - cell "박서준" [ref=f12e304]
+                - cell "오픈DB 가져가기 — 박서준 담당 재배정 (1회차 획득)" [ref=f12e305]
+                - cell "상담중" [ref=f12e306]
+              - row [ref=f12e308]:
+                - cell "2026-09-02 13:47" [ref=f12e309]
+                - cell [ref=f12e310]:
+                  - link "L-2609-74" [ref=f12e311] [cursor=pointer]:
+                    - /url: /leads/L-2609-74
+                - cell "정지우" [ref=f12e312]
+                - cell "자동배정" [ref=f12e313]
+                - cell "강민혁" [ref=f12e315]
+                - cell "순번제 자동배정 — 최초 담당자 지정" [ref=f12e316]
+                - cell "신규" [ref=f12e317]
+              - row [ref=f12e319]:
+                - cell "2026-09-01 18:07" [ref=f12e320]
+                - cell [ref=f12e321]:
+                  - link "L-2608-72" [ref=f12e322] [cursor=pointer]:
+                    - /url: /leads/L-2608-72
+                - cell "조도윤" [ref=f12e323]
+                - cell "오픈DB 획득" [ref=f12e324]
+                - cell "이지훈" [ref=f12e326]
+                - cell "오픈DB 가져가기 — 담당자 재배정 (1회차 획득)" [ref=f12e327]
+                - cell "계약완료" [ref=f12e328]
+              - row [ref=f12e330]:
+                - cell "2026-08-31 15:20" [ref=f12e331]
+                - cell [ref=f12e332]:
+                  - link "L-2608-28" [ref=f12e333] [cursor=pointer]:
+                    - /url: /leads/L-2608-28
+                - cell "박유나" [ref=f12e334]
+                - cell "수동배정" [ref=f12e335]
+                - cell "박서준" [ref=f12e337]
+                - cell "팀장 수동배정 — 최초 담당자 지정" [ref=f12e338]
+                - cell "결번·중복" [ref=f12e339]
+              - row [ref=f12e341]:
+                - cell "2026-08-30 16:46" [ref=f12e342]
+                - cell [ref=f12e343]:
+                  - link "L-2608-19" [ref=f12e344] [cursor=pointer]:
+                    - /url: /leads/L-2608-19
+                - cell "윤건우" [ref=f12e345]
+                - cell "자동배정" [ref=f12e346]
+                - cell "윤채원" [ref=f12e348]
+                - cell "순번제 자동배정 — 최초 담당자 지정" [ref=f12e349]
+                - cell "계약완료" [ref=f12e350]
+              - row [ref=f12e352]:
+                - cell "2026-08-30 11:19" [ref=f12e353]
+                - cell [ref=f12e354]:
+                  - link "L-2608-72" [ref=f12e355] [cursor=pointer]:
+                    - /url: /leads/L-2608-72
+                - cell "조도윤" [ref=f12e356]
+                - cell "자동배정" [ref=f12e357]
+                - cell "강민혁" [ref=f12e359]
+                - cell "순번제 자동배정 — 최초 담당자 지정" [ref=f12e360]
+                - cell "계약완료" [ref=f12e361]
+              - row [ref=f12e363]:
+                - cell "2026-08-28 09:32" [ref=f12e364]
+                - cell [ref=f12e365]:
+                  - link "L-2608-03" [ref=f12e366] [cursor=pointer]:
+                    - /url: /leads/L-2608-03
+                - cell "강현우" [ref=f12e367]
+                - cell "수동배정" [ref=f12e368]
+                - cell "이지훈" [ref=f12e370]
+                - cell "팀장 수동배정 — 최초 담당자 지정" [ref=f12e371]
+                - cell "상담중" [ref=f12e372]
+              - row [ref=f12e374]:
+                - cell "2026-08-27 09:52" [ref=f12e375]
+                - cell [ref=f12e376]:
+                  - link "L-2608-70" [ref=f12e377] [cursor=pointer]:
+                    - /url: /leads/L-2608-70
+                - cell "신승현" [ref=f12e378]
+                - cell "오픈DB 획득" [ref=f12e379]
+                - cell "박서준" [ref=f12e381]
+                - cell "오픈DB 가져가기 — 담당자 재배정 (1회차 획득)" [ref=f12e382]
+                - cell "상담중" [ref=f12e383]
+              - row [ref=f12e385]:
+                - cell "2026-08-25 10:22" [ref=f12e386]
+                - cell [ref=f12e387]:
+                  - link "L-2608-18" [ref=f12e388] [cursor=pointer]:
+                    - /url: /leads/L-2608-18
+                - cell "정하윤" [ref=f12e389]
+                - cell "수동배정" [ref=f12e390]
+                - cell "김도현" [ref=f12e392]
+                - cell "팀장 수동배정 — 최초 담당자 지정" [ref=f12e393]
+                - cell "상담중" [ref=f12e394]
+              - row [ref=f12e396]:
+                - cell "2026-08-24 16:07" [ref=f12e397]
+                - cell [ref=f12e398]:
+                  - link "L-2608-70" [ref=f12e399] [cursor=pointer]:
+                    - /url: /leads/L-2608-70
+                - cell "신승현" [ref=f12e400]
+                - cell "자동배정" [ref=f12e401]
+                - cell "이지훈" [ref=f12e403]
+                - cell "순번제 자동배정 — 최초 담당자 지정" [ref=f12e404]
+                - cell "상담중" [ref=f12e405]
+              - row [ref=f12e407]:
+                - cell "2026-08-24 15:59" [ref=f12e408]
+                - cell [ref=f12e409]:
+                  - link "L-2608-26" [ref=f12e410] [cursor=pointer]:
+                    - /url: /leads/L-2608-26
+                - cell "오수아" [ref=f12e411]
+                - cell "자동배정" [ref=f12e412]
+                - cell "정유진" [ref=f12e414]
+                - cell "순번제 자동배정 — 최초 담당자 지정" [ref=f12e415]
+                - cell "견적발송" [ref=f12e416]
+              - row [ref=f12e418]:
+                - cell "2026-08-23 17:42" [ref=f12e419]
+                - cell [ref=f12e420]:
+                  - link "L-2608-57" [ref=f12e421] [cursor=pointer]:
+                    - /url: /leads/L-2608-57
+                - cell "신채원" [ref=f12e422]
+                - cell "수동배정" [ref=f12e423]
+                - cell "윤채원" [ref=f12e425]
+                - cell "팀장 수동배정 — 최초 담당자 지정" [ref=f12e426]
+                - cell "상담중" [ref=f12e427]
+  - button "Open Next.js Dev Tools" [ref=f12e434] [cursor=pointer]
+  - alert [ref=f12e438]

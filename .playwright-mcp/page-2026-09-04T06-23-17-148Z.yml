@@ -1,0 +1,305 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - complementary [ref=f8e3]:
+      - generic [ref=f8e4]:
+        - generic [ref=f8e5]: CR
+        - generic [ref=f8e6]:
+          - generic [ref=f8e7]: 카로드 모빌리티
+          - generic [ref=f8e8]: 장기렌트·리스 영업 CRM
+      - navigation [ref=f8e9]:
+        - generic [ref=f8e10]:
+          - generic [ref=f8e11]: 영업
+          - list [ref=f8e12]:
+            - listitem [ref=f8e13]:
+              - link "대시보드" [ref=f8e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f8e21]:
+              - link "고객DB" [ref=f8e22] [cursor=pointer]:
+                - /url: /leads
+            - listitem [ref=f8e29]:
+              - link "DB 배분 6" [ref=f8e30] [cursor=pointer]:
+                - /url: /assign
+                - generic [ref=f8e37]: DB 배분
+                - generic [ref=f8e38]: "6"
+            - listitem [ref=f8e39]:
+              - link "상담 관리 34" [ref=f8e40] [cursor=pointer]:
+                - /url: /consult
+                - generic [ref=f8e45]: 상담 관리
+                - generic [ref=f8e46]: "34"
+            - listitem [ref=f8e47]:
+              - link "오픈DB 8" [ref=f8e48] [cursor=pointer]:
+                - /url: /opendb
+                - generic [ref=f8e52]: 오픈DB
+                - generic [ref=f8e53]: "8"
+            - listitem [ref=f8e54]:
+              - link "계약·출고" [ref=f8e55] [cursor=pointer]:
+                - /url: /contracts
+        - generic [ref=f8e61]:
+          - generic [ref=f8e62]: 분석 · 설정
+          - list [ref=f8e63]:
+            - listitem [ref=f8e64]:
+              - link "통계" [ref=f8e65] [cursor=pointer]:
+                - /url: /stats
+            - listitem [ref=f8e70]:
+              - link "시스템 관리" [ref=f8e71] [cursor=pointer]:
+                - /url: /admin
+      - button "데이터 초기화" [ref=f8e75]
+    - generic [ref=f8e79]:
+      - banner [ref=f8e80]:
+        - generic [ref=f8e81]: 2026.09.04
+        - generic [ref=f8e84]: 오늘 재통화 34건
+        - generic [ref=f8e85]: 오픈DB 8건
+        - generic [ref=f8e86]:
+          - textbox "고객명 · 연락처 · Lead ID" [ref=f8e88]
+          - button "알림" [ref=f8e89]
+          - generic [ref=f8e94]:
+            - generic [ref=f8e95]: 박
+            - combobox "사용자 전환" [ref=f8e96] [cursor=pointer]:
+              - option "김도현 · 팀장"
+              - option "박서준 · 영업사원" [selected]
+              - option "이지훈 · 영업사원"
+              - option "최민서 · 영업사원"
+              - option "정유진 · 팀장"
+              - option "강민혁 · 영업사원"
+              - option "윤채원 · 영업사원"
+              - option "임태호 · 영업사원"
+              - option "한선우 · 관리자"
+            - generic [ref=f8e97]: 오픈DB 3/5
+      - main [ref=f8e98]:
+        - generic [ref=f8e99]:
+          - generic [ref=f8e100]:
+            - heading "통계" [level=1] [ref=f8e101]
+            - generic [ref=f8e102]: 모든 숫자는 클릭하면 그 숫자를 만든 고객 목록이 열립니다
+          - button "CSV 내보내기" [ref=f8e104]
+        - generic [ref=f8e108]:
+          - button "광고매체 통계 (7)" [ref=f8e109]:
+            - text: 광고매체 통계
+            - generic [ref=f8e113]: (7)
+          - button "직원별 통계 (8)" [ref=f8e114]:
+            - text: 직원별 통계
+            - generic [ref=f8e120]: (8)
+          - button "오픈DB 통계 (8)" [ref=f8e121]:
+            - text: 오픈DB 통계
+            - generic [ref=f8e125]: (8)
+        - generic [ref=f8e126]:
+          - generic [ref=f8e133]:
+            - heading "광고매체별 성과" [level=2] [ref=f8e134]
+            - generic [ref=f8e135]: 광고비 대비 DB 품질과 계약 전환을 매체 단위로 비교
+          - table [ref=f8e138]:
+            - rowgroup [ref=f8e139]:
+              - row [ref=f8e140]:
+                - columnheader "매체" [ref=f8e141]
+                - columnheader "광고비" [ref=f8e142]
+                - columnheader "DB수" [ref=f8e143]
+                - columnheader "유효DB" [ref=f8e144]
+                - columnheader "통화" [ref=f8e145]
+                - columnheader "견적" [ref=f8e146]
+                - columnheader "계약" [ref=f8e147]
+                - columnheader "계약률" [ref=f8e148]
+                - columnheader "CPA" [ref=f8e149]
+                - columnheader "매출" [ref=f8e150]
+                - columnheader "기여이익" [ref=f8e151]
+            - rowgroup [ref=f8e152]:
+              - row [ref=f8e153]:
+                - cell "Meta 페이스북 리드폼" [ref=f8e154]:
+                  - text: Meta
+                  - generic [ref=f8e155]: 페이스북 리드폼
+                - cell "370만원" [ref=f8e156]
+                - cell [ref=f8e157]:
+                  - button "12" [ref=f8e158] [cursor=pointer]
+                - cell [ref=f8e159]:
+                  - button "12" [ref=f8e160] [cursor=pointer]
+                - cell [ref=f8e161]:
+                  - button "6" [ref=f8e162] [cursor=pointer]
+                - cell [ref=f8e163]:
+                  - button "1" [ref=f8e164] [cursor=pointer]
+                - cell "0" [ref=f8e165]
+                - cell "0.0%" [ref=f8e166]
+                - cell "-" [ref=f8e167]
+                - cell "0만원" [ref=f8e168]
+                - cell "-370만원" [ref=f8e169]
+              - row [ref=f8e174]:
+                - cell "Instagram 릴스·피드" [ref=f8e175]:
+                  - text: Instagram
+                  - generic [ref=f8e176]: 릴스·피드
+                - cell "260만원" [ref=f8e177]
+                - cell [ref=f8e178]:
+                  - button "13" [ref=f8e179] [cursor=pointer]
+                - cell [ref=f8e180]:
+                  - button "13" [ref=f8e181] [cursor=pointer]
+                - cell [ref=f8e182]:
+                  - button "6" [ref=f8e183] [cursor=pointer]
+                - cell [ref=f8e184]:
+                  - button "4" [ref=f8e185] [cursor=pointer]
+                - cell [ref=f8e186]:
+                  - button "2" [ref=f8e187] [cursor=pointer]
+                - cell "15.4%" [ref=f8e188]
+                - cell "130만원" [ref=f8e189]
+                - cell "502만원" [ref=f8e190]
+                - cell "242만원" [ref=f8e191]
+              - row [ref=f8e196]:
+                - cell "TikTok 숏폼 리드젠" [ref=f8e197]:
+                  - text: TikTok
+                  - generic [ref=f8e198]: 숏폼 리드젠
+                - cell "190만원" [ref=f8e199]
+                - cell [ref=f8e200]:
+                  - button "6" [ref=f8e201] [cursor=pointer]
+                - cell [ref=f8e202]:
+                  - button "6" [ref=f8e203] [cursor=pointer]
+                - cell [ref=f8e204]:
+                  - button "5" [ref=f8e205] [cursor=pointer]
+                - cell [ref=f8e206]:
+                  - button "4" [ref=f8e207] [cursor=pointer]
+                - cell [ref=f8e208]:
+                  - button "4" [ref=f8e209] [cursor=pointer]
+                - cell "66.7%" [ref=f8e210]
+                - cell "48만원" [ref=f8e211]
+                - cell "477만원" [ref=f8e212]
+                - cell "287만원" [ref=f8e213]
+              - row [ref=f8e218]:
+                - cell "Naver 검색·파워링크" [ref=f8e219]:
+                  - text: Naver
+                  - generic [ref=f8e220]: 검색·파워링크
+                - cell "420만원" [ref=f8e221]
+                - cell [ref=f8e222]:
+                  - button "18" [ref=f8e223] [cursor=pointer]
+                - cell [ref=f8e224]:
+                  - button "17" [ref=f8e225] [cursor=pointer]
+                - cell [ref=f8e226]:
+                  - button "11" [ref=f8e227] [cursor=pointer]
+                - cell [ref=f8e228]:
+                  - button "7" [ref=f8e229] [cursor=pointer]
+                - cell [ref=f8e230]:
+                  - button "3" [active] [ref=f8e231] [cursor=pointer]
+                - cell "16.7%" [ref=f8e232]
+                - cell "140만원" [ref=f8e233]
+                - cell "528만원" [ref=f8e234]
+                - cell "108만원" [ref=f8e235]
+              - row [ref=f8e240]:
+                - cell "YouTube 인포·범퍼" [ref=f8e241]:
+                  - text: YouTube
+                  - generic [ref=f8e242]: 인포·범퍼
+                - cell "180만원" [ref=f8e243]
+                - cell [ref=f8e244]:
+                  - button "12" [ref=f8e245] [cursor=pointer]
+                - cell [ref=f8e246]:
+                  - button "12" [ref=f8e247] [cursor=pointer]
+                - cell [ref=f8e248]:
+                  - button "8" [ref=f8e249] [cursor=pointer]
+                - cell [ref=f8e250]:
+                  - button "7" [ref=f8e251] [cursor=pointer]
+                - cell [ref=f8e252]:
+                  - button "3" [ref=f8e253] [cursor=pointer]
+                - cell "25.0%" [ref=f8e254]
+                - cell "60만원" [ref=f8e255]
+                - cell "527만원" [ref=f8e256]
+                - cell "347만원" [ref=f8e257]
+              - row [ref=f8e262]:
+                - cell "Blog 체험단·리뷰" [ref=f8e263]:
+                  - text: Blog
+                  - generic [ref=f8e264]: 체험단·리뷰
+                - cell "70만원" [ref=f8e265]
+                - cell [ref=f8e266]:
+                  - button "7" [ref=f8e267] [cursor=pointer]
+                - cell [ref=f8e268]:
+                  - button "7" [ref=f8e269] [cursor=pointer]
+                - cell [ref=f8e270]:
+                  - button "5" [ref=f8e271] [cursor=pointer]
+                - cell [ref=f8e272]:
+                  - button "2" [ref=f8e273] [cursor=pointer]
+                - cell [ref=f8e274]:
+                  - button "2" [ref=f8e275] [cursor=pointer]
+                - cell "28.6%" [ref=f8e276]
+                - cell "35만원" [ref=f8e277]
+                - cell "228만원" [ref=f8e278]
+                - cell "158만원" [ref=f8e279]
+              - row [ref=f8e284]:
+                - cell "Encar 제휴 인입" [ref=f8e285]:
+                  - text: Encar
+                  - generic [ref=f8e286]: 제휴 인입
+                - cell "120만원" [ref=f8e287]
+                - cell [ref=f8e288]:
+                  - button "6" [ref=f8e289] [cursor=pointer]
+                - cell [ref=f8e290]:
+                  - button "5" [ref=f8e291] [cursor=pointer]
+                - cell [ref=f8e292]:
+                  - button "3" [ref=f8e293] [cursor=pointer]
+                - cell [ref=f8e294]:
+                  - button "2" [ref=f8e295] [cursor=pointer]
+                - cell [ref=f8e296]:
+                  - button "1" [ref=f8e297] [cursor=pointer]
+                - cell "16.7%" [ref=f8e298]
+                - cell "120만원" [ref=f8e299]
+                - cell "179만원" [ref=f8e300]
+                - cell "59만원" [ref=f8e301]
+              - row [ref=f8e306]:
+                - cell "합계" [ref=f8e307]
+                - cell "1,610만원" [ref=f8e308]
+                - cell "74" [ref=f8e309]
+                - cell "72" [ref=f8e310]
+                - cell "44" [ref=f8e311]
+                - cell "27" [ref=f8e312]
+                - cell "15" [ref=f8e313]
+                - cell "20.3%" [ref=f8e314]
+                - cell "107만원" [ref=f8e315]
+                - cell "2,441만원" [ref=f8e316]
+                - cell "831만원" [ref=f8e317]
+  - button "Open Next.js Dev Tools" [ref=f8e323] [cursor=pointer]
+  - alert [ref=f8e327]
+  - generic [ref=f8e329]:
+    - banner [ref=f8e330]:
+      - heading "Naver · 계약" [level=3] [ref=f8e331]
+      - button "닫기" [ref=f8e332]
+    - generic [ref=f8e336]:
+      - generic [ref=f8e337]:
+        - generic [ref=f8e338]: 계약이 체결된 고객
+        - generic [ref=f8e339]: 3건
+      - table [ref=f8e341]:
+        - rowgroup [ref=f8e342]:
+          - row [ref=f8e343]:
+            - columnheader "Lead ID" [ref=f8e344]
+            - columnheader "고객명" [ref=f8e345]
+            - columnheader "문의차량" [ref=f8e346]
+            - columnheader "유입매체" [ref=f8e347]
+            - columnheader "캠페인" [ref=f8e348]
+            - columnheader "현재담당" [ref=f8e349]
+            - columnheader "상태" [ref=f8e350]
+            - columnheader "수수료" [ref=f8e351]
+            - columnheader "등록일" [ref=f8e352]
+        - rowgroup [ref=f8e353]:
+          - row [ref=f8e354]:
+            - cell [ref=f8e355]:
+              - link "L-2608-53" [ref=f8e356] [cursor=pointer]:
+                - /url: /leads/L-2608-53
+            - cell "황준서" [ref=f8e357]
+            - cell "볼보 XC60 B5" [ref=f8e358]
+            - cell "Naver" [ref=f8e359]
+            - cell "네이버_법인차량_GFA" [ref=f8e360]
+            - cell "강민혁" [ref=f8e361]
+            - cell "계약완료" [ref=f8e362]
+            - cell "₩2,060,000" [ref=f8e364]
+            - cell "2026-08-29" [ref=f8e365]
+          - row [ref=f8e366]:
+            - cell [ref=f8e367]:
+              - link "L-2608-65" [ref=f8e368] [cursor=pointer]:
+                - /url: /leads/L-2608-65
+            - cell "윤나윤" [ref=f8e369]
+            - cell "르노 그랑콜레오스" [ref=f8e370]
+            - cell "Naver" [ref=f8e371]
+            - cell "네이버_법인차량_GFA" [ref=f8e372]
+            - cell "강민혁" [ref=f8e373]
+            - cell "계약완료" [ref=f8e374]
+            - cell "₩1,910,000" [ref=f8e376]
+            - cell "2026-08-08" [ref=f8e377]
+          - row [ref=f8e378]:
+            - cell [ref=f8e379]:
+              - link "L-2608-58" [ref=f8e380] [cursor=pointer]:
+                - /url: /leads/L-2608-58
+            - cell "서동현" [ref=f8e381]
+            - cell "테슬라 모델Y RWD" [ref=f8e382]
+            - cell "Naver" [ref=f8e383]
+            - cell "네이버_리스승계_파워링크" [ref=f8e384]
+            - cell "박서준" [ref=f8e385]
+            - cell "계약완료" [ref=f8e386]
+            - cell "₩1,310,000" [ref=f8e388]
+            - cell "2026-08-05" [ref=f8e389]

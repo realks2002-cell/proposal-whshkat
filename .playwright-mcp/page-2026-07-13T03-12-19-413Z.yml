@@ -1,0 +1,51 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - generic [ref=f4e11]:
+          - paragraph [ref=f4e12]: 달빛독자
+          - paragraph [ref=f4e13]: reader@webbook.demo
+        - generic [ref=f4e14]: 이용권 보유
+      - generic [ref=f4e17]:
+        - heading "이어보기" [level=2] [ref=f4e19]
+        - link [ref=f4e20] [cursor=pointer]:
+          - /url: /viewer/ep-2?block=b6
+          - generic [ref=f4e24]:
+            - paragraph [ref=f4e25]: 2화 · 흔들리는 마음
+            - paragraph [ref=f4e26]: 읽던 위치에서 이어보기
+      - generic [ref=f4e29]:
+        - generic [ref=f4e30]:
+          - heading "저장한 문장" [level=2] [ref=f4e31]
+          - paragraph [ref=f4e32]: 1개 저장됨
+        - list [ref=f4e33]:
+          - listitem [ref=f4e34]:
+            - link "“정원의 이슬이 발끝을 적셨다.” 2화 · 흔들리는 마음" [ref=f4e35] [cursor=pointer]:
+              - /url: /viewer/ep-2?block=b5
+              - paragraph [ref=f4e40]: “정원의 이슬이 발끝을 적셨다.”
+              - generic [ref=f4e41]: 2화 · 흔들리는 마음
+      - generic [ref=f4e45]:
+        - heading "결제 내역" [level=2] [ref=f4e47]
+        - list [ref=f4e48]:
+          - listitem [ref=f4e49]:
+            - generic [ref=f4e54]:
+              - paragraph [ref=f4e55]: 달을 삼킨 밤 · 전편 이용권
+              - paragraph [ref=f4e56]: 2026.07.13
+            - generic [ref=f4e57]: 3,900원
+          - listitem [ref=f4e58]:
+            - generic [ref=f4e63]:
+              - paragraph [ref=f4e64]: 별빛 아래 그대 · 전편 이용권
+              - paragraph [ref=f4e65]: 2026.06.28
+            - generic [ref=f4e66]: 4,500원
+      - button "데모 데이터 초기화" [ref=f4e68]
+    - navigation [ref=f4e72]:
+      - generic [ref=f4e73]:
+        - link "홈" [ref=f4e74] [cursor=pointer]:
+          - /url: /
+        - link "뷰어" [ref=f4e78] [cursor=pointer]:
+          - /url: /viewer/ep-2
+        - link "이용권" [ref=f4e81] [cursor=pointer]:
+          - /url: /payment
+        - link "마이" [ref=f4e84] [cursor=pointer]:
+          - /url: /mypage
+  - button "Open Next.js Dev Tools" [ref=f4e93] [cursor=pointer]
+  - alert [ref=f4e97]
